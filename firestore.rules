@@ -1,0 +1,307 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function userPath(uid) { return /databases/$(database)/documents/users/$(uid); }
+    function roleOf(uid) { return exists(userPath(uid)) ? get(userPath(uid)).data.role : ''; }
+    function myRole() { return signedIn() ? roleOf(request.auth.uid) : ''; }
+    function isAdmin() { return myRole() == 'admin'; }
+    function isSub() { return myRole() == 'subadmin'; }
+    function isTeacher() { return myRole() == 'teacher'; }
+    function isStaff() { return myRole() in ['admin', 'subadmin', 'teacher']; }
+    function setupDone() { return exists(/databases/$(database)/documents/config/setup); }
+    function groupTeacherIsCreator() { return exists(userPath(request.resource.data.createdBy)) && roleOf(request.resource.data.createdBy) in ['teacher', 'admin', 'subadmin']; }
+
+    // Birinchi sozlash belgisi (hamma o'qiy oladi, faqat bir marta yaratiladi)
+    match /config/setup {
+      allow get: if true;
+      allow create: if signedIn() && !setupDone();
+    }
+
+    // AI sozlamalari: limitlar va yoqish/o'chirish. Faqat admin o'zgartiradi.
+    match /config/ai {
+      allow read: if signedIn();
+      allow write: if isAdmin()
+        && request.resource.data.keys().hasOnly(['on', 'limit', 'limitStaff'])
+        && request.resource.data.on is bool
+        && request.resource.data.limit is int && request.resource.data.limit >= 0 && request.resource.data.limit <= 500
+        && request.resource.data.limitStaff is int && request.resource.data.limitStaff >= 0 && request.resource.data.limitStaff <= 2000;
+    }
+
+    // To'lov sozlamalari (karta, narx, sinov muddati): hamma o'qiydi, faqat admin o'zgartiradi
+    match /config/pay {
+      allow read: if signedIn();
+      allow write: if isAdmin()
+        && request.resource.data.keys().hasOnly(['on', 'card', 'holder', 'price', 'trial', 'tg', 'note'])
+        && request.resource.data.on is bool;
+    }
+
+    // AI kunlik hisoblagich: faqat +1 (yoki yangi kunda 1 dan), limitdan oshib bo'lmaydi.
+    function aiDay() { return math.floor(request.time.toMillis() / 86400000); }
+    function aiAllowed(n) {
+      let c = get(/databases/$(database)/documents/config/ai).data;
+      return c.on == true && n <= (myRole() == 'student' ? c.limit : c.limitStaff);
+    }
+    match /aiuse/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.auth.uid == uid && myRole() != ''
+        && request.resource.data.keys().hasOnly(['d', 'n'])
+        && request.resource.data.d == aiDay() && request.resource.data.n == 1 && aiAllowed(1);
+      allow update: if signedIn() && request.auth.uid == uid && myRole() != ''
+        && request.resource.data.keys().hasOnly(['d', 'n'])
+        && request.resource.data.d == aiDay()
+        && ((resource.data.d == aiDay() && request.resource.data.n == resource.data.n + 1)
+            || (resource.data.d != aiDay() && request.resource.data.n == 1))
+        && aiAllowed(request.resource.data.n);
+      allow delete: if isAdmin() || isTeacher();
+    }
+
+    // Foydalanuvchilar: ism, login, rol (parol bu yerda YO'Q)
+    //  admin — hammasi; yordamchi admin — faqat o'quvchi; o'qituvchi — faqat o'zi yaratgan o'quvchi
+    // "Bepul" belgisi va markazga biriktirishni faqat admin o'zgartiradi
+    function openOn() { return !exists(/databases/$(database)/documents/config/open) || get(/databases/$(database)/documents/config/open).data.get('on', true) == true; }   // sozlanmagan bo'lsa — ochiq
+    // Bildirishnomalar: shaxsiy (duel taklifi va h.k.) va umumiy e'lonlar
+    match /notif/{uid}/items/{id} {
+      allow read, delete: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow create: if signedIn() && request.resource.data.from == request.auth.uid
+        && request.resource.data.keys().hasOnly(['from', 'name', 'type', 'text', 'room', 'at'])
+        && request.resource.data.text is string && request.resource.data.text.size() <= 300
+        && (isStaff() || request.resource.data.type == 'duel');
+    }
+    match /notifAll/{id} {
+      allow read: if signedIn();
+      allow create: if isStaff() && request.resource.data.by == request.auth.uid
+        && request.resource.data.text is string && request.resource.data.text.size() <= 500
+        && (isAdmin() || isSub() || request.resource.data.to != 'all' || request.resource.data.kind == 'tour');
+      allow delete: if isAdmin() || (isStaff() && resource.data.by == request.auth.uid);
+    }
+    match /config/open { allow read: if true; allow write: if isAdmin(); }
+    function noFreeChange() { return !request.resource.data.diff(resource.data).affectedKeys().hasAny(['free', 'centerId']); }
+    match /users/{uid} {
+      allow read: if signedIn();
+      allow create: if (signedIn() && !setupDone() && request.auth.uid == uid && request.resource.data.role == 'admin')
+                    || isAdmin()
+                    // ochiq ro'yxatdan o'tish: faqat o'zi, faqat Free o'quvchi, ortiqcha maydonlarsiz
+                    || (signedIn() && request.auth.uid == uid && openOn()
+                        && request.resource.data.keys().hasOnly(['name', 'login', 'role', 'open', 'phone', 'createdBy', 'createdAt'])
+                        && request.resource.data.role == 'student' && request.resource.data.open == true && request.resource.data.createdBy == uid
+                        && request.resource.data.name is string && request.resource.data.name.size() <= 80)
+                    || (isSub() && request.resource.data.role == 'student' && groupTeacherIsCreator())
+                    || (isTeacher() && request.resource.data.role == 'student' && request.resource.data.createdBy == request.auth.uid);
+      allow update: if isAdmin()
+                    || (isSub() && resource.data.role == 'student' && request.resource.data.role == 'student' && noFreeChange())
+                    || (isTeacher() && resource.data.createdBy == request.auth.uid && request.resource.data.role == 'student' && request.resource.data.createdBy == request.auth.uid && noFreeChange())
+                    // o'qituvchi istalgan o'quvchining faqat to'lov muddatini tasdiqlay oladi
+                    || (isTeacher() && resource.data.role == 'student'
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['paidUntil', 'payReq']))
+                    // har kim O'Z hujjatida faqat "oxirgi kirgan vaqt" (seen) ni yangilaydi
+                    || (signedIn() && request.auth.uid == uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['seen'])
+                        && request.resource.data.seen is string && request.resource.data.seen.size() <= 30)
+                    // o'quvchi O'ZI faqat "To'lov qildim" so'rovini yuboradi — muddatni o'zi o'zgartira olmaydi
+                    || (signedIn() && request.auth.uid == uid && resource.data.role == 'student'
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['payReq'])
+                        && request.resource.data.payReq is string && request.resource.data.payReq.size() <= 40);
+      allow delete: if isAdmin()
+                    || (isTeacher() && resource.data.createdBy == request.auth.uid && resource.data.role == 'student');
+    }
+
+    // Login/parol ro'yxati: admin hammasini; boshqalar faqat createdBy == o'zi bo'lganini ko'radi
+    match /creds/{uid} {
+      allow read: if isAdmin() || (isStaff() && resource.data.createdBy == request.auth.uid);
+      allow create: if (signedIn() && !setupDone() && request.auth.uid == uid)
+                    || isAdmin()
+                    || (signedIn() && request.auth.uid == uid && openOn() && request.resource.data.open == true && request.resource.data.createdBy == uid
+                        && request.resource.data.keys().hasOnly(['login', 'pass', 'phone', 'open', 'createdBy']))
+                    || (isSub() && roleOf(uid) == 'student' && groupTeacherIsCreator())
+                    || (isTeacher() && request.resource.data.createdBy == request.auth.uid);
+      allow update: if isAdmin()
+                    || (isStaff() && resource.data.createdBy == request.auth.uid && request.resource.data.createdBy == request.auth.uid)
+                    // har kim O'Z parolini o'zgartirganda nusxani yangilaydi (faqat 'pass' maydoni)
+                    || (signedIn() && request.auth.uid == uid
+                        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['pass'])
+                        && request.resource.data.pass is string && request.resource.data.pass.size() >= 6);
+      allow delete: if isAdmin() || (isTeacher() && resource.data.createdBy == request.auth.uid);
+    }
+
+    // Natijalar: o'quvchi o'zinikini yozadi va ko'radi; xodimlar hammasini ko'radi
+    match /results/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || isStaff());
+      allow create, update: if signedIn() && request.auth.uid == uid;
+      allow delete: if isAdmin() || isTeacher();
+    }
+
+    // Reyting: ball faqat testning 1-urinishidan. Hamma o'qiy oladi.
+    // O'quvchi faqat O'ZIGA, faqat BITTA yangi yozuv qo'sha oladi (eskilarini o'zgartirib/o'chirib bo'lmaydi).
+    // Yangi yozuv hozirgina saqlangan oxirgi urinish (results) bilan bir xil bo'lishi shart.
+    // Xodimlar natijalar asosida qayta hisoblay oladi.
+    function validBoard(uid) {
+      let nw = request.resource.data;
+      let old = resource == null ? [] : resource.data.ev;
+      let atts = get(/databases/$(database)/documents/results/$(uid)).data.attempts;
+      let a = atts[atts.size() - 1];
+      let e = nw.ev[nw.ev.size() - 1];
+      let now = request.time.toMillis();
+      return nw.keys().hasOnly(['name', 'ev', 'um'])
+        && nw.ev is list
+        && nw.ev.size() == old.size() + 1
+        && nw.ev[0:old.size()] == old
+        && e.keys().hasOnly(['k', 'p', 't', 'at', 'c'])
+        && e.k == a.test && e.p == a.score && e.t == a.total
+        && e.p is int && e.t is int && e.p >= 0 && e.p <= e.t && e.t <= 100
+        && e.at is int && e.at <= now + 600000 && e.at >= now - 600000;
+    }
+    match /board/{uid} {
+      allow read: if signedIn();
+      allow create, update: if isStaff() || (signedIn() && request.auth.uid == uid && exists(/databases/$(database)/documents/results/$(uid)) && validBoard(uid));
+      allow delete: if isAdmin() || isTeacher();
+    }
+
+    // Guruhlar: hamma ko'radi; admin yaratadi va o'chiradi; yordamchi admin hammasini tahrirlaydi;
+    // o'qituvchi faqat o'z guruhini tahrirlaydi (boshqa o'qituvchiga o'tkaza olmaydi)
+    match /groups/{gid} {
+      allow read: if signedIn();
+      allow create, delete: if isAdmin();
+      allow update: if isAdmin()
+                    || (isSub() && request.resource.data.teacherId == resource.data.teacherId)
+                    || (isTeacher() && resource.data.teacherId == request.auth.uid && request.resource.data.teacherId == request.auth.uid);
+    }
+
+    // Hamkor o'quv markazlar ro'yxati: hamma o'qiydi, faqat admin o'zgartiradi
+    match /config/centers { allow read: if signedIn(); allow write: if isAdmin(); }
+
+    // Onlayn holat: har kim faqat O'Z yozuvini yangilaydi; xodimlar va boshqalar o'qiydi
+    match /presence/{uid} {
+      allow read: if signedIn();
+      allow write: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(['at', 'name', 'role'])
+        && request.resource.data.at is string && request.resource.data.at.size() <= 30
+        && request.resource.data.name is string && request.resource.data.name.size() <= 80;
+    }
+
+
+    // ===== ARENA =====
+    function arDay() { return math.floor((request.time.toMillis() + 18000000) / 86400000); }
+    // ⚡ va XP ni aldab bo'lmaydi: faqat quyidagi o'tishlarga ruxsat
+    function arenaOk() {
+      let n = request.resource.data;
+      let o = resource.data;
+      let dx = n.xp - o.xp;
+      let de = n.en - o.en;
+      return n.keys().hasAll(['en', 'xp', 'sxp', 'games', 'wins', 'enDay', 'sDay', 'open', 'season'])
+        && n.en is int && n.en >= 0 && n.en <= 200 && n.xp >= o.xp && n.games >= o.games && n.wins >= o.wins
+        && (n.sxp <= o.sxp + dx || (n.season != o.season && n.sxp <= dx))
+        && (
+          // o'yin boshlash: +1 o'yin, −1 ⚡, yangi o'yin raqami
+          (n.games == o.games + 1 && de == -1 && n.open == true && dx == 0 && n.wins == o.wins && n.enDay == o.enDay && n.sDay == o.sDay)
+          // o'yin yakuni: faqat ochiq o'yin, o'sha raqam bilan, ko'pi bilan 300 XP; g'alaba uchun ⚡
+          || (n.games == o.games && o.open == true && n.open == false && n.gid == o.gid && dx <= 300 && n.wins <= o.wins + 1 && de <= (n.wins - o.wins) * 5 && n.enDay == o.enDay && n.sDay == o.sDay)
+          // kunlik masala: kuniga bir marta
+          || (n.games == o.games && n.wins == o.wins && n.open == o.open && n.sDay == arDay() && o.sDay != n.sDay && dx <= 40 && de <= 7 && n.enDay == o.enDay)
+          // kunlik ⚡ to'ldirish: kuniga bir marta, ko'pi bilan 40
+          || (n.games == o.games && n.wins == o.wins && n.open == o.open && n.enDay == arDay() && o.enDay != n.enDay && dx == 0 && (n.en <= 40 || de <= 0) && n.sDay == o.sDay)
+          // o'qishdan XP (dars testi, kunlik mashq, mock): kuniga ko'pi bilan 60
+          || (n.games == o.games && n.wins == o.wins && n.open == false && o.open == false && de <= 0 && n.enDay == o.enDay && n.sDay == o.sDay
+              && n.get('gid', '') == o.get('gid', '') && dx >= 0 && n.stDay == arDay()
+              && n.stx == (o.get('stDay', 0) == arDay() ? o.get('stx', 0) : 0) + dx && n.stx <= 60)
+          // boshqa maydonlar (avatar, klan, takrorlash...): ⚡/XP/o'yinlar o'zgarmaydi
+          || (dx == 0 && de <= 0 && n.games == o.games && n.wins == o.wins && n.enDay == o.enDay && n.sDay == o.sDay && n.open == o.open && n.get('gid', '') == o.get('gid', ''))
+        );
+    }
+    match /arena/{uid} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.auth.uid == uid && request.resource.data.xp == 0 && request.resource.data.games == 0 && request.resource.data.en <= 40;
+      allow update: if isAdmin() || (signedIn() && request.auth.uid == uid && arenaOk());
+      allow delete: if isAdmin();
+    }
+    match /config/arena { allow read: if signedIn(); allow write: if isAdmin(); }
+    // Arena oylik arxivi (v26): bot har oy boshida yozadi
+    match /arenaHist/{m} { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /config/plans { allow read: if signedIn(); allow write: if isAdmin(); }
+    // O'yin xonalari: egasi boshqaradi; boshqalar faqat O'Z natijasi va reaksiyasini yozadi
+    match /arenaRoom/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.host == request.auth.uid;
+      allow update: if signedIn() && (resource.data.host == request.auth.uid || isAdmin()
+        || (request.resource.data.diff(resource.data).affectedKeys().hasOnly(['players', 'react'])
+            && request.resource.data.players.diff(resource.data.players).affectedKeys().hasOnly([request.auth.uid])
+            && request.resource.data.get('react', {}).diff(resource.data.get('react', {})).affectedKeys().hasOnly([request.auth.uid]))
+        // tasodifiy raqib topilganda: o'yinchi xonani boshlay oladi
+        || (request.auth.uid in resource.data.players && resource.data.mode == 'duel'
+            && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['state', 'start'])));
+      allow delete: if signedIn() && (resource.data.host == request.auth.uid || isAdmin());
+    }
+    // Raqib navbati: o'z yozuvi; boshqa o'yinchi faqat bo'sh "room" maydonini to'ldiradi
+    match /arenaQueue/{uid} {
+      allow read: if signedIn();
+      allow create, delete: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow update: if signedIn() && (request.auth.uid == uid
+        || (resource.data.room == '' && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['room'])));
+    }
+    // Duel taklifi: yuboruvchi yozadi, qabul qiluvchi o'qiydi/o'chiradi
+    match /arenaInvite/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || resource.data.from == request.auth.uid);
+      allow create, update: if signedIn() && request.resource.data.from == request.auth.uid;
+      allow delete: if signedIn() && (request.auth.uid == uid || resource.data.from == request.auth.uid);
+    }
+    // Turnirlar, Arena vazifalari, o'qituvchi savollari: xodimlar yaratadi
+    match /arenaTour/{id} { allow read: if signedIn(); allow create: if isStaff(); allow update, delete: if isAdmin() || (isStaff() && resource.data.by == request.auth.uid); }
+    match /arenaTask/{id} { allow read: if signedIn(); allow create: if isStaff(); allow update, delete: if isAdmin() || (isStaff() && resource.data.by == request.auth.uid); }
+    match /arenaQ/{id} { allow read: if signedIn(); allow create: if isStaff() && request.resource.data.by == request.auth.uid; allow update, delete: if isAdmin() || (isStaff() && resource.data.by == request.auth.uid); }
+    // Turnir natijasi: bir marta, faqat o'ziniki
+    match /arenaTourRes/{rid} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.uid == request.auth.uid && rid == request.resource.data.tid + '_' + request.auth.uid;
+      allow update: if false;
+      allow delete: if isAdmin();
+    }
+    // Klanlar: o'quvchi ochadi; boshqalar faqat o'zini qo'shadi/chiqaradi; admin hammasini boshqaradi
+    match /clans/{id} {
+      allow read: if signedIn();
+      allow create: if signedIn() && request.resource.data.owner == request.auth.uid && request.resource.data.members.keys().hasOnly([request.auth.uid])
+        && request.resource.data.name is string && request.resource.data.name.size() >= 3 && request.resource.data.name.size() <= 30;
+      allow update: if isAdmin() || (signedIn() && resource.data.owner == request.auth.uid && request.resource.data.owner == request.auth.uid)
+        || (signedIn() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members'])
+            && request.resource.data.members.diff(resource.data.members).affectedKeys().hasOnly([request.auth.uid]));
+      allow delete: if isAdmin() || (signedIn() && resource.data.owner == request.auth.uid);
+    }
+
+    // ===== MOCK TESTLAR =====
+    // Ro'yxat sozlamalari (ochiq/yopiq, PDF dan qo'shilganlar) va formulalar: hamma o'qiydi, admin yozadi
+    match /config/mocks { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /config/formulas { allow read: if signedIn(); allow write: if isAdmin(); }
+    // PDF/AI orqali qo'shilgan mock savollari va rasmlari
+    match /mockdata/{mid} { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /mockimg/{id} { allow read: if signedIn(); allow write: if isAdmin(); }
+    // Javoblar kaliti: xodimlar ko'radi; o'quvchi faqat O'SHA mockni topshirgandan keyin ko'radi
+    match /mockkeys/{mid} {
+      allow read: if isStaff() || (signedIn() && exists(/databases/$(database)/documents/mockres/$(request.auth.uid + '_' + mid)));
+      allow write: if isAdmin();
+    }
+    // Mock natijasi: o'quvchi faqat O'ZIGA, faqat BIR MARTA yozadi (javoblarni keyin o'zgartirib bo'lmaydi).
+    // Ball yozilmaydi — u har safar kalitdan qayta hisoblanadi. O'qituvchi o'chirsa, qayta topshirish mumkin.
+    // Esse natijasi: faqat server (AI) yozadi; o'quvchi o'zinikini o'qiydi; o'qituvchi/admin faqat "teacher" bahosini qo'yadi
+    match /essays/{eid} {
+      allow read: if signedIn() && (resource.data.uid == request.auth.uid || isStaff());
+      allow update: if isStaff()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['teacher'])
+        && (request.resource.data.teacher == null || (request.resource.data.teacher is map
+          && request.resource.data.teacher.keys().hasOnly(['total', 's75', 'by', 'byName', 'at', 'note'])
+          && request.resource.data.teacher.total is number && request.resource.data.teacher.total >= 0 && request.resource.data.teacher.total <= 24
+          && request.resource.data.teacher.by == request.auth.uid));
+    }
+    match /mockres/{rid} {
+      allow read: if signedIn() && (resource.data.uid == request.auth.uid || isStaff());
+      allow create: if signedIn() && myRole() != ''
+        && request.resource.data.uid == request.auth.uid
+        && rid == request.auth.uid + '_' + request.resource.data.mid
+        && request.resource.data.keys().hasOnly(['uid', 'mid', 'name', 'ans', 'at', 'dur', 'title'])
+        && request.resource.data.ans is map && request.resource.data.ans.size() <= 45
+        && request.resource.data.mid is string && request.resource.data.mid.size() <= 20
+        && request.resource.data.dur is int && request.resource.data.dur >= 0 && request.resource.data.dur <= 9000;
+      allow update: if false;
+      allow delete: if isAdmin() || isTeacher();
+    }
+  }
+}

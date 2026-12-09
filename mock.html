@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>Mock test · MS Ona tili</title><meta name="theme-color" content="#1d2b5a"><link rel="icon" href="icon.svg"><meta name="robots" content="noindex">
+<script src="config.js"></script><script src="mockcore.js"></script>
+<script>window.MathJax={tex:{inlineMath:[["$","$"]],macros:{tg:"\\operatorname{tg}",ctg:"\\operatorname{ctg}",arctg:"\\operatorname{arctg}"}},svg:{fontCache:"global"},startup:{typeset:false}};</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+<style>
+:root{--ink:#1b2340;--muted:#5d6680;--line:#dde2ee;--navy:#1d2b5a;--navy2:#2a3d7a;--gold:#e8b23a;--gold2:#fff4d6;--blue:#1d2b5a;--bg:#f6f7fb;--card:#fff;--ok:#13854e;--bad:#c0392b;--sel:#1d2b5a}
+*{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:clamp(15px,0.6vw + 12px,18px)}
+button{font:inherit;cursor:pointer;color:inherit}
+.top{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff}
+.topin{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:10px clamp(10px,2vw,24px);gap:8px}
+.ttl{font-weight:700;font-size:.95em;line-height:1.2}.ttl small{display:block;font-weight:500;color:#c9d2ef;font-size:.78em}
+.timer{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:4px 6px 4px 14px}
+.timer b{font-size:1.15em;font-variant-numeric:tabular-nums;letter-spacing:.03em;color:var(--gold)}
+.timer button{border:0;background:rgba(255,255,255,.15);color:#fff;border-radius:999px;padding:3px 10px;font-size:.72em}
+.timer.low b{color:#ff8a7a}
+.tright{justify-self:end;display:flex;gap:6px;align-items:center}
+.logo{width:36px;height:36px;flex:none}
+.dash{height:10px;background:var(--navy);background-image:linear-gradient(45deg,var(--gold) 25%,transparent 25%,transparent 75%,var(--gold) 75%),linear-gradient(45deg,var(--gold) 25%,transparent 25%,transparent 75%,var(--gold) 75%);background-size:10px 10px;background-position:0 0,5px 5px;opacity:.9}
+main{max-width:860px;margin:0 auto;padding:clamp(12px,2vw,22px) clamp(10px,2vw,22px) 130px}
+.qhead{display:flex;align-items:center;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.qnum{background:var(--gold);color:var(--navy);font-weight:800;min-width:46px;height:46px;display:grid;place-items:center;border-radius:14px;clip-path:polygon(50% 0,62% 12%,80% 8%,82% 26%,100% 33%,90% 50%,100% 67%,82% 74%,80% 92%,62% 88%,50% 100%,38% 88%,20% 92%,18% 74%,0 67%,10% 50%,0 33%,18% 26%,20% 8%,38% 12%);border-radius:0}
+.mark{display:flex;align-items:center;gap:6px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font-size:.85em;font-weight:600}
+.mark svg{width:14px;height:16px}.mark.on{border-color:var(--gold);background:var(--gold2)}.mark.on svg path{fill:var(--gold);stroke:#b8860b}
+.abc{margin-left:auto;border:1.5px solid var(--line);border-radius:999px;background:#fff;padding:5px 12px;font-weight:700;font-size:.8em;text-decoration:line-through}
+.abc.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.qcard{background:#fff;border-radius:18px;padding:14px;box-shadow:0 2px 14px rgba(29,43,90,.07)}
+@media (max-width:640px){.qcard{padding:8px 6px;border-radius:14px}main{padding-left:8px;padding-right:8px}}
+.qimg{width:100%;height:auto;display:block;background:#fff}
+.hint{color:var(--muted);font-size:.85em;margin:10px 0 6px}
+.opts{display:grid;gap:10px;margin-top:14px}
+.opt{display:flex;align-items:center;gap:14px;border:2px solid transparent;border-radius:16px;padding:10px 14px;background:#fff;text-align:left;width:100%;position:relative;min-height:52px;box-shadow:0 1px 6px rgba(29,43,90,.08)}
+.opt:hover{border-color:#c7cfe6}
+.opt .l{width:34px;height:34px;border-radius:10px;background:#eef1f9;color:var(--navy);display:grid;place-items:center;font-weight:800;flex:none;transform:rotate(45deg)}.opt .l span{transform:rotate(-45deg)}
+.opt.sel{border-color:var(--gold);background:var(--gold2)}.opt.sel .l{background:var(--navy);color:var(--gold)}
+.opt.x{opacity:.4}.opt.x::after{content:"";position:absolute;left:10px;right:10px;top:50%;border-top:2px solid var(--bad)}
+.optw{display:flex;gap:8px;align-items:center}.optw .opt{flex:1}
+.xb{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font-weight:700;text-decoration:line-through;font-size:.8em;flex:none;color:var(--bad)}
+.grid6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:14px}.grid6 .opt{justify-content:center;padding:12px 4px}
+.oa{display:grid;gap:12px;margin-top:14px}
+.oa label{display:grid;gap:6px;font-weight:700;color:var(--navy)}
+.oa input{font:inherit;font-size:1.1em;padding:12px 14px;border:2px solid var(--line);border-radius:14px;width:100%;background:#fff}
+.oa input:focus{outline:none;border-color:var(--gold);background:var(--gold2)}
+.keys{display:flex;gap:6px;flex-wrap:wrap}.keys button{border:0;background:var(--navy);color:#fff;border-radius:10px;padding:7px 13px;font-weight:700}
+.prev{color:var(--muted);font-size:.85em;font-weight:500}
+.bot{position:fixed;left:0;right:0;bottom:0;background:var(--navy);color:#fff;z-index:5}
+.botin{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;padding:10px clamp(10px,2vw,24px)}
+.who{font-weight:600;font-size:.9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#c9d2ef}
+.qbtn{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;font-weight:700;white-space:nowrap}
+.nav{justify-self:end;display:flex;gap:8px}
+.nb{background:var(--gold);color:var(--navy);border:0;border-radius:14px;padding:10px 22px;font-weight:800}
+.nb.g{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+main .nb.g,.pop .nb.g{color:var(--navy);border-color:var(--navy)}
+main .nb{background:var(--navy);color:var(--gold)}
+.pop{position:fixed;left:50%;transform:translateX(-50%);bottom:76px;width:min(560px,94vw);background:#fff;border-radius:20px;box-shadow:0 14px 50px rgba(15,20,45,.35);padding:18px;z-index:6;border-top:6px solid var(--gold)}
+.pop h3{margin:0 0 6px;text-align:center;font-size:1em;color:var(--navy)}.leg{display:flex;gap:14px;justify-content:center;font-size:.78em;color:var(--muted);margin-bottom:10px;flex-wrap:wrap}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:8px}
+.cell{position:relative;border:0;background:#eef1f9;color:var(--navy);font-weight:700;border-radius:12px;padding:9px 0}
+.cell.done{background:var(--navy);color:#fff}
+.cell.cur{outline:3px solid var(--gold);outline-offset:1px}
+.cell.mk::after{content:"★";position:absolute;top:-8px;right:-4px;color:var(--gold);font-size:14px;text-shadow:0 0 2px #fff}
+.center{text-align:center}.mt{margin-top:14px}
+.card{border-radius:18px;padding:18px;margin:12px 0;background:#fff;box-shadow:0 2px 14px rgba(29,43,90,.07)}
+.big{font-size:2.6em;font-weight:800;color:var(--navy)}
+.res td,.res th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:.92em}
+.res{width:100%;border-collapse:collapse}.okc{color:var(--ok);font-weight:700}.badc{color:var(--bad);font-weight:700}
+.flag{background:var(--gold2);border:1px solid #f0d48a;border-radius:12px;padding:8px 10px;font-size:.85em;margin-top:6px}
+.det{font-size:.88em;color:#333;margin-top:4px}
+.pill{display:inline-block;border-radius:999px;padding:3px 11px;font-size:.8em;font-weight:700;background:#eef1f9;color:var(--navy)}
+.top .pill{background:rgba(255,255,255,.12);color:#fff}
+.demo{background:var(--gold2);text-align:center;font-size:.8em;padding:4px 8px;color:#6b5a1d}
+.imgw{position:relative}.oimg{max-width:calc(100% - 56px);height:auto;display:block}
+.zov{position:fixed;inset:0;background:rgba(10,14,30,.92);z-index:20;overflow:auto;touch-action:pan-x pan-y pinch-zoom}
+.zov img{display:block;width:max(100%,1050px);max-width:none;background:#fff;margin:56px auto 20px}
+@media (max-width:700px){.zov img{width:auto;max-width:none;height:auto;min-width:100%}.zov .zhint{position:fixed;bottom:12px;left:50%;transform:translateX(-50%);background:rgba(255,255,255,.14);color:#fff;font-size:.8em;padding:6px 12px;border-radius:999px;z-index:21}}
+.qimg.split{image-rendering:auto}
+.zov button{position:fixed;top:10px;right:10px;z-index:21;border:0;background:var(--gold);color:var(--navy);border-radius:999px;padding:8px 16px;font-weight:800}
+@media (max-width:640px){.zl{display:none}.topin{grid-template-columns:minmax(0,1fr) auto auto}.tright #answered{display:none}.tright .qbtn{padding:7px 11px}.ttl > div{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ttl small{display:none}.botin{grid-template-columns:auto 1fr}.who{display:none}.nav{justify-self:end}.nb{padding:9px 16px}.grid6{grid-template-columns:repeat(3,1fr)}.timer button{display:none}}
+@media (min-width:1400px){main{max-width:980px}}
+.fov{background:rgba(10,14,30,.6)}.fsheet{max-width:860px;margin:56px auto 30px;background:#fff;border-radius:18px;padding:18px clamp(12px,3vw,28px);border-top:6px solid var(--gold)}
+.fsheet h2{margin:0 0 8px;color:var(--navy)}.fsheet h3{margin:16px 0 6px;color:var(--navy);font-size:1em;border-bottom:2px solid var(--gold2);padding-bottom:4px}
+.fl{padding:5px 0;overflow-x:auto;font-size:.95em}
+.scorebox{display:inline-grid;place-items:center;margin:10px auto;background:var(--navy);color:#fff;border-radius:22px;padding:16px 34px;border:4px solid var(--gold)}
+.scorebox .big{color:var(--gold)}.scorebox .big small{font-size:.4em;color:#fff}.lvl{font-weight:800;font-size:1.2em}
+a.nb{display:inline-block}
+</style></head><body>
+<div class="top"><div class="topin">
+  <div class="ttl" style="display:flex;gap:10px;align-items:center"><a href="./#mock" id="homeLink" title="Platformaga qaytish" style="display:flex"><svg class="logo" viewBox="0 0 80 80"><rect width="80" height="80" rx="20" fill="#2a3d7a"/><polygon points="40.00,6.00 50.33,15.06 64.04,15.96 64.94,29.67 74.00,40.00 64.94,50.33 64.04,64.04 50.33,64.94 40.00,74.00 29.67,64.94 15.96,64.04 15.06,50.33 6.00,40.00 15.06,29.67 15.96,15.96 29.67,15.06" fill="#e8b23a"/><circle cx="40" cy="40" r="20" fill="#1d2b5a"/><text x="40" y="46.5" text-anchor="middle" font-family="Arial" font-weight="800" font-size="17" fill="#fff">MS</text></svg></a><div><span id="mtitle">Mock test</span><small>Milliy sertifikat · Ona tili · 45 topshiriq</small></div></div>
+  <div class="timer" id="timer"><b id="tm">2:30:00</b><button id="hideT">Yashirish</button></div>
+  <div class="tright"><button class="qbtn" id="fbtn" title="Formulalar" style="display:none">📘 <span class="zl">Formulalar</span></button><span class="pill" id="answered">0 / 45</span></div>
+</div><div class="dash"></div></div>
+<main id="main"><div class="card center"><div class="hint">Yuklanmoqda…</div></div></main>
+<div class="bot" id="bot" style="display:none"><div class="dash"></div><div class="botin">
+  <div class="who" id="who"></div>
+  <button class="qbtn" id="qbtn">Savol 1 / 45 ▲</button>
+  <div class="nav"><button class="nb g" id="back">Orqaga</button><button class="nb" id="next">Keyingi</button></div>
+</div></div>
+<div id="popw"></div>
+<script>
+const $ = s => document.querySelector(s), main = $("#main"), MC = window.MSMOCK;
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const prm = new URLSearchParams(location.search), MID = (prm.get("m") || "").replace(/[^a-z0-9_-]/gi, ""), REV = (prm.get("u") || "").replace(/[^a-zA-Z0-9]/g, "");
+const SC = () => innerWidth < 640 ? 1.45 : innerWidth < 1400 ? 1.1 : 0.95;
+let AUTH = null, Q = [], DATA = null, DUR = 150 * 60, KEY = "", S = null, ME = null, UID = null, FB = null, RES = null, MKEY = null, FORM = MC.FORMULAS, STAFF = false, timer = null;
+const fresh = () => ({ i: 0, ans: {}, mark: {}, x: {}, start: Date.now(), hideT: false, done: false, view: "q", strike: false });
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const fail = (h, back = true) => { main.innerHTML = `<div class="card center"><h2 style="margin-top:0">${h}</h2>${back ? `<a class="nb" style="display:inline-block;text-decoration:none" href="./#mock">Platformaga qaytish</a>` : ""}</div>`; $("#bot").style.display = "none"; $("#timer").style.visibility = "hidden"; };
+const answered = q => { if (q.t === "essay") return true; const a = S.ans[q.n]; if (q.t === "open") return !!(a && (String(a[0] || "").trim() || String(a[1] || "").trim())); return !!a; };
+const cnt = () => Q.filter(answered).length;
+/* Telefonda keng (bir qatorli) misol rasmini 2–3 qatorga bo'lib, o'qiladigan qilib ko'rsatish (v26) */
+const SPLIT = {};
+function smartSplit(src, boxW){
+  return new Promise(res => {
+    const key = src + "|" + Math.round(boxW); if (SPLIT[key] !== undefined) return res(SPLIT[key]);
+    const im = new Image(); im.onload = () => { try{ res(SPLIT[key] = splitImg(im, boxW)); }catch(e){ console.warn(e); res(SPLIT[key] = null); } };
+    im.onerror = () => res(SPLIT[key] = null); im.src = src;
+  });
+}
+function splitImg(im, boxW){
+  const nw = im.naturalWidth, nh = im.naturalHeight;
+  if (!nw || boxW / nw >= 0.62) return null;
+  const c = document.createElement("canvas"); c.width = nw; c.height = nh; const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, nw, nh); x.drawImage(im, 0, 0);
+  const D = x.getImageData(0, 0, nw, nh).data, N = nw * nh, g = new Uint8Array(N), dk = new Uint8Array(N);
+  for (let i = 0; i < N; i++){ g[i] = (D[i * 4] + D[i * 4 + 1] + D[i * 4 + 2]) / 3; dk[i] = g[i] < 200 ? 1 : 0; }
+  // savol raqami doirachasi (chapda) — sarlavhada raqam bor, olib tashlaymiz
+  const colA = new Uint32Array(nw); for (let y = 0; y < nh; y++) for (let X = 0; X < nw; X++) colA[X] += dk[y * nw + X];
+  let x0 = 0; while (x0 < nw && !colA[x0]) x0++;
+  if (x0 < nw){ let X = x0, z = 0; while (X < nw && z < 6){ z = colA[X] ? 0 : z + 1; X++; } const cw = X - 6 - x0;
+    if (cw > 10 && cw < 0.08 * nw && cw < nh * 1.2 + 20){ for (let y = 0; y < nh; y++) for (let k = 0; k <= X - 6; k++){ g[y * nw + k] = 255; dk[y * nw + k] = 0; } } }
+  const row = new Uint32Array(nh); for (let y = 0; y < nh; y++){ let v = 0; for (let X = 0; X < nw; X++) v += dk[y * nw + X]; row[y] = v; }
+  const bands = []; { let on = false, st = 0; for (let y = 0; y <= nh; y++){ const v = y < nh && row[y] > 0; if (v && !on){ on = true; st = y; } if (!v && on){ on = false; bands.push([st, y]); } } }
+  if (!bands.length) return null;
+  const lr = y => { let best = 0, cur = 0; for (let X = 0; X < nw; X++){ cur = dk[y * nw + X] ? cur + 1 : 0; if (cur > best) best = cur; } return best; };
+  const barAt = (a, b) => { for (let y = Math.max(0, a); y < Math.min(nh, b); y++) if (lr(y) >= 50) return true; return false; };
+  const mg = [bands[0].slice()];
+  for (let i = 1; i < bands.length; i++){ const p = mg[mg.length - 1], bb = bands[i], gp = bb[0] - p[1], hb = bb[1] - bb[0], hp = p[1] - p[0];
+    if (gp < 3 || (gp < 14 && (barAt(bb[0], bb[0] + Math.max(2, hb / 3 | 0)) || barAt(p[1] - Math.max(2, hp / 3 | 0), p[1])))) p[1] = bb[1]; else mg.push(bb.slice()); }
+  // minimal siyohli chegara (seam) — qatorlar orasidan
+  const seam = (ya, yb) => { const H = yb - ya, out = new Int32Array(nw); if (H <= 1){ out.fill(ya); return out; }
+    const acc = new Float32Array(H * nw), back = new Int8Array(H * nw);
+    for (let i = 0; i < H; i++) acc[i * nw] = dk[(ya + i) * nw] * 10 + Math.abs(i - H / 2) * 0.02;
+    for (let X = 1; X < nw; X++) for (let i = 0; i < H; i++){ let bv = acc[i * nw + X - 1], bk = 0;
+      if (i > 0 && acc[(i - 1) * nw + X - 1] + 0.3 < bv){ bv = acc[(i - 1) * nw + X - 1] + 0.3; bk = -1; }
+      if (i < H - 1 && acc[(i + 1) * nw + X - 1] + 0.3 < bv){ bv = acc[(i + 1) * nw + X - 1] + 0.3; bk = 1; }
+      acc[i * nw + X] = bv + dk[(ya + i) * nw + X] * 10 + Math.abs(i - H / 2) * 0.02; back[i * nw + X] = bk; }
+    let y = 0, bv = Infinity; for (let i = 0; i < H; i++) if (acc[i * nw + nw - 1] < bv){ bv = acc[i * nw + nw - 1]; y = i; }
+    for (let X = nw - 1; X >= 0; X--){ out[X] = y + ya; if (X) y += back[y * nw + X]; } return out; };
+  const flat = v => { const a = new Int32Array(nw); a.fill(v); return a; }, lines = [];
+  for (const [y0, y1] of mg){
+    let mx = 0; for (let y = y0; y < y1; y++) mx = Math.max(mx, row[y]); const thr = mx * 0.25, cores = [];
+    { let on = false, st = 0; for (let y = y0; y <= y1; y++){ const v = y < y1 && row[y] > thr; if (v && !on){ on = true; st = y; } if (!v && on){ on = false; if (cores.length && st - cores[cores.length - 1][1] < 5) cores[cores.length - 1][1] = y; else cores.push([st, y]); } } }
+    if (cores.length >= 2 && cores.every(cc => cc[1] - cc[0] >= 4) && !barAt(y0, y1)){
+      const tops = [flat(y0)]; for (let i = 1; i < cores.length; i++) tops.push(seam(cores[i - 1][1], cores[i][0])); tops.push(flat(y1));
+      for (let i = 0; i < tops.length - 1; i++) lines.push([tops[i], tops[i + 1]]);
+    } else lines.push([flat(y0), flat(y1)]);
+  }
+  const own = new Int16Array(N).fill(-1);
+  lines.forEach(([t, b], li) => { for (let X = 0; X < nw; X++) for (let y = t[X]; y < b[X]; y++) own[y * nw + X] = li; });
+  // bog'langan belgilar (komponentlar) bitta qatorda qoladi
+  const lab = new Int32Array(N), comps = [], st2 = new Int32Array(N);
+  for (let i = 0; i < N; i++){ if (!dk[i] || lab[i]) continue; const id = comps.length + 1, px = []; let sp = 0; st2[sp++] = i; lab[i] = id;
+    let x1 = nw, x2 = 0, y1 = nh, y2 = 0;
+    while (sp){ const p = st2[--sp]; px.push(p); const py = p / nw | 0, pxx = p % nw; if (pxx < x1) x1 = pxx; if (pxx > x2) x2 = pxx; if (py < y1) y1 = py; if (py > y2) y2 = py;
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++){ const yy = py + dy, xx = pxx + dx; if (yy < 0 || yy >= nh || xx < 0 || xx >= nw) continue; const q = yy * nw + xx; if (dk[q] && !lab[q]){ lab[q] = id; st2[sp++] = q; } } }
+    comps.push({ px, x1, x2: x2 + 1, y1, y2: y2 + 1 }); }
+  const major = px => { const cnt = {}; px.forEach(p => { const o = own[p]; if (o >= 0) cnt[o] = (cnt[o] || 0) + 1; }); const ks = Object.keys(cnt); if (!ks.length) return -1; return +ks.sort((a, b) => cnt[b] - cnt[a])[0]; };
+  comps.forEach(cp => { const set = new Set(); cp.px.forEach(p => { if (own[p] >= 0) set.add(own[p]); }); if (set.size > 1){ const L = major(cp.px); cp.px.forEach(p => own[p] = L); } });
+  comps.forEach(bar => { const h = bar.y2 - bar.y1, w = bar.x2 - bar.x1; if (!(h <= 3 && w >= 8 && w >= 4 * h)) return; const L = major(bar.px); if (L < 0) return;
+    comps.forEach(o => { if (o === bar || o.x1 < bar.x1 - 2 || o.x2 > bar.x2 + 2) return; const gp = o.y2 <= bar.y1 ? bar.y1 - o.y2 : o.y1 >= bar.y2 ? o.y1 - bar.y2 : 99; if (gp >= 0 && gp <= 8) o.px.forEach(p => own[p] = L); }); });
+  // har qatorni o'qiladigan kenglikda bo'laklarga ajratish (so'zlar orasidan)
+  const target = Math.floor(boxW / 0.62), pieces = [];
+  lines.forEach((_, li) => {
+    const col = new Uint32Array(nw); for (let y = 0; y < nh; y++) for (let X = 0; X < nw; X++){ const i = y * nw + X; if (dk[i] && own[i] === li) col[X]++; }
+    let l = 0; while (l < nw && !col[l]) l++; let r = nw; while (r > l && !col[r - 1]) r--; if (r <= l) return;
+    const add = (a, b, f) => { let ya = nh, yb = 0; for (let y = 0; y < nh; y++) for (let X = a; X < b; X++){ const i = y * nw + X; if (dk[i] && own[i] === li){ if (y < ya) ya = y; if (y >= yb) yb = y + 1; } } if (yb > ya) pieces.push({ x: a, y: ya, w: b - a, h: yb - ya, f, li }); };
+    let fr = l, first = true;
+    while (r - fr > target){ let best = -1;
+      for (let X = Math.min(r - 20, fr + target) - 1; X > fr + target * 0.5; X--){ let v = 0; for (let t = -2; t <= 2; t++) v += col[X + t] || 0; if (!v){ best = X; break; } }
+      if (best < 0) break; add(fr, best, first); first = false; fr = best; while (fr < r && !col[fr]) fr++; }
+    add(fr, r, first);
+  });
+  if (pieces.length <= lines.length) return null;
+  const hs = pieces.map(p => p.h).sort((a, b) => a - b), med = hs[hs.length >> 1], gap = Math.max(6, med * 0.45 | 0), ind = med * 0.8 | 0, pad = 6;
+  const minx = Math.min(...pieces.filter(p => p.f).map(p => p.x)), xo = p => p.f ? p.x - minx : ind;
+  const W = Math.max(...pieces.map(p => p.w + xo(p))) + pad * 2, H = pieces.reduce((s2, p) => s2 + p.h + gap, pad * 2 - gap);
+  const o = document.createElement("canvas"); o.width = W; o.height = H; const ox = o.getContext("2d"), od = ox.createImageData(W, H); od.data.fill(255);
+  let cy = pad; pieces.forEach(p => { const dx = pad + xo(p);
+    for (let y = 0; y < p.h; y++) for (let X = 0; X < p.w; X++){ const i = (p.y + y) * nw + p.x + X; if (own[i] !== p.li) continue; const v = g[i], j = ((cy + y) * W + dx + X) * 4; if (v < od.data[j]){ od.data[j] = od.data[j + 1] = od.data[j + 2] = v; } }
+    cy += p.h + gap; });
+  ox.putImageData(od, 0, 0); return o.toDataURL("image/png");
+}
+const imgSrc = p => /^(data:|https?:)/.test(p) ? p : `mocks/${MID}/${p}`;
+
+/* ---------- telefondagi «orqaga»: avval oynani yopadi, test paytida so'raydi ---------- */
+let guard = false;
+function backGuard() { if (guard) return; guard = true; try { history.pushState({ mock: 1 }, ""); } catch (e) {} }
+window.addEventListener("popstate", () => {
+  const ov = document.querySelector(".zov"); if (ov) { ov.remove(); try { history.pushState({ mock: 1 }, ""); } catch (e) {} return; }
+  if (S && S.begun && !S.done) {
+    if (confirm("Mockdan chiqasizmi? Javoblaringiz saqlanadi — keyin davom ettirasiz.")) { save(); guard = false; history.back(); }
+    else { try { history.pushState({ mock: 1 }, ""); } catch (e) {} }
+    return;
+  }
+  guard = false; history.back();
+});
+/* ---------- formulalar ---------- */
+function typeset(el) { try { if (window.MathJax && MathJax.typesetPromise) MathJax.typesetPromise([el]).catch(() => {}); } catch (e) {} }
+$("#fbtn").onclick = () => {
+  const d = document.createElement("div"); d.className = "zov fov";
+  d.innerHTML = `<button>✕ Yopish</button><div class="fsheet"><h2>📘 Asosiy formulalar</h2>${MC.parseFormulas(FORM).map(s => `<section><h3>${esc(s.t)}</h3>${s.f.map(f => `<div class="fl">$${esc(f)}$</div>`).join("")}</section>`).join("")}<p class="hint">Imtihonda beriladigan ma'lumotnoma asosida tayyorlangan. Kalkulyatordan foydalanilmaydi.</p></div>`;
+  d.querySelector("button").onclick = () => d.remove(); document.body.appendChild(d); typeset(d);
+};
+
+/* ---------- test oynasi ---------- */
+function render() {
+  if (S && S.begun && !S.done) backGuard();
+  $("#answered").textContent = cnt() + " / 45 javob";
+  if (S.view === "review") return renderReview();
+  const q = Q[S.i];
+  let h = `<div class="qhead"><div class="qnum">${q.n}</div><button class="mark ${S.mark[q.n] ? "on" : ""}" id="mk"><svg viewBox="0 0 16 18"><path d="M2 1h12v16l-6-4-6 4z" fill="none" stroke="#111" stroke-width="1.6"/></svg><span class="zl">Belgilash</span></button><button class="mark" id="zoom" title="Kattalashtirish">🔍 <span class="zl">Kattalashtirish</span></button>${q.t === "mc" || q.t === "match" ? `<button class="abc ${S.strike ? "on" : ""}" id="abc" title="Variantlarni chizib qo'yish">ABC</button>` : ""}</div>`;
+  const src = (q.t === "mc" && q.stem) || q.img;
+  if (q.t === "essay") {
+    h += q.img ? `<div class="imgw qcard"><img class="qimg" id="qimg" src="${imgSrc(q.img)}" alt="45-topshiriq"></div>` : `<div class="card essq" id="qimg"><b>45-topshiriq · Esse</b><p style="white-space:pre-wrap">${esc((DATA.essay && (DATA.essay.text || DATA.essay)) || "Mavzu mock materialida berilgan.")}</p></div>`;
+    h += `<div class="hint" style="text-align:left">✍️ Esseni <b>qog'ozga</b> yozing (kamida 100 so'z, odatda 150–200). Testni yakunlagach natija sahifasida esse varag'ini <b>rasm yoki PDF</b> qilib yuklaysiz — AI mezon bo'yicha baholaydi, o'qituvchi tasdiqlaydi.</div>`;
+  } else
+  h += `<div class="imgw qcard"><img class="qimg" id="qimg" src="${imgSrc(src)}" alt="${q.n}-savol" style="${q.t === "mc" && q.sw ? `max-width:min(100%,${Math.round(q.sw / SC())}px)` : ""}"></div>`;
+  if (q.t === "mc" || q.t === "match") {
+    const L = q.t === "mc" ? ["A", "B", "C", "D"] : ["A", "B", "C", "D", "E", "F"], x = S.x[q.n] || {};
+    if (q.t === "match") h += `<div class="hint"><b>${q.n}-topshiriq</b> uchun mos javobni tanlang (A–F).</div>`;
+    if (q.t === "mc" && q.opts) h += `<div class="opts">${L.map(l => `<div class="optw"><button class="opt ${S.ans[q.n] === l ? "sel" : ""} ${x[l] ? "x" : ""}" data-o="${l}"><span class="l"><span>${l}</span></span>${q.opts[l] ? `<img class="oimg" src="${imgSrc(q.opts[l][0])}" style="width:${Math.round(q.opts[l][1] / SC())}px" alt="${l} variant">` : ""}</button>${S.strike ? `<button class="xb" data-x="${l}" aria-label="${l} ni chizish">${l}</button>` : ""}</div>`).join("")}</div>`;
+    else h += `<div class="grid6">${L.slice(0, q.t === "mc" ? 4 : 6).map(l => `<button class="opt ${S.ans[q.n] === l ? "sel" : ""} ${x[l] ? "x" : ""}" data-o="${l}"><span class="l"><span>${l}</span></span></button>`).join("")}</div>`;
+  } else {
+    const a = S.ans[q.n] || ["", ""];
+    h += `<div class="oa">${["a", "b"].map((p, k) => `<label>${p}) javob<input inputmode="text" autocomplete="off" data-k="${k}" value="${esc(a[k] || "")}" placeholder="Javobni yozing"></label>`).join("")}
+      <div class="keys">${["Ö", "ö", "Ğ", "ğ", "Ş", "ş", "Ç", "ç", "ʼ"].map(c => `<button data-key="${c}">${c}</button>`).join("")}</div>
+      <div class="hint">Yangi yoki eski alifboda yozish mumkin (oʻ = ö, gʻ = ğ, sh = ş, ch = ç) — ikkalasi ham qabul qilinadi.</div></div>`;
+  }
+  main.innerHTML = h;
+  $("#qbtn").textContent = `Savol ${q.n} / 45 ▲`;
+  $("#back").style.visibility = S.i === 0 ? "hidden" : "visible";
+  $("#next").textContent = S.i === Q.length - 1 ? "Tekshirish" : "Keyingi";
+  const zo = () => { const d = document.createElement("div"); d.className = "zov"; const mob = innerWidth < 700; d.innerHTML = `<button>✕ Yopish</button><img src="${imgSrc(q.img)}" ${mob ? `style="width:${Math.max(innerWidth, 760)}px"` : ""}>${mob ? `<div class="zhint">↔ Surib ko\'ring · ikki barmoq bilan kattalashtiring</div>` : ""}`; d.querySelector("button").onclick = () => d.remove(); document.body.appendChild(d); };
+  if (q.t !== "essay" || q.img) { $("#zoom").onclick = zo; $("#qimg").onclick = zo; } else $("#zoom").style.display = "none";
+  if (q.t !== "essay" && innerWidth < 700){ const qi = $("#qimg"), want = imgSrc(src), bw = qi.parentElement.clientWidth - 12;
+    smartSplit(want, bw).then(u => { if (u && $("#qimg") === qi){ qi.src = u; qi.style.maxWidth = "100%"; qi.classList.add("split"); } }); }
+  $("#mk").onclick = () => { S.mark[q.n] = !S.mark[q.n]; save(); render(); };
+  const ab = $("#abc"); if (ab) ab.onclick = () => { S.strike = !S.strike; save(); render(); };
+  main.querySelectorAll("[data-o]").forEach(b => b.onclick = () => { const l = b.dataset.o; if ((S.x[q.n] || {})[l]) return; S.ans[q.n] = S.ans[q.n] === l ? null : l; save(); render(); });
+  main.querySelectorAll("[data-x]").forEach(b => b.onclick = () => { const l = b.dataset.x; S.x[q.n] = S.x[q.n] || {}; S.x[q.n][l] = !S.x[q.n][l]; if (S.x[q.n][l] && S.ans[q.n] === l) S.ans[q.n] = null; save(); render(); });
+  let last = null;
+  main.querySelectorAll("input[data-k]").forEach(inp => { const k = +inp.dataset.k;
+    const upd = () => { const a = S.ans[q.n] || ["", ""]; a[k] = inp.value.slice(0, 60); S.ans[q.n] = a; save(); $("#answered").textContent = cnt() + " / 45 javob"; };
+    inp.oninput = upd; inp.onfocus = () => last = inp; upd(); });
+  main.querySelectorAll("[data-key]").forEach(b => b.onclick = () => { const inp = last || main.querySelector("input[data-k]"); const c = b.dataset.key, s = inp.selectionStart ?? inp.value.length; inp.value = inp.value.slice(0, s) + c + inp.value.slice(inp.selectionEnd ?? s); inp.focus(); inp.setSelectionRange(s + c.length, s + c.length); inp.dispatchEvent(new Event("input")); });
+  window.scrollTo(0, 0);
+}
+function renderReview() {
+  main.innerHTML = `<div class="card center"><h2 style="margin:0 0 6px">Tekshirish sahifasi</h2><p class="hint">Javob berilmagan va belgilangan savollarga qaytishingiz mumkin. Tayyor bo'lsangiz, testni yakunlang.</p>
+    <div class="leg"><span>▣ javob berilgan</span><span>▢ javobsiz</span><span style="color:#b8860b">★ belgilangan</span></div>
+    <div class="cells">${Q.map((q, i) => `<button class="cell ${answered(q) ? "done" : ""} ${S.mark[q.n] ? "mk" : ""}" data-go="${i}">${q.n}</button>`).join("")}</div>
+    <button class="nb mt" id="finish" style="padding:12px 34px">Testni yakunlash</button><div class="hint" id="finErr" style="color:#c0392b"></div></div>`;
+  main.querySelectorAll("[data-go]").forEach(b => b.onclick = () => { S.i = +b.dataset.go; S.view = "q"; save(); render(); });
+  $("#finish").onclick = () => { const f = $("#finish");
+    if (!f.dataset.sure) { f.dataset.sure = "1"; f.textContent = "Ha, yakunlayman"; f.style.background = "#c0392b"; f.style.color = "#fff"; $("#finErr").textContent = `${cnt()} / 45 savolga javob berdingiz. Yakunlagach javoblarni o'zgartirib bo'lmaydi.`; return; }
+    submit(); };
+  $("#qbtn").textContent = "Savollar ▲"; $("#next").textContent = "Yakunlash"; $("#back").style.visibility = "visible";
+}
+function popup(html) { $("#popw").innerHTML = `<div class="pop">${html}<div class="center mt"><button class="nb g" id="pclose">Yopish</button></div></div>`; $("#pclose").onclick = () => $("#popw").innerHTML = ""; }
+$("#qbtn").onclick = () => {
+  if ($("#popw").innerHTML) { $("#popw").innerHTML = ""; return; }
+  popup(`<h3>${esc(DATA.title)} · savollar</h3><div class="leg"><span>▣ javob berilgan</span><span>▢ javobsiz</span><span style="color:#b8860b">★ belgilangan</span></div>
+    <div class="cells">${Q.map((q, i) => `<button class="cell ${answered(q) ? "done" : ""} ${S.mark[q.n] ? "mk" : ""} ${i === S.i && S.view === "q" ? "cur" : ""}" data-go="${i}">${q.n}</button>`).join("")}</div>
+    <div class="center mt"><button class="nb g" id="toRev">Tekshirish sahifasi</button></div>`);
+  document.querySelectorAll("#popw [data-go]").forEach(b => b.onclick = () => { S.i = +b.dataset.go; S.view = "q"; $("#popw").innerHTML = ""; save(); render(); });
+  $("#toRev").onclick = () => { S.view = "review"; $("#popw").innerHTML = ""; save(); render(); };
+};
+$("#back").onclick = () => { if (S.view === "review") S.view = "q"; else if (S.i > 0) S.i--; save(); render(); };
+$("#next").onclick = () => { if (S.view === "review") return $("#finish").click(); if (S.i < Q.length - 1) S.i++; else S.view = "review"; save(); render(); };
+$("#hideT").onclick = () => { S.hideT = !S.hideT; save(); tick(); };
+function tick() {
+  if (!S || S.done) return;
+  const left = Math.max(0, DUR - Math.floor((Date.now() - S.start) / 1000)), h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60), s = left % 60;
+  $("#tm").textContent = S.hideT ? "⏱" : `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+  $("#hideT").textContent = S.hideT ? "Ko'rsatish" : "Yashirish"; $("#timer").classList.toggle("low", left < 600);
+  if (left === 0) submit(true);
+}
+
+/* ---------- topshirish va natija ---------- */
+let sending = false;
+async function submit(auto) {
+  if (sending) return; sending = true; S.done = true; save(); clearInterval(timer);
+  $("#bot").style.display = "none"; $("#timer").style.visibility = "hidden";
+  main.innerHTML = `<div class="card center"><div class="hint">${auto ? "Vaqt tugadi. " : ""}Javoblar yuborilmoqda…</div></div>`;
+  const ans = {}; Q.forEach(q => { const a = S.ans[q.n]; if (q.t === "open") { if (a && (a[0] || a[1])) ans[q.n] = [String(a[0] || "").slice(0, 60), String(a[1] || "").slice(0, 60)]; } else if (a) ans[q.n] = a; });
+  const doc = { uid: UID, mid: MID, name: ME.name || "", ans, at: new Date().toISOString(), dur: Math.min(DUR, Math.round((Date.now() - S.start) / 1000)), title: DATA.title };
+  for (let k = 0; k < 4; k++) {
+    try { await FB.set("mockres/" + UID + "_" + MID, doc); RES = doc; break; }
+    catch (e) { if (k === 3) { sending = false; main.innerHTML = `<div class="card center"><h3>Javoblar yuborilmadi</h3><p class="hint">Internetni tekshiring. Javoblaringiz shu qurilmada saqlangan.</p><button class="nb" id="retry">Qayta yuborish</button></div>`; $("#retry").onclick = () => submit(); return; } await new Promise(r => setTimeout(r, 1500)); }
+  }
+  try { localStorage.removeItem(KEY); } catch (e) {}
+  showResult();
+}
+async function showResult() {
+  $("#bot").style.display = "none"; $("#timer").style.visibility = "hidden";
+  main.innerHTML = `<div class="card center"><div class="hint">Natija hisoblanmoqda…</div></div>`;
+  try { MKEY = await FB.get("mockkeys/" + MID); } catch (e) { MKEY = null; }
+  if (!MKEY) return main.innerHTML = `<div class="card center"><h2 style="margin-top:0">✓ Javoblaringiz qabul qilindi</h2><p class="hint">Bu mock uchun javoblar kaliti hali yuklanmagan. Natija kalit yuklangach shu yerda va o'qituvchingizda ko'rinadi.</p><a class="nb" style="display:inline-block;text-decoration:none" href="./#mock">Platformaga qaytish</a></div>`;
+  const r = MC.score(MKEY, RES.ans), date = new Date(RES.at).toLocaleDateString("uz-UZ", { day: "2-digit", month: "2-digit", year: "numeric" });
+  const fmt = v => String(v).replace(".", ",");
+  const OWN = (STAFF && REV) ? REV : UID; let ES = null; try { ES = await FB.get("essays/" + OWN + "_" + MID); } catch (e) {}
+  const e24 = MC.essayOf(ES), fin = MC.final(r.s75, e24), lvl = fin == null ? r.level : MC.level(fin);
+  const rows = r.items.map(x => {
+    const right = x.part == null ? (MKEY.mc || {})[x.n] : (((MKEY.open || {})[x.n] || [])[x.part] || {}).show;
+    const sol = x.part === 1 ? "" : ((MKEY.sol || {})[x.n] || ""), fl = STAFF && x.part !== 1 ? ((MKEY.flag || {})[x.n] || "") : "";
+    return `<tr><td><b>${x.n}${x.part != null ? " " + "ab"[x.part] + ")" : ""}</b></td><td class="${x.ok ? "okc" : "badc"}">${x.ok ? "✓ " : "✗ "}${esc(x.user || "—")}</td><td><b>${esc(right || "")}</b></td><td>${sol ? `<div class="det">${esc(sol)}</div>` : ""}${fl ? `<div class="flag">⚠️ ${esc(fl)}</div>` : ""}${x.part === 1 ? "" : `<button class="pill mt" style="border:0" data-see="${x.n}">Savolni ko'rish</button>`}</td></tr>`;
+  }).join("");
+  main.innerHTML = `<div class="card center"><div class="hint" style="margin:0">${esc(RES.name)} · ${esc(DATA.title)} · ${date}</div>
+      <div class="scorebox"><div class="big">${fmt(fin == null ? r.s75 : fin)}<small> / 75</small></div><div class="lvl">${lvl === "—" ? "Daraja yo'q" : lvl + " daraja"}</div>${fin == null ? `<div class="hint" style="color:#fff;opacity:.8;margin:4px 0 0">Hozircha faqat test qismi. Esse baholangach yakuniy ball = (test + esse) / 2.</div>` : `<div class="hint" style="color:#fff;opacity:.8;margin:4px 0 0">Test ${fmt(r.s75)} + Esse ${fmt(MC.essay75(e24))} → o'rtacha</div>`}</div>
+      <div class="mt" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><span class="pill">Test qismi (Rash): ${fmt(r.s75)} / 75</span><span class="pill">1–32: ${r.test.ok} / ${r.test.n}</span><span class="pill">33–35: ${r.match.ok} / ${r.match.n}</span><span class="pill">36–44 (a/b): ${r.open.ok} / ${r.open.n}</span><span class="pill">45 · Esse: ${e24 == null ? "kutilmoqda" : fmt(e24) + " / 24"}</span><span class="pill">θ = ${fmt(r.theta)}</span></div>
+      <p class="hint">OTMga kirishda (taxminan): 1-mutaxassislik fani sifatida <b>${fmt(MC.otm(fin == null ? r.s75 : fin, 93))}</b> / 93, 2-fan sifatida <b>${fmt(MC.otm(fin == null ? r.s75 : fin, 63))}</b> / 63 ball.</p>
+      <p class="hint" style="font-size:.78em">Natija Rash modeli asosida <b>taxminiy</b> hisoblangan${r.calibrated ? " (savollar qiyinligi platforma natijalari bo'yicha kalibrlangan)" : " (savollar qiyinligi hali kalibrlanmagan — dastlabki baho)"}. Bu rasmiy milliy sertifikat natijasi emas.</p>
+      <div class="mt" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap"><button class="nb" id="cert">🎓 Sertifikatni yuklab olish</button><a class="nb g" style="text-decoration:none" href="./#mock">Platformaga qaytish</a></div></div>
+    <div class="card" id="essc"></div>
+    <div class="card"><h3 style="margin-top:0">Javoblar va yechimlar</h3><div style="overflow-x:auto"><table class="res"><thead><tr><th>№</th><th>${STAFF && REV ? "O'quvchiniki" : "Sizniki"}</th><th>To'g'ri</th><th>Yechim</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
+  main.querySelectorAll("[data-see]").forEach(b => b.onclick = () => { const q = Q.find(z => z.n === +b.dataset.see); popup(`<h3>${q.n}-savol</h3><img class="qimg" src="${imgSrc(q.img)}">`); });
+  essayCard(ES, OWN);
+  $("#cert").onclick = () => {
+    const c = MC.certificate({ name: RES.name, mock: DATA.title, date, s75: r.s75, level: lvl, essay24: e24, final: fin, test: `${r.test.ok} / ${r.test.n}`, match: `${r.match.ok} / ${r.match.n}`, open: `${r.open.ok} / ${r.open.n}`, raw: r.raw, theta: r.theta, id: (RES.uid || "").slice(0, 6).toUpperCase() + "-" + MID.toUpperCase() });
+    c.toBlob(b => { const a = document.createElement("a"); a.href = URL.createObjectURL(b); a.download = `mock-${MID}-${(RES.name || "natija").replace(/\s+/g, "_")}.png`; document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000); }, "image/png");
+  };
+  window.scrollTo(0, 0);
+}
+
+/* ---------- 45 · Esse: yuklash, AI bahosi, o'qituvchi tasdig'i ---------- */
+const ESB = ["Uslub (publitsistik)","Vaziyat yuzasidan qarash va shaxsiy fikr","Qarashlarning dalillanishi","Kirish, asosiy qism, xulosa","Mantiqiy qurilish va xatboshilar","Mantiqiy-mazmuniy izchillik","Imlo","Punktuatsiya","Qo'shimcha qo'llash","So'z qo'llash","Leksik xilma-xillik","Sheva, vulgarizm, parazit so'zlar"];
+function shrink(file) { return new Promise((ok, no) => { const u = URL.createObjectURL(file), im = new Image();
+  im.onload = () => { const k = Math.min(1, 1800 / Math.max(im.naturalWidth, im.naturalHeight)), c = document.createElement("canvas"); c.width = Math.round(im.naturalWidth * k); c.height = Math.round(im.naturalHeight * k);
+    const x = c.getContext("2d"); x.fillStyle = "#fff"; x.fillRect(0, 0, c.width, c.height); x.drawImage(im, 0, 0, c.width, c.height); URL.revokeObjectURL(u); ok({ mime: "image/jpeg", data: c.toDataURL("image/jpeg", .84).split(",")[1] }); };
+  im.onerror = () => { URL.revokeObjectURL(u); no(new Error("Rasmni o'qib bo'lmadi: " + file.name)); }; im.src = u; }); }
+const b64 = f => new Promise((ok, no) => { const r = new FileReader(); r.onload = () => ok(String(r.result).split(",")[1]); r.onerror = no; r.readAsDataURL(f); });
+function essayCard(ES, OWN) {
+  const box = $("#essc"); if (!box) return; const fmt = v => String(v).replace(".", ",");
+  if (!ES) {
+    if (STAFF && REV) { box.innerHTML = `<h3 style="margin-top:0">45 · Esse</h3><p class="hint">O'quvchi essesini hali yuklamagan.</p>`; return; }
+    box.innerHTML = `<h3 style="margin-top:0">✍️ 45 · Esseni yuklang</h3>
+      <p class="hint" style="text-align:left">Qog'ozga yozgan essengizni <b>rasm</b> (bir nechta sahifa — tartib bilan) yoki bitta <b>PDF</b> qilib yuklang. Yozuv aniq, yorug'da, to'liq kadrda bo'lsin. AI rasmiy mezon (12 band × 2 ball = 24) bo'yicha baholaydi, so'ng o'qituvchingiz tasdiqlaydi.</p>
+      <label class="nb g" style="display:inline-block;cursor:pointer">📷 Rasm / PDF tanlash<input type="file" id="ef" accept="image/*,application/pdf" multiple hidden></label>
+      <div id="eprev" class="hint"></div><button class="nb mt" id="esend" disabled>Yuborish va baholash</button><div class="hint" id="emsg"></div>`;
+    let files = [];
+    $("#ef").onchange = e => { files = [...e.target.files].slice(0, 8); const pdf = files.filter(f => f.type === "application/pdf");
+      if (pdf.length && files.length > 1) { files = [pdf[0]]; }
+      if (pdf.length && pdf[0].size > 8e6) { files = []; $("#eprev").textContent = "PDF 8 MB dan katta. Rasm qilib yuklang."; }
+      else $("#eprev").textContent = files.length ? files.map((f, i) => (i + 1) + ". " + f.name).join(" · ") : "";
+      $("#esend").disabled = !files.length; };
+    $("#esend").onclick = async () => { const b = $("#esend"), m = $("#emsg"); b.disabled = true; m.style.color = ""; m.textContent = "Tayyorlanmoqda…";
+      try {
+        const arr = []; for (const f of files) arr.push(f.type === "application/pdf" ? { mime: "application/pdf", data: await b64(f) } : await shrink(f));
+        m.textContent = "AI esseni o'qib, mezon bo'yicha baholamoqda… (1–2 daqiqa)";
+        const tok = await AUTH.currentUser.getIdToken();
+        const res = await fetch("/api/essay", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + tok }, body: JSON.stringify({ mid: MID, files: arr }) });
+        const j = await res.json().catch(() => ({})); if (!res.ok || j.error) throw new Error(j.error || ("Xato " + res.status));
+        showResult();
+      } catch (e) { b.disabled = false; m.style.color = "#c0392b"; m.textContent = e.message || "Yuborilmadi. Qayta urinib ko'ring."; } };
+    return;
+  }
+  const t = ES.teacher, bands = (ES.bands || []).map((x, i) => `<tr><td>${i + 1}</td><td>${esc(ESB[i] || "")}</td><td style="white-space:nowrap"><b>${fmt(x.ball)}</b>/2</td><td>${esc(x.izoh || "")}</td></tr>`).join("");
+  const errs = (ES.errors || []).map(x => `<li><s>${esc(x.xato)}</s> → <b>${esc(x.togri)}</b> <span class="hint">(${esc(x.turi || "")}${x.izoh ? ": " + esc(x.izoh) : ""})</span></li>`).join("");
+  box.innerHTML = `<h3 style="margin-top:0">✍️ 45 · Esse — ${fmt(MC.essayOf(ES))} / 24 <span class="hint">(${fmt(MC.essay75(MC.essayOf(ES)))} / 75)</span></h3>
+    <p class="hint" style="text-align:left">${t ? `✅ O'qituvchi tasdiqlagan${t.byName ? " (" + esc(t.byName) + ")" : ""}: <b>${fmt(t.total)}</b> / 24${t.note ? " — " + esc(t.note) : ""}. AI bahosi: ${fmt(ES.total)}.` : `🤖 AI bahosi: <b>${fmt(ES.total)}</b> / 24 · o'qituvchi tasdig'i kutilmoqda.`}${ES.words ? ` · ${ES.words} so'z` : ""}${ES.status && ES.status !== "ok" ? ` · <b>${esc(ES.status)}</b>` : ""}</p>
+    ${bands ? `<div style="overflow-x:auto"><table class="res"><thead><tr><th>№</th><th>Mezon</th><th>Ball</th><th>Izoh</th></tr></thead><tbody>${bands}</tbody></table></div>` : ""}
+    ${ES.taqriz ? `<p style="text-align:left"><b>Taqriz:</b> ${esc(ES.taqriz)}</p>` : ""}${ES.maslahat ? `<p style="text-align:left"><b>Maslahat:</b> ${esc(ES.maslahat)}</p>` : ""}
+    ${errs ? `<details><summary><b>Topilgan xatolar (${(ES.errors || []).length})</b></summary><ul style="text-align:left">${errs}</ul></details>` : ""}
+    ${ES.transcript ? `<details><summary><b>AI o'qigan matn</b></summary><p style="text-align:left;white-space:pre-wrap">${esc(ES.transcript)}</p></details>` : ""}
+    ${(ES.files || []).length ? `<div class="mt">${ES.files.map((_, i) => `<button class="pill" style="border:0" data-ef="${i}">📄 ${i + 1}-varaq</button>`).join(" ")}</div>` : ""}
+    ${STAFF ? `<div class="mt" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center"><b>O'qituvchi bahosi:</b><input id="tt" type="number" min="0" max="24" step="0.5" value="${t ? t.total : ES.total}" style="width:90px;padding:8px;border-radius:10px;border:1px solid #ccd"><input id="tn" placeholder="Izoh (ixtiyoriy)" maxlength="300" value="${esc(t && t.note || "")}" style="flex:1;min-width:160px;padding:8px;border-radius:10px;border:1px solid #ccd"><button class="nb" id="tsave">${t ? "Yangilash" : "Tasdiqlash"}</button>${t ? `<button class="nb g" id="tdel">AI bahosiga qaytarish</button>` : ""}</div><div class="hint" id="tmsg"></div>` : ""}`;
+  box.querySelectorAll("[data-ef]").forEach(b => b.onclick = async () => { b.disabled = true;
+    try { const tok = await AUTH.currentUser.getIdToken(); const r = await fetch("/api/essay/file", { method: "POST", headers: { "content-type": "application/json", authorization: "Bearer " + tok }, body: JSON.stringify({ id: OWN + "_" + MID, i: +b.dataset.ef }) });
+      if (!r.ok) throw 0; const bl = await r.blob(), u = URL.createObjectURL(bl);
+      if (bl.type === "application/pdf") window.open(u, "_blank"); else popup(`<img class="qimg" src="${u}">`);
+    } catch (e) { b.textContent = "Ochilmadi"; } b.disabled = false; });
+  if (STAFF) {
+    const put = async v => { try { await FB.upd("essays/" + OWN + "_" + MID, { teacher: v }); showResult(); } catch (e) { $("#tmsg").textContent = "Saqlanmadi: ruxsat yo'q yoki internet."; } };
+    $("#tsave").onclick = () => { const v = Math.round(Math.max(0, Math.min(24, +$("#tt").value || 0)) * 2) / 2;
+      put({ total: v, s75: MC.essay75(v), by: UID, byName: ME.name || "", at: new Date().toISOString(), note: $("#tn").value.trim().slice(0, 300) }); };
+    const d = $("#tdel"); if (d) d.onclick = () => put(null);
+  }
+}
+
+/* ---------- ishga tushirish ---------- */
+(async () => {
+  const cfg = window.FIREBASE_CONFIG;
+  if (!MID) return fail("Mock tanlanmagan");
+  if (!cfg || !cfg.apiKey) return fail("Sayt hali sozlanmagan");
+  const CDN = "https://www.gstatic.com/firebasejs/10.14.1/";
+  let M; try { M = window.__FBMODS || { app: await import(CDN + "firebase-app.js"), auth: await import(CDN + "firebase-auth.js"), fs: await import(CDN + "firebase-firestore.js") }; } catch (e) { return fail("Internetga ulanib bo'lmadi"); }
+  const app = M.app.initializeApp(cfg), auth = M.auth.getAuth(app), db = M.fs.getFirestore(app), F = M.fs;
+  FB = { get: async p => { const s = await F.getDoc(F.doc(db, p)); return s.exists() ? s.data() : null; }, set: (p, d) => F.setDoc(F.doc(db, p), d), upd: (p, d) => F.updateDoc(F.doc(db, p), d) }; AUTH = auth;
+  M.auth.onAuthStateChanged(auth, async user => {
+    if (!user) return fail("Avval platformaga login va parol bilan kiring");
+    UID = user.uid;
+    try { ME = await FB.get("users/" + UID); } catch (e) {}
+    if (!ME) return fail("Hisob topilmadi");
+    STAFF = ["admin", "subadmin", "teacher"].includes(ME.role);
+    let cfgM = null; try { cfgM = await FB.get("config/mocks"); } catch (e) {}
+    try { const f = await FB.get("config/formulas"); if (f && f.text) FORM = f.text; } catch (e) {}
+    const st = ((cfgM && cfgM.st) || {})[MID] || {};
+    try {
+      if (/^x/.test(MID)) { const d = await FB.get("mockdata/" + MID); if (!d) throw 0; DATA = d;
+        const ids = [...new Set(d.q.map(q => String(q.img).replace(/^fs:/, "")))], im = {};
+        await Promise.all(ids.map(async id => { const x = await FB.get("mockimg/" + MID + "_" + id); im[id] = x && x.d; }));
+        d.q.forEach(q => { q.img = im[String(q.img).replace(/^fs:/, "")] || ""; }); }
+      else { const r = await fetch(`mocks/${MID}/data.json`); if (!r.ok) throw 0; DATA = await r.json(); }
+    } catch (e) { return fail("Mock topilmadi"); }
+    Q = DATA.q; DUR = (DATA.dur || 150) * 60;
+    document.title = DATA.title + " · Mock test"; $("#mtitle").textContent = DATA.title;
+    if (REV && STAFF) { // o'qituvchi o'quvchi natijasini ko'radi
+      try { RES = await FB.get("mockres/" + REV + "_" + MID); } catch (e) {}
+      if (!RES) return fail("Bu o'quvchi mockni hali topshirmagan");
+      return showResult();
+    }
+    try { RES = await FB.get("mockres/" + UID + "_" + MID); } catch (e) {}
+    if (RES) return showResult();
+    if (!STAFF && st.off) return fail("Bu mock hozircha yopiq");
+    KEY = "ms-mock-" + UID + "-" + MID; S = fresh();
+    try { const s = JSON.parse(localStorage.getItem(KEY) || "null"); if (s && s.start) S = Object.assign(S, s); } catch (e) {}
+    if (S.done) return submit();
+    $("#who").textContent = (ME.name || "") + (STAFF ? " · sinov rejimi" : "");
+    $("#bot").style.display = ""; $("#timer").style.visibility = "visible";
+    if (!S.begun) {
+      main.innerHTML = `<div class="card center"><h2 style="margin-top:0">${esc(DATA.title)}</h2><p>45 ta topshiriq · <b>${DATA.dur || 150} daqiqa</b></p>
+        <div class="hint" style="text-align:left;max-width:520px;margin:10px auto">• 1–32: to'rtta variantdan bittasini tanlang.<br>• 33–35: moslashtirish (A–F).<br>• 36–44: a) va b) bandlarga javobni yozing (yangi yoki eski alifboda).<br>• 45: esse — qog'ozga yozasiz, testdan so'ng rasm/PDF qilib yuklaysiz.<br>• Yakuniy ball = (test qismi + esse) / 2, har biri 75 ballik.<br>• Mockni <b>bir marta</b> topshirish mumkin. Vaqt tugasa, javoblar avtomatik yuboriladi.<br>• Javoblar shu qurilmada saqlanib boradi — sahifa yopilsa ham davom ettirasiz.</div>
+        <button class="nb mt" id="go" style="padding:12px 34px">Boshlash</button></div>`;
+      $("#bot").style.display = "none"; $("#timer").style.visibility = "hidden";
+      $("#go").onclick = () => { S = fresh(); S.begun = true; save(); $("#bot").style.display = ""; $("#timer").style.visibility = "visible"; timer = setInterval(tick, 1000); tick(); render(); };
+      return;
+    }
+    timer = setInterval(tick, 1000); tick(); render();
+  });
+})();
+</script>
+</body></html>

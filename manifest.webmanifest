@@ -1,0 +1,10 @@
+{
+  "name": "Milliy Sertifikat · Ona tili",
+  "short_name": "MS Ona tili",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#1d2b5a",
+  "lang": "uz",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

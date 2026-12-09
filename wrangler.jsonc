@@ -1,0 +1,14 @@
+{
+  // Milliy Sertifikat · Ona tili — sayt + AI + Telegram bot (bitta Worker)
+  "name": "onatili",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  // Sayt fayllari: build (node scripts/build.js) dist/ papkasini tayyorlaydi
+  "build": { "command": "node scripts/build.js" },
+  "assets": { "directory": "./dist", "binding": "ASSETS" },
+  // Workers AI (Gemini ishlamasa zaxira)
+  "ai": { "binding": "AI" },
+  // Bot: har daqiqada navbat (ommaviy xabarlar) va 09:00 / 19:00 / 21:00 / dushanba vazifalari
+  "triggers": { "crons": ["* * * * *"] },
+  "observability": { "enabled": true }
+}
