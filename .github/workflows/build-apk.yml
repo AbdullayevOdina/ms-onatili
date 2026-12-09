@@ -1,6 +1,6 @@
-# Android APK (TWA) — https://onatili.onatilimsplatforma.workers.dev saytidan.
-# Har push (main/master) yoki qo'lda (Actions → "Android APK" → Run workflow) ishga tushadi.
-# Natija: Actions → oxirgi run → Artifacts → "onatili-apk" (ichida debug APK).
+# Android APK (TWA) вЂ” https://onatili.onatilimsplatforma.workers.dev saytidan.
+# Har push (main/master) yoki qo'lda (Actions в†’ "Android APK" в†’ Run workflow) ishga tushadi.
+# Natija: Actions в†’ oxirgi run в†’ Artifacts в†’ "onatili-apk" (ichida debug APK).
 name: Android APK
 
 on:
@@ -31,11 +31,19 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Android SDK
-        uses: android-actions/setup-android@v3
-
-      - name: Android platforma va build-tools
-        run: sdkmanager "platforms;android-36" "build-tools;35.0.0" > /dev/null
+      # Android SDK ubuntu-latest runner'ida allaqachon o'rnatilgan (/usr/local/lib/android/sdk).
+      # android-actions/setup-android ishlatilmaydi (Node 24 da ExecState xatosi beradi).
+      - name: Android SDK (runner'dagi tayyor SDK)
+        run: |
+          SDK="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          echo "ANDROID_HOME=$SDK" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$SDK" >> "$GITHUB_ENV"
+          SDKM="$SDK/cmdline-tools/latest/bin/sdkmanager"
+          if [ ! -x "$SDKM" ]; then SDKM=$(ls -d "$SDK"/cmdline-tools/*/bin/sdkmanager | head -1); fi
+          echo "SDK: $SDK"; echo "sdkmanager: $SDKM"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" --install "platforms;android-36" "build-tools;35.0.0" > /dev/null
+          ls "$SDK/platforms" "$SDK/build-tools"
 
       - name: Node.js
         uses: actions/setup-node@v4
@@ -90,7 +98,7 @@ jobs:
           {
             echo "### APK tayyor"
             echo ""
-            echo "Paket: \`uz.msplatforma.onatili\` · versiya 1.0.${{ github.run_number }}"
+            echo "Paket: \`uz.msplatforma.onatili\` В· versiya 1.0.${{ github.run_number }}"
             echo ""
             echo "SHA-256 barmoq izi: \`$FP\`"
           } >> "$GITHUB_STEP_SUMMARY"
