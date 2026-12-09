@@ -1,0 +1,104 @@
+# Android APK (TWA) — https://onatili.onatilimsplatforma.workers.dev saytidan.
+# Har push (main/master) yoki qo'lda (Actions → "Android APK" → Run workflow) ishga tushadi.
+# Natija: Actions → oxirgi run → Artifacts → "onatili-apk" (ichida debug APK).
+name: Android APK
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: apk-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BUBBLEWRAP_VERSION: "1.28.1"
+      KEYSTORE_B64: ${{ secrets.ANDROID_DEBUG_KEYSTORE_B64 }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Android platforma va build-tools
+        run: sdkmanager "platforms;android-36" "build-tools;35.0.0" > /dev/null
+
+      - name: Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Bubblewrap CLI
+        run: |
+          npm install -g "@bubblewrap/cli@${BUBBLEWRAP_VERSION}"
+          mkdir -p ~/.bubblewrap
+          printf '{"jdkPath":"%s","androidSdkPath":"%s"}\n' "$JAVA_HOME" "$ANDROID_HOME" > ~/.bubblewrap/config.json
+
+      # Ixtiyoriy: doimiy imzo. Secret ANDROID_DEBUG_KEYSTORE_B64 bo'lsa, har APK bir xil kalit bilan
+      # imzolanadi (yangi versiya eskisining ustidan o'rnatiladi, assetlinks.json barmoq izi o'zgarmaydi).
+      - name: Imzo kaliti (agar secret berilgan bo'lsa)
+        if: ${{ env.KEYSTORE_B64 != '' }}
+        run: |
+          mkdir -p ~/.android
+          echo "$KEYSTORE_B64" | base64 -d > ~/.android/debug.keystore
+
+      - name: Android loyihasini yaratish (Bubblewrap)
+        run: |
+          # Ikonka va manifest repodan olinadi (sayt hali yangilanmagan bo'lsa ham ishlaydi)
+          python3 -m http.server 8765 --bind 127.0.0.1 > /dev/null 2>&1 &
+          SERVER=$!
+          sleep 2
+          mkdir -p android
+          jq --argjson code "${{ github.run_number }}" '
+            .iconUrl = "http://127.0.0.1:8765/icon-512.png"
+            | .maskableIconUrl = "http://127.0.0.1:8765/icon-maskable-512.png"
+            | .webManifestUrl = "http://127.0.0.1:8765/manifest.webmanifest"
+            | .appVersionCode = $code
+            | .appVersionName = ("1.0." + ($code|tostring))
+            | .appVersion = .appVersionName
+          ' twa-manifest.json > android/twa-manifest.json
+          cd android
+          bubblewrap update --skipVersionUpgrade
+          kill $SERVER || true
+
+      - name: APK yig'ish (debug)
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon --stacktrace
+          mkdir -p ../out
+          cp app/build/outputs/apk/debug/app-debug.apk "../out/onatili-v1.0.${{ github.run_number }}-debug.apk"
+
+      - name: Imzo barmoq izi (assetlinks.json uchun)
+        run: |
+          FP=$(keytool -list -v -keystore ~/.android/debug.keystore -alias androiddebugkey -storepass android \
+               | grep -m1 "SHA256:" | sed 's/.*SHA256: *//' || true)
+          {
+            echo "### APK tayyor"
+            echo ""
+            echo "Paket: \`uz.msplatforma.onatili\` · versiya 1.0.${{ github.run_number }}"
+            echo ""
+            echo "SHA-256 barmoq izi: \`$FP\`"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: APK ni yuklash (Artifacts)
+        uses: actions/upload-artifact@v4
+        with:
+          name: onatili-apk
+          path: out/*.apk
+          retention-days: 30
+          if-no-files-found: error
