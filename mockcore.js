@@ -188,7 +188,7 @@ MC.parseFormulas = txt => { const out = []; String(txt || "").split("\n").forEac
 
 // ---- Logo (Ilm yulduzi · MS) ----
 MC.star = (cx, cy, R, r, n = 8) => { let p = []; for(let i = 0; i < 2 * n; i++){ const a = Math.PI / n * i - Math.PI / 2, rr = i % 2 ? r : R; p.push((cx + rr * Math.cos(a)).toFixed(2) + "," + (cy + rr * Math.sin(a)).toFixed(2)); } return p.join(" "); };
-MC.logoSvg = (sz = 36) => `<svg class="mslogo" width="${sz}" height="${sz}" viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" rx="20" fill="#1d2b5a"/><polygon points="${MC.star(40, 40, 34, 27)}" fill="#e8b23a"/><circle cx="40" cy="40" r="20" fill="#1d2b5a"/><text x="40" y="46.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">MS</text></svg>`;
+MC.logoSvg = (sz = 36) => `<svg class="mslogo" width="${sz}" height="${sz}" viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" rx="20" fill="#0a0a0a"/><polygon points="${MC.star(40, 40, 34, 27)}" fill="#f59e0b"/><circle cx="40" cy="40" r="20" fill="#0a0a0a"/><text x="40" y="46.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">MS</text></svg>`;
 
 // ---- Sertifikat (PNG). Rasmiy sertifikatga o'xshatilmagan, "rasmiy emas" yozuvi bor ----
 MC.certificate = function(o){

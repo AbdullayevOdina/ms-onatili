@@ -3,8 +3,9 @@
    Firebase (login/parol) + Cloudflare Pages + AI (Gemini / Workers AI)
    ===================================================================== */
 /* ===== Versiya: har yuklashda +1, "Nima yangi" oynasi ===== */
-const APP_VERSION = 1;
+const APP_VERSION = 2;
 const CHANGELOG = [
+  [2, "09.12.2026", ["🎧 Audiokitoblar bo'limi: asarlarni saytda tinglash — 10 soniya oldinga/orqaga, tezlik (0,75×–2×), qismlar, to'xtagan joy eslab qolinadi, boshqa bo'limga o'tsangiz ham ijro davom etadi", "Admin Telegram botda /audio orqali istalgan kitobni yuklaydi (bir yoki bir nechta qism, muqova rasmi)"]],
   [1, "05.12.2026", ["Ona tili va adabiyot platformasi ishga tushdi — butun platforma yangi o'zbek alifbosida (Ö, Ğ, Ş, Ç)", "5 ta kitob: Universal qo'llanma, 5-sinf 1- va 2-qism, Adabiyot — 36 asar, Adabiyot nazariyasi", "Yozma javoblarda Ö Ğ Ş Ç tugmalari; eski yozuvda yozilgan javob ham to'g'ri qabul qilinadi", "Mock: 45-topshiriq — esse rasm yoki PDF qilib yuklanadi, AI rasmiy mezon (12 band, 24 ball) bo'yicha baholaydi, o'qituvchi tasdiqlaydi", "Yakuniy ball = (test qismi Rash bo'yicha 75 + esse 75) / 2, daraja va sertifikat shundan"]]
 ];
 function openChangelog(){
@@ -206,13 +207,13 @@ const myPass = () => { const gs = myGroups(); return gs.length ? Math.min(...gs.
 
 /* ============== REJIMLAR VA BO'LIMLAR ============== */
 // Telefondagi pastki menyu uchun qisqa nomlar
-const SHORT_LBL = { mavzu: "Darslar", vazifa: "Vazifa", kunlik: "Mashq", reyting: "Reyting", natija: "Natija", mock: "Mock", arena: "Arena", profil: "Profil" };
+const SHORT_LBL = { mavzu: "Darslar", vazifa: "Vazifa", kunlik: "Mashq", reyting: "Reyting", natija: "Natija", mock: "Mock", arena: "Arena", audio: "Audio", profil: "Profil" };
 const MODES = {
-  admin:   { label: "Admin", tabs: [["a-rank","Statistika · reyting","📊"],["a-pay","To'lov","💳"],["a-teachers","Xodimlar","🧑‍🏫"],["a-groups","Guruhlar","🧑‍🤝‍🧑"],["a-students","O'quvchilar","👥"],["a-lessons","Mavzular","📚"],["a-centers","Markazlar","🏫"],["a-mock","Mocklar","🎯"],["a-arena","Arena","⚔️"],["a-ai","AI","🤖"]] },
+  admin:   { label: "Admin", tabs: [["a-rank","Statistika · reyting","📊"],["a-pay","To'lov","💳"],["a-teachers","Xodimlar","🧑‍🏫"],["a-groups","Guruhlar","🧑‍🤝‍🧑"],["a-students","O'quvchilar","👥"],["a-lessons","Mavzular","📚"],["a-centers","Markazlar","🏫"],["a-mock","Mocklar","🎯"],["a-arena","Arena","⚔️"],["a-audio","Audiokitoblar","🎧"],["a-ai","AI","🤖"]] },
   teacher: { label: "O'qituvchi", tabs: [["t-results","Natijalar","📊"],["t-lessons","Mavzular","📚"],["t-assign","Vazifalar","📅"],["t-students","O'quvchilar","👥"],["t-analytics","Tahlil","🔎"],["t-errors","Savollar","❓"],["t-rank","Reyting","🏆"],["t-mock","Mock","🎯"],["t-arena","Arena","⚔️"]] },
-  student: { label: "O'quvchi", tabs: [["mavzu","Mavzular","📚"],["vazifa","Vazifalar","📅"],["kunlik","Kunlik mashq","⚡"],["reyting","Reyting","🏆"],["natija","Natijalarim","📊"],["arena","Arena","⚔️"],["mock","Mock testlar","🎯"],["profil","Profil","👤"]] }
+  student: { label: "O'quvchi", tabs: [["mavzu","Mavzular","📚"],["vazifa","Vazifalar","📅"],["kunlik","Kunlik mashq","⚡"],["reyting","Reyting","🏆"],["natija","Natijalarim","📊"],["arena","Arena","⚔️"],["mock","Mock testlar","🎯"],["audio","Audiokitoblar","🎧"],["profil","Profil","👤"]] }
 };
-const SUB_TABS = ["a-groups","a-students","a-rank"];
+const SUB_TABS = ["a-groups","a-students","a-rank","a-audio"];
 const tabsOf = m => (m === "admin" && isSub()) ? MODES.admin.tabs.filter(x => SUB_TABS.includes(x[0])) : MODES[m].tabs;   // Profil o'quvchida har doim ko'rinadi
 const modeLabel = m => (m === "admin" && isSub()) ? "Yordamchi admin" : MODES[m].label;
 function availableModes(){ const m = ["student"]; if(isTeacher()) m.unshift("teacher"); if(seesAll()) m.unshift("admin"); return m; }
@@ -257,7 +258,7 @@ function updateWho(){
   $("#logout").onclick = () => openConfirm("Platformadan chiqasizmi?", () => S.fb && S.fb.logout());
   $("#pwBtn").onclick = openMyPassword;
   const pb = $("#payBell"); if(pb) pb.onclick = () => { S.bellOpen = !S.bellOpen; render(); };
-  $("#themeBtn").onclick = () => { const cur = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); const nx = cur === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", nx); try{ localStorage.setItem("ms-theme", nx); }catch(e){} updateWho(); };
+  $("#themeBtn").onclick = () => { const cur = document.documentElement.getAttribute("data-theme") || "dark"; const nx = cur === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", nx); try{ localStorage.setItem("ot-theme", nx); }catch(e){} updateWho(); };
   const mp = $("#myPts"); if(mp) mp.onclick = () => go("reyting");
   const db_ = $("#dueBtn"); if(db_) db_.onclick = () => go("vazifa");
   const nb = $("#nfBtn"); if(nb) nb.onclick = openNotif;
@@ -279,6 +280,7 @@ function render(){
     else if(t === "natija") renderMine();
     else if(t === "mock") renderMock();
     else if(t === "arena") renderArena();
+    else if(t === "audio") renderAudio(false);
     else if(t === "profil") renderProfile();
   } else if(S.mode === "teacher"){
     if(S.active) renderRun(); else renderTeacher();
@@ -291,11 +293,13 @@ function render(){
     else if(t === "a-ai") renderAdminAI();
     else if(t === "a-mock") renderAdminMock();
     else if(t === "a-arena") renderArenaStaff();
+    else if(t === "a-audio") renderAudio(true);
     else if(t === "a-centers") renderCenters();
     else if(t === "a-pay"){ main.innerHTML = tgPaysCardHtml() + payCfgHtml() + plansCardHtml(); bindTgPays(); bindPayCfg(); bindPlans(); }
   }
   payBannerInsert(); payPanelInsert();
   typeset(main);
+  if(typeof auBar === "function") auBar();
 }
 /* ===== Telefondagi «orqaga» tugmasi (sayt va APK): har o'tish tarixga yoziladi ===== */
 const NAV = { ready: false, lastRoot: 0, skip: false };

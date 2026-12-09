@@ -95,6 +95,10 @@ Domen bo'lmasa, `https://onatili.<subdomen>.workers.dev` manzili ham bepul va to
 
 Har yangi zipda: fayllarni repozitoriy papkasiga ko'chiring → **Overwrite all** → GitHub Desktop'da **Commit to main** → **Push origin**. Cloudflare 1–2 daqiqada o'zi yangilaydi. `firestore.rules` o'zgargan bo'lsa (yangilik ro'yxatida aytiladi), uni Firebase'da qayta **Publish** qiling.
 
+## Audiokitoblar
+
+Bot orqali yuklanadi, yangi kalit kerak emas. Batafsil: **AUDIO.md**.
+
 ## Muammolar
 
 | Belgi | Yechim |

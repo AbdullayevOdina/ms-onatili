@@ -612,15 +612,15 @@ const K = {
   site: "🌐 Platforma", help: "❓ Yordam", back: "⬅️ Menyu",
   groups: "👥 Guruhlarim", allgroups: "👥 Guruhlar", pays: "🔔 To'lovlar", bc: "📢 Xabar yuborish", rep: "📈 Hisobot",
   find: "🔎 O'quvchi qidirish", stats: "📊 Statistika", centers: "🏫 Markazlar", set: "⚙️ Bot sozlamalari",
-  tgg: "👥 Telegram guruhlar", kid: "📊 Farzandim", kidpay: "💳 To'lov holati", kidmsg: "✉️ Ustozga yozish", cent: "📈 Markaz hisoboti", panel: "📱 Panel"
+  tgg: "👥 Telegram guruhlar", kid: "📊 Farzandim", kidpay: "💳 To'lov holati", kidmsg: "✉️ Ustozga yozish", cent: "📈 Markaz hisoboti", panel: "📱 Panel", audio: "🎧 Audiokitoblar"
 };
 function menuKb(env, role){
   const w = { text: K.site, web_app: { url: siteUrl(env) } };
   const rows = {
     student: [[K.daily, K.res], [K.rate, K.ai], [K.pay, K.panel], [K.prof, w], [K.help]],
     teacher: [[K.stats, K.rate], [K.groups, K.pays], [K.bc, K.find], [K.tgg, K.panel], [K.prof, w], [K.help]],
-    subadmin: [[K.stats, K.rate], [K.allgroups, K.pays], [K.bc, K.find], [K.tgg, K.panel], [K.prof, w], [K.help]],
-    admin: [[K.stats, K.rate], [K.allgroups, K.pays], [K.bc, K.find], [K.centers, K.set], [K.tgg, K.panel], [K.prof, w], [K.help]],
+    subadmin: [[K.stats, K.rate], [K.allgroups, K.pays], [K.bc, K.find], [K.tgg, K.panel], [K.audio, K.prof], [w, K.help]],
+    admin: [[K.stats, K.rate], [K.allgroups, K.pays], [K.bc, K.find], [K.centers, K.set], [K.tgg, K.panel], [K.audio, K.prof], [w, K.help]],
     parent: [[K.kid, K.kidpay], [K.kidmsg, K.panel], [K.help]],
     center: [[K.cent, K.rate], [K.panel, K.help]]
   }[role];
@@ -673,7 +673,7 @@ function helpText(role){
     student: "🎓 <b>O'quvchi uchun</b>\n\n⚡ <b>Kunlik savollar</b> — har kuni xato qilgan mavzularingizdan yangi savollar. Seriyani uzmang 🔥\n📊 <b>Natijalarim</b> — testlar, o'rtacha foiz, takrorlash kerak bo'lgan darslar\n🏆 <b>Reyting</b> — guruhdagi o'rningiz (kun/hafta/oy)\n🤖 <b>AI ustoz</b> — savol yozing yoki savol rasmini yuboring\n💳 <b>To'lov</b> — karta raqami va chek yuborish\n👤 <b>Profil</b> — bildirishnomalar, ota-onani ulash",
     teacher: "👨‍🏫 <b>Ustoz uchun</b>\n\n👥 <b>Guruhlarim</b> — statistika, reyting, nofaollar, to'lov holati, o'quvchilar\n🔔 <b>To'lovlar</b> — chek tasdiqlash (✅ +1 oy / ❌)\n📢 <b>Xabar yuborish</b> — guruh o'quvchilari yoki ota-onalariga\n📈 <b>Hisobot</b> — haftalik guruh hisoboti\n🔎 <b>O'quvchi qidirish</b> — kartasi, testlari, shaxsiy xabar",
     subadmin: "🛡 <b>Yordamchi admin</b>\n\nBarcha guruh va o'quvchilarni ko'rasiz, to'lov tasdiqlaysiz, xabar yuborasiz, hisobot olasiz. Har kuni 21:00 da kunlik statistika keladi.",
-    admin: "👑 <b>Bosh admin</b>\n\n📊 Statistika · 👥 Guruhlar · 🔔 To'lovlar · 📢 Xabar (hammaga/guruhga) · 🔎 Qidirish · 🏫 Markazlar (rahbar havolasi, hisobot) · ⚙️ Bot sozlamalari.\nHar kuni 21:00 da statistika, dushanba kuni haftalik hisobot keladi.",
+    admin: "👑 <b>Bosh admin</b>\n\n📊 Statistika · 👥 Guruhlar · 🔔 To'lovlar · 📢 Xabar (hammaga/guruhga) · 🔎 Qidirish · 🏫 Markazlar (rahbar havolasi, hisobot) · ⚙️ Bot sozlamalari · 🎧 Audiokitoblar (/audio — saytga audio kitob yuklash).\nHar kuni 21:00 da statistika, dushanba kuni haftalik hisobot keladi.",
     parent: "👨‍👩‍👧 <b>Ota-ona uchun</b>\n\n📊 Farzandingiz natijalari va faolligi\n💳 To'lov holati va chek yuborish\n✉️ Ustozga yozish\nHar dushanba haftalik hisobot keladi. Yana bir farzandni ulash uchun uning profilidagi havoladan foydalaning.",
     center: "🏫 <b>Markaz rahbari</b>\n\n📈 Markaz hisoboti — guruhlar, o'quvchilar, faollik va to'lovlar. Har dushanba haftalik hisobot keladi.",
     guest: "Botdan foydalanish uchun /start bosing va login-parolingiz bilan kiring."
@@ -852,6 +852,7 @@ async function onMessage(env, msg){
     if(text === K.centers && r === "admin") return showCenters(env, V);
     if(text === K.tgg) return showTgGroups(env, V);
     if(text === K.set && r === "admin") return showSettings(env, V);
+    if((text === K.audio || text === "/audio") && auStaff(V)) return audioMenu(env, V);
     if(text && !text.startsWith("/") && !isMenuBtn) return doSearch(env, V, text);
   }
   return showMenu(env, V);
@@ -898,6 +899,7 @@ async function onState(env, V, msg, st){
     }
     case "dm": return dmSend(env, V, msg, st.d);
     case "reply": return replySend(env, V, msg, st.d);
+    case "au1": case "au2": case "au3": return audioState(env, V, msg, st);
     case "card": {
       const parts = text.split("\n"); const digits = parts[0].replace(/\D/g, "");
       if(digits.length !== 16) return send(env, chat, "❗ Karta raqami 16 ta raqam bo'lishi kerak. Qaytadan yozing:");
@@ -1763,6 +1765,7 @@ async function onCallback(env, cb){
   const done = () => answerCb(env, cb.id);
 
   if(a === "x"){ await done(); return tg(env, "deleteMessage", { chat_id: chat, message_id: mid }); }
+  if(a === "au"){ await done(); return audioCallback(env, V, b, c, mid); }
   if(a === "m"){
     await done();
     if(b === "login") return startLogin(env, chat);
@@ -3207,6 +3210,133 @@ async function handleTgApi(req, env, path){
   return json({ error: "Not found" }, 404);
 }
 
+/* ═══════════════════ AUDIOKITOBLAR ═══════════════════
+   Admin botga /audio yozadi → nom → muallif → audio fayllar (bir yoki bir nechta qism, muqova rasmi, yoki to'g'ridan mp3 havola) → ✅ Tayyor.
+   Firestore: audiobooks/{id} = { id, title, author, duration, fileUrl, cover, parts:[{fid|url, dur, size, name, mime}], createdAt, by }
+   Qismlar yuklanayotganda (bir vaqtda kelgan fayllar yo'qolmasligi uchun) har biri alohida audioparts/{id}_{msgId} hujjatiga yoziladi, "Tayyor"da kitobga yig'iladi.
+   Sayt: GET /api/audio — ro'yxat; GET /audio/{id}/{n} — n-qism oqimi (Range qo'llab-quvvatlanadi); GET /audio/{id}/cover — muqova.
+   Telegram Bot API faqat 20 MB gacha faylni uzatadi — kattaroq kitob qismlarga bo'lib yuboriladi yoki havola beriladi. */
+const AU_MAX = 20 * 1024 * 1024;
+const auStaff = V => V.role === "admin" || V.role === "subadmin";
+const auDur = s => { s = Math.round(+s || 0); if(!s) return ""; const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h ? `${h} soat ${m} daq` : m ? `${m} daq` : `${s} son`; };
+const auList = env => cached("audiobooks", 60000, async () => (await DB.list(env, "audiobooks")).filter(b => b.parts && b.parts.length).sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0)));
+async function audioMenu(env, V, editMsg){
+  if(!auStaff(V)) return send(env, V.chat, "Bu bo'lim faqat admin uchun.");
+  const L = await auList(env);
+  const rows = L.slice(0, 40).map(b => [B(`🎧 ${b.title}${b.author ? " — " + b.author : ""}`.slice(0, 60), "au:v:" + b.id)]);
+  rows.unshift([B("➕ Yangi audiokitob qo'shish", "au:new")]);
+  const t = `🎧 <b>Audiokitoblar</b> — ${L.length} ta\n\nSaytda o'quvchilar «🎧 Audiokitoblar» bo'limida tinglaydi.\nYangi kitob: <b>➕</b> tugmasi yoki /audio.`;
+  return editMsg ? edit(env, V.chat, editMsg, t, ik(rows)) : send(env, V.chat, t, ik(rows));
+}
+async function audioCard(env, V, id, mid){
+  const b = await DB.get(env, "audiobooks/" + id); if(!b) return edit(env, V.chat, mid, "Kitob topilmadi (o'chirilgan bo'lishi mumkin).", ik([[B("⬅️ Ro'yxat", "au:l")]]));
+  const parts = b.parts || [];
+  const t = `🎧 <b>${esc(b.title)}</b>${b.author ? "\n✍️ " + esc(b.author) : ""}\n\n📀 Qismlar: <b>${parts.length}</b>${b.duration ? " · ⏱ " + auDur(b.duration) : ""}\n🖼 Muqova: ${b.cover ? "bor" : "yo'q"}\n🔗 <a href="${siteUrl(env)}/audio/${id}/0">1-qismni tinglash</a>`;
+  return edit(env, V.chat, mid, t, ik([[B("➕ Qism qo'shish", "au:add:" + id), B("🗑 O'chirish", "au:del:" + id)], [B("⬅️ Ro'yxat", "au:l")]]));
+}
+async function audioCallback(env, V, b, c, mid){
+  if(!auStaff(V)) return;
+  if(b === "l") return audioMenu(env, V, mid);
+  if(b === "v") return audioCard(env, V, c, mid);
+  if(b === "new"){ await setState(env, V.chat, "au1"); return send(env, V.chat, "🎧 <b>Yangi audiokitob</b>\n\n1/3. Kitob <b>nomini</b> yozing:", backKb); }
+  if(b === "add"){
+    const bk = await DB.get(env, "audiobooks/" + c); if(!bk) return send(env, V.chat, "Kitob topilmadi.");
+    await setState(env, V.chat, "au3", { id: c, title: bk.title, author: bk.author || "", add: 1 });
+    return send(env, V.chat, `🎧 <b>${esc(bk.title)}</b> ga yangi qismlarni yuboring (hozir ${(bk.parts || []).length} ta). Tugagach ✅ <b>Tayyor</b> bosing.`, ik([[B("✅ Tayyor", "au:ok:" + c), B("❌ Bekor", "au:no:" + c)]]));
+  }
+  if(b === "del") return edit(env, V.chat, mid, "🗑 Audiokitob saytdan o'chirilsinmi? Bu qaytarib bo'lmaydi.", ik([[B("🗑 Ha, o'chirish", "au:dok:" + c), B("Bekor", "au:v:" + c)]]));
+  if(b === "dok"){ await DB.del(env, "audiobooks/" + c); return audioMenu(env, V, mid); }
+  if(b === "no"){
+    await setState(env, V.chat, null);
+    for(const p of await DB.query(env, "audioparts", "book", c)) await DB.del(env, "audioparts/" + p.id).catch(() => {});
+    return edit(env, V.chat, mid, "❌ Bekor qilindi.");
+  }
+  if(b === "ok") return audioFinish(env, V, c, mid);
+}
+// Yuklash jarayonidagi xabarlar (nom, muallif, fayllar)
+async function audioState(env, V, msg, st){
+  const chat = V.chat, text = (msg.text || "").trim(), d = st.d || {};
+  if(st.s === "au1"){
+    if(!text) return send(env, chat, "Kitob nomini matn qilib yozing:");
+    await setState(env, chat, "au2", { title: text.slice(0, 120) });
+    return send(env, chat, "2/3. <b>Muallifni</b> yozing (bilmasangiz «-» yozing):");
+  }
+  if(st.s === "au2"){
+    if(!text) return send(env, chat, "Muallif ismini matn qilib yozing (yoki «-»):");
+    const id = rnd(12).toLowerCase();
+    await setState(env, chat, "au3", { id, title: d.title, author: text === "-" ? "" : text.slice(0, 80) });
+    return send(env, chat, `3/3. Endi <b>audio fayllarni</b> yuboring — bitta yoki bir nechta qism (tartib bilan; kanaldan forward qilsa ham bo'ladi).\n\n🖼 Muqova kerak bo'lsa — rasm yuboring.\n🔗 Fayl o'rniga to'g'ridan mp3 havola (https://…mp3) yuborsangiz ham bo'ladi.\n⚠️ Har bir fayl <b>20 MB</b> gacha (Telegram cheklovi). Katta kitobni qismlarga bo'lib yuboring.\n\nTugagach ✅ <b>Tayyor</b> bosing.`, ik([[B("✅ Tayyor", "au:ok:" + id), B("❌ Bekor", "au:no:" + id)]]));
+  }
+  if(st.s !== "au3") return;
+  const id = d.id;
+  if(msg.photo){
+    const ph = msg.photo[msg.photo.length - 1];
+    await DB.set(env, "audioparts/" + id + "_cover", { book: id, cover: ph.file_id, at: Date.now() }, false);
+    return send(env, chat, "🖼 Muqova qabul qilindi.");
+  }
+  const f = msg.audio || msg.voice || (msg.document && /^audio\/|ogg|mpeg|mp4|m4a|aac|opus|wav/i.test((msg.document.mime_type || "") + " " + (msg.document.file_name || "")) ? msg.document : null);
+  let part = null;
+  if(f){
+    if(f.file_size && f.file_size > AU_MAX) return send(env, chat, `⚠️ Bu fayl ${(f.file_size / 1048576).toFixed(1)} MB — Telegram bot 20 MB dan kattasini saytga uzata olmaydi.\nFaylni qismlarga bo'lib yuboring yoki mp3 havolasini yozing.`);
+    part = { fid: f.file_id, dur: f.duration || 0, size: f.file_size || 0, name: (f.title || f.file_name || "").slice(0, 100), mime: f.mime_type || "audio/mpeg" };
+  } else if(/^https?:\/\/\S+$/i.test(text)) part = { url: text.slice(0, 500), dur: 0, name: "" };
+  else if(msg.document) return send(env, chat, "⚠️ Bu audio fayl emas. MP3/M4A/OGG yuboring.");
+  else return send(env, chat, "Audio fayl, muqova rasmi yoki mp3 havola yuboring. Tugagach ✅ Tayyor bosing.", ik([[B("✅ Tayyor", "au:ok:" + id), B("❌ Bekor", "au:no:" + id)]]));
+  await DB.set(env, "audioparts/" + id + "_" + String(msg.message_id).padStart(9, "0"), Object.assign({ book: id, ord: msg.message_id, at: Date.now() }, part), false);
+  await setState(env, chat, "au3", d);   // 30 daqiqalik muddatni yangilash
+  return tg(env, "setMessageReaction", { chat_id: chat, message_id: msg.message_id, reaction: [{ type: "emoji", emoji: "👌" }] });
+}
+async function audioFinish(env, V, id, mid){
+  const C = await getChat(env, V.chat); const d = (C.st && C.st.s === "au3" && C.st.d && C.st.d.id === id) ? C.st.d : null;
+  const ps = await DB.query(env, "audioparts", "book", id);
+  const cov = ps.find(p => p.cover); const files = ps.filter(p => !p.cover).sort((a, b) => a.ord - b.ord);
+  const old = await DB.get(env, "audiobooks/" + id);
+  if(!d && !old) return edit(env, V.chat, mid, "Yuklash muddati tugagan. /audio dan qaytadan boshlang.");
+  const parts = ((old && old.parts) || []).concat(files.map(p => { const o = { dur: p.dur || 0, name: p.name || "" }; if(p.fid){ o.fid = p.fid; o.size = p.size || 0; o.mime = p.mime || "audio/mpeg"; } else o.url = p.url; return o; }));
+  if(!parts.length) return send(env, V.chat, "Hali birorta audio fayl yuborilmadi. Faylni yuboring, keyin ✅ Tayyor bosing.");
+  const book = {
+    id, title: (old && old.title) || d.title, author: (old && old.author) || (d && d.author) || "",
+    duration: parts.reduce((s, p) => s + (p.dur || 0), 0), fileUrl: "/audio/" + id + "/0",
+    cover: cov ? cov.cover : (old && old.cover) || "", parts, createdAt: (old && old.createdAt) || Date.now(), updatedAt: Date.now(), by: V.uid || ""
+  };
+  await DB.set(env, "audiobooks/" + id, book, false);
+  for(const p of ps) await DB.del(env, "audioparts/" + p.id).catch(() => {});
+  await setState(env, V.chat, null);
+  await send(env, V.chat, `✅ <b>${esc(book.title)}</b> saytga qo'shildi!\n📀 ${parts.length} qism${book.duration ? " · ⏱ " + auDur(book.duration) : ""}`, menuKb(env, V.role));
+  return audioMenu(env, V);
+}
+// Sayt uchun: ro'yxat va oqim
+async function audioApi(req, env, url){
+  if(!env.FB_SA) return json({ books: [] });
+  if(url.pathname === "/api/audio"){
+    if(req.method === "POST"){   // saytdagi admin: o'chirish
+      const uid = await apiAuth(req, env); if(!uid) return json({ error: "Tizimga qayta kiring." }, 401);
+      const u = await DB.get(env, "users/" + uid); if(!u || !["admin", "subadmin"].includes(u.role)) return json({ error: "Ruxsat yo'q" }, 403);
+      let body = {}; try{ body = await req.json(); }catch(e){}
+      if(body.del){ await DB.del(env, "audiobooks/" + String(body.del).replace(/[^a-z0-9]/gi, "")); return json({ ok: true }); }
+      return json({ error: "Noma'lum amal" }, 400);
+    }
+    const L = await auList(env);
+    return json({ books: L.map(b => ({ id: b.id, title: b.title, author: b.author || "", duration: b.duration || 0, cover: b.cover ? `/audio/${b.id}/cover` : "", fileUrl: `/audio/${b.id}/0`, createdAt: b.createdAt || 0,
+      parts: (b.parts || []).map((p, i) => ({ n: i, name: p.name || "", dur: p.dur || 0, src: `/audio/${b.id}/${i}` })) })) }, 200);
+  }
+  const m = url.pathname.match(/^\/audio\/([a-z0-9]{4,40})\/(\d{1,4}|cover)$/i);
+  if(!m) return new Response("Not found", { status: 404 });
+  const b = (await auList(env)).find(x => x.id === m[1]) || await DB.get(env, "audiobooks/" + m[1]);
+  if(!b) return new Response("Topilmadi", { status: 404 });
+  const p = m[2] === "cover" ? (b.cover ? { fid: b.cover, mime: "image/jpeg" } : null) : (b.parts || [])[+m[2]];
+  if(!p) return new Response("Topilmadi", { status: 404 });
+  if(p.url) return Response.redirect(p.url, 302);
+  const fp = await cached("tgf:" + p.fid, 50 * 60000, async () => { const r = await tg(env, "getFile", { file_id: p.fid }); return r.ok ? r.result.file_path : null; });
+  if(!fp){ delete CACHE["tgf:" + p.fid]; return new Response("Fayl Telegramdan olinmadi (20 MB dan katta bo'lishi mumkin).", { status: 502 }); }
+  const h = {}; const rg = req.headers.get("range"); if(rg) h.range = rg;
+  const r = await fetch(`https://api.telegram.org/file/bot${env.TG_TOKEN}/${fp}`, { headers: h });
+  if(!r.ok && r.status !== 206){ delete CACHE["tgf:" + p.fid]; return new Response("Fayl olinmadi", { status: 502 }); }
+  const out = new Headers({ "content-type": p.mime || (/\.(ogg|oga)$/i.test(fp) ? "audio/ogg" : /\.m4a$/i.test(fp) ? "audio/mp4" : "audio/mpeg"), "accept-ranges": "bytes", "cache-control": "public, max-age=86400" });
+  for(const k of ["content-length", "content-range"]) if(r.headers.get(k)) out.set(k, r.headers.get(k));
+  return new Response(r.body, { status: r.status, headers: out });
+}
+
 /* ——— Webhook va sozlash ——— */
 async function setupBot(env, origin){
   const base = (origin || siteUrl(env)).replace(/\/$/, "");
@@ -3263,6 +3393,9 @@ export default {
     if(url.pathname === "/api/tg/app"){
       if(req.method !== "POST") return json({ error: "Faqat POST." }, 405);
       try{ return await handleAppApi(req, env); }catch(e){ return json({ error: "Xatolik: " + (e && e.message) }, 500); }
+    }
+    if(url.pathname === "/api/audio" || url.pathname.startsWith("/audio/")){
+      try{ return await audioApi(req, env, url); }catch(e){ return json({ error: "Audio xizmatida xatolik: " + (e && e.message) }, 500); }
     }
     if(url.pathname === "/tg/app") return appPage();
     if(url.pathname.startsWith("/api/tg/")){

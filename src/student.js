@@ -40,7 +40,7 @@ function renderHome(){
     <h1>Salom, ${esc(((S.profile && S.profile.name) || "").split(" ")[0] || "o'quvchi")}! 👋</h1>
     <p class="muted" style="margin:0">Har bir mavzuda nazariya, 30 ta test va 20 ta yozma savol bor. Mavzu testlaridan ${P}% olsangiz, keyingi mavzu ochiladi.</p>
     <div class="stats"><div><b>${passedN}/${sec.topics.length}</b>o'zlashtirilgan</div><div><b>${openN}</b>ochiq mavzu</div><div><b>${tp}</b>ball</div></div>
-    ${nextT ? `<div><button class="btn" style="background:#fff;color:#1d2b5a;box-shadow:none" data-t="${nextT.id}">▶ Davom etish: ${nextT.n}-mavzu</button></div>` : ""}
+    ${nextT ? `<div><button class="btn herocta" data-t="${nextT.id}">▶ Davom etish: ${nextT.n}-mavzu</button></div>` : ""}
   </section>
   ${notGroup && isOpenU(S.uid) ? `<div class="note">👤 Siz <b>Mehmon</b> rejimidasiz${tierOf(S.uid) === "free" ? ` (🆓 Free): har bo'limning birinchi ${+plansCfg().free.n || 3} ta mavzusi ochiq. Barcha mavzular uchun <a href="#" id="goProf">⭐ Pro obuna</a>.` : "."}</div>` : notGroup ? `<div class="note">Siz hali guruhga biriktirilmagansiz. Mavzular o'qituvchingiz guruhingizga ochganda paydo bo'ladi.</div>` : ""}
   ${secTabs}
@@ -52,7 +52,7 @@ function renderHome(){
     else if(typeof lk === "string"){ meta = lk; ring = ringSvg(0) + `<span class="lock">⭐</span>`; }
     else if(lk){ meta = `🔒 ${lk.prev.n}-mavzudan ${lk.P}% oling`; ring = ringSvg(0) + `<span class="lock">🔒</span>`; }
     else { meta = "🔒 Hali ochilmagan"; ring = ringSvg(0) + `<span class="lock">🔒</span>`; }
-    return `<button class="topic ${open ? "" : "locked"} ${passed ? "passed" : ""}" data-t="${t.id}"><span class="ring">${ring}</span><span><span class="t">${t.n}. ${esc(t.title)}</span><span class="m">${meta}</span></span></button>`; }).join("")}</div></section>`).join("")}</div>`;
+    return `<button class="topic ${open ? "" : "locked"} ${passed ? "passed" : ""}" data-t="${t.id}" style="--p:${open ? pr.p : 0}%"><span class="tb">${passed ? "✓ " : open ? "" : "🔒 "}${esc(t.id)}</span><span class="tx"><span class="t">${esc(t.title)}</span><span class="m">${meta}</span></span><span class="ring">${ring}</span><i class="tpb"></i></button>`; }).join("")}</div></section>`).join("")}</div>`;
   main.querySelectorAll("[data-t]").forEach(b => b.onclick = () => openTopic(b.dataset.t));
   main.querySelectorAll("[data-sec]").forEach(b => b.onclick = () => { S.sec = b.dataset.sec; render(); });
   main.querySelectorAll("[data-grp]").forEach(b => b.onclick = () => { const g = tops.find(x => x.items && x.group === b.dataset.grp); if(g && !g.items.some(x => x.id === sec.id)){ S.sec = g.items[0].id; render(); } });

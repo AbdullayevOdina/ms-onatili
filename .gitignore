@@ -1,0 +1,7 @@
+config.js
+dist/
+node_modules/
+.wrangler/
+*.local
+android/
+out/

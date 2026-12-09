@@ -113,3 +113,6 @@ Sinov: `node tests/bot.test.mjs` (40 ta).
 - `POST /api/essay` `{mid, files:[{mime,data}]}` — o'quvchi mockdan keyin rasm (JPG/PNG/WebP, 8 tagacha) yoki PDF yuboradi; AI (`ESSAY_MODEL` yoki gemini-2.5-pro, fikrlash rejimi) rasmiy mezon bo'yicha 12 band × 2 ball baholaydi; natija `essays/{uid}_{mid}` ga yoziladi; fayllar o'qituvchi/admin Telegramiga yuboriladi. Har o'quvchiga 2 urinish.
 - `POST /api/essay/file` `{id, i}` — fayl egasi yoki uning ustozi/admini uchun.
 - O'qituvchi bahosi saytda `teacher` maydoniga yoziladi (firestore.rules).
+
+## v2 — 🎧 Audiokitoblar
+Admin va yordamchi admin menyusida **🎧 Audiokitoblar** tugmasi va `/audio` buyrug'i: nom → muallif → audio fayllar (har biri ≤ 20 MB, bir nechta qism, muqova rasmi yoki mp3 havola) → ✅ Tayyor. Batafsil: **AUDIO.md**.

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1d2b5a">
+<meta name="theme-color" content="#0a0a0a">
 <meta name="description" content="Ona tili va adabiyotdan Milliy sertifikat imtihoniga to'liq tayyorlanish platformasi: 5 ta kitob, har mavzuda 50 ta savol, mock testlar va esse tekshiruvi, AI ustoz, Arena va Telegram bot.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -11,13 +11,13 @@
 <title>Milliy Sertifikat — Ona tili</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,900&family=Manrope:wght@500;700;800&family=Source+Sans+3:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <script>
 window.MathJax = { tex: { inlineMath: [["$","$"]], displayMath: [["$$","$$"]], macros: { tg: "\\operatorname{tg}", ctg: "\\operatorname{ctg}", arctg: "\\operatorname{arctg}", arcctg: "\\operatorname{arcctg}" } },
   /* MathJax 4: uzun formulalar telefonda avtomatik keyingi qatorga o'tadi */
   output: { displayOverflow: "linebreak", linebreaks: { inline: true, width: "100%" } },
   svg: { fontCache: "global" }, startup: { typeset: false } };
-(function(){ try{ var t = localStorage.getItem("ms-theme"); if(t) document.documentElement.setAttribute("data-theme", t); }catch(e){} })();
+(function(){ try{ var t = localStorage.getItem("ot-theme"); if(t) document.documentElement.setAttribute("data-theme", t); }catch(e){} })();
 </script>
 <script async src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-svg.js" onerror="(function(){window.__mj3=1;var c=window.MathJax;window.MathJax={tex:c.tex,svg:{fontCache:'global'},startup:{typeset:false}};var s=document.createElement('script');s.async=true;s.src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js';document.head.appendChild(s);})()"></script>
 <script>setTimeout(function(){ if(!(window.MathJax && MathJax.typesetPromise) && !window.__mj3){ window.__mj3=1; var c=window.MathJax||{}; window.MathJax={tex:c.tex,svg:{fontCache:'global'},startup:{typeset:false}}; var s=document.createElement('script'); s.async=true; s.src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/3.2.2/es5/tex-svg.min.js'; document.head.appendChild(s); } }, 7000);</script>
@@ -25,28 +25,26 @@ window.MathJax = { tex: { inlineMath: [["$","$"]], displayMath: [["$$","$$"]], m
 <script src="mockcore.js"></script>
 <style>
 :root{
-  --ink:#121a33; --paper:#f4f6fb; --card:#ffffff; --card2:#f7f8fc; --line:#e1e6f2; --muted:#5d6784;
-  --accent:#2a44a3; --accent-2:#1d2b5a; --accent-soft:#e9eefc; --mark:#e8b23a; --gold:#d99a12;
-  --ok:#168a49; --ok-soft:#e1f5e9; --bad:#c9372b; --bad-soft:#fde8e5; --warn-soft:#fff4dc;
-  --grad:linear-gradient(135deg,#1d2b5a 0%,#2f4cb0 100%);
+  /* Slate Dark — qora fon + amber aksent (standart mavzu) */
+  --ink:#f1f1f1; --paper:#0a0a0a; --card:#111111; --card2:#161616; --line:#242424; --muted:#9ca3af;
+  --accent:#f59e0b; --accent-2:#fbbf24; --accent-soft:rgba(245,158,11,.12); --mark:#f59e0b; --gold:#fbbf24; --on-accent:#0a0a0a;
+  --ok:#34d399; --ok-soft:rgba(52,211,153,.12); --bad:#f87171; --bad-soft:rgba(248,113,113,.12); --warn-soft:rgba(245,158,11,.10);
+  --grad:linear-gradient(135deg,#fcd34d 0%,#f59e0b 45%,#d97706 100%);
+  --glow:0 0 0 1px rgba(245,158,11,.35),0 10px 40px -8px rgba(245,158,11,.35);
   --display:"Manrope","Segoe UI",system-ui,sans-serif; --body:"Source Sans 3","Segoe UI",system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
-  --r:18px; --sh:0 1px 2px rgba(18,26,51,.05),0 10px 30px rgba(18,26,51,.07); --sh2:0 18px 50px rgba(18,26,51,.16);
-  color-scheme:light;
-}
-:root[data-theme="dark"]{
-  --ink:#e7ebf7; --paper:#0a0f1f; --card:#121a30; --card2:#162039; --line:#263256; --muted:#9aa6c6;
-  --accent:#8fa8ff; --accent-2:#c9d6ff; --accent-soft:#1b2650; --mark:#f0c255; --gold:#f0c255;
-  --ok:#4fd388; --ok-soft:#153626; --bad:#ff7d6e; --bad-soft:#3b1d19; --warn-soft:#3a2f12;
-  --grad:linear-gradient(135deg,#22336b 0%,#3753c0 100%);
-  --sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35); --sh2:0 18px 50px rgba(0,0,0,.5);
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --r:18px; --sh:0 1px 0 rgba(255,255,255,.03) inset,0 8px 24px rgba(0,0,0,.45); --sh2:0 20px 50px rgba(0,0,0,.6);
   color-scheme:dark;
 }
-@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
-  --ink:#e7ebf7; --paper:#0a0f1f; --card:#121a30; --card2:#162039; --line:#263256; --muted:#9aa6c6;
-  --accent:#8fa8ff; --accent-2:#c9d6ff; --accent-soft:#1b2650; --mark:#f0c255; --gold:#f0c255;
-  --ok:#4fd388; --ok-soft:#153626; --bad:#ff7d6e; --bad-soft:#3b1d19; --warn-soft:#3a2f12;
-  --grad:linear-gradient(135deg,#22336b 0%,#3753c0 100%);
-  --sh:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35); --sh2:0 18px 50px rgba(0,0,0,.5); color-scheme:dark; } }
+:root[data-theme="light"]{
+  --ink:#141414; --paper:#faf8f3; --card:#ffffff; --card2:#f6f3ec; --line:#e8e2d4; --muted:#6b6457;
+  --accent:#d97706; --accent-2:#b45309; --accent-soft:#fdf1dc; --mark:#f59e0b; --gold:#b45309; --on-accent:#141414;
+  --ok:#15803d; --ok-soft:#e3f6e8; --bad:#c2410c; --bad-soft:#fde9df; --warn-soft:#fff4dc;
+  --grad:linear-gradient(135deg,#fcd34d 0%,#f59e0b 45%,#d97706 100%);
+  --glow:0 0 0 1px rgba(217,119,6,.35),0 10px 30px -8px rgba(217,119,6,.3);
+  --sh:0 1px 2px rgba(60,40,10,.05),0 10px 30px rgba(60,40,10,.07); --sh2:0 18px 50px rgba(60,40,10,.16);
+  color-scheme:light;
+}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:radial-gradient(1100px 520px at -10% -15%,var(--accent-soft),transparent 60%),radial-gradient(900px 480px at 110% 0%,color-mix(in srgb,var(--accent-2) 12%,transparent),transparent 60%),var(--paper);background-attachment:fixed;color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.55;-webkit-text-size-adjust:100%}
@@ -588,6 +586,149 @@ header{backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate
 .card{transition:box-shadow .2s ease,transform .2s ease}
 .btn{letter-spacing:.005em}
 ::selection{background:color-mix(in srgb,var(--mark) 45%,transparent)}
+/* ================= SLATE DARK · amber ================= */
+body{background:
+  radial-gradient(900px 420px at 15% -8%,rgba(245,158,11,.10),transparent 65%),
+  radial-gradient(700px 380px at 100% 0%,rgba(251,191,36,.05),transparent 60%),
+  var(--paper);background-attachment:fixed}
+:root[data-theme="light"] body{background:radial-gradient(900px 420px at 15% -8%,rgba(245,158,11,.12),transparent 65%),var(--paper)}
+::selection{background:rgba(245,158,11,.35);color:var(--ink)}
+*{scrollbar-color:#2a2a2a transparent}
+/* header */
+header.top{background:color-mix(in srgb,var(--paper) 82%,transparent);border-bottom:1px solid var(--line)}
+header.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(245,158,11,.45),transparent);pointer-events:none}
+.logo{box-shadow:0 0 0 1px rgba(245,158,11,.25),0 8px 22px -6px rgba(245,158,11,.45)!important}
+.bname{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;line-height:1.1}
+.bname b{font-family:var(--serif);font-weight:800;font-size:1.42rem;letter-spacing:-.01em;color:var(--ink)}
+.bname em{font-style:normal;background:linear-gradient(120deg,#fde68a,#f59e0b 50%,#d97706);-webkit-background-clip:text;background-clip:text;color:transparent}
+.bname small{display:inline!important;font-family:var(--serif)!important;font-weight:500!important;font-size:.95rem!important;letter-spacing:0!important;color:var(--muted)!important}
+.verbadge{background:var(--accent-soft);color:var(--accent)}
+/* nav */
+nav.tabs button{position:relative;border-bottom:0!important;transition:color .15s}
+nav.tabs button::after{content:"";position:absolute;left:12px;right:12px;bottom:0;height:2px;border-radius:2px;background:var(--accent);transform:scaleX(0);transition:transform .22s ease;box-shadow:0 0 12px rgba(245,158,11,.7)}
+nav.tabs button:hover{color:var(--ink)}
+nav.tabs button[aria-selected="true"]{color:var(--accent)}
+nav.tabs button[aria-selected="true"]::after{transform:scaleX(1)}
+body.stu .bottomnav{background:color-mix(in srgb,var(--paper) 90%,transparent)!important;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 -10px 30px rgba(0,0,0,.35)!important}
+.bottomnav button[aria-selected="true"]{color:var(--accent)!important;border-top-color:var(--accent)!important;background:linear-gradient(180deg,rgba(245,158,11,.14),transparent 80%)!important}
+/* text on amber */
+.btn,.modes button[aria-pressed="true"],.sub button[aria-selected="true"],.fchips button[aria-pressed="true"],.hubtabs button[aria-selected="true"],.chip.on,.tback,.tnum,.msg.u{color:var(--on-accent)!important}
+.btn{font-weight:800;box-shadow:0 8px 24px -8px rgba(245,158,11,.6);transition:transform .15s ease,box-shadow .2s ease,filter .2s}
+.btn:hover{filter:brightness(1.06);box-shadow:0 12px 30px -8px rgba(245,158,11,.75)}
+.btn.ghost{color:var(--accent)!important}
+.btn.soft{color:var(--accent)!important}
+.btn.danger{color:var(--bad)!important}
+.qn{background:var(--accent-soft);color:var(--accent);border:1px solid rgba(245,158,11,.3)}
+/* cards */
+.card,.tile,.qcard{border-color:var(--line)}
+.card:not(.hero){background:linear-gradient(180deg,color-mix(in srgb,var(--card) 100%,#fff 2%),var(--card))}
+.tile b,.score{color:var(--ink)}
+.tile{position:relative;overflow:hidden}
+.tile::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--grad);opacity:.85}
+.pill{background:var(--accent-soft);color:var(--accent)}
+.note{border-left-color:var(--accent)}
+.inp,.gin input{background:var(--card2);border-color:var(--line)}
+/* hero */
+.hero{background:
+  radial-gradient(520px 260px at 100% 0%,rgba(245,158,11,.28),transparent 65%),
+  radial-gradient(420px 240px at 0% 120%,rgba(217,119,6,.18),transparent 70%),
+  linear-gradient(160deg,#17130b 0%,#0e0e0e 60%)!important;
+  color:#f5f5f4;border:1px solid rgba(245,158,11,.28)!important;box-shadow:0 30px 80px -30px rgba(245,158,11,.35),inset 0 1px 0 rgba(255,255,255,.04)!important}
+.hero::after{background:radial-gradient(circle,rgba(251,191,36,.22),transparent 70%)!important;width:300px!important;height:300px!important;right:-90px!important;top:-110px!important}
+.hero::before{content:"Aa Öö Ğğ Şş Çç"!important;font-family:var(--serif)!important;color:#f59e0b;opacity:.13!important;font-size:2.6rem!important;letter-spacing:.12em!important;white-space:nowrap}
+.hero h1{font-family:var(--serif);font-weight:800;font-size:clamp(1.7rem,3.4vw,2.4rem);letter-spacing:-.015em;position:relative;z-index:1}
+.hero .muted{color:#a8a29e!important;position:relative;z-index:1}
+.hero .pill{background:rgba(245,158,11,.14)!important;color:#fcd34d!important;border:1px solid rgba(245,158,11,.3);position:relative;z-index:1}
+.hero .row{position:relative;z-index:1}
+.stats b{font-family:var(--serif);font-size:2rem;background:linear-gradient(120deg,#fde68a,#f59e0b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats > div{color:#a8a29e;font-size:.9rem}
+.lvlbar i{background:var(--grad)}
+.hero .btn,.herocta{position:relative;z-index:1}
+.herocta{padding:12px 22px;border-radius:14px;font-size:1.02rem}
+:root[data-theme="light"] .hero{color:#f5f5f4}
+/* book tabs */
+.book{background:var(--card)}
+.book.on{border-color:var(--accent);background:linear-gradient(135deg,rgba(245,158,11,.12),var(--card) 70%);box-shadow:var(--glow)}
+.blk h3{color:var(--accent);opacity:.9;display:flex;align-items:center;gap:10px}
+.blk h3::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(245,158,11,.35),transparent)}
+/* topic cards — amber badge */
+.topics{gap:10px}
+.topic{position:relative;overflow:hidden;border-radius:14px;padding:14px 16px 16px 18px;gap:12px;background:var(--card);border:1px solid var(--line);box-shadow:none}
+.topic::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--grad)}
+.topic .tx{flex:1;min-width:0}
+.topic .t{font-weight:700;font-size:1.02rem;color:var(--ink)}
+.topic .m{color:#737373}
+:root[data-theme="light"] .topic .m{color:var(--muted)}
+.topic .tb{flex:none;align-self:flex-start;margin-top:1px;background:var(--grad);color:#0a0a0a;font:800 .78rem/1 var(--mono);padding:6px 9px;border-radius:999px;letter-spacing:.02em;box-shadow:0 4px 14px -4px rgba(245,158,11,.7);white-space:nowrap}
+.topic .ring{display:none}
+.topic .tpb{position:absolute;left:0;bottom:0;height:3px;width:var(--p,0%);background:var(--grad);border-radius:0 3px 3px 0;transition:width .6s ease;box-shadow:0 0 10px rgba(245,158,11,.6)}
+.topic:hover{transform:translateY(-2px);border-color:rgba(245,158,11,.55);box-shadow:var(--glow)}
+.topic.passed .tb{background:linear-gradient(135deg,#6ee7b7,#10b981);box-shadow:0 4px 14px -4px rgba(16,185,129,.6)}
+.topic.passed::before,.topic.passed .tpb{background:linear-gradient(180deg,#6ee7b7,#10b981)}
+.topic.locked{opacity:1;background:color-mix(in srgb,var(--card) 70%,var(--paper))}
+.topic.locked::before{background:#2a2a2a}
+:root[data-theme="light"] .topic.locked::before{background:var(--line)}
+.topic.locked .tb{background:var(--card2);color:#737373;box-shadow:none;border:1px solid var(--line)}
+.topic.locked .t{color:#8a8a8a}
+.topic.locked:hover{border-color:var(--line);box-shadow:none}
+/* topic page & questions */
+.tpanel{border-color:var(--line)}
+.opt:has(input:checked){box-shadow:inset 3px 0 0 var(--accent)}
+.sub button{background:var(--card)}
+/* mock / arena navy → slate */
+.mockhero{border-top-color:var(--accent)!important}
+.mockstat div{background:#161616!important;border:1px solid rgba(245,158,11,.25)}
+.mockstat b{color:var(--accent)!important}
+.mockno{color:#0a0a0a!important;background:var(--accent)!important}
+.mockcard.done{border-left-color:var(--accent)!important}
+.arprof{background:radial-gradient(420px 220px at 100% 0%,rgba(245,158,11,.25),transparent 60%),linear-gradient(135deg,#1a150c,#0e0e0e)!important}
+.gatecard .mslogo{box-shadow:0 0 0 1px rgba(245,158,11,.3),0 10px 30px -8px rgba(245,158,11,.5)!important}
+.lvlcard::before{content:"Aa Öö Ğğ"!important;font-family:var(--serif)!important}
+.modal{background:rgba(0,0,0,.7)!important;backdrop-filter:blur(4px)}
+.toast{background:#f5f5f4;color:#0a0a0a}
+@media (max-width:640px){.bname b{font-size:1.2rem}.bname small{font-size:.8rem!important}.hero::before{font-size:1.8rem!important}}
+.armode .btn.ghost,.arprof .btn.ghost{color:#fff!important}
+.lvlprog i{background:var(--grad)!important}
+@media (max-width:640px){.hero::before{display:none}}
+
+/* Audiokitoblar (v2) */
+.auhero{display:flex;gap:14px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 10%,var(--card)),var(--card))}
+.augrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:12px}
+.aucard{display:flex;gap:14px;align-items:center;text-align:left;cursor:pointer;color:var(--ink);font:inherit;padding:14px;transition:transform .12s,box-shadow .12s}
+.aucard:hover{transform:translateY(-2px);box-shadow:var(--sh2)}
+.aucard .aui{display:grid;gap:3px;min-width:0}.aucard .aui b{font-size:1.02rem;line-height:1.25}.aum{font-size:.8rem}
+.aucov{--h:220;flex:0 0 auto;width:78px;height:110px;padding:10px 6px 8px 12px;border-radius:5px 10px 10px 5px;overflow:hidden;position:relative;box-shadow:0 8px 18px rgba(0,0,0,.22)}
+.aucov img{width:100%;height:100%;object-fit:cover;display:block}
+div.aucov:not(.wcov){padding:0;background:var(--card2)}
+.aucov .wct{font-size:.72rem}.aucov .wca{font-size:.58rem}
+.auhp{position:absolute;right:6px;bottom:5px;font-size:1rem;opacity:.85}
+.aucov.big{width:150px;height:214px;padding:18px 10px 14px 20px}.aucov.big .wct{font-size:1.05rem}.aucov.big .wca{font-size:.75rem}.aucov.big .auhp{font-size:1.5rem}
+.aupg{display:block;height:5px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:4px}.aupg i{display:block;height:100%;background:var(--grad)}
+.auempty{text-align:center;margin-top:12px}
+.aubook{display:grid;gap:16px}.aubook #auBack{justify-self:start}
+.auhead{display:flex;gap:20px;align-items:center}.aumeta{display:grid;gap:6px}
+.auplayer{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:16px;border-radius:18px;background:var(--card2);border:1px solid var(--line)}
+.aunow{font-weight:700;text-align:center}
+#auSeek{width:100%;margin:0;box-sizing:border-box;accent-color:var(--accent)}
+.autime{display:flex;justify-content:space-between;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums;margin-top:-6px}
+.auctl{display:flex;justify-content:center;align-items:center;gap:12px}
+.aub{border:1px solid var(--line);background:var(--card);color:var(--ink);width:52px;height:52px;border-radius:50%;font-size:1.25rem;display:grid;place-items:center;cursor:pointer;line-height:1;position:relative;font-family:inherit}
+.aub small{position:absolute;font-size:.55rem;font-weight:800;bottom:9px}
+.aub:disabled{opacity:.35;cursor:default}
+.aub.play{width:68px;height:68px;font-size:1.6rem;background:var(--grad);color:#fff;border:0;box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 35%,transparent)}
+.auparts{display:grid;gap:6px}
+.aupart{display:flex;gap:10px;align-items:center;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 12px;text-align:left;font:inherit;cursor:pointer}
+.aupart>span:nth-child(2){flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aupart.on{border-color:var(--accent);background:var(--accent-soft);font-weight:700}
+.aupn{width:26px;height:26px;border-radius:50%;background:var(--card2);display:grid;place-items:center;font-size:.78rem;font-weight:800;flex:none}
+.aubar{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:29;width:min(560px,calc(100% - 20px));display:flex;gap:8px;align-items:center;padding:8px 10px;border-radius:16px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh2);overflow:hidden}
+.aubar .aub{width:40px;height:40px;font-size:1rem;flex:none}.aubar .aub.play{width:44px;height:44px;font-size:1.1rem}
+.aubi{flex:1;min-width:0;display:grid;text-align:left;border:0;background:none;color:var(--ink);font:inherit;cursor:pointer;padding:0}
+.aubi b,.aubi span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.aubi span{font-size:.78rem}
+.aubp{position:absolute;left:0;bottom:0;height:3px;background:var(--grad)}
+body.auon main{padding-bottom:90px}
+@media (max-width:720px){ body.auon main{padding-bottom:calc(180px + env(safe-area-inset-bottom))} body.stu .aubar{bottom:calc(70px + env(safe-area-inset-bottom))} }
+@media (max-width:560px){ .auplayer{padding:12px}.auctl{gap:8px}.aub{width:44px;height:44px;font-size:1.1rem}.aub.play{width:60px;height:60px;font-size:1.4rem}.aub small{bottom:6px} .auhead{flex-direction:column;text-align:center}.aumeta{justify-items:center}.augrid{grid-template-columns:1fr}.aucov.big{width:130px;height:186px} }
 </style>
 </head>
 <body>
@@ -595,7 +736,7 @@ header{backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate
 <header class="top">
   <div class="wrap">
     <div class="topbar">
-      <button class="brand" id="home" aria-label="Bosh sahifa"><svg class="logo" viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" rx="20" fill="#1d2b5a"/><polygon points="40.00,6.00 50.33,15.06 64.04,15.96 64.94,29.67 74.00,40.00 64.94,50.33 64.04,64.04 50.33,64.94 40.00,74.00 29.67,64.94 15.96,64.04 15.06,50.33 6.00,40.00 15.06,29.67 15.96,15.96 29.67,15.06" fill="#e8b23a"/><circle cx="40" cy="40" r="20" fill="#1d2b5a"/><text x="40" y="46.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="17" fill="#fff">MS</text></svg><span>Milliy Sertifikat<small>ONA TILI PLATFORMASI</small></span></button><button class="verbadge" id="verBtn" type="button" title="Nima yangi?">v1</button>
+      <button class="brand" id="home" aria-label="Bosh sahifa"><svg class="logo" viewBox="0 0 80 80" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fcd34d"/><stop offset=".5" stop-color="#f59e0b"/><stop offset="1" stop-color="#d97706"/></linearGradient></defs><rect width="80" height="80" rx="20" fill="#0a0a0a"/><rect x="1.5" y="1.5" width="77" height="77" rx="18.5" fill="none" stroke="#f59e0b" stroke-opacity=".45" stroke-width="2"/><polygon points="40.00,6.00 50.33,15.06 64.04,15.96 64.94,29.67 74.00,40.00 64.94,50.33 64.04,64.04 50.33,64.94 40.00,74.00 29.67,64.94 15.96,64.04 15.06,50.33 6.00,40.00 15.06,29.67 15.96,15.96 29.67,15.06" fill="url(#lgA)"/><circle cx="40" cy="40" r="20" fill="#0a0a0a"/><text x="40" y="47.5" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="20" fill="#fbbf24">Aa</text></svg><span class="bname"><b>Ona <em>tili</em></b><small>· Milliy Sertifikat</small></span></button><button class="verbadge" id="verBtn" type="button" title="Nima yangi?">v1</button>
       <div class="who" id="who"></div>
     </div>
     <nav class="tabs" role="tablist" id="tabs"></nav>
@@ -612,8 +753,9 @@ header{backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate
    Firebase (login/parol) + Cloudflare Pages + AI (Gemini / Workers AI)
    ===================================================================== */
 /* ===== Versiya: har yuklashda +1, "Nima yangi" oynasi ===== */
-const APP_VERSION = 1;
+const APP_VERSION = 2;
 const CHANGELOG = [
+  [2, "09.12.2026", ["🎧 Audiokitoblar bo'limi: asarlarni saytda tinglash — 10 soniya oldinga/orqaga, tezlik (0,75×–2×), qismlar, to'xtagan joy eslab qolinadi, boshqa bo'limga o'tsangiz ham ijro davom etadi", "Admin Telegram botda /audio orqali istalgan kitobni yuklaydi (bir yoki bir nechta qism, muqova rasmi)"]],
   [1, "05.12.2026", ["Ona tili va adabiyot platformasi ishga tushdi — butun platforma yangi o'zbek alifbosida (Ö, Ğ, Ş, Ç)", "5 ta kitob: Universal qo'llanma, 5-sinf 1- va 2-qism, Adabiyot — 36 asar, Adabiyot nazariyasi", "Yozma javoblarda Ö Ğ Ş Ç tugmalari; eski yozuvda yozilgan javob ham to'g'ri qabul qilinadi", "Mock: 45-topshiriq — esse rasm yoki PDF qilib yuklanadi, AI rasmiy mezon (12 band, 24 ball) bo'yicha baholaydi, o'qituvchi tasdiqlaydi", "Yakuniy ball = (test qismi Rash bo'yicha 75 + esse 75) / 2, daraja va sertifikat shundan"]]
 ];
 function openChangelog(){
@@ -815,13 +957,13 @@ const myPass = () => { const gs = myGroups(); return gs.length ? Math.min(...gs.
 
 /* ============== REJIMLAR VA BO'LIMLAR ============== */
 // Telefondagi pastki menyu uchun qisqa nomlar
-const SHORT_LBL = { mavzu: "Darslar", vazifa: "Vazifa", kunlik: "Mashq", reyting: "Reyting", natija: "Natija", mock: "Mock", arena: "Arena", profil: "Profil" };
+const SHORT_LBL = { mavzu: "Darslar", vazifa: "Vazifa", kunlik: "Mashq", reyting: "Reyting", natija: "Natija", mock: "Mock", arena: "Arena", audio: "Audio", profil: "Profil" };
 const MODES = {
-  admin:   { label: "Admin", tabs: [["a-rank","Statistika · reyting","📊"],["a-pay","To'lov","💳"],["a-teachers","Xodimlar","🧑‍🏫"],["a-groups","Guruhlar","🧑‍🤝‍🧑"],["a-students","O'quvchilar","👥"],["a-lessons","Mavzular","📚"],["a-centers","Markazlar","🏫"],["a-mock","Mocklar","🎯"],["a-arena","Arena","⚔️"],["a-ai","AI","🤖"]] },
+  admin:   { label: "Admin", tabs: [["a-rank","Statistika · reyting","📊"],["a-pay","To'lov","💳"],["a-teachers","Xodimlar","🧑‍🏫"],["a-groups","Guruhlar","🧑‍🤝‍🧑"],["a-students","O'quvchilar","👥"],["a-lessons","Mavzular","📚"],["a-centers","Markazlar","🏫"],["a-mock","Mocklar","🎯"],["a-arena","Arena","⚔️"],["a-audio","Audiokitoblar","🎧"],["a-ai","AI","🤖"]] },
   teacher: { label: "O'qituvchi", tabs: [["t-results","Natijalar","📊"],["t-lessons","Mavzular","📚"],["t-assign","Vazifalar","📅"],["t-students","O'quvchilar","👥"],["t-analytics","Tahlil","🔎"],["t-errors","Savollar","❓"],["t-rank","Reyting","🏆"],["t-mock","Mock","🎯"],["t-arena","Arena","⚔️"]] },
-  student: { label: "O'quvchi", tabs: [["mavzu","Mavzular","📚"],["vazifa","Vazifalar","📅"],["kunlik","Kunlik mashq","⚡"],["reyting","Reyting","🏆"],["natija","Natijalarim","📊"],["arena","Arena","⚔️"],["mock","Mock testlar","🎯"],["profil","Profil","👤"]] }
+  student: { label: "O'quvchi", tabs: [["mavzu","Mavzular","📚"],["vazifa","Vazifalar","📅"],["kunlik","Kunlik mashq","⚡"],["reyting","Reyting","🏆"],["natija","Natijalarim","📊"],["arena","Arena","⚔️"],["mock","Mock testlar","🎯"],["audio","Audiokitoblar","🎧"],["profil","Profil","👤"]] }
 };
-const SUB_TABS = ["a-groups","a-students","a-rank"];
+const SUB_TABS = ["a-groups","a-students","a-rank","a-audio"];
 const tabsOf = m => (m === "admin" && isSub()) ? MODES.admin.tabs.filter(x => SUB_TABS.includes(x[0])) : MODES[m].tabs;   // Profil o'quvchida har doim ko'rinadi
 const modeLabel = m => (m === "admin" && isSub()) ? "Yordamchi admin" : MODES[m].label;
 function availableModes(){ const m = ["student"]; if(isTeacher()) m.unshift("teacher"); if(seesAll()) m.unshift("admin"); return m; }
@@ -866,7 +1008,7 @@ function updateWho(){
   $("#logout").onclick = () => openConfirm("Platformadan chiqasizmi?", () => S.fb && S.fb.logout());
   $("#pwBtn").onclick = openMyPassword;
   const pb = $("#payBell"); if(pb) pb.onclick = () => { S.bellOpen = !S.bellOpen; render(); };
-  $("#themeBtn").onclick = () => { const cur = document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); const nx = cur === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", nx); try{ localStorage.setItem("ms-theme", nx); }catch(e){} updateWho(); };
+  $("#themeBtn").onclick = () => { const cur = document.documentElement.getAttribute("data-theme") || "dark"; const nx = cur === "dark" ? "light" : "dark"; document.documentElement.setAttribute("data-theme", nx); try{ localStorage.setItem("ot-theme", nx); }catch(e){} updateWho(); };
   const mp = $("#myPts"); if(mp) mp.onclick = () => go("reyting");
   const db_ = $("#dueBtn"); if(db_) db_.onclick = () => go("vazifa");
   const nb = $("#nfBtn"); if(nb) nb.onclick = openNotif;
@@ -888,6 +1030,7 @@ function render(){
     else if(t === "natija") renderMine();
     else if(t === "mock") renderMock();
     else if(t === "arena") renderArena();
+    else if(t === "audio") renderAudio(false);
     else if(t === "profil") renderProfile();
   } else if(S.mode === "teacher"){
     if(S.active) renderRun(); else renderTeacher();
@@ -900,11 +1043,13 @@ function render(){
     else if(t === "a-ai") renderAdminAI();
     else if(t === "a-mock") renderAdminMock();
     else if(t === "a-arena") renderArenaStaff();
+    else if(t === "a-audio") renderAudio(true);
     else if(t === "a-centers") renderCenters();
     else if(t === "a-pay"){ main.innerHTML = tgPaysCardHtml() + payCfgHtml() + plansCardHtml(); bindTgPays(); bindPayCfg(); bindPlans(); }
   }
   payBannerInsert(); payPanelInsert();
   typeset(main);
+  if(typeof auBar === "function") auBar();
 }
 /* ===== Telefondagi «orqaga» tugmasi (sayt va APK): har o'tish tarixga yoziladi ===== */
 const NAV = { ready: false, lastRoot: 0, skip: false };
@@ -1416,7 +1561,7 @@ function renderHome(){
     <h1>Salom, ${esc(((S.profile && S.profile.name) || "").split(" ")[0] || "o'quvchi")}! 👋</h1>
     <p class="muted" style="margin:0">Har bir mavzuda nazariya, 30 ta test va 20 ta yozma savol bor. Mavzu testlaridan ${P}% olsangiz, keyingi mavzu ochiladi.</p>
     <div class="stats"><div><b>${passedN}/${sec.topics.length}</b>o'zlashtirilgan</div><div><b>${openN}</b>ochiq mavzu</div><div><b>${tp}</b>ball</div></div>
-    ${nextT ? `<div><button class="btn" style="background:#fff;color:#1d2b5a;box-shadow:none" data-t="${nextT.id}">▶ Davom etish: ${nextT.n}-mavzu</button></div>` : ""}
+    ${nextT ? `<div><button class="btn herocta" data-t="${nextT.id}">▶ Davom etish: ${nextT.n}-mavzu</button></div>` : ""}
   </section>
   ${notGroup && isOpenU(S.uid) ? `<div class="note">👤 Siz <b>Mehmon</b> rejimidasiz${tierOf(S.uid) === "free" ? ` (🆓 Free): har bo'limning birinchi ${+plansCfg().free.n || 3} ta mavzusi ochiq. Barcha mavzular uchun <a href="#" id="goProf">⭐ Pro obuna</a>.` : "."}</div>` : notGroup ? `<div class="note">Siz hali guruhga biriktirilmagansiz. Mavzular o'qituvchingiz guruhingizga ochganda paydo bo'ladi.</div>` : ""}
   ${secTabs}
@@ -1428,7 +1573,7 @@ function renderHome(){
     else if(typeof lk === "string"){ meta = lk; ring = ringSvg(0) + `<span class="lock">⭐</span>`; }
     else if(lk){ meta = `🔒 ${lk.prev.n}-mavzudan ${lk.P}% oling`; ring = ringSvg(0) + `<span class="lock">🔒</span>`; }
     else { meta = "🔒 Hali ochilmagan"; ring = ringSvg(0) + `<span class="lock">🔒</span>`; }
-    return `<button class="topic ${open ? "" : "locked"} ${passed ? "passed" : ""}" data-t="${t.id}"><span class="ring">${ring}</span><span><span class="t">${t.n}. ${esc(t.title)}</span><span class="m">${meta}</span></span></button>`; }).join("")}</div></section>`).join("")}</div>`;
+    return `<button class="topic ${open ? "" : "locked"} ${passed ? "passed" : ""}" data-t="${t.id}" style="--p:${open ? pr.p : 0}%"><span class="tb">${passed ? "✓ " : open ? "" : "🔒 "}${esc(t.id)}</span><span class="tx"><span class="t">${esc(t.title)}</span><span class="m">${meta}</span></span><span class="ring">${ring}</span><i class="tpb"></i></button>`; }).join("")}</div></section>`).join("")}</div>`;
   main.querySelectorAll("[data-t]").forEach(b => b.onclick = () => openTopic(b.dataset.t));
   main.querySelectorAll("[data-sec]").forEach(b => b.onclick = () => { S.sec = b.dataset.sec; render(); });
   main.querySelectorAll("[data-grp]").forEach(b => b.onclick = () => { const g = tops.find(x => x.items && x.group === b.dataset.grp); if(g && !g.items.some(x => x.id === sec.id)){ S.sec = g.items[0].id; render(); } });
@@ -3852,6 +3997,145 @@ async function mockPublish(d, msg){
     await S.db.doc("config/mocks").set({ ...S.mockCfg, extra: [...(S.mockCfg.extra || []), { id: mid, title, n: 45, dur: 180 }] });
     S.mockDraft = null; renderAdminMock(); toast("✓ Mock nashr qilindi: " + title, 6000);
   }catch(e){ msg("Saqlanmadi: firestore.rules yangilanganini tekshiring."); }
+}
+
+/* ============== AUDIOKITOBLAR (worker.js → /api/audio, /audio/{id}/{n}) ==============
+   Kitoblarni admin Telegram botda /audio orqali yuklaydi. Bu yerda: ro'yxat → kitob → pleer.
+   Pleer bitta (AU) va sahifadan tashqarida yashaydi — boshqa bo'limga o'tsangiz ham ijro davom etadi (pastda mini pleer). */
+const AU = new Audio(); AU.preload = "metadata";
+const AUS = { books: null, err: "", loading: false, open: null, cur: null, n: 0, rate: 1, saveT: 0 };
+const AU_RATES = [1, 1.25, 1.5, 1.75, 2, 0.75];
+const auFmt = s => { s = Math.max(0, Math.floor(+s || 0)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = s % 60; return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(x).padStart(2, "0"); };
+const auLen = s => { s = Math.round(+s || 0); if(!s) return ""; const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h ? `${h} soat ${m} daq` : `${m || 1} daq`; };
+const auPos = id => { try{ return JSON.parse(localStorage.getItem("au:" + id) || "null"); }catch(e){ return null; } };
+function auSavePos(force){
+  const b = AUS.cur; if(!b || !isFinite(AU.currentTime)) return;
+  if(!force && Date.now() - AUS.saveT < 4000) return; AUS.saveT = Date.now();
+  try{ localStorage.setItem("au:" + b.id, JSON.stringify({ n: AUS.n, t: Math.floor(AU.currentTime), at: Date.now() })); }catch(e){}
+}
+async function loadAudio(force){
+  if(AUS.loading || (AUS.books && !force)) return; AUS.loading = true; AUS.err = "";
+  try{ const r = await fetch("/api/audio", { cache: "no-store" }); const j = await r.json(); AUS.books = Array.isArray(j.books) ? j.books : []; if(j.error) AUS.err = j.error; }
+  catch(e){ AUS.books = AUS.books || []; AUS.err = "Ro'yxatni yuklab bo'lmadi. Internetni tekshiring."; }
+  AUS.loading = false;
+  if(S.tab === "audio" || S.tab === "a-audio") render();
+}
+function auCover(b, cls){
+  const h = hue(b.title);
+  return b.cover ? `<div class="aucov ${cls || ""}" style="--h:${h}"><img src="${esc(b.cover)}" alt="" loading="lazy"></div>`
+    : `<div class="wcov aucov ${cls || ""}" style="--h:${h}"><span class="wcl"></span><span class="wct">${esc(b.title)}</span><span class="wca">${esc(b.author || "")}</span><span class="auhp" aria-hidden="true">🎧</span></div>`;
+}
+function renderAudio(admin){
+  loadAudio();
+  if(AUS.open){ const b = (AUS.books || []).find(x => x.id === AUS.open); if(b) return renderAudioBook(b, admin); AUS.open = null; }
+  const L = AUS.books;
+  const q = (AUS.q || "").trim().toLowerCase();
+  const list = (L || []).filter(b => !q || (b.title + " " + b.author).toLowerCase().includes(q));
+  const hint = admin ? `<p class="muted" style="margin:8px 0 0">➕ Yangi kitob qo'shish: Telegram botda <b>/audio</b> yozing (yoki «🎧 Audiokitoblar» tugmasi) → nom → muallif → audio fayllar (har biri 20 MB gacha) → ✅ Tayyor.</p>` : "";
+  main.innerHTML = `<section class="card auhero"><div><h2 style="margin:0">🎧 Audiokitoblar</h2>
+      <p class="muted" style="margin:6px 0 0">Asarlarni tinglang — yo'lda, uyda, istalgan joyda. Qayerda to'xtaganingiz eslab qolinadi.</p>${hint}</div>
+      ${L && L.length > 6 ? `<input id="auQ" type="search" placeholder="🔎 Kitob yoki muallif" value="${esc(AUS.q || "")}" style="max-width:280px">` : ""}</section>
+    ${!L ? `<section class="card"><p class="muted">Yuklanmoqda…</p></section>`
+      : !L.length ? `<section class="card auempty"><div style="font-size:2.4rem">🎧</div><p><b>Hozircha audiokitob yo'q.</b></p><p class="muted">${esc(AUS.err || (admin ? "Birinchi kitobni Telegram bot orqali yuklang." : "Tez orada qo'shiladi."))}</p></section>`
+      : `<section class="augrid">${list.map(b => { const p = auPos(b.id), pct = p && b.duration ? Math.min(100, Math.round(((b.parts.slice(0, p.n).reduce((s, x) => s + (x.dur || 0), 0)) + p.t) / b.duration * 100)) : 0;
+          return `<button class="card aucard" data-au="${esc(b.id)}">${auCover(b)}<span class="aui"><b>${esc(b.title)}</b>${b.author ? `<span class="muted">${esc(b.author)}</span>` : ""}
+            <span class="muted aum">${b.parts.length > 1 ? b.parts.length + " qism · " : ""}${auLen(b.duration) || "audio"}${AUS.cur && AUS.cur.id === b.id && !AU.paused ? " · ▶️ tinglanmoqda" : ""}</span>
+            ${p ? `<span class="aupg"><i style="width:${pct || 2}%"></i></span>` : ""}</span></button>`; }).join("")}</section>`}`;
+  main.querySelectorAll("[data-au]").forEach(b => b.onclick = () => { AUS.open = b.dataset.au; render(); window.scrollTo(0, 0); });
+  const qi = $("#auQ"); if(qi) qi.oninput = () => { AUS.q = qi.value; const pos = qi.selectionStart; render(); const n = $("#auQ"); if(n){ n.focus(); n.setSelectionRange(pos, pos); } };
+}
+function renderAudioBook(b, admin){
+  const playing = AUS.cur && AUS.cur.id === b.id, p = auPos(b.id);
+  const n = playing ? AUS.n : (p ? p.n : 0);
+  main.innerHTML = `<section class="card aubook">
+      <button class="btn ghost sm" id="auBack">← Barcha kitoblar</button>
+      <div class="auhead">${auCover(b, "big")}<div class="aumeta"><h2 style="margin:0">${esc(b.title)}</h2>${b.author ? `<div class="muted" style="font-size:1.05rem">${esc(b.author)}</div>` : ""}
+        <div class="muted" style="font-size:.88rem">${b.parts.length} qism${b.duration ? " · " + auLen(b.duration) : ""}</div>
+        ${!playing && p && (p.t > 5 || p.n) ? `<div class="pill" style="width:fit-content">⏯ To'xtagan joy: ${b.parts.length > 1 ? p.n + 1 + "-qism, " : ""}${auFmt(p.t)}</div>` : ""}</div></div>
+      <div class="auplayer" id="auPl">
+        <div class="aunow" id="auNow">${esc(auPartName(b, n))}</div>
+        <input type="range" id="auSeek" min="0" max="1000" value="0" aria-label="Vaqt">
+        <div class="autime"><span id="auT">0:00</span><span id="auD">${b.parts[n] && b.parts[n].dur ? auFmt(b.parts[n].dur) : "--:--"}</span></div>
+        <div class="auctl">
+          <button class="aub" id="auPrev" title="Oldingi qism" ${n > 0 ? "" : "disabled"}>⏮</button>
+          <button class="aub" id="auRw" title="10 soniya orqaga">↺<small>10</small></button>
+          <button class="aub play" id="auPlay" title="Ijro / to'xtatish">${playing && !AU.paused ? "⏸" : "▶"}</button>
+          <button class="aub" id="auFw" title="10 soniya oldinga">↻<small>10</small></button>
+          <button class="aub" id="auNext" title="Keyingi qism" ${n < b.parts.length - 1 ? "" : "disabled"}>⏭</button>
+        </div>
+        <div class="row" style="justify-content:center;gap:8px"><button class="chip" id="auRate" title="Tezlik">${AUS.rate}×</button>${admin ? `<button class="btn danger sm" id="auDel">🗑 O'chirish</button>` : ""}</div>
+      </div>
+      ${b.parts.length > 1 ? `<div class="auparts"><h3 style="margin:0 0 6px">Qismlar</h3>${b.parts.map((x, i) => `<button class="aupart ${i === n ? "on" : ""}" data-pn="${i}"><span class="aupn">${i + 1}</span><span>${esc(x.name || i + 1 + "-qism")}</span><span class="muted">${x.dur ? auFmt(x.dur) : ""}</span></button>`).join("")}</div>` : ""}
+    </section>`;
+  $("#auBack").onclick = () => { AUS.open = null; render(); window.scrollTo(0, 0); };
+  $("#auPlay").onclick = () => { if(AUS.cur && AUS.cur.id === b.id){ AU.paused ? AU.play().catch(auErr) : AU.pause(); } else auStart(b, n, p && p.n === n ? p.t : 0); };
+  $("#auRw").onclick = () => auSkip(b, -10); $("#auFw").onclick = () => auSkip(b, 10);
+  $("#auPrev").onclick = () => auStart(b, n - 1, 0); $("#auNext").onclick = () => auStart(b, n + 1, 0);
+  $("#auRate").onclick = () => { AUS.rate = AU_RATES[(AU_RATES.indexOf(AUS.rate) + 1) % AU_RATES.length]; AU.playbackRate = AUS.rate; $("#auRate").textContent = AUS.rate + "×"; try{ localStorage.setItem("au-rate", AUS.rate); }catch(e){} };
+  const sk = $("#auSeek");
+  sk.oninput = () => { if(AUS.cur && AUS.cur.id === b.id && AU.duration) AU.currentTime = sk.value / 1000 * AU.duration; };
+  main.querySelectorAll("[data-pn]").forEach(x => x.onclick = () => auStart(b, +x.dataset.pn, 0));
+  const del = $("#auDel"); if(del) del.onclick = () => openConfirm(`«${b.title}» audiokitobi o'chirilsinmi?`, async () => {
+    try{ const t = await S.fb.token(); const r = await fetch("/api/audio", { method: "POST", headers: { authorization: "Bearer " + t, "content-type": "application/json" }, body: JSON.stringify({ del: b.id }) }); const j = await r.json(); if(!r.ok) throw new Error(j.error || r.status);
+      if(AUS.cur && AUS.cur.id === b.id){ AU.pause(); AUS.cur = null; auBar(); } AUS.books = AUS.books.filter(x => x.id !== b.id); AUS.open = null; toast("O'chirildi"); render(); }
+    catch(e){ toast("Xatolik: " + e.message); } });
+  auSync();
+}
+const auPartName = (b, n) => b.parts.length > 1 ? `${n + 1}-qism${b.parts[n] && b.parts[n].name ? " · " + b.parts[n].name : ""}` : (b.parts[0] && b.parts[0].name) || b.title;
+function auErr(e){ if(e && e.name === "NotAllowedError") return; toast("Audio ochilmadi: " + ((e && e.message) || "xatolik")); }
+function auStart(b, n, t){
+  if(n < 0 || n >= b.parts.length) return;
+  auSavePos(true);
+  AUS.cur = b; AUS.n = n;
+  AU.src = b.parts[n].src; AU.playbackRate = AUS.rate;
+  if(t > 0){ const go = () => { AU.currentTime = t; AU.removeEventListener("loadedmetadata", go); }; AU.addEventListener("loadedmetadata", go); }
+  AU.play().catch(auErr);
+  if("mediaSession" in navigator){
+    try{ navigator.mediaSession.metadata = new MediaMetadata({ title: auPartName(b, n), artist: b.author || "", album: b.title, artwork: b.cover ? [{ src: location.origin + b.cover, sizes: "512x512", type: "image/jpeg" }] : [] }); }catch(e){}
+  }
+  if(S.tab === "audio" || S.tab === "a-audio") render(); else auBar();
+}
+function auSkip(b, d){ if(!(AUS.cur && AUS.cur.id === b.id)){ const p = auPos(b.id); auStart(b, p ? p.n : 0, Math.max(0, (p ? p.t : 0) + d)); return; } AU.currentTime = Math.max(0, Math.min((AU.duration || 1e9) - 1, AU.currentTime + d)); }
+// Ekrandagi pleer va mini pleerni audio holatiga moslash (to'liq render qilmasdan)
+function auSync(){
+  const b = AUS.cur, on = !!(b && AUS.open === b.id && $("#auPl"));
+  if(on){
+    const d = AU.duration, t = AU.currentTime;
+    $("#auPlay").textContent = AU.paused ? "▶" : "⏸";
+    $("#auT").textContent = auFmt(t); if(isFinite(d) && d > 0) $("#auD").textContent = auFmt(d);
+    const sk = $("#auSeek"); if(sk && document.activeElement !== sk && isFinite(d) && d > 0) sk.value = Math.round(t / d * 1000);
+  }
+  auBar();
+}
+function auBar(){
+  let bar = $("#aubar");
+  const show = AUS.cur && !(AUS.open === AUS.cur.id && (S.tab === "audio" || S.tab === "a-audio") && S.view === "home") && !document.body.classList.contains("running") && S.uid;
+  document.body.classList.toggle("auon", !!show);
+  if(!show){ if(bar) bar.remove(); return; }
+  if(!bar){ bar = document.createElement("div"); bar.id = "aubar"; bar.className = "aubar"; document.body.appendChild(bar);
+    bar.innerHTML = `<button class="aubi" id="aubOpen"></button><button class="aub" id="aubRw" title="10 soniya orqaga">↺</button><button class="aub play" id="aubPlay"></button><button class="aub" id="aubX" title="Yopish">✕</button><i class="aubp"></i>`;
+    $("#aubOpen").onclick = () => { if(!AUS.cur) return; AUS.open = AUS.cur.id; if(S.mode === "admin" && tabsOf("admin").some(t => t[0] === "a-audio")) go("a-audio"); else if(S.mode === "student") go("audio"); else setMode("student", "audio"); };
+    $("#aubRw").onclick = () => { AU.currentTime = Math.max(0, AU.currentTime - 10); };
+    $("#aubPlay").onclick = () => AU.paused ? AU.play().catch(auErr) : AU.pause();
+    $("#aubX").onclick = () => { auSavePos(true); AU.pause(); AUS.cur = null; auBar(); };
+  }
+  const b = AUS.cur;
+  bar.querySelector("#aubOpen").innerHTML = `<b>${esc(b.title)}</b><span class="muted">${esc(auPartName(b, AUS.n))} · ${auFmt(AU.currentTime)}</span>`;
+  bar.querySelector("#aubPlay").textContent = AU.paused ? "▶" : "⏸";
+  bar.querySelector(".aubp").style.width = (AU.duration ? AU.currentTime / AU.duration * 100 : 0) + "%";
+}
+AU.addEventListener("timeupdate", () => { auSavePos(); auSync(); });
+AU.addEventListener("play", auSync); AU.addEventListener("pause", () => { auSavePos(true); auSync(); });
+AU.addEventListener("loadedmetadata", auSync);
+AU.addEventListener("ended", () => { const b = AUS.cur; if(!b) return; if(AUS.n < b.parts.length - 1) auStart(b, AUS.n + 1, 0); else { try{ localStorage.removeItem("au:" + b.id); }catch(e){} auSync(); toast("🎉 Kitob tugadi!"); } });
+AU.addEventListener("error", () => { if(AUS.cur) toast("Audio faylni yuklab bo'lmadi. Keyinroq urinib ko'ring."); });
+addEventListener("pagehide", () => auSavePos(true));
+try{ const r = +localStorage.getItem("au-rate"); if(AU_RATES.includes(r)) AUS.rate = r; }catch(e){}
+if("mediaSession" in navigator){
+  const ms = navigator.mediaSession, h = (a, f) => { try{ ms.setActionHandler(a, f); }catch(e){} };
+  h("play", () => AU.play().catch(() => {})); h("pause", () => AU.pause());
+  h("seekbackward", () => { AU.currentTime = Math.max(0, AU.currentTime - 10); }); h("seekforward", () => { AU.currentTime = Math.min(AU.duration || 1e9, AU.currentTime + 10); });
+  h("previoustrack", () => AUS.cur && auStart(AUS.cur, AUS.n - 1, 0)); h("nexttrack", () => AUS.cur && auStart(AUS.cur, AUS.n + 1, 0));
 }
 
 

@@ -4,6 +4,7 @@ Ona tili va adabiyotdan Milliy sertifikatga tayyorlovchi platforma (Matematika v
 
 - Joylash: **JOYLASH.md**
 - Bot tafsilotlari: **BOT_SOZLASH.md**
+- Audiokitoblar: **AUDIO.md**
 - Mavzu matnlari: `manba/*.txt` (eski yozuvda yoziladi) → `sh build_index.sh` → `mavzular/*.json` (yangi alifbo) va `index.html`
 - Kitoblar ro'yxati: `scripts/sections.mjs`
 - Sinov: `node tests/bot.test.mjs`

@@ -32,7 +32,7 @@ function copy(src, dst) {
 
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-for (const f of ["index.html", "mavzular", "_headers", "manifest.webmanifest", "icon.svg", "mock.html", "mockcore.js", "mocks"]) {
+for (const f of ["index.html", "mavzular", "_headers", "manifest.webmanifest", "icon.svg", "icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-maskable-512.png", ".well-known", "mock.html", "mockcore.js", "mocks"]) {
   const p = path.join(ROOT, f);
   if (fs.existsSync(p)) copy(p, path.join(OUT, f));
 }

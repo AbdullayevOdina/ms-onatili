@@ -303,5 +303,9 @@ service cloud.firestore {
       allow update: if false;
       allow delete: if isAdmin() || isTeacher();
     }
+
+    // Audiokitoblar: Worker (bot) yozadi, sayt /api/audio orqali o'qiydi. Qoralama qismlar — faqat Worker.
+    match /audiobooks/{id} { allow read: if signedIn(); allow write: if false; }
+    match /audioparts/{id} { allow read, write: if false; }
   }
 }

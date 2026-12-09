@@ -676,4 +676,36 @@ await step("Esse: rasm yuklanadi → AI 12 band bo'yicha baholaydi → essays/ g
   assert.equal(st, 409); assert.match(j.error, /2 marta/);
   delete env.__essayAI;
 });
-console.log(`Esse sinovi bilan jami: ${passed} ta`);
+// ═════════════ Audiokitoblar: admin botda yuklaydi → sayt ro'yxati → oqim ═════════════
+await step("Audiokitob: /audio → nom → muallif → 2 audio + muqova + havola → Tayyor → /api/audio va /audio/{id}/{n}", async () => {
+  await say(3001, "/audio"); assert.doesNotMatch(lastText(3001) || "", /Audiokitoblar<\/b> —/, "ustozga ruxsat yo'q");
+  await say(4001, "🎧 Audiokitoblar"); assert.match(lastText(4001), /Audiokitoblar<\/b> — 0 ta/);
+  await tap(4001, "au:new"); assert.match(lastText(4001), /nomini/);
+  await say(4001, "O'tkan kunlar"); await say(4001, "Abdulla Qodiriy");
+  const kb = btns(lastWithKb(4001)); const id = (kb.match(/au:ok:([a-z0-9]+)/) || [])[1]; assert.ok(id, kb);
+  await tap(4001, "au:ok:" + id); assert.match(lastText(4001), /birorta audio/);
+  await say(4001, undefined, { audio: { file_id: "A1", duration: 600, file_size: 5e6, mime_type: "audio/mpeg", title: "1-bob" } });
+  await say(4001, undefined, { document: { file_id: "BIG", file_name: "x.mp3", mime_type: "audio/mpeg", file_size: 30e6 } }); assert.match(lastText(4001), /20 MB/);
+  await say(4001, undefined, { audio: { file_id: "A2", duration: 900, file_size: 6e6, mime_type: "audio/mpeg" } });
+  await say(4001, undefined, { photo: [{ file_id: "P0" }, { file_id: "P1" }] });
+  await say(4001, "https://example.org/3.mp3");
+  await tap(4001, "au:ok:" + id); assert.match(allText(4001), /saytga qo'shildi/);
+  const bk = read("audiobooks/" + id);
+  assert.equal(bk.parts.length, 3); assert.equal(bk.parts[0].fid, "A1"); assert.equal(bk.parts[1].fid, "A2"); assert.equal(bk.parts[2].url, "https://example.org/3.mp3");
+  assert.equal(bk.duration, 1500); assert.equal(bk.cover, "P1"); assert.equal(bk.fileUrl, "/audio/" + id + "/0"); assert.equal(bk.author, "Abdulla Qodiriy");
+  assert.equal(list("audioparts").length, 0, "qoralama qismlar tozalandi");
+  const g = async p => worker.fetch(new Request("https://w.test" + p, { headers: { range: "bytes=0-" } }), env, ctx);
+  let r = await g("/api/audio"); const j = await r.json();
+  assert.equal(j.books.length, 1); assert.equal(j.books[0].parts.length, 3); assert.equal(j.books[0].cover, `/audio/${id}/cover`); assert.equal(j.books[0].parts[1].src, `/audio/${id}/1`);
+  r = await g(`/audio/${id}/0`); assert.equal(r.status, 200); assert.equal(r.headers.get("content-type"), "audio/mpeg"); assert.equal(r.headers.get("accept-ranges"), "bytes");
+  r = await g(`/audio/${id}/2`); assert.equal(r.status, 302);
+  r = await g(`/audio/${id}/cover`); assert.equal(r.status, 200);
+  r = await g(`/audio/${id}/9`); assert.equal(r.status, 404);
+  // qism qo'shish, saytdan o'chirish (faqat admin)
+  await tap(4001, "au:add:" + id); await say(4001, undefined, { voice: { file_id: "V1", duration: 30, mime_type: "audio/ogg" } }); await tap(4001, "au:ok:" + id);
+  assert.equal(read("audiobooks/" + id).parts.length, 4);
+  const del = tok => worker.fetch(new Request("https://w.test/api/audio", { method: "POST", headers: { authorization: "Bearer " + tok, "content-type": "application/json" }, body: JSON.stringify({ del: id }) }), env, ctx);
+  assert.equal((await del("id-s1")).status, 403);
+  assert.equal((await del("id-a1")).status, 200); assert.equal(read("audiobooks/" + id), null);
+});
+console.log(`Esse va audio sinovlari bilan jami: ${passed} ta`);
