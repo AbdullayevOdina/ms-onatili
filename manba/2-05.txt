@@ -1,0 +1,75 @@
+@id 2-05
+@goal Matn, uning mavzusi va asosiy fikri, sarlavha tanlash, xatboshi (abzats) va matn qismlari (boshlanma, asosiy qism, yakun) haqida bilim olish; o'z matnini tuzish.
+## 1. Matn nima?
+**Matn** — bir mavzuga bag'ishlangan, mazmunan bog'langan gaplar birligi. Tasodifiy gaplar to'plami matn bo'lmaydi.
+Matnda gaplar bir-biriga **mantiqan** bog'lanadi: **Bahor keldi. U o'zi bilan iliq kunlarni olib keldi.** (u — bahor)
+## 2. Mavzu va asosiy fikr
+**Mavzu** — matn **nima haqida** ekani: **Bahor**. **Asosiy fikr** — muallif **nima demoqchi**: **Bahor — tabiat uyg'onadigan go'zal fasl.**
+## 3. Sarlavha
+**Sarlavha** — matnning nomi. U matn **mavzusini** yoki **asosiy fikrini** ifodalaydi: **"Bahor keldi"**, **"Ona tabiat uyg'ondi"**.
+Yaxshi sarlavha **qisqa, aniq va qiziqarli** bo'ladi. Sarlavha oxiriga nuqta qo'yilmaydi.
+## 4. Xatboshi (abzats)
+**Xatboshi** — matnning yangi satrdan, biroz ichkaridan boshlanadigan qismi. Har bir xatboshida bitta kichik fikr (mikromavzu) bo'ladi.
+Yangi fikrga o'tilganda yangi xatboshidan yoziladi. Bu matnni o'qishni osonlashtiradi.
+## 5. Matn qismlari
+**Boshlanma (kirish)** — nima haqida gap borishini aytadi. **Asosiy qism** — voqea yoki fikr batafsil ochiladi. **Yakun (xulosa)** — fikr yakunlanadi.
+Masalan, "Mening do'stim" matni: kirish — do'stim kim; asosiy qism — u qanday, nima bilan shug'ullanadi; yakun — nega uni qadrlayman.
+## 6. Matn tuzish bo'yicha maslahat
+1) Mavzuni tanlang. 2) Reja tuzing. 3) Har bir reja bandini alohida xatboshida yozing. 4) Sarlavha qo'ying. 5) Qayta o'qib, xatolarni tuzating.
+Bir xil so'zni ko'p takrorlamang: **olmosh** (u, bu) yoki **sinonim** ishlating.
+E: Matn nima? || Bir mavzuga bag'ishlangan, mazmunan bog'langan gaplar. || bog'langan gaplar
+E: Mavzu va asosiy fikr farqi? || Mavzu — nima haqida; asosiy fikr — nima demoqchi. || nima haqida / nima demoqchi
+E: Sarlavha nimani ifodalaydi? || Mavzu yoki asosiy fikrni. || mavzu yoki asosiy fikr
+E: Xatboshi qanday boshlanadi? || Yangi satrdan, biroz ichkaridan. || yangi satrdan
+E: Matnning uch qismi? || Boshlanma, asosiy qism, yakun. || boshlanma, asosiy qism, yakun
+E: Sarlavha oxiriga nuqta qo'yiladimi? || Yo'q. || yo'q
+M: Bir mavzuga bag'ishlangan, bog'langan gaplar birligi? || matn || gap || so'z || bo'g'in || Matn.
+M: Matn nima haqida ekanini bildiradi? || mavzu || asosiy fikr || xatboshi || yakun || Mavzu.
+M: Muallif matn orqali nima demoqchi — bu? || asosiy fikr || mavzu || sarlavha || xatboshi || Asosiy fikr.
+M: Matnning nomi? || sarlavha || xatboshi || yakun || reja || Sarlavha.
+M: Yangi satrdan boshlanadigan matn qismi? || xatboshi || sarlavha || gap || so'z || Abzats.
+M: Matnning birinchi qismi? || boshlanma || yakun || asosiy qism || sarlavha || Kirish.
+M: Matnning oxirgi qismi? || yakun || boshlanma || reja || sarlavha || Xulosa.
+M: Voqea batafsil ochiladigan qism? || asosiy qism || boshlanma || yakun || sarlavha || Asosiy.
+M: Yaxshi sarlavha qanday bo'ladi? || qisqa, aniq, qiziqarli || juda uzun || mavzuga aloqasiz || savolsiz || Qisqa va aniq.
+M: Sarlavha oxiriga nuqta qo'yiladimi? || yo'q || ha || faqat ba'zan || doim || Nuqtasiz.
+M: Har bir xatboshida nechta kichik fikr bo'ladi? || bitta || o'nta || hech qancha || cheksiz || Mikromavzu.
+M: Qaysi gaplar matn bo'la oladi? || Kuz keldi. Barglar sarg'aydi. Qushlar uchib ketdi. || Kuz keldi. Men non yedim. Mashina o'tdi. || Olma qizil. Soat beshda. Ukam uxladi. || Daryo oqadi. Kitob ochiq. Ertaga juma. || Bir mavzu.
+M: "Bahor keldi. U iliq kunlarni olib keldi." Ikkinchi gapdagi "u" kimni bildiradi? || bahorni || kunlarni || muallifni || hech kimni || Olmosh.
+M: Bir so'zni takrorlamaslik uchun nima ishlatiladi? || olmosh yoki sinonim || bir xil so'z || raqam || nuqta || U, bu.
+M: "Bahor" mavzusidagi matnga qaysi sarlavha mos? || Ona tabiat uyg'ondi || Qishki o'yinlar || Mening mushugim || Futbol o'yini || Mavzuga mos.
+M: Matn tuzishda birinchi qadam? || mavzuni tanlash || sarlavhani o'chirish || xatoni ko'paytirish || yakunni yozish || Mavzu.
+M: Reja nimaga yordam beradi? || fikrni tartibli bayon qilishga || xato ko'paytirishga || matnni qisqartirishga || sarlavhani yashirishga || Tartib.
+M: Yangi fikrga o'tilganda nima qilinadi? || yangi xatboshidan yoziladi || shu satrda davom etadi || sarlavha yoziladi || matn tugaydi || Yangi abzats.
+M: "Mening do'stim" matnining yakunida nima yoziladi? || nega uni qadrlashim || do'stimning ismi || u qayerda yashashi || kirish so'zi || Xulosa.
+M: Qaysi gap matnga ortiqcha? Matn: "Kuz keldi. Barglar to'kildi. Men yangi telefon oldim. Havo soviydi." || Men yangi telefon oldim. || Kuz keldi. || Barglar to'kildi. || Havo soviydi. || Mavzuga aloqasiz.
+M: Matnda gaplar qanday bog'lanadi? || mantiqan, mazmunan || tasodifan || faqat nuqta bilan || bog'lanmaydi || Mantiq.
+M: Asosiy fikr qaysi qismda ko'pincha yakunlanadi? || yakunda || sarlavhada || boshlanmada || hech qayerda || Xulosa.
+M: "Mening maktabim" matni uchun boshlanma qaysi? || Men 15-maktabda o'qiyman. || Maktabimni juda sevaman, shuning uchun... || Maktab hovlisida bog' bor. || Shuning uchun maktabimni qadrlayman. || Kirish.
+M: Matnni qayta o'qish nima uchun kerak? || xatolarni tuzatish uchun || vaqt o'tkazish uchun || sarlavhani o'chirish uchun || so'zlarni takrorlash uchun || Tahrir.
+M: Xatboshi matnni qanday qiladi? || o'qishga oson || chalkash || uzun || qisqa || Qulaylik.
+M: Matn mavzusi qaysi savolga javob beradi? || nima haqida? || kim yozgan? || qachon? || nechta gap? || Mavzu.
+M: Qaysi biri matn emas? || bir-biriga bog'lanmagan tasodifiy gaplar || hikoya || she'r || maqola || Tasodifiy gaplar.
+M: Sarlavha qayerda yoziladi? || matn boshida, o'rtada || matn oxirida || har xatboshida || yozilmaydi || Boshda.
+M: "Bahor — tabiat uyg'onadigan go'zal fasl" — bu? || asosiy fikr || mavzu || sarlavha || xatboshi || G'oya.
+M: "Bahor" so'zi matnda — bu? || mavzu || asosiy fikr || yakun || xatboshi || Nima haqida.
+O: Bir mavzuga bag'ishlangan, bog'langan gaplar birligi nima? || matn || Matn.
+O: Matn nima haqida ekanini bildiruvchi tushuncha? || mavzu || Mavzu.
+O: Muallif matn orqali nima demoqchi ekanligi qanday ataladi? || asosiy fikr; asosiy g'oya; g'oya || Asosiy fikr.
+O: Matnning nomi qanday ataladi? || sarlavha || Sarlavha.
+O: Yangi satrdan boshlanadigan matn qismi? || xatboshi; abzats || Xatboshi.
+O: Matnning birinchi qismi? || boshlanma; kirish || Boshlanma.
+O: Matnning oxirgi qismi? || yakun; xulosa || Yakun.
+O: Matnning o'rta, eng katta qismi? || asosiy qism; asosiy || Asosiy qism.
+O: Sarlavha oxiriga nuqta qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Har bir xatboshida nechta kichik fikr bo'ladi? || bitta; bir; 1 || Bitta.
+O: So'zni takrorlamaslik uchun nimadan foydalaniladi? (birini yozing) || olmosh; sinonim; ma'nodosh || Olmosh yoki sinonim.
+O: Matn tuzishda reja tuzishdan oldin nima qilinadi? || mavzu tanlanadi; mavzuni tanlash; mavzu || Mavzu tanlanadi.
+O: "Bahor keldi. U iliq kunlarni olib keldi." Ikkinchi gapdagi olmoshni yozing. || u || U.
+O: Yaxshi sarlavha qanday bo'lishi kerak? (bir so'z bilan) || qisqa; aniq; qiziqarli || Qisqa, aniq, qiziqarli.
+O: Matnning nechta asosiy qismi bor? || 3; uch; uchta || Uchta.
+O: Yangi fikrga o'tilganda qayerdan yoziladi? || yangi xatboshidan; yangi satrdan; xatboshidan || Yangi xatboshidan.
+O: Matn yozib bo'lingach nima qilish kerak? || qayta o'qish; qayta o'qib tuzatish; tekshirish; tahrir || Qayta o'qib tuzatish.
+O: Matndagi gaplar bir-biriga qanday bog'lanadi? || mantiqan; mazmunan; ma'no jihatdan || Mantiqan.
+O: Xatboshi boshqacha qanday ataladi? || abzats || Abzats.
+O: Matnning qaysi qismida xulosa beriladi? || yakun; yakunda; xulosa || Yakun.

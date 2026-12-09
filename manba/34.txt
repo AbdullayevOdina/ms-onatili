@@ -1,0 +1,81 @@
+@id 34
+@goal Bog'lovchilarni (teng: biriktiruv, zidlov, ayiruv, inkor; ergashtiruvchi) va yuklamalarni (so'roq, kuchaytiruv-ta'kid, ayiruv-chegaralov, gumon, inkor) ma'nosi va imlosiga ko'ra farqlash.
+## 1. Bog'lovchi haqida
+**Bog'lovchi** — uyushiq bo'laklarni yoki qo'shma gap qismlarini bog'lovchi yordamchi so'z. Gap bo'lagi bo'lmaydi.
+Vazifasiga ko'ra: **teng bog'lovchilar** (teng huquqli qismlarni) va **ergashtiruvchi bog'lovchilar** (bosh va ergash gapni).
+## 2. Teng bog'lovchilar
+**Biriktiruv**: **va, hamda, bilan, -u (-yu), -da**: **Ali va Vali**, **kitob hamda daftar**, **ona-yu bola**.
+**Zidlov**: **ammo, lekin, biroq, balki, holbuki**: **Keldi, ammo gapirmadi.**
+**Ayiruv**: **yoki, yo, yoxud, goh... goh, ba'zan... ba'zan, dam... dam**: **Choy yoki sharbat?**
+**Inkor**: **na... na**: **Na u keldi, na bu.** Kesim bo'lishli shaklda qoladi.
+## 3. Ergashtiruvchi bog'lovchilar
+**chunki, negaki, sababki** (sabab), **agar, basharti, mabodo** (shart), **go'yo, go'yoki** (o'xshatish), **toki** (maqsad), **-ki** (izoh: **Shuni bilki, ...**), **garchi** (to'siqsiz): **Garchi charchagan bo'lsa ham, ishladi.**
+## 4. Yuklama haqida
+**Yuklama** — so'z yoki gapga qo'shimcha ma'no (so'roq, ta'kid, chegaralash, gumon, inkor) beruvchi yordamchi so'z yoki qo'shimcha.
+**So'roq va taajjub**: **-mi, -chi, -a (-ya), nahotki, axir**: **Keldingmi? Sen-chi? Shunaqa-ya?**
+**Kuchaytiruv-ta'kid**: **hatto, axir, -ku, -da, -u (-yu), -oq (-yoq), hattoki**: **Men-ku keldim. Hatto u ham bildi.**
+**Ayiruv-chegaralov**: **faqat, yolg'iz, -gina (-kina, -qina)**: **Faqat sen. Bir og'izgina so'z.**
+**Gumon**: **-dir**: **Kelgandir.**
+## 5. Yuklamalar imlosi
+**Chiziqcha bilan**: **-chi, -a (-ya), -ku, -u (-yu), -da** (ta'kid), **-e**: **sen-chi, keldi-ku, ol-a, men-da**.
+**Qo'shib**: **-mi, -oq (-yoq), -gina, -dir**: **keldingmi, darholoq, birgina, kelgandir**.
+**Ajratib**: so'z yuklamalar — **faqat, hatto, axir, nahotki**: **hatto u**.
+## 6. Bog'lovchi va yuklama farqi
+**-da**: bog'lovchi (**Keldi-da, ketdi** — ketma-ketlik) yoki ta'kid yuklamasi (**Bo'ldi-da!**). **-u (-yu)**: bog'lovchi (**ona-yu bola**) yoki yuklama (**Sen-u bilmaysanmi?**) — kontekstga qarang.
+**-da** o'rin kelishigi bilan adashtirmang: **uyda** (kelishik, qo'shib) — **men-da** (yuklama, chiziqcha).
+E: "Keldi, ammo gapirmadi" gapida "ammo" qanday bog'lovchi? || Zidlov bog'lovchisi. || zidlov
+E: "Choy yoki sharbat" birikmasida "yoki" qanday bog'lovchi? || Ayiruv bog'lovchisi. || ayiruv
+E: "Na u keldi, na bu" gapida qanday bog'lovchi? || Inkor bog'lovchisi (na... na). || inkor
+E: "Faqat sen bilasan" gapida "faqat" qanday so'z? || Ayiruv-chegaralov yuklamasi. || yuklama
+E: "Sen-chi?" qanday yoziladi? || -chi yuklamasi chiziqcha bilan. || sen-chi
+E: "Birgina" qanday yoziladi? || -gina qo'shib yoziladi. || birgina
+M: Uyushiq bo'laklar va qo'shma gap qismlarini bog'lovchi so'z? || bog'lovchi || ko'makchi || yuklama || modal so'z || Va, ammo.
+M: Qaysi bog'lovchi biriktiruv? || hamda || ammo || yoki || na... na || Biriktiradi.
+M: Qaysi bog'lovchi zidlov? || biroq || va || yoki || chunki || Zid ma'no.
+M: Qaysi bog'lovchi ayiruv? || goh... goh || lekin || hamda || agar || Navbatlashuv.
+M: Qaysi bog'lovchi inkor? || na... na || yoki || ammo || va || Inkor.
+M: Qaysi bog'lovchi ergashtiruvchi? || chunki || va || ammo || yoki || Sabab.
+M: Qaysi qatorda faqat zidlov bog'lovchilari? || ammo, lekin, biroq || va, hamda, bilan || yoki, yo, yoxud || chunki, agar, go'yo || Zidlov.
+M: Qaysi qatorda faqat ergashtiruvchi bog'lovchilar? || chunki, agar, go'yo, garchi || va, hamda, -u || ammo, lekin, biroq || yoki, goh... goh || Ergashtiruvchi.
+M: "Agar" bog'lovchisi qanday ma'no beradi? || shart || sabab || zidlik || o'xshatish || Agar kelsang...
+M: "Go'yo" bog'lovchisi qanday ma'no beradi? || o'xshatish || shart || sabab || zidlik || Go'yo ertak.
+M: Qo'shimcha ma'no beruvchi yordamchi so'z? || yuklama || bog'lovchi || ko'makchi || undov || So'roq, ta'kid.
+M: Qaysi yuklama so'roq ma'nosida? || -mi || -gina || hatto || faqat || Keldingmi?
+M: Qaysi yuklama chegaralov ma'nosida? || -gina || -mi || -ku || -chi || Birgina.
+M: Qaysi yuklama kuchaytiruv-ta'kid ma'nosida? || hatto || faqat || -mi || -dir || Hatto u ham.
+M: Qaysi yuklama gumon ma'nosida? || -dir (kelgandir) || -mi || -chi || faqat || Taxmin.
+M: Qaysi yuklama chiziqcha bilan yoziladi? || -ku || -mi || -gina || -oq || Keldi-ku.
+M: Qaysi yuklama qo'shib yoziladi? || -mi || -chi || -ku || -a || Keldingmi.
+M: Qaysi so'z to'g'ri yozilgan? || sen-chi || senchi || sen chi || sen-chii || -chi chiziqcha bilan.
+M: Qaysi so'z to'g'ri yozilgan? || keldingmi || kelding-mi || kelding mi || keldingmii || -mi qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || birgina || bir-gina || bir gina || birginaa || -gina qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || darholoq || darhol-oq || darhol oq || darxoloq || -oq qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || keldi-ku || keldiku || keldi ku || keldi-kuu || -ku chiziqcha bilan.
+M: "Na u keldi, na bu" gapida kesim qaysi shaklda? || bo'lishli || bo'lishsiz || buyruq || shart || Na... na bilan kesim bo'lishli.
+M: "Ona-yu bola" birikmasida "-yu" qanday so'z? || biriktiruv bog'lovchisi || so'roq yuklamasi || ko'makchi || kelishik || Va ma'nosida.
+M: Qaysi so'zda -da o'rin kelishigi qo'shimchasi? || uyda || men-da || keldi-da || bo'ldi-da || Qo'shib yoziladi.
+M: "Garchi" bog'lovchisi qanday ma'no beradi? || to'siqsiz || shart || sabab || maqsad || Garchi ... bo'lsa ham.
+M: "Nahotki" qanday so'z? || so'roq-taajjub yuklamasi || zidlov bog'lovchisi || ko'makchi || modal so'z || Taajjub.
+M: Bog'lovchi gap bo'lagi bo'ladimi? || yo'q || ha, doim || faqat ega || faqat hol || Yordamchi so'z.
+M: "Toki" bog'lovchisi qanday ma'no beradi? || maqsad || sabab || zidlik || shart || Toki ... bo'lsin.
+M: "Yoxud" qanday bog'lovchi? || ayiruv || biriktiruv || zidlov || ergashtiruvchi || Yoki ma'nosida.
+O: Uyushiq bo'laklarni va gaplarni bog'lovchi yordamchi so'z? || bog'lovchi || Bog'lovchi.
+O: "Ammo, lekin, biroq" qanday bog'lovchilar? || zidlov; zidlov bog'lovchilari || Zidlov.
+O: "Va, hamda" qanday bog'lovchilar? || biriktiruv; biriktiruv bog'lovchilari || Biriktiruv.
+O: "Yoki, yoxud" qanday bog'lovchilar? || ayiruv; ayiruv bog'lovchilari || Ayiruv.
+O: "Na... na" qanday bog'lovchi? || inkor; inkor bog'lovchisi || Inkor.
+O: "Chunki" bog'lovchisi qanday ma'no beradi? || sabab || Sabab.
+O: "Agar" bog'lovchisi qanday ma'no beradi? || shart || Shart.
+O: So'z yoki gapga qo'shimcha ma'no beruvchi yordamchi so'z? || yuklama || Yuklama.
+O: "Sen" so'ziga -chi yuklamasini qo'shib yozing. || sen-chi || Sen-chi.
+O: "Keldi" so'ziga -ku yuklamasini qo'shib yozing. || keldi-ku || Keldi-ku.
+O: "Kelding" so'ziga -mi yuklamasini qo'shib yozing. || keldingmi || Keldingmi.
+O: "Bir" so'ziga -gina yuklamasini qo'shib yozing. || birgina || Birgina.
+O: "Darhol" so'ziga -oq yuklamasini qo'shib yozing. || darholoq || Darholoq.
+O: "Faqat" qanday yuklama? || ayiruv-chegaralov; chegaralov; ayiruv || Ayiruv-chegaralov.
+O: "Hatto" qanday yuklama? || kuchaytiruv; kuchaytiruv-ta'kid; ta'kid || Kuchaytiruv-ta'kid.
+O: "-mi" qanday yuklama? || so'roq; so'roq yuklamasi || So'roq.
+O: "Garchi" bog'lovchisi qanday ma'no beradi? || to'siqsiz; to'siqsizlik || To'siqsiz.
+O: "Go'yo" bog'lovchisi qanday ma'no beradi? || o'xshatish; qiyos || O'xshatish.
+O: Bog'lovchilar vazifasiga ko'ra necha turga bo'linadi? || 2; ikki; ikkita || Ikkita.
+O: "Kelgandir" so'zidagi -dir yuklamasi qanday ma'no beradi? || gumon; taxmin || Gumon.

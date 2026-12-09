@@ -1,0 +1,81 @@
+@id 27
+@goal Otning ko'plik, egalik va kesimlik shakllarini, ularning qo'shimchalari, ma'no nozikliklari va imlosini (tovush o'zgarishlari bilan) bilish.
+## 1. Ko'plik shakli
+Ko'plik **-lar** qo'shimchasi bilan ifodalanadi: **kitoblar, daraxtlar**. -lar shakl yasovchi qo'shimcha.
+**-lar** ning qo'shimcha ma'nolari: **hurmat** (**Dadamlar keldilar**), **taxminiylik** (**soat beshlarda**), **jamlash, oilaviylik** (**Akramlarnikiga bordik**), **kuchaytirish** (**qorlar yog'di**), **kesatiq**.
+Juft a'zolar, jamlovchi otlar, sanoq son bilan kelgan otlar odatda **-lar** olmaydi: **besh kitob** (beshta kitoblar — xato).
+## 2. Egalik shakli
+Egalik qo'shimchalari predmetning kimga qarashli ekanini bildiradi:
+I shaxs: **-(i)m / -(i)miz** — **kitobim, kitobimiz**. II shaxs: **-(i)ng / -(i)ngiz** — **kitobing, kitobingiz**. III shaxs: **-(s)i** — **kitobi, onasi**.
+Unli bilan tugagan so'zga: **-m, -ng, -si**: **onam, onang, onasi**. Undosh bilan tugaganga: **-im, -ing, -i**: **otim, oting, oti**.
+## 3. Egalik qo'shilganda tovush o'zgarishlari
+**k → g**, **q → g'** (ko'p bo'g'inli so'zlarda): **yurak → yuragi**, **qishloq → qishlog'i**, **bilak → bilagim**, **o'rtoq → o'rtog'im**.
+Bir bo'g'inli so'zlarda ko'pincha o'zgarmaydi: **ko'k → ko'ki**, **yo'q → yo'qi**, **huquq → huquqi** (o'zlashma).
+Unli tushishi: **burun → burni**, **og'iz → og'zi**, **o'g'il → o'g'li**, **singil → singlim**, **qorin → qorni**, **ko'ngil → ko'ngli**.
+Unli bilan tugagan so'zga **-si**: **ona → onasi, ota → otasi**; undosh bilan tugaganga **-i**: **mamlakat → mamlakati, suv → suvi**.
+## 4. Kesimlik shakli
+Ot kesim bo'lganda shaxs-son qo'shimchalarini oladi: **Men talabaman**, **Sen talabasan**, **Biz talabamiz**, **Siz talabasiz**.
+III shaxsda maxsus qo'shimcha yo'q yoki **-dir** keladi: **U talaba**, **U talabadir** (rasmiy, ta'kid).
+Kesimlik shakli **to'liqsiz fe'l** bilan ham ifodalanadi: **U talaba edi**.
+## 5. Qo'shimchalar tartibi
+Otda tartib: **o'zak + (yasovchi) + -lar + egalik + kelishik**: **kitob-lar-imiz-ni**.
+Ba'zan egalikdan keyin ko'plik: **akamlar** (hurmat). Kesimlik qo'shimchasi oxirida: **o'quvchilarimizdandir**.
+## 6. Imlo va testlar uchun
+**-lar** qo'shimchasi yolg'iz qo'shiladi: **bolalar** (bolallar — xato). Qisqartmaga chiziqchasiz: **OTMlar**.
+Egalik qo'shilganda so'zning yozilishiga e'tibor bering: **o'g'li** (o'g'ili emas), **singlim** (singilim emas), **ko'ngli** (ko'ngili emas).
+E: "Dadamlar keldilar" gapida -lar qanday ma'no beradi? || Hurmat ma'nosi. || hurmat
+E: "Soat beshlarda" birikmasida -lar ma'nosi? || Taxminiylik. || taxminiylik
+E: "Yurak" so'ziga III shaxs egalik qo'shing. || k → g: yuragi. || yuragi
+E: "O'g'il" so'ziga III shaxs egalik qo'shing. || Unli tushadi: o'g'li. || o'g'li
+E: "Men talabaman" gapida -man qanday qo'shimcha? || Kesimlik (shaxs-son) qo'shimchasi. || kesimlik
+E: "Kitoblarimizni" so'zida qo'shimchalar tartibi? || -lar (ko'plik), -imiz (egalik), -ni (kelishik). || -lar, -imiz, -ni
+M: Ko'plik qo'shimchasi? || -lar || -ga || -ning || -im || Kitoblar.
+M: "Dadamlar keldilar" gapida -lar qanday ma'no beradi? || hurmat || ko'plik || taxmin || kesatiq || Bir kishi — hurmat.
+M: "Soat beshlarda keladi" gapida -lar ma'nosi? || taxminiylik || hurmat || ko'plik || kuchaytirish || Taxminan beshda.
+M: "Akramlarnikiga bordik" gapida -lar ma'nosi? || oilaviylik (jamlash) || hurmat || taxminiylik || kesatiq || Akram va oilasi.
+M: Qaysi birikma to'g'ri? || besh kitob || besh kitoblar || beshta kitoblar || besh kitoblari || Sanoq son bilan -lar olmaydi.
+M: I shaxs birlik egalik qo'shimchasi? || -(i)m || -(i)ng || -(s)i || -(i)miz || Kitobim.
+M: II shaxs ko'plik egalik qo'shimchasi? || -(i)ngiz || -(i)miz || -(i)ng || -lari || Kitobingiz.
+M: III shaxs egalik qo'shimchasi? || -(s)i || -(i)m || -(i)ng || -lar || Kitobi, onasi.
+M: "Ona" so'ziga III shaxs egalik qo'shilgan to'g'ri shakl? || onasi || onai || onayi || onasii || Unli bilan tugagan.
+M: "Qishloq" so'ziga III shaxs egalik qo'shilgan shakl? || qishlog'i || qishloqi || qishlogi || qishloqqi || q → g'.
+M: "Bilak" so'ziga I shaxs egalik qo'shilgan shakl? || bilagim || bilakim || bilaggim || bilagi || k → g.
+M: "Og'iz" so'ziga III shaxs egalik qo'shilgan shakl? || og'zi || og'izi || og'iji || og'iz'i || Unli tushadi.
+M: "Singil" so'ziga I shaxs egalik qo'shilgan shakl? || singlim || singilim || singillim || singlam || Unli tushadi.
+M: "Ko'ngil" so'ziga III shaxs egalik qo'shilgan shakl? || ko'ngli || ko'ngili || ko'nglii || ko'ngilli || Unli tushadi.
+M: "Qorin" so'ziga III shaxs egalik qo'shilgan shakl? || qorni || qorini || qorinni || qoriyni || Unli tushadi.
+M: Qaysi so'zda egalik qo'shilganda tovush o'zgarmaydi? || ko'k → ko'ki || yurak → yuragi || o'rtoq → o'rtog'i || bilak → bilagi || Bir bo'g'inli.
+M: "O'rtoq" so'ziga I shaxs egalik qo'shilgan shakl? || o'rtog'im || o'rtoqim || o'rtogim || o'rtoqqim || q → g'.
+M: "Men talabaman" gapida -man qanday shakl? || kesimlik shakli || egalik || kelishik || ko'plik || Ot kesim.
+M: "U talabadir" gapida -dir qanday shakl? || kesimlik (III shaxs) || egalik || ko'plik || kelishik || Rasmiy uslub.
+M: "Biz talabamiz" gapida -miz qanday qo'shimcha? || kesimlik || egalik || ko'plik || kelishik || Shaxs-son.
+M: "Kitobimiz" so'zida -imiz qanday qo'shimcha? || egalik || kesimlik || ko'plik || kelishik || Qarashlilik.
+M: Otda qo'shimchalarning to'g'ri tartibi? || -lar + egalik + kelishik || kelishik + -lar + egalik || egalik + kelishik + -lar || kelishik + egalik + -lar || Kitoblarimizni.
+M: Qaysi so'z to'g'ri yozilgan? || o'g'li || o'g'ili || o'gli || o'g'lii || Unli tushishi.
+M: "Akamlar" so'zida qanday tartib bor? || egalik, keyin ko'plik (hurmat) || ko'plik, keyin egalik || faqat ko'plik || faqat egalik || Aka-m-lar.
+M: Juft a'zolar ko'plikda odatda qanday qo'llanadi? || -lar olmaydi (ko'zim og'riyapti) || doim -lar oladi || faqat -lar bilan || ikki marta -lar oladi || Ko'zim.
+M: "Burun" so'ziga III shaxs egalik qo'shilgan shakl? || burni || buruni || burnni || burunni || Unli tushadi.
+M: Qaysi gapda -lar kuchaytirish ma'nosida? || Qorlar yog'di, yo'llar to'sildi || Bolalar o'ynadi || Dadamlar keldi || Soat beshlarda keldi || Ko'p qor.
+M: Qaysi so'z to'g'ri yozilgan? || OTMlar || OTM-lar || OTM lar || otmlar || Qisqartma + -lar.
+M: "Yo'q" so'ziga III shaxs egalik qo'shilgan shakl? || yo'qi || yo'g'i || yo'qqi || yo'gi || Bir bo'g'inli — o'zgarmaydi.
+M: "Kitob" so'ziga II shaxs birlik egalik qo'shilgan shakl? || kitobing || kitobni || kitobim || kitobingiz || -ing.
+O: Ko'plik qo'shimchasini yozing. || lar; -lar || -lar.
+O: "Yurak" so'ziga III shaxs egalik qo'shib yozing. || yuragi || Yuragi.
+O: "Qishloq" so'ziga III shaxs egalik qo'shib yozing. || qishlog'i || Qishlog'i.
+O: "O'g'il" so'ziga III shaxs egalik qo'shib yozing. || o'g'li || O'g'li.
+O: "Singil" so'ziga I shaxs birlik egalik qo'shib yozing. || singlim || Singlim.
+O: "Og'iz" so'ziga III shaxs egalik qo'shib yozing. || og'zi || Og'zi.
+O: "Burun" so'ziga III shaxs egalik qo'shib yozing. || burni || Burni.
+O: "Ko'ngil" so'ziga III shaxs egalik qo'shib yozing. || ko'ngli || Ko'ngli.
+O: "Bilak" so'ziga I shaxs birlik egalik qo'shib yozing. || bilagim || Bilagim.
+O: "O'rtoq" so'ziga I shaxs birlik egalik qo'shib yozing. || o'rtog'im || O'rtog'im.
+O: "Ona" so'ziga III shaxs egalik qo'shib yozing. || onasi || Onasi.
+O: "Kitob" so'ziga I shaxs ko'plik egalik qo'shib yozing. || kitobimiz || Kitobimiz.
+O: "Talaba" so'ziga I shaxs birlik kesimlik qo'shimchasini qo'shing. || talabaman || Talabaman.
+O: "Dadamlar keldilar" gapida -lar qanday ma'no beradi? || hurmat || Hurmat.
+O: "Soat beshlarda" birikmasida -lar qanday ma'no beradi? || taxminiylik; taxmin || Taxminiylik.
+O: "Besh kitoblar" birikmasini to'g'rilab yozing. || besh kitob; beshta kitob || Besh kitob.
+O: III shaxs kesimlikning rasmiy uslubdagi qo'shimchasini yozing. || dir; -dir || -dir.
+O: "Kitoblarimizni" so'zidagi egalik qo'shimchasini yozing. || imiz; -imiz || -imiz.
+O: "Qorin" so'ziga III shaxs egalik qo'shib yozing. || qorni || Qorni.
+O: "Ko'k" so'ziga III shaxs egalik qo'shib yozing. || ko'ki || Ko'ki.

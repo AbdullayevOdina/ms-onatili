@@ -1,0 +1,78 @@
+@id 30
+@goal Sonning ma'no turlarini (sanoq, tartib, jamlovchi, taqsim, kasr, chama), tuzilishini va raqam hamda so'z bilan yozilish imlosini bilish.
+## 1. Son haqida
+**Son** — predmetning miqdori yoki tartibini bildiradi: **nechta? qancha? nechanchi?** — **besh, beshta, beshinchi**.
+Tuzilishiga ko'ra: **sodda** (**bir, o'n, yuz**), **qo'shma** (**o'n besh, ikki yuz yigirma**) — qo'shma sonlar **ajratib** yoziladi; **juft** (**bir-ikki, o'n-o'n beshta**) — chiziqcha bilan.
+## 2. Sanoq va tartib sonlar
+**Sanoq son** — miqdor: **uch, uchta, yigirma**. **-ta** hisob qo'shimchasi: **uchta kitob**.
+**Tartib son** — tartib: **-(i)nchi**: **birinchi, uchinchi, ikkinchi**. Raqam bilan yozilganda: **5-sinf** (chiziqcha); rim raqamidan keyin chiziqcha qo'yilmaydi: **XX asr**.
+## 3. Jamlovchi, taqsim, chama sonlar
+**Jamlovchi son**: **-ov, -ala, -ovlon**: **ikkov, uchovi, beshala, ikkovlon** — birgalikda.
+**Taqsim son**: **-tadan**: **ikkitadan, beshtadan** — teng bo'lish.
+**Chama (taxminiy) son**: **-lab, -larcha, -tacha, -larda**, juft sonlar: **o'nlab, yuzlab, beshtacha, o'n-o'n beshta, yigirmalarda**.
+## 4. Kasr son
+**Kasr son** — butunning qismi: **uchdan bir** (1/3), **besh butun o'ndan ikki** (5,2), **yarim, chorak**.
+O'nli kasrlar so'z bilan: **0,5 — nol butun o'ndan besh**, **2,25 — ikki butun yuzdan yigirma besh**.
+## 5. Sonlar imlosi
+**Tartib son raqam bilan**: arab raqamidan keyin **chiziqcha**: **1-sinf, 2024-yil, 5-may, 5-mayda**. Rim raqamidan keyin chiziqcha qo'yilmaydi: **XXI asr, II jahon urushi**.
+Sanoq son raqam bilan yozilsa **-ta** ajratib yoziladi: **5 ta kitob**; so'z bilan yozilsa qo'shib: **beshta kitob**.
+Sana: **2024-yil 5-may**, **1991-yil 31-avgust**. Foiz: **50 foiz** yoki **50 %**.
+## 6. Esse va testlar uchun
+Esseda kichik sonlar (**o'ngacha**) so'z bilan yozilishi ma'qul: **uchta sabab**. Sanalar raqam bilan.
+**-ta** bilan sanoq son kelgan otga **-lar** qo'shilmaydi: **uchta kitob** (uchta kitoblar — xato).
+E: "Beshinchi" qanday son? || -inchi — tartib son. || tartib
+E: "Ikkov" qanday son? || -ov — jamlovchi son. || jamlovchi
+E: "Ikkitadan" qanday son? || -tadan — taqsim son. || taqsim
+E: "O'nlab" qanday son? || -lab — chama son. || chama
+E: "Uchdan bir" qanday son? || Kasr son. || kasr
+E: "XXI asr" qanday yoziladi? || Rim raqamidan keyin chiziqcha qo'yilmaydi. || XXI asr
+M: Predmetning miqdori yoki tartibini bildiruvchi turkum? || son || sifat || ravish || olmosh || Nechta? nechanchi?
+M: Tartib son qo'shimchasi? || -(i)nchi || -ta || -ov || -tadan || Birinchi.
+M: Jamlovchi son qo'shimchasi? || -ov, -ala || -inchi || -tadan || -lab || Ikkov, beshala.
+M: Taqsim son qo'shimchasi? || -tadan || -ov || -lab || -inchi || Beshtadan.
+M: Chama son qaysi? || yuzlab || yuzinchi || yuztadan || yuzta || Taxminiy.
+M: Qaysi son kasr son? || to'rtdan uch || to'rtinchi || to'rtov || to'rttadan || Butunning qismi.
+M: Qaysi qo'shma son to'g'ri yozilgan? || ikki yuz yigirma || ikkiyuzyigirma || ikki-yuz yigirma || ikkiyuz yigirma || Ajratib.
+M: Qaysi tartib son to'g'ri yozilgan? || 5-sinf || 5 sinf || 5sinf || V-sinf || Arab raqami + chiziqcha.
+M: Qaysi yozuv to'g'ri? || XXI asr || XXI-asr || 21 asr || XXI- asr || Rim raqami — chiziqchasiz.
+M: Qaysi sana to'g'ri yozilgan? || 1991-yil 31-avgust || 1991 yil 31 avgust || 1991-y 31avgust || 1991 yil, 31-avgust || Chiziqcha bilan.
+M: Qaysi birikma to'g'ri? || uchta kitob || uchta kitoblar || uch kitoblar || uchta-kitob || -ta bilan -lar kelmaydi.
+M: "Beshala" qanday son? || jamlovchi || taqsim || chama || tartib || -ala.
+M: "Yarim" qanday son? || kasr || chama || sanoq || tartib || Ikkidan bir.
+M: Qaysi son juft son? || bir-ikki || o'n besh || birinchi || ikkov || Chiziqcha bilan.
+M: "Ikkinchi" so'zi qanday yoziladi? || ikkinchi || ikkiinchi || ikkinchii || ikinchi || Unli tushadi.
+M: "Beshtacha" qanday son? || chama || taqsim || jamlovchi || tartib || -tacha.
+M: Qaysi qatorda faqat tartib sonlar? || birinchi, uchinchi, o'ninchi || bir, uch, o'n || ikkov, uchov || ikkitadan, beshtadan || -inchi.
+M: Qaysi qatorda faqat chama sonlar? || o'nlab, yuzlab, beshtacha || birinchi, ikkinchi || ikkov, beshala || uchdan bir, yarim || Taxminiy.
+M: "0,5" so'z bilan qanday yoziladi? || nol butun o'ndan besh || nol butun beshdan bir || yarimta butun || besh o'ndan nol || O'nli kasr.
+M: "5 ta kitob" yozuvida -ta qanday yozilgan? || raqamdan keyin ajratib || chiziqcha bilan || qo'shib || qo'shtirnoqda || 5 ta.
+M: Esseda o'ngacha bo'lgan sonlar qanday yozilishi ma'qul? || so'z bilan || raqam bilan || rim raqami bilan || farqi yo'q || Uchta sabab.
+M: "O'n besh" tuzilishiga ko'ra qanday son? || qo'shma || sodda || juft || takroriy || Ikki son birikkan.
+M: "Ikkovlon" qanday son? || jamlovchi || taqsim || tartib || kasr || -ovlon.
+M: Qaysi gapda tartib son bor? || U uchinchi qavatda yashaydi || U uchta olma oldi || Ular uchov keldi || Olmalarni uchtadan berdi || Nechanchi?
+M: Qaysi gapda taqsim son bor? || Har biriga ikkitadan berdi || Ikkinchi bo'ldi || Ikkov bordi || Ikki kitob oldi || -tadan.
+M: "II jahon urushi" yozuvi to'g'rimi? || to'g'ri — rim raqami chiziqchasiz || noto'g'ri — chiziqcha kerak || noto'g'ri — arab raqami kerak || noto'g'ri — so'z bilan || Rim raqami.
+M: "2024-yil" yozuvida chiziqcha nima uchun qo'yilgan? || tartib sonni bildiradi || qo'shma so'z || juft so'z || ko'chirish || Arab raqami + tartib.
+M: Son gapda qanday bo'lak bo'ladi? || miqdor aniqlovchi (asosan) || undalma || kirish so'z || bog'lovchi || Uchta kitob.
+M: "Yuzlab odam keldi" gapida "yuzlab" qanday son? || chama || sanoq || tartib || jamlovchi || -lab.
+M: Qaysi so'z son emas? || birga || bir || birinchi || bittadan || Birga — ravish.
+O: Tartib son qo'shimchasini yozing. || inchi; -inchi; nchi; -nchi; -(i)nchi || -(i)nchi.
+O: "Uch" sonini tartib son shaklida yozing. || uchinchi || Uchinchi.
+O: "Ikki" sonini tartib son shaklida yozing. || ikkinchi || Ikkinchi.
+O: "Besh" sonini taqsim son shaklida yozing. || beshtadan || Beshtadan.
+O: "Ikki" sonini -ov bilan jamlovchi son shaklida yozing. || ikkov || Ikkov.
+O: "O'n" sonini -lab bilan chama son shaklida yozing. || o'nlab || O'nlab.
+O: "1/3" kasrini so'z bilan yozing. || uchdan bir || Uchdan bir.
+O: "15" sonini so'z bilan yozing. || o'n besh || O'n besh.
+O: "220" sonini so'z bilan yozing. || ikki yuz yigirma || Ikki yuz yigirma.
+O: "Beshinchi sinf" ni raqam bilan yozing. || 5-sinf || 5-sinf.
+O: Rim raqamidan keyin chiziqcha qo'yiladimi? || yo'q || Yo'q.
+O: "Uchta kitoblar" birikmasini to'g'rilab yozing. || uchta kitob || Uchta kitob.
+O: Teng bo'lishni bildiruvchi son turi? || taqsim; taqsim son || Taqsim son.
+O: Taxminiy miqdorni bildiruvchi son turi? || chama; chama son; taxminiy son || Chama son.
+O: Birgalikni bildiruvchi son turi? || jamlovchi; jamlovchi son || Jamlovchi son.
+O: Butunning qismini bildiruvchi son turi? || kasr; kasr son || Kasr son.
+O: "0,5" ni so'z bilan yozing. || nol butun o'ndan besh || Nol butun o'ndan besh.
+O: Qo'shma sonlar qanday yoziladi? || ajratib || Ajratib.
+O: Juft sonlar qanday belgi bilan yoziladi? || chiziqcha; defis || Chiziqcha.
+O: Sanoq sonning -ta qo'shimchasi qanday ataladi? || hisob qo'shimchasi; hisob; donalik qo'shimchasi || Hisob qo'shimchasi.

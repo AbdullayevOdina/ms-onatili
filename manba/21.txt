@@ -1,0 +1,80 @@
+@id 21
+@goal Fe'lning umumiy belgilari, ma'no turlari, o'timli va o'timsiz, bo'lishli va bo'lishsiz fe'llarni farqlash; fe'l yasalishi va tuzilishini bilish.
+## 1. Fe'l haqida umumiy ma'lumot
+**Fe'l** — predmetning harakati yoki holatini bildiruvchi turkum: **nima qildi? nima qilyapti? nima qiladi?** — **yozdi, o'qiyapti, uxlaydi**.
+Lug'atda fe'l **-moq** bilan beriladi: **yozmoq**. Fe'lning **buyruq shakli** (**yoz, o'qi**) uning asosi hisoblanadi.
+Gapda fe'l asosan **kesim** vazifasini bajaradi.
+## 2. Fe'lning ma'no turlari
+**Harakat fe'llari**: **yugurmoq, yozmoq, qurmoq**. **Holat fe'llari**: **uxlamoq, o'tirmoq, qizarmoq**.
+**Nutq fe'llari**: **demoq, aytmoq, so'ramoq**. **Tafakkur (fikrlash) fe'llari**: **o'ylamoq, bilmoq, eslamoq**. **Sezgi fe'llari**: **ko'rmoq, eshitmoq, sezmoq**.
+## 3. O'timli va o'timsiz fe'llar
+**O'timli fe'l** — harakat **tushum kelishigidagi** so'zga (vositasiz to'ldiruvchiga) o'tadi: **kitobni o'qidi, xat yozdi, uyni qurdi**. So'rog'i: **nimani? kimni?**
+**O'timsiz fe'l** — tushum kelishigidagi so'zni boshqara olmaydi: **keldi, uxladi, kuldi, yugurdi**.
+O'timsiz fe'l orttirma nisbat qo'shimchasi bilan o'timliga aylanadi: **kul → kuldir** (bolani kuldirdi).
+## 4. Bo'lishli va bo'lishsiz fe'llar
+**Bo'lishli** — harakat bajarilganini bildiradi: **keldi, o'qiydi**.
+**Bo'lishsiz** — **-ma** qo'shimchasi bilan: **kelmadi, o'qima**. **-may, -masdan** ham bo'lishsizlik: **kelmay, aytmasdan**.
+**emas** to'liqsiz fe'li va **yo'q** so'zi bilan ham inkor ifodalanadi: **borgan emas, bilgani yo'q**.
+Diqqat: **yozma ish** — **-ma** sifat yasovchi, bo'lishsizlik emas.
+## 5. Fe'lning tuzilishi va yasalishi
+**Sodda fe'l**: tub (**yoz, kel**) yoki yasama (**ishla, tuzla, ulg'ay, qizar, kulimsira**).
+Fe'l yasovchilar: **-la** (ishla), **-lan** (gullan), **-a** (o'yna), **-ay** (ko'pay), **-ar** (qizar), **-sira** (suvsira), **-ik/-iq** (kechik, yo'liq).
+**Qo'shma fe'l**: **yordam bermoq, sotib olmoq, olib kelmoq, qaror qilmoq** — ajratib yoziladi. **Juft fe'l**: **aytdi-qo'ydi, bordi-keldi**. **Takroriy fe'l**: **yozdi-yozdi**.
+## 6. Esse uchun eslatma
+Esseda fe'llarni xilma-xil qo'llang, bir fe'lni ko'p takrorlamang. **qilmoq, bo'lmoq** kabi umumiy fe'llar o'rniga aniqroq fe'l tanlang: **ish qildi** emas, **ishladi**.
+E: "Kitobni o'qidi" gapidagi fe'l o'timlimi? || Tushum kelishigidagi so'zni boshqargan — o'timli. || o'timli
+E: "U keldi" gapidagi fe'l o'timlimi? || Tushumni boshqara olmaydi — o'timsiz. || o'timsiz
+E: "Kelmadi" fe'li bo'lishli yoki bo'lishsiz? || -ma qo'shimchasi bor — bo'lishsiz. || bo'lishsiz
+E: "Ishla" fe'li qanday yasalgan? || ish + -la. || -la
+E: "Kul" fe'lini o'timliga aylantiring. || Orttirma nisbat: kuldir. || kuldir
+E: "Sotib olmoq" fe'li tuzilishiga ko'ra qanday? || Qo'shma fe'l — ajratib yoziladi. || qo'shma
+M: Predmetning harakat yoki holatini bildiruvchi turkum? || fe'l || ravish || sifat || ot || Nima qildi?
+M: Lug'atda fe'llar qaysi shaklda beriladi? || -moq shaklida || buyruq shaklida || -di shaklida || -sh shaklida || Yozmoq.
+M: Gapda fe'l asosan qanday vazifada keladi? || kesim || ega || aniqlovchi || hol || Asosiy vazifasi.
+M: Qaysi fe'l nutq fe'li? || so'ramoq || ko'rmoq || o'ylamoq || uxlamoq || Gapirish bilan bog'liq.
+M: Qaysi fe'l sezgi fe'li? || eshitmoq || aytmoq || yugurmoq || qurmoq || Sezgi a'zosi.
+M: Qaysi fe'l tafakkur fe'li? || eslamoq || so'ramoq || o'tirmoq || qizarmoq || Fikrlash.
+M: Qaysi fe'l holat fe'li? || uxlamoq || yozmoq || qurmoq || aytmoq || Holat.
+M: O'timli fe'l qaysi kelishikdagi so'zni boshqaradi? || tushum || jo'nalish || o'rin || chiqish || Nimani? kimni?
+M: Qaysi fe'l o'timli? || yozmoq || kelmoq || uxlamoq || kulmoq || Xat yozdi.
+M: Qaysi fe'l o'timsiz? || yugurmoq || qurmoq || o'qimoq || ko'rmoq || Tushum ololmaydi.
+M: Qaysi gapda o'timli fe'l bor? || Onam ovqatni pishirdi || Bolalar o'ynadi || Quyosh chiqdi || U kuldi || Ovqatni — tushum.
+M: O'timsiz fe'l qaysi qo'shimcha bilan o'timliga aylanadi? || orttirma nisbat qo'shimchasi || bo'lishsizlik qo'shimchasi || ko'plik qo'shimchasi || egalik qo'shimchasi || Kul → kuldir.
+M: Bo'lishsizlik qo'shimchasi? || -ma || -la || -roq || -lar || Kelmadi.
+M: Qaysi so'zda -ma bo'lishsizlik qo'shimchasi emas? || yozma (ish) || yozmadi || yozmang || yozmay || Sifat yasovchi.
+M: Qaysi fe'l bo'lishsiz? || aytmasdan || aytdi || aytgan || aytib || -masdan.
+M: Qaysi fe'l tub? || kel || ishla || qizar || ko'pay || Yasovchi yo'q.
+M: Qaysi fe'l yasama? || ko'pay || yoz || kel || bor || ko'p + -ay.
+M: "Qizar" fe'lidagi yasovchi qo'shimcha? || -ar || -iz || -a || -r || qizil → qizar.
+M: Qaysi fe'l qo'shma? || yordam bermoq || ishlamoq || yozdi-yozdi || bordi-keldi || Ajratib yoziladi.
+M: Qaysi fe'l juft? || bordi-keldi || olib kelmoq || ishlamoq || yozdi-yozdi || Zid ma'noli fe'llar.
+M: Qaysi fe'l to'g'ri yozilgan? || qaror qilmoq || qarorqilmoq || qaror-qilmoq || qarorqil moq || Qo'shma fe'l.
+M: Fe'lning asosi qaysi shakl hisoblanadi? || buyruq (yoz) || -moq (yozmoq) || -di (yozdi) || -gan (yozgan) || Buyruq-istak II shaxs birlik.
+M: "Gullan" fe'lidagi yasovchi? || -lan || -la || -an || -n || gul + -lan.
+M: "Ulg'ay" fe'lidagi yasovchi? || -ay || -g'ay || -y || -lay || ulug' + -ay (unli tushgan).
+M: "Kechik" fe'lidagi yasovchi? || -ik || -k || -chik || -ki || kech + -ik.
+M: Qaysi gapda inkor "emas" bilan ifodalangan? || U borgan emas || U bormadi || U bormasdan qaytdi || U bormay qoldi || To'liqsiz fe'l.
+M: "Yurdi" fe'li o'timlimi? || o'timsiz || o'timli || ham o'timli, ham o'timsiz || fe'l emas || Tushum ololmaydi.
+M: Qaysi fe'l o'timli emas? || o'tirmoq || ko'rmoq || o'qimoq || yozmoq || Holat fe'li, o'timsiz.
+M: "Suvsira" fe'lidagi yasovchi? || -sira || -ira || -ra || -suv || suv + -sira.
+M: "Ish qildi" o'rniga aniqroq fe'l? || ishladi || ishchi || ishli || ishonch || Esse uslubi.
+O: Harakat-holatni bildiruvchi turkum? || fe'l || Fe'l.
+O: Tushum kelishigidagi so'zni boshqaradigan fe'l qanday ataladi? || o'timli; o'timli fe'l || O'timli.
+O: Tushum kelishigini boshqara olmaydigan fe'l qanday ataladi? || o'timsiz; o'timsiz fe'l || O'timsiz.
+O: Bo'lishsizlik qo'shimchasini yozing. || ma; -ma || -ma.
+O: "Kelmoq" fe'lining bo'lishsiz o'tgan zamon III shaxs shaklini yozing. || kelmadi || Kelmadi.
+O: "Kul" fe'lini orttirma nisbatda yozing. || kuldir || Kuldir.
+O: "Ish" otidan fe'l yasang. || ishla; ishlamoq || Ishla.
+O: "Ko'p" so'zidan fe'l yasang. || ko'pay; ko'paymoq || Ko'pay.
+O: "Qizil" so'zidan yasalgan fe'lni yozing. || qizar; qizarmoq || Qizar.
+O: "Yozmoq" fe'li o'timli yoki o'timsiz? || o'timli || O'timli.
+O: "Uxlamoq" fe'li o'timli yoki o'timsiz? || o'timsiz || O'timsiz.
+O: Lug'atda fe'l qaysi qo'shimcha bilan beriladi? || moq; -moq || -moq.
+O: "Yordam bermoq" tuzilishiga ko'ra qanday fe'l? || qo'shma; qo'shma fe'l || Qo'shma fe'l.
+O: "Bordi-keldi" tuzilishiga ko'ra qanday fe'l? || juft; juft fe'l || Juft fe'l.
+O: Fe'l gapda asosan qaysi bo'lak vazifasida keladi? || kesim || Kesim.
+O: "Gul" otidan -lan qo'shimchasi bilan fe'l yasang. || gullan; gullanmoq || Gullan.
+O: "Eshitmoq" fe'li ma'no turiga ko'ra qanday fe'l? || sezgi; sezgi fe'li || Sezgi fe'li.
+O: "So'ramoq" fe'li ma'no turiga ko'ra qanday fe'l? || nutq; nutq fe'li || Nutq fe'li.
+O: "Kech" so'zidan -ik qo'shimchasi bilan fe'l yasang. || kechik; kechikmoq || Kechik.
+O: "Aytdi" fe'lini -masdan shaklida yozing. || aytmasdan || Aytmasdan.

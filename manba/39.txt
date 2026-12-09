@@ -1,0 +1,79 @@
+@id 39
+@goal Ikkinchi darajali bo'laklar — to'ldiruvchi (vositali, vositasiz), aniqlovchi (sifatlovchi, qaratqich, izohlovchi) va hol (payt, o'rin, holat, sabab, maqsad, miqdor-daraja) — turlarini so'roq va ifodalanishiga ko'ra aniqlash.
+## 1. Ikkinchi darajali bo'laklar
+Bosh bo'laklarni izohlovchi bo'laklar: **to'ldiruvchi, aniqlovchi, hol**. Ular gapni **yoyiq** qiladi.
+## 2. To'ldiruvchi
+**To'ldiruvchi** — predmetni bildiradi, kelishik so'roqlariga javob beradi (bosh kelishikdan tashqari): **kimni? nimani? kimga? kimdan? kim bilan? nima haqida?**
+**Vositasiz to'ldiruvchi** — **tushum kelishigi** (belgili yoki belgisiz): **Kitobni o'qidi. Xat yozdi.**
+**Vositali to'ldiruvchi** — jo'nalish, o'rin, chiqish kelishigi yoki ko'makchi bilan: **Ukasiga aytdi. Do'stidan so'radi. Qalam bilan yozdi. Vatan haqida gapirdi.**
+## 3. Aniqlovchi
+**Aniqlovchi** — predmet belgisini bildiradi, ot bilan ifodalangan bo'lakka bog'lanadi.
+**Sifatlovchi aniqlovchi**: **qanday? qaysi? nechta?** — **qizil gul, beshta kitob, o'qigan bola**.
+**Qaratqich aniqlovchi**: **kimning? nimaning?** — **ukamning daftari, maktab(ning) hovlisi**.
+**Izohlovchi (apozitiv)**: bir predmetni boshqa nom bilan izohlaydi: **shoir Abdulla Oripov, Toshkent shahri, o'rtog'im Ali**.
+## 4. Hol
+**Hol** — harakat yoki belgining belgisini bildiradi, fe'lga bog'lanadi.
+**Payt holi**: **qachon?** — **Kecha keldi. Ertalab turdi.** **O'rin holi**: **qayerda? qayerga? qayerdan?** — **Maktabda o'qiydi. Shaharga bordi.**
+**Holat holi**: **qanday? qay holda?** — **Tez yurdi. Kulib qaradi.** **Miqdor-daraja holi**: **qancha?** — **Ko'p ishladi. Ikki marta keldi.**
+**Sabab holi**: **nega? nima sababdan?** — **Kasalligi tufayli kelmadi. Qo'rqqanidan titradi.** **Maqsad holi**: **nima maqsadda? nima uchun?** — **O'qish uchun keldi. Ataylab qildi.**
+## 5. To'ldiruvchi va hol farqi
+Bir xil kelishikdagi so'z ham to'ldiruvchi, ham hol bo'lishi mumkin — **so'roqqa** qarang: **Maktabga bordi** — qayerga? (o'rin holi). **Ukasiga berdi** — kimga? (vositali to'ldiruvchi).
+**Kitobdan o'qidi** — nimadan? (to'ldiruvchi); **Shahardan keldi** — qayerdan? (o'rin holi).
+## 6. Tahlil tartibi
+1) Kesim va egani toping. 2) Har bir qolgan so'zga hokim so'zdan so'roq bering. 3) Ot so'roqlari (kimni? kimga?) — to'ldiruvchi; belgi so'roqlari otga (qanday? kimning?) — aniqlovchi; fe'lga (qachon? qayerda? qanday? nega?) — hol.
+E: "Kitobni o'qidi" gapida "kitobni" qanday bo'lak? || Nimani? — vositasiz to'ldiruvchi. || vositasiz to'ldiruvchi
+E: "Ukasiga aytdi" gapida "ukasiga" qanday bo'lak? || Kimga? — vositali to'ldiruvchi. || vositali to'ldiruvchi
+E: "Ukamning daftari" birikmasida "ukamning" qanday bo'lak? || Kimning? — qaratqich aniqlovchi. || qaratqich aniqlovchi
+E: "Shoir Abdulla Oripov" birikmasida "shoir" qanday bo'lak? || Izohlovchi. || izohlovchi
+E: "Kasalligi tufayli kelmadi" gapida qanday hol bor? || Nega? — sabab holi. || sabab holi
+E: "Maktabga bordi" gapida "maktabga" qanday bo'lak? || Qayerga? — o'rin holi. || o'rin holi
+M: Ikkinchi darajali bo'laklar qaysilar? || to'ldiruvchi, aniqlovchi, hol || ega, kesim, hol || ega, aniqlovchi || kesim, to'ldiruvchi || Uchta.
+M: Predmetni bildirib, kelishik so'roqlariga javob beruvchi ikkinchi darajali bo'lak? || to'ldiruvchi || aniqlovchi || hol || ega || Kimni? kimga?
+M: Tushum kelishigidagi to'ldiruvchi? || vositasiz || vositali || qaratqich || izohlovchi || Kitobni o'qidi.
+M: Qaysi gapda vositali to'ldiruvchi bor? || Do'stidan so'radi. || Kitobni oldi. || Xat yozdi. || Gul uzdi. || Kimdan?
+M: Qaysi gapda vositasiz to'ldiruvchi bor? || Olma yedi. || Ukasiga berdi. || Do'sti bilan gaplashdi. || Vatan haqida yozdi. || Belgisiz tushum.
+M: Predmet belgisini bildiruvchi bo'lak? || aniqlovchi || hol || to'ldiruvchi || kesim || Qanday? kimning?
+M: "Qizil gul" birikmasida "qizil" qanday bo'lak? || sifatlovchi aniqlovchi || qaratqich aniqlovchi || hol || to'ldiruvchi || Qanday?
+M: "Maktabning hovlisi" birikmasida "maktabning" qanday bo'lak? || qaratqich aniqlovchi || sifatlovchi aniqlovchi || to'ldiruvchi || hol || Nimaning?
+M: "Toshkent shahri" birikmasida "Toshkent" qanday bo'lak? || izohlovchi || qaratqich aniqlovchi || sifatlovchi || hol || Shaharni izohlaydi.
+M: Harakat belgisini bildiruvchi ikkinchi darajali bo'lak? || hol || aniqlovchi || to'ldiruvchi || ega || Fe'lga bog'lanadi.
+M: "Ertalab turdi" gapida "ertalab" qanday hol? || payt || o'rin || holat || sabab || Qachon?
+M: "Shaharga bordi" gapida "shaharga" qanday hol? || o'rin || payt || maqsad || holat || Qayerga?
+M: "Kulib qaradi" gapida "kulib" qanday hol? || holat || payt || sabab || maqsad || Qay holda?
+M: "Ikki marta keldi" gapida "ikki marta" qanday hol? || miqdor-daraja || payt || holat || o'rin || Necha marta?
+M: "Qo'rqqanidan titradi" gapida "qo'rqqanidan" qanday hol? || sabab || maqsad || o'rin || payt || Nega?
+M: "O'qish uchun keldi" gapida "o'qish uchun" qanday hol? || maqsad || sabab || payt || holat || Nima maqsadda?
+M: "Ukasiga berdi" gapida "ukasiga" qanday bo'lak? || vositali to'ldiruvchi || o'rin holi || aniqlovchi || ega || Kimga?
+M: "Shahardan keldi" gapida "shahardan" qanday bo'lak? || o'rin holi || vositali to'ldiruvchi || aniqlovchi || ega || Qayerdan?
+M: "Beshta kitob oldi" gapida "beshta" qanday bo'lak? || sifatlovchi aniqlovchi || miqdor holi || to'ldiruvchi || ega || Nechta kitob?
+M: "Ko'p ishladi" gapida "ko'p" qanday bo'lak? || miqdor-daraja holi || aniqlovchi || to'ldiruvchi || kesim || Fe'lga bog'langan.
+M: "Vatan haqida gapirdi" gapida "vatan haqida" qanday bo'lak? || vositali to'ldiruvchi || hol || aniqlovchi || ega || Nima haqida?
+M: Hol asosan qaysi so'zga bog'lanadi? || fe'lga || otga || olmoshga || songa || Harakat belgisi.
+M: Aniqlovchi asosan qaysi so'zga bog'lanadi? || otga || fe'lga || ravishga || ko'makchiga || Predmet belgisi.
+M: "Ataylab qildi" gapida "ataylab" qanday hol? || maqsad || sabab || holat || payt || Nima maqsadda?
+M: "O'rtog'im Ali keldi" gapida "o'rtog'im" qanday bo'lak? || izohlovchi || ega || to'ldiruvchi || hol || Alini izohlaydi.
+M: "Qalam bilan yozdi" gapida "qalam bilan" qanday bo'lak? || vositali to'ldiruvchi || holat holi || aniqlovchi || ega || Nima bilan?
+M: "Maktabda o'qiydi" gapida "maktabda" qanday bo'lak? || o'rin holi || vositali to'ldiruvchi || aniqlovchi || kesim || Qayerda?
+M: "O'qigan bola keldi" gapida "o'qigan" qanday bo'lak? || sifatlovchi aniqlovchi || hol || to'ldiruvchi || kesim || Qanday bola?
+M: Qaysi gapda payt holi bor? || Kuzda qaytdi. || Uyga qaytdi. || Tez qaytdi. || Charchab qaytdi. || Qachon?
+M: Qaysi gapda o'rin holi bor? || Bog'da o'ynadi. || Kechqurun o'ynadi. || Quvnoq o'ynadi. || Ko'p o'ynadi. || Qayerda?
+O: To'ldiruvchi, aniqlovchi va hol qanday bo'laklar? || ikkinchi darajali; ikkinchi darajali bo'laklar || Ikkinchi darajali bo'laklar.
+O: Tushum kelishigidagi to'ldiruvchi qanday ataladi? || vositasiz; vositasiz to'ldiruvchi || Vositasiz to'ldiruvchi.
+O: Jo'nalish, o'rin, chiqish kelishigi yoki ko'makchi bilan kelgan to'ldiruvchi? || vositali; vositali to'ldiruvchi || Vositali to'ldiruvchi.
+O: Kimning? nimaning? so'rog'iga javob beruvchi aniqlovchi? || qaratqich; qaratqich aniqlovchi || Qaratqich aniqlovchi.
+O: Qanday? qaysi? so'rog'iga javob beruvchi aniqlovchi? || sifatlovchi; sifatlovchi aniqlovchi || Sifatlovchi aniqlovchi.
+O: Predmetni boshqa nom bilan izohlovchi aniqlovchi? || izohlovchi; izohlovchi aniqlovchi; apozitiv || Izohlovchi.
+O: Qachon? so'rog'iga javob beruvchi hol? || payt; payt holi || Payt holi.
+O: Qayerda? so'rog'iga javob beruvchi hol? || o'rin; o'rin holi || O'rin holi.
+O: Qay holda? so'rog'iga javob beruvchi hol? || holat; holat holi || Holat holi.
+O: Nega? so'rog'iga javob beruvchi hol? || sabab; sabab holi || Sabab holi.
+O: Nima maqsadda? so'rog'iga javob beruvchi hol? || maqsad; maqsad holi || Maqsad holi.
+O: Qancha? necha marta? so'rog'iga javob beruvchi hol? || miqdor-daraja; miqdor-daraja holi; miqdor || Miqdor-daraja holi.
+O: "Kitobni o'qidi" gapida "kitobni" qanday bo'lak? || vositasiz to'ldiruvchi; to'ldiruvchi || Vositasiz to'ldiruvchi.
+O: "Ukamning daftari" birikmasida "ukamning" qanday bo'lak? || qaratqich aniqlovchi; aniqlovchi || Qaratqich aniqlovchi.
+O: "Ertalab turdi" gapida "ertalab" qanday bo'lak? || payt holi; hol || Payt holi.
+O: "Maktabga bordi" gapida "maktabga" qanday bo'lak? || o'rin holi; hol || O'rin holi.
+O: "Ukasiga aytdi" gapida "ukasiga" qanday bo'lak? || vositali to'ldiruvchi; to'ldiruvchi || Vositali to'ldiruvchi.
+O: "Qizil gul" birikmasida "qizil" qanday bo'lak? || sifatlovchi aniqlovchi; aniqlovchi || Sifatlovchi aniqlovchi.
+O: Hol asosan qaysi turkumga bog'lanadi? || fe'l; fe'lga || Fe'l.
+O: Aniqlovchi asosan qaysi turkumga bog'lanadi? || ot; otga || Ot.

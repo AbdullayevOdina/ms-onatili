@@ -1,0 +1,71 @@
+@id 4-43
+@goal Nazar Eshonqulning “Shamolni tutib bo'lmaydi” hikoyasi: Bayna momo obrazi, xotira va nafrat, qatag'on fojiasi, ramziy detallar va hikoya kompozitsiyasini o'rganish.
+@fakt Nazar Eshonqul o'zbek nasridagi **ramziy-falsafiy** yo'nalishning yirik vakili; uning “Qora kitob” qissasi ham shu uslubda yozilgan.
+## 1. Asar haqida
+**“Shamolni tutib bo'lmaydi”** — zamonaviy o'zbek yozuvchisi **Nazar Eshonqul**ning (1962-y. tug'ilgan) **hikoyasi**. Asar **modernistik** uslubda: uzun, qatlamli gaplar, **ramziy obrazlar**, **xotira va hozir**ning almashinuvi.
+Voqealar **Tersota** qishlog'ida kechadi. Hikoya **oxiridan** boshlanadi: qishloqning eski, ko'rimsiz **Bayna momo uyi**ni **buldozerlar** buzmoqda; tersotaliklar jim kuzatadi, ayollar ko'zlarida yosh — ular **ellik yil** yolg'iz yashagan **Bayna momo**ni eslaydi.
+## 2. Fojia
+Uyni bir asr oldin **Shukur oqsoqol** qurgan, o'g'li **Rayim polvon** bog' va ayvon qo'shgan. Rayim polvon — butun tog'li xalqning **orini ko'targan** mashhur polvon; uni “**quloq**” deb ta'qib qilishadi. Bir paytlar **Rayim polvonning malayi** bo'lgan **Zamon otboqar** mirshablar bilan kelib, polvonni **otib o'ldiradi**. Otasining miltig'ini olgan **o'g'li** bir askarni yaralaydi va u ham **otib tashlanadi**.
+Bayna momo madad izlab qishloq uylariga qaraydi — derazalarga tortilgan **qora pardalar** jim turadi. Zamon otboqar uning **yelkasiga qamchi** tushiradi: “**Endi xoru zorlikda o'lib ketasan!**” Mirshablar polvonning **podasi va otlarini** haydab ketadi.
+## 3. Nafrat va yolg'izlik
+Bayna momo erini va o'g'lini **himoya qilmagan** qishloqdoshlarini **kechira olmaydi**: “**Bu qishloqda erkak yo'q!**” deydi tegirmonchi **Ollomurod**ga. U ularni ochiq **masxara** qiladi, ellik yil **yolg'iz** yashaydi, **ayvon ustunlari**ga suyanib yig'laydi; eri va o'g'lining **polvonlik yaktaklari**ni har oy **torga osib** qo'yadi — “bu uyning **erkagi va oriyati o'lmagan**”.
+O'n besh yildan keyin qaytgan Zamon otboqar boylik va hokimiyat egasi, qishloqning **“rahnamosi”** bo'ladi. U **qirqdan oshib** ko'rgan **uch o'g'li**ga katta **to'y** qilmoqchi bo'lganda, **yulg'unzor**da **chavaqlangan**, **o'nta barmog'i kesilgan** holda topiladi. **Mirshablar** Bayna momoni ko'rib, bu ramaqijon kampirdan **shubhalanishga uyalib** qaytadi. Bayna momo xabarni **toshdek xotirjam** eshitadi: “**Boringlar, o'liklaringga yig'langlar.**”
+## 4. Yakun va ramzlar
+Bayna momo **kelinlik to'shagida** jon beradi; o'limi oldidan singlisiga **sandiq**ni imo qiladi. Kafan uchun sandiq ochilganda qamchi, xanjar, **kalapo'sh**, **bilaguzuk**, **Qur'on**... va eng oxirida **chorsiga o'ralgan o'nta odam barmog'i** topiladi — **qasos sirining yechimi**.
+**Ramzlar**: **uy** — o'tmish **xotirasi**, uni buzish — xotirani o'chirishga urinish; **qora pardalar** — qishloqning **qo'rquv va befarqligi**; **yaktaklar** — or-nomus; **shamol** — sarlavhadagi **tutib bo'lmaydigan** xotira, qasos va haqiqat: uni hech qanday kuch to'xtata olmaydi.
+G'oya: **zulm va xiyonat** unutilmaydi; **befarq olomon** ham fojiaga sherik; **nafrat** inson umrini yondirib, yolg'izlikka mahkum etadi.
+E: Hikoya muallifi? || Nazar Eshonqul. || Nazar Eshonqul
+E: Bosh qahramon? || Bayna momo. || Bayna momo
+E: Qishloq nomi? || Tersota. || Tersota
+E: Rayim polvonni kim o'ldiradi? || Zamon otboqar. || Zamon otboqar
+E: Sandiqdan nima topiladi? || O'nta odam barmog'i. || barmoq
+M: “Shamolni tutib bo'lmaydi” hikoyasining muallifi kim? || Nazar Eshonqul || Erkin A'zam || Xurshid Do'stmuhammad || Abduqayum Yo'ldosh || Nazar Eshonqul.
+M: Hikoya qanday uslubda yozilgan? || Modernistik, ramziy || Hajviy || Hujjatli || Ertak || Xotira va hozir almashinadi.
+M: Hikoya qaysi manzara bilan boshlanadi? || Bayna momo uyining buzilishi || To'y || Ov || Bahor || Buldozerlar uyni buzmoqda.
+M: Voqealar qaysi qishloqda kechadi? || Tersota || Bulduruq || Qarnoq || San-Tosh || Tersota.
+M: Bayna momo necha yil yolg'iz yashaydi? || Ellik yilga yaqin || O'n yil || Yuz yil || Besh yil || Ellik yil.
+M: Uyni kim qurgan? || Shukur oqsoqol || Rayim polvon || Zamon otboqar || Ollomurod || Bir asr muqaddam.
+M: Rayim polvon kim edi? || Bayna momoning eri, mashhur polvon || Uning otasi || Qishloq raisi || Mirshab || Xalq orini ko'targan polvon.
+M: Rayim polvonni qanday ayb bilan ta'qib qilishadi? || “Quloq” deb || O'g'ri deb || Josus deb || Qochoq deb || Mol-mulkini topshirmagan.
+M: Rayim polvonni kim otib o'ldiradi? || Zamon otboqar || Ollomurod || Rajab ko'sa || Po'lat chol || Uning sobiq malayi.
+M: Zamon otboqar ilgari kim bo'lgan? || Rayim polvonning malayi (otboqari) || Uning akasi || Mulla || Qo'shni boy || Endi zamonning egasi.
+M: Polvonning o'g'li qanday halok bo'ladi? || Otasining miltig'ini olib askarni yaralagach, otib tashlanadi || Kasallikdan || Suvga cho'kib || Urushda || Ko'kragi ilma-teshik.
+M: Bayna momo madad izlaganda qishloq uylarida nimani ko'radi? || Qora pardalarni || Ochiq eshiklarni || Yugurib kelayotgan odamlarni || Bayroqlarni || Sovuq sukut.
+M: Zamon otboqar Bayna momoga nima qiladi? || Yelkasiga qamchi tushiradi || Uyini yoqadi || Qamoqqa oladi || Pul beradi || “Xoru zorlikda o'lib ketasan.”
+M: Bayna momo nega qishloqdoshlarini kechirmaydi? || Eri va o'g'lini himoya qilishmagani uchun || Uni haqorat qilishgani uchun || Uyini olishgani uchun || Qarz berishmagani uchun || Befarqlik va qo'rquv.
+M: “Bu qishloqda erkak yo'q” — Bayna momo buni kimga aytadi? || Tegirmonchi Ollomurodga || Zamon otboqarga || Mirshablarga || Singlisiga || Bug'doy tortish haqidagi gapda.
+M: Bayna momo eri va o'g'lining nimalarini torga osib qo'yadi? || Polvonlik yaktaklarini || Miltiqlarini || Qamchilarini || Do'ppilarini || Har oy oxirida.
+M: Yaktaklarni osish nimani bildiradi? || Uyning erkagi va oriyati o'lmaganini || Kir yuvishni || Sotishni || Motamni tugatishni || Or-nomus ramzi.
+M: Bayna momo qayg'uda nimaga suyanib yig'lardi? || Ayvon ustunlariga || Daraxtga || Devorga || Darvozaga || Ustunlarni quchib.
+M: Zamon otboqar necha yildan keyin qishloqqa qaytadi? || O'n besh yildan keyin || Bir yildan keyin || Ellik yildan keyin || Uch yildan keyin || Kuch-qudrat egasi bo'lib.
+M: Zamon otboqar kimlarga to'y qilmoqchi edi? || Qirqdan oshib ko'rgan uch o'g'liga || Qiziga || Nevarasiga || O'ziga || Dabdabali to'y.
+M: Zamon otboqar qayerda o'lik topiladi? || Daryo bo'yidagi yulg'unzorda || Uyida || Shaharda || Tegirmonda || Chavaqlangan holda.
+M: Jasadda qanday iz bor edi? || O'nta barmog'i kesilgan || Ko'zlari o'yilgan || Boshi yo'q || Kiyimi butun || Barmoqlarni topisholmaydi.
+M: Mirshablar Bayna momoni nega so'roq qilmaydi? || Ramaqijon kampirdan shubhalanishga uyalishadi || U qochib ketgan || U o'lgan || Guvohlar oqlaydi || Devday otboqar bilan qiyoslab.
+M: Zamon otboqar o'limi xabariga Bayna momo nima deydi? || “Boringlar, o'liklaringga yig'langlar” || “Xudoga shukur” || “Men o'ldirdim” || “Afsus” || Toshdek xotirjam.
+M: Bayna momo qayerda jon beradi? || Kelinlik to'shagida || Ayvonda || Yulg'unzorda || Tegirmonda || Laylatulqadr kutilayotgan oqshom.
+M: Sandiq oxirida nima topiladi? || Chorsiga o'ralgan o'nta odam barmog'i || Oltin || Xat || Miltiq || Qasos sirining yechimi.
+M: Uyni buzish ramziy ma'noda nima? || Xotirani o'chirishga urinish || Yangi hayot boshlanishi || Boylik || Bayram || Ammo shamolni tutib bo'lmaydi.
+M: Qora pardalar nimaning ramzi? || Qishloqning qo'rquvi va befarqligi || Motam || Kechaning || Boylik || Jinoyatni jim tomosha qilish.
+M: Sarlavhadagi “shamol” nimani bildiradi? || Tutib bo'lmaydigan xotira, qasos va haqiqatni || Ob-havoni || Bahor kelishini || Musiqani || Hech kuch to'xtata olmaydi.
+M: Hikoyaning g'oyasi? || Zulm unutilmaydi, befarq olomon ham fojiaga sherik || Kechirim hamma narsadan ustun || Boylik baxt keltiradi || Qishloq hayoti tinch || Nafrat yolg'izlikka mahkum etadi.
+O: Hikoya muallifining ismi va familiyasini yozing. || Nazar Eshonqul; Eshonqul || Nazar Eshonqul.
+O: Bosh qahramon ismi? || Bayna momo; Bayna || Bayna momo.
+O: Qishloq nomi? || Tersota || Tersota.
+O: Bayna momoning eri? || Rayim polvon; Rayim || Rayim polvon.
+O: Uyni qurgan oqsoqol? || Shukur oqsoqol; Shukur || Shukur oqsoqol.
+O: Rayim polvonni o'ldirgan kishi? || Zamon otboqar; Zamon || Zamon otboqar.
+O: Rayim polvon qanday ayb bilan ta'qib qilinadi? || quloq || “Quloq”.
+O: Bayna momo yolg'iz yashagan yillar? (raqamda) || 50; ellik || 50.
+O: Tegirmonchining ismi? || Ollomurod || Ollomurod.
+O: Bayna momo torga osgan kiyimlar? || yaktaklar; yaktak; polvonlik yaktaklari || Polvonlik yaktaklari.
+O: Zamon otboqar necha yildan keyin qaytadi? (raqamda) || 15; o'n besh || 15.
+O: Zamon otboqar o'lik topilgan joy? || yulg'unzor || Yulg'unzor.
+O: Zamon otboqarning nechta barmog'i kesilgan? (raqamda) || 10; o'n; o'nta || 10.
+O: Bayna momo jon bergan to'shak? (ikki so'z) || kelinlik to'shagi; kelinlik to'shagida || Kelinlik to'shagi.
+O: O'limi oldidan Bayna momo nimaga imo qiladi? || sandiq; sandiqqa || Sandiq.
+O: Qishloq uylarining derazalariga tortilgan narsa? (ikki so'z) || qora pardalar; qora parda || Qora pardalar.
+O: Hikoya qaysi manzara bilan boshlanadi? (bir so'z: uyning ...) || buzilishi; buzish || Uyning buzilishi.
+O: Zamon otboqarning o'g'illari soni? (raqamda) || 3; uch || 3.
+O: “Boringlar, o'liklaringga ...” gapini to'ldiring. || yig'langlar || Yig'langlar.
+O: Sarlavhada tutib bo'lmaydigan narsa? || shamol || Shamol.

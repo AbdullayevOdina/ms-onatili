@@ -1,0 +1,81 @@
+@id 16
+@goal Morfema tushunchasini, o'zak (asos) va qo'shimchalarni, morfemik tahlilni, asos turlarini (sodda va yasama) va morfema chegarasini to'g'ri ajratishni o'rganish.
+## 1. Morfema nima?
+**Morfema** — so'zning ma'noli eng kichik qismi. Uni yana ma'noli qismlarga bo'lib bo'lmaydi: **kitob-xon-lar-imiz-ga** — 5 morfema.
+Morfemika — so'zning ma'noli qismlarini o'rganuvchi bo'lim. Tovush va bo'g'in ma'noga ega emas, morfema esa ma'noga ega.
+Bo'g'in bilan morfema chegarasi ko'pincha mos kelmaydi: **ki-tob-lar** (bo'g'in) — **kitob-lar** (morfema).
+## 2. O'zak (asos) morfema
+**O'zak** — so'zning leksik ma'nosini bildiruvchi, boshqa qismlarga ajralmaydigan asosiy qismi: **gul-zor-lar** → o'zak **gul**.
+O'zak mustaqil qo'llana oladi: **gul, ish, bil, yaxshi**. Bitta so'zda bir yoki bir necha o'zak bo'lishi mumkin: **toshbaqa** (tosh + baqa).
+**Asos** — qo'shimcha qo'shiladigan qism. **Sodda asos** o'zakning o'zi (**ish**), **yasama asos** o'zak + yasovchi qo'shimcha (**ishchi**).
+## 3. Qo'shimcha (affiks) morfemalar
+**Qo'shimcha** mustaqil qo'llanmaydi, o'zakka qo'shilib unga qo'shimcha ma'no beradi: **-chi, -lar, -ga, -dik**.
+O'zbek tilida qo'shimchalar asosan o'zakdan **keyin** qo'shiladi (**suffiks**). O'zakdan **oldin** qo'shiladiganlari — **prefiks**: **be-** (beodob), **no-** (notanish), **ba-** (baquvvat), **ser-** (serhosil), **bo-** (boadab).
+Qo'shimchalar **qo'shilish tartibi**: yasovchi → shakl yasovchi → so'z o'zgartuvchi: **ish-chi-lar-imiz-ga**.
+## 4. Morfemik tahlil
+Morfemik tahlilda so'z o'zak va qo'shimchalarga ajratiladi: **o'qituvchilarimizdan** → **o'qi-t-uvchi-lar-imiz-dan** (o'zak **o'qi**).
+Diqqat: **bolalar** → **bola-lar** (o'zak **bola**, "bol" emas); **tinchlik** → **tinch-lik**.
+O'zak tarkibidagi tovushlar ba'zan o'zgaradi: **burun → burni**, **og'iz → og'zi**, **ulug' → ulug'ay**, **o'yna → o'yin** (tovush tushishi), **kerak → keragi** (k→g).
+## 5. Morfema variantlari
+Bir qo'shimchaning turli shakllari **allomorflar** (variantlar) deyiladi: **-ga / -ka / -qa** (**uyga, ko'kka, qishloqqa**); **-gan / -kan / -qan**.
+Variantlar o'zak oxiridagi tovushga qarab tanlanadi, ma'nosi bir xil.
+Shakli bir xil, ma'nosi boshqa qo'shimchalar **omonim qo'shimchalar** deyiladi: **ishchi** (-chi — kasb egasi) va **sen-chi?** (-chi — so'roq yuklamasi).
+## 6. Esse va testlar uchun eslatma
+Testda "nechta morfema" so'ralsa, o'zak + har bir qo'shimcha sanaladi. Nol ko'rsatkich (**bosh** kelishik, **birlik**) sanalmaydi.
+**-lar** ko'plik, **-ning** qaratqich, **-ni** tushum, **-ga** jo'nalish, **-da** o'rin, **-dan** chiqish kelishigi qo'shimchasi.
+E: "Kitobxonlarimizga" so'zi nechta morfemadan iborat? || kitob-xon-lar-imiz-ga. || 5
+E: "Gulzorlar" so'zining o'zagi? || Leksik ma'no tashuvchi qism: gul. || gul
+E: "Notanish" so'zidagi prefiks? || O'zakdan oldin qo'shilgan: no-. || no-
+E: "Burni" so'zining o'zagi qaysi so'z? || burun — tovush tushishi bilan. || burun
+E: "Uyga, ko'kka, qishloqqa" — qanday qo'shimchalar? || Bir qo'shimchaning variantlari (-ga/-ka/-qa). || allomorflar
+E: "Ishchilarga" so'zidagi qo'shimchalar tartibi? || -chi (yasovchi), -lar (shakl yasovchi), -ga (so'z o'zgartuvchi). || -chi, -lar, -ga
+M: So'zning ma'noli eng kichik qismi? || morfema || bo'g'in || tovush || harf || Ma'noli eng kichik birlik.
+M: So'zning leksik ma'nosini bildiruvchi qism? || o'zak || qo'shimcha || prefiks || bo'g'in || Asosiy qism.
+M: "Gullarimiz" so'zining o'zagi? || gul || gullar || gullari || gulla || Gul-lar-imiz.
+M: "Kitobxonlar" so'zida nechta morfema bor? || 3 || 2 || 4 || 5 || kitob-xon-lar.
+M: "Bolalarga" so'zining o'zagi? || bola || bol || bolalar || bolala || bola-lar-ga.
+M: Qaysi so'zda prefiks bor? || beodob || odobli || odobsiz || odobi || be- prefiksi.
+M: Qaysi qatorda faqat prefikslar berilgan? || be-, no-, ser-, ba- || -chi, -lik, -dor || -lar, -ga, -ni || -kor, -soz, -gar || O'zakdan oldin keladi.
+M: O'zakdan keyin qo'shiladigan qo'shimcha? || suffiks || prefiks || o'zak || asos || O'zbek tilida asosiy tur.
+M: "Og'zi" so'zining o'zagi? || og'iz || og'z || og' || og'zi || Unli tushgan.
+M: "O'qituvchilarimizdan" so'zining o'zagi? || o'qi || o'qit || o'qituvchi || o'q || Leksik ma'no: o'qi-.
+M: "O'qituvchilarimizdan" so'zida nechta morfema? || 6 || 5 || 4 || 7 || o'qi-t-uvchi-lar-imiz-dan.
+M: "-ga, -ka, -qa" qanday hodisa? || bir qo'shimchaning variantlari || turli qo'shimchalar || prefikslar || o'zaklar || Allomorflar.
+M: Qo'shimchalarning to'g'ri qo'shilish tartibi? || yasovchi → shakl yasovchi → so'z o'zgartuvchi || so'z o'zgartuvchi → yasovchi → shakl yasovchi || shakl yasovchi → yasovchi → so'z o'zgartuvchi || tartib erkin || ish-chi-lar-ga.
+M: Qaysi so'z yasama asosga ega? || ishchi || ish || gul || tosh || ish + -chi.
+M: Qaysi so'zda ikki o'zak bor? || toshbaqa || toshlar || toshloq || toshchi || tosh + baqa.
+M: "Serhosil" so'zidagi prefiks? || ser- || se- || -il || hosil || ser- + hosil.
+M: Mustaqil qo'llanmaydigan morfema? || qo'shimcha || o'zak || so'z || ibora || Faqat o'zakka qo'shiladi.
+M: "Keragi" so'zida qanday hodisa bor? || k tovushi g ga almashgan || unli tushgan || undosh orttirilgan || o'zgarish yo'q || kerak → keragi.
+M: Qaysi so'zda morfema va bo'g'in chegarasi mos keladi? || ish-chi || ki-tob-lar || o-na || ki-shi || ish | chi — ikkalasi bir xil.
+M: "Tinchlik" so'zining morfemik tarkibi? || tinch-lik || tin-chlik || tinchl-ik || tinchli-k || O'zak + -lik.
+M: Qaysi so'zda o'zakda tovush tushishi bor? || burni || burunlar || burunli || burunsiz || burun → burni.
+M: "Baquvvat" so'zidagi prefiks? || ba- || baq- || -at || quvvat || ba- + quvvat.
+M: Qaysi so'z bitta morfemadan iborat? || kitob || kitobi || kitoblar || kitobchi || Faqat o'zak.
+M: "Uyimizdagilar" so'zida nechta morfema? || 5 || 4 || 3 || 6 || uy-imiz-da-gi-lar.
+M: "-lar" qo'shimchasi nimani bildiradi? || ko'plik || kelishik || egalik || so'z yasalishi || Ko'plik qo'shimchasi.
+M: "Sen-chi?" dagi "-chi" qanday morfema? || yuklama || so'z yasovchi || kelishik || egalik || Ishchi so'zidagi -chi dan farqli.
+M: "Bilimdon" so'zining o'zagi? || bil || bilim || bilimd || bi || bil-im-don.
+M: "Notinch" so'zidagi prefiks qaysi ma'noni beradi? || inkor (yo'qlik) || ko'plik || egalik || kichraytirish || Tinch emas.
+M: "Ishla" so'zidagi qo'shimcha qaysi? || -la || -sh || -a || -shla || ish + -la (fe'l yasovchi).
+M: Morfemikada nima o'rganiladi? || so'zning ma'noli qismlari || tovushlar || gap bo'laklari || so'z ma'nolari || Morfemalar.
+O: So'zning ma'noli eng kichik qismi nima deyiladi? || morfema || Morfema.
+O: "Gulzorlar" so'zining o'zagini yozing. || gul || Gul.
+O: "Kitobxonlar" so'zida nechta morfema bor? || 3; uch || Uchta.
+O: "Beodob" so'zidagi prefiksni yozing. || be; be- || be-.
+O: O'zakdan oldin qo'shiladigan qo'shimcha nima deyiladi? || prefiks; old qo'shimcha || Prefiks.
+O: O'zakdan keyin qo'shiladigan qo'shimcha nima deyiladi? || suffiks; ort qo'shimcha || Suffiks.
+O: "Og'zi" so'zining o'zagini yozing. || og'iz || Og'iz.
+O: "Burni" so'zining o'zagini yozing. || burun || Burun.
+O: "Bolalarga" so'zining o'zagini yozing. || bola || Bola.
+O: "O'qituvchilarimizdan" so'zining o'zagini yozing. || o'qi || O'qi.
+O: "Ishchilarga" so'zidagi so'z yasovchi qo'shimchani yozing. || chi; -chi || -chi.
+O: "Uyga, ko'kka, qishloqqa" so'zlaridagi qo'shimchalar bir qo'shimchaning nimasi? || variantlari; varianti; allomorflari; allomorf || Variantlari (allomorflari).
+O: "Toshbaqa" so'zida nechta o'zak bor? || 2; ikki; ikkita || Ikkita.
+O: "Serhosil" so'zidagi prefiksni yozing. || ser; ser- || ser-.
+O: "Uyimizdagilar" so'zida nechta morfema bor? || 5; besh || Beshta.
+O: "Kerak" so'ziga egalik qo'shimchasi qo'shilsa, qaysi tovush g ga almashadi? || k || k.
+O: Qo'shimcha qo'shiladigan qism nima deyiladi? || asos || Asos.
+O: "Ishchi" so'zi qanday asos: sodda yoki yasama? || yasama; yasama asos || Yasama.
+O: "Bilimdon" so'zining o'zagini yozing. || bil || Bil.
+O: So'zning ma'noli qismlarini o'rganuvchi bo'lim nima deyiladi? || morfemika || Morfemika.

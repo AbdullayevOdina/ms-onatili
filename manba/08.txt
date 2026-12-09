@@ -1,0 +1,87 @@
+@id 08
+@goal Qo'shma so'zlarni qo'shib, juft va takror so'zlarni chiziqcha bilan, qo'shma fe'l, ko'makchi va murakkab sonlarni ajratib yozish qoidalarini puxta bilish.
+## 1. Qo'shib yoziladigan so'zlar
+**O'xshatish asosidagi** qo'shma ot va sifatlar: **karnaygul, qo'ziqorin, otquloq, sheryurak, devqomat, qirg'iyko'z**.
+**Rang, maza va belgi asosida** nom: **olaqarg'a, qizilishton, achchiqtosh, mingoyoq**.
+**Maqsad, vazifa** bildiruvchi: **kirsovun, tokqaychi, ko'zoynak, molqo'ra**.
+**Joyga nisbat** beruvchi: **tog'olcha, suvilon**; **marosim, afsona** nomlari: **kelintushdi, Ochildasturxon**.
+**Qaratuvchili birikmadan** hosil bo'lgan: **mingboshi, so'zboshi**.
+Ikkinchi qismi **turdosh ot** yoki **obod** bo'lgan joy nomlari: **Yangiyo'l, To'rtko'l, Mirzaobod**. Ammo ikkinchi qismi atoqli ot bo'lsa ajratiladi: **O'rta Osiyo, Ko'hna Urganch**.
+Ruschadan o'zlashgan va tarjima qo'shma so'zlar: **kinoteatr, fotoapparat, teleko'rsatuv, suvosti**; qisqartmalar va ularga qo'shimchalar: **SamDU, ToshDUning**.
+## 2. Chiziqcha bilan yoziladigan so'zlar
+**Juft va takror so'zlar**: **el-yurt, mehr-shafqat, qovun-tarvuz, kecha-kunduz, asta-sekin, uch-to'rt, kiyim-kechak, bitta-bitta, qop-qop**.
+Juft so'zdan yasalgan so'z ham chiziqcha bilan: **baxt-saodatli, xayr-xo'shlashmoq**. Qismlar orasida **-u (-yu)** bo'lsa: **do'st-u dushman, kecha-yu kunduz**.
+Belgini kuchaytiruvchi shakllar: **qip-qizil, yam-yashil, dum-dumaloq, to'ppa-to'g'ri** (lekin **oppoq** qo'shib yoziladi).
+**-ma-, ba-** bilan birikkan qismlar: **ko'chama-ko'cha, uyma-uy, rang-barang, dam-badam** (lekin **ro'baro', darbadar** qo'shib).
+Yuklamalar: **-chi, -a (-ya), -ku, -u (-yu), -da, -e (-ey)**: **sen-chi, keldi-ku, yaxshi-da**. Lekin **-mi, -oq (-yoq), -gina** qo'shib yoziladi.
+Arab raqami bilan tartib son: **7-sinf, 1991-yil, 60-yillar**. Rim raqamidan keyin chiziqcha yo'q: **XX asr**.
+**-la, -chun** shakllari: **sen-la, sen-chun**.
+## 3. Ajratib yoziladigan so'zlar
+**Qo'shma fe'llar**: **sarf qil, tamom bo'l, sotib ol, olib kel**.
+**Ko'makchi va to'liqsiz fe'l**: **aytib ber, olib ko'r, ketgan edi, ketgan ekan**. Ammo tovush o'zgarsa qo'shib: **aytaver, boroladi, bilarkan**.
+**Ko'makchilar**: **shu bilan, kun bo'yi, borgan sari**.
+**hamma, har, hech, bir, qay, u, bu, shu, o'sha** so'zlari: **hamma vaqt, har kim, hech qaysi, u yerda**. Lekin **birpas, biroz, birato'la, birmuncha, buyon, qayoqqa, qayerda** qo'shib yoziladi.
+## 4. Yana ajratib yoziladiganlar
+Belgini kuchaytiruvchi **to'q, tim, liq, och, jiqqa, lang**: **to'q qizil, tim qora, liq to'la, och sariq**.
+**Murakkab sonlar**: **o'n bir, besh yuz, qirq ming olti yuz bir**.
+**Yildan yilga, ko'pdan ko'p, yangidan yangi** kabi birikmalar.
+**Izofali birikmalar**: **dardi bedavo, nuqtayi nazar, tarjimayi hol**.
+## 5. Eslab qolish uchun
+**Juft — chiziqcha**, **qo'shma fe'l — ajratib**, **qo'shma ot — qo'shib**, **murakkab son — ajratib**.
+Testlarda ko'p uchraydigan juftliklar: **ko'zoynak** (qo'shib) — **ko'z yosh** (ajratib, so'z birikmasi); **oppoq** (qo'shib) — **qip-qizil** (chiziqcha); **biroz** (qo'shib) — **bir kun** (ajratib).
+E: "Qo'ziqorin" qanday yoziladi va nega? || O'xshatish asosidagi qo'shma ot — qo'shib yoziladi. || qo'shib
+E: "El-yurt" qanday yoziladi? || Juft so'z — chiziqcha bilan. || chiziqcha bilan
+E: "Sotib ol" qanday yoziladi? || Qo'shma fe'l — ajratib. || ajratib
+E: "Ayta ber" qanday yoziladi? || Tovush o'zgargani uchun qo'shib: aytaver. || aytaver
+E: "O'rta Osiyo" qanday yoziladi? || Ikkinchi qismi atoqli ot — ajratib. || ajratib
+E: "7 sinf" (tartib son) qanday yoziladi? || Arab raqamidan keyin chiziqcha: 7-sinf. || 7-sinf
+M: Qaysi so'z qo'shib yoziladi? || karnaygul || el yurt || sotib ol || besh yuz || O'xshatish asosidagi qo'shma ot.
+M: Qaysi so'z chiziqcha bilan yoziladi? || kecha-kunduz || ko'zoynak || o'n bir || olib kel || Juft so'z.
+M: Qaysi so'z ajratib yoziladi? || tamom bo'l || qo'ziqorin || el-yurt || oppoq || Qo'shma fe'l.
+M: Qaysi so'z to'g'ri yozilgan? || ko'zoynak || ko'z oynak || ko'z-oynak || ko'zoynakk || Maqsad bildiruvchi qo'shma ot — qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || oppoq || op-poq || op poq || oppok || oppoq — qo'shib yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || qip-qizil || qipqizil || qip qizil || qip-qizzil || Kuchaytiruvchi shakl — chiziqcha.
+M: Qaysi so'z to'g'ri yozilgan? || Yangiyo'l || Yangi yo'l || Yangi-yo'l || yangiyo'l || Ikkinchi qismi turdosh ot — qo'shib, bosh harf bilan.
+M: Qaysi yozuv to'g'ri? || O'rta Osiyo || O'rtaosiyo || O'rta-Osiyo || o'rta Osiyo || Ikkinchi qismi atoqli ot — ajratib.
+M: Qaysi so'z to'g'ri yozilgan? || aytaver || ayta ver || ayta-ver || aytaber || Tovush o'zgargan — qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || aytib ber || aytibber || aytib-ber || aytiber || Ko'makchi fe'l — ajratib.
+M: Qaysi so'z to'g'ri yozilgan? || ketgan edi || ketganedi || ketgan-edi || ketgan iydi || To'liqsiz fe'l — ajratib.
+M: Qaysi so'z to'g'ri yozilgan? || biroz || bir oz || bir-oz || biroz' || biroz — qo'shib.
+M: Qaysi yozuv to'g'ri? || har kim || harkim || har-kim || xar kim || har — ajratib.
+M: Qaysi yozuv to'g'ri? || qayerda || qay yerda || qay-yerda || qayyerda || Bir y tushgani uchun qo'shib.
+M: Qaysi yozuv to'g'ri? || o'n bir || o'nbir || o'n-bir || o'nbirr || Murakkab son — ajratib.
+M: Qaysi yozuv to'g'ri? || 7-sinf || 7 sinf || 7sinf || 7-nchi sinf || Arab raqami + chiziqcha.
+M: Qaysi yozuv to'g'ri? || XX asr || XX-asr || XX- asr || XX-nchi asr || Rim raqamidan keyin chiziqcha yo'q.
+M: Qaysi yozuv to'g'ri? || to'q qizil || to'qqizil || to'q-qizil || to'qizil || to'q — ajratib.
+M: Qaysi yozuv to'g'ri? || ko'chama-ko'cha || ko'chamako'cha || ko'chama ko'cha || ko'cha-ma-ko'cha || -ma- bilan — chiziqcha.
+M: Qaysi yozuv to'g'ri? || ro'baro' || ro'-baro' || ro' baro' || ro'barro' || Mustaqil bo'lmagan qism — qo'shib.
+M: Qaysi yozuv to'g'ri? || do'st-u dushman || do'stu dushman || do'st-u-dushman || do'stu-dushman || -u dan oldin chiziqcha.
+M: Qaysi yozuv to'g'ri? || baxt-saodatli || baxtsaodatli || baxt saodatli || baxt-saodat-li || Juft so'zdan yasalgan — chiziqcha.
+M: Qaysi yozuv to'g'ri? || nuqtayi nazar || nuqtai nazar || nuqtayinazar || nuqta-yi nazar || Izofa: unlidan keyin -yi, ajratib.
+M: Qaysi yozuv to'g'ri? || yildan yilga || yildan-yilga || yildanyilga || yil-dan yilga || Ajratib yoziladi.
+M: Qaysi yozuv to'g'ri? || sen-la || senla || sen la || senl-a || -la shakli chiziqcha bilan.
+M: Qaysi yozuv to'g'ri? || kinoteatr || kino teatr || kino-teatr || kinotiatr || O'zlashma qo'shma so'z — qo'shib.
+M: Qaysi yozuv to'g'ri? || SamDUning || SamDU ning || SamDU-ning || Samduning || Qisqartmaga qo'shimcha qo'shib yoziladi.
+M: Qaysi yozuv to'g'ri? || shu bilan || shubilan || shu-bilan || shuBilan || Ko'makchi ajratib.
+M: Qaysi qatorda barcha so'zlar to'g'ri? || el-yurt, oppoq, o'n bir || elyurt, oppoq, o'n bir || el-yurt, op-poq, o'n bir || el-yurt, oppoq, o'nbir || Juft — chiziqcha, oppoq — qo'shib, son — ajratib.
+M: Qaysi so'zda yozilish qoidasi buzilgan? || qo'zi qorin (zamburug') || sheryurak || mingoyoq || tokqaychi || To'g'risi: qo'ziqorin.
+O: "Qo'zi + qorin" (zamburug' nomi) qanday yoziladi? || qo'ziqorin || qo'shib.
+O: "Kecha + kunduz" juft so'zini yozing. || kecha-kunduz || chiziqcha.
+O: "Qip + qizil" ni yozing. || qip-qizil || chiziqcha.
+O: "Op + oq" kuchaytirma shaklini yozing. || oppoq || qo'shib.
+O: "Ko'z + oynak" ni yozing. || ko'zoynak || qo'shib.
+O: "Ayta + ber" ni (tovush o'zgarishi bilan) yozing. || aytaver || qo'shib.
+O: "Bora + oladi" ni yozing. || boroladi || qo'shib.
+O: "Bilar + ekan" ni yozing. || bilarkan || qo'shib.
+O: "Bir + oz" ni yozing. || biroz || qo'shib.
+O: "Qay + yerda" ni yozing. || qayerda || qo'shib.
+O: "Uy + ma + uy" ni yozing. || uyma-uy || chiziqcha.
+O: "Rang + barang" ni yozing. || rang-barang || chiziqcha.
+O: "Yangi + yo'l" (shahar nomi) ni yozing. || Yangiyo'l || qo'shib.
+O: "Mirza + obod" ni yozing. || Mirzaobod || qo'shib.
+O: "Sen + chi" ni yozing. || sen-chi || chiziqcha.
+O: "Keldi + ku" ni yozing. || keldi-ku || chiziqcha.
+O: "Kecha + yu + kunduz" ni yozing. || kecha-yu kunduz || chiziqcha, so'ng ajratib.
+O: "Sher + yurak" ni yozing. || sheryurak || qo'shib.
+O: "Ming + oyoq" ni yozing. || mingoyoq || qo'shib.
+O: "Sen + chun" ni yozing. || sen-chun || chiziqcha.

@@ -1,0 +1,81 @@
+@id 05
+@goal O'zbek yozuvi tarixi, alifbo va grafika tushunchalari, yangi tahrirdagi lotin alifbosidagi harflar (Ö, Ğ, Ş, Ç) va harf-tovush munosabatini bilish.
+## 1. Grafika va alifbo
+**Grafika** — tilning yozuvdagi belgilari (harflar, tinish va boshqa belgilar) majmuyi hamda ularning tovushlarga munosabatini o'rganadigan bo'lim.
+**Alifbo** — harflarning ma'lum tartibda joylashgan tizimi. «Alifbo» so'zi arab yozuvidagi birinchi ikki harf — **alif** va **bo** nomlaridan olingan.
+Harflar **bosh (katta)** va **kichik**, **bosma** va **yozma** shakllarga ega.
+## 2. O'zbek yozuvi tarixidan
+O'zbek xalqi turli davrlarda turli yozuvlardan foydalangan: qadimgi **turkiy (O'rxun-Enasoy) yozuvi**, **uyg'ur yozuvi**, ko'p asrlar davomida **arab yozuvi**.
+1929-yilda **lotin** yozuviga, 1940-yilda **kirill** yozuviga o'tilgan. 1993-yilda yana **lotin yozuviga asoslangan** o'zbek alifbosi qabul qilingan, 1995-yilda unga o'zgartishlar kiritilgan.
+## 3. Amaldagi (1995) lotin alifbosi
+Alifboda yakka harflar va **harf birikmalari** bor edi: **[[o', g']]** apostrofli harflar, **[[sh, ch, ng]]** — ikki harf bilan yoziladigan birikmalar, hamda **tutuq belgisi** (').
+Bunda bir tovush ikki belgi bilan yozilardi: [[sh]] — bitta tovush, ikki harf. Bu yozuvda va kompyuterda noqulayliklar tug'dirardi.
+## 4. Yangi tahrirdagi alifbo
+Yangi tahrirdagi o'zbek lotin alifbosida to'rtta tovush **bitta harf** bilan yoziladi:
+[[O'o']] o'rniga **Öö** — **öqituvchi**, **köz**; [[G'g']] o'rniga **Ğğ** — **ğalaba**, **toğ**; [[Sh sh]] o'rniga **Şş** — **şahar**, **quş**; [[Ch ch]] o'rniga **Çç** — **çoy**, **qiliç**.
+**ng** harf birikmasi o'zgarmaydi: **tong, ming, singil**. **Tutuq belgisi** (ʼ) saqlanadi: **maʼno, sheʼr, taʼlim**.
+Natijada bir tovush — bir harf tamoyili kuchayadi: **ş** tovushi endi bitta harf bilan beriladi.
+## 5. Harf va tovush munosabati
+Ko'pchilik harf bitta tovushni bildiradi. Istisnolar: **ng** — ikki harf, bitta tovush; **j** — ikki tovush ([[jo'ja]]dagi qorishiq va [[jurnal]]dagi sirg'aluvchi); **e** harfi so'z boshida va unlidan keyin ba'zan [[ye]] kabi o'qilsa ham, **ye** alohida yoziladi (**yer, yetti**).
+**Ye** bilan boshlanuvchi so'zlar ye bilan yoziladi: **yer, yetti, yemoq**; o'zlashmalarda: **Yevropa**.
+**Tutuq belgisi** ikki vazifada: unlidan keyin cho'ziqlik (**ta'lim, she'r**) va undoshdan keyin ajratish (**in'om, san'at, Is'hoq**). **Is'hoq** so'zida tutuq s va h ni ajratadi, ular **ş** emas.
+## 6. Yangi alifbo va imlo amaliyoti
+Eski yozuvdagi so'zni yangisiga o'girishda faqat **[[o', g', sh, ch]]** almashtiriladi: [[o'g'il]] → **öğil**, [[shirinlik]] → **şirinlik**, [[cho'chqa]] → **çöçqa**.
+**s** va **h** alohida tovush bo'lsa (masalan **Is'hoq, as'hob**), ular **ş** ga aylantirilmaydi. Shuningdek, **c** va **h** alohida kelgan xorijiy nomlar asl holicha qoladi.
+Platformada javobni eski yozuvda yozsangiz ham to'g'ri hisoblanadi, lekin imtihonga yangi yozuvni yaxshi bilib boring.
+E: "O'qituvchi" so'zini yangi alifboda yozing. || o' → ö, ch → ç. || öqituvçi
+E: "G'isht" so'zini yangi alifboda yozing. || g' → ğ, sh → ş. || ğişt
+E: Yangi alifboda qaysi harf birikmasi saqlanib qoladi? || ng tovushi ikki harf bilan yozilishda davom etadi. || ng
+E: "Is'hoq" so'zida s va h ni ş bilan almashtirish kerakmi? || Yo'q: tutuq belgisi s va h ni ajratadi, bular alohida tovushlar. || yo'q
+E: «Alifbo» so'zi qayerdan kelib chiqqan? || Arab yozuvining birinchi ikki harfi — alif va bo nomidan. || alif + bo
+E: O'zbek yozuvi 1940-yilda qaysi yozuvga o'tgan? || Lotin yozuvidan kirill yozuviga o'tilgan. || kirill
+M: Yangi alifboda [[o']] harfi qaysi harf bilan almashtirildi? || ö || ō || ó || ô || [[O'o']] → Öö.
+M: Yangi alifboda [[g']] harfi qaysi harf bilan almashtirildi? || ğ || ĝ || ǵ || [[gh]] || [[G'g']] → Ğğ.
+M: Yangi alifboda [[sh]] birikmasi qaysi harf bilan almashtirildi? || ş || š || [[sh]] || ŝ || [[Sh sh]] → Şş.
+M: Yangi alifboda [[ch]] birikmasi qaysi harf bilan almashtirildi? || ç || č || [[ch]] || ĉ || [[Ch ch]] → Çç.
+M: Yangi alifboda qaysi birikma o'zgarmay qoldi? || ng || [[sh]] || [[ch]] || [[o']] || ng saqlanadi: tong, ming.
+M: Qaysi so'z yangi alifboda to'g'ri yozilgan? || öqituvçi || [[o'qituvçi]] || [[öqituvchi]] || oqituvçi || o' → ö, ch → ç.
+M: Qaysi so'z yangi alifboda to'g'ri yozilgan? || ğalaba || [[g'alaba]] || galaba || ğallaba || g' → ğ.
+M: Qaysi so'z yangi alifboda to'g'ri yozilgan? || şahar || [[shahar]] || sahar || şaxar || sh → ş.
+M: Qaysi so'z yangi alifboda to'g'ri yozilgan? || çiroyli || [[chiroyli]] || ciroyli || çiroyly || ch → ç.
+M: Qaysi so'zda yangi alifboda ş yozilmaydi? || Is'hoq || shoir || qush || tosh || Is'hoq: s va h alohida tovush.
+M: Yangi alifboda saqlanib qolgan belgi qaysi? || tutuq belgisi (ʼ) || apostrofli [[o']] || apostrofli [[g']] || [[sh]] birikmasi || Tutuq belgisi saqlanadi: maʼno.
+M: «Alifbo» so'zi qaysi harflar nomidan olingan? || alif va bo || a va b || alfa va beta || az va buki || Arab yozuvidagi alif va bo.
+M: Grafika nimani o'rganadi? || yozuv belgilari va ularning tovushga munosabatini || so'z ma'nolarini || gap tuzilishini || so'z yasalishini || Grafika — yozuv belgilari tizimi.
+M: O'zbek yozuvi 1929-yilda qaysi yozuvga o'tgan? || lotin || kirill || arab || uyg'ur || 1929 — lotin yozuvi.
+M: O'zbek yozuvi 1940-yilda qaysi yozuvga o'tgan? || kirill || lotin || arab || runik || 1940 — kirill yozuvi.
+M: Lotin yozuviga asoslangan o'zbek alifbosi qaysi yili qabul qilingan? || 1993 || 1940 || 1929 || 2001 || 1993-yilda qabul qilingan, 1995-yilda o'zgartirilgan.
+M: Ko'p asrlar davomida o'zbeklar qaysi yozuvdan foydalangan? || arab || kirill || lotin || yunon || Arab yozuvi ko'p asrlar ishlatilgan.
+M: Qaysi harf ikki xil tovushni ifodalaydi? || j || q || x || h || j: jo'ja va jurnal so'zlarida turlicha.
+M: Qaysi birikma ikki harf, lekin bitta tovush? || ng || ye || yo || yu || ng — bitta burun tovushi.
+M: "Ta'lim" so'zida tutuq belgisi qanday vazifada? || unlining cho'ziqligini ko'rsatadi || undoshlarni ajratadi || so'zni bo'g'inga ajratadi || urg'uni ko'rsatadi || Unlidan keyingi tutuq — cho'ziqlik.
+M: "San'at" so'zida tutuq belgisi qanday vazifada? || undoshdan keyin ajratish || unli cho'ziqligi || urg'u || qisqartma || n dan keyin: ajratish vazifasi.
+M: Qaysi so'zda yangi alifboda ikkita yangi harf qatnashadi? || o'g'il || olma || kitob || daftar || o'g'il → öğil: ö va ğ.
+M: [[Cho'chqa]] so'zi yangi alifboda qanday yoziladi? || çöçqa || [[cho'chqa]] || [[çöchqa]] || [[chöçqa]] || ch → ç, o' → ö.
+M: [[Shirinlik]] so'zi yangi alifboda qanday yoziladi? || şirinlik || [[shirinlik]] || şirinlig || sirinlik || sh → ş.
+M: Qaysi so'zda yangi alifboda o'zgarish bo'lmaydi? || tong || tosh || o'n || choy || tong — faqat ng, u o'zgarmaydi.
+M: Yangi alifbo qaysi tamoyilni kuchaytiradi? || bir tovush — bir harf || bir so'z — bir bo'g'in || bir harf — ikki tovush || har harf — ikki shakl || ş, ç, ö, ğ — bitta harf, bitta tovush.
+M: Qaysi qatordagi so'zlar ye bilan yoziladi? || yer, yetti || er, etti || yer, etti || er, yetti || Yer, yetti — ye bilan.
+M: Kompyuterda [[o']] va [[g']] yozishdagi muammo nima edi? || apostrof turlicha belgilar bilan yozilardi || bu harflar yo'q edi || katta harfi yo'q edi || ular kirillda edi || Apostrof (', ', `) aralashib ketardi — yangi alifbo buni hal qiladi.
+M: Qaysi gap to'g'ri? || Yangi alifboda ng saqlanadi. || Yangi alifboda tutuq belgisi olib tashlandi. || Yangi alifboda [[sh]] ikki harf bilan yoziladi. || Yangi alifboda [[o']] saqlanadi. || ng va tutuq belgisi saqlanadi.
+M: Harflarning tartib bilan joylashgan tizimi nima deyiladi? || alifbo || grafika || imlo || orfoepiya || Alifbo.
+O: Yangi alifboda [[o']] o'rniga qaysi harf yoziladi? || ö || Öö.
+O: Yangi alifboda [[g']] o'rniga qaysi harf yoziladi? || ğ || Ğğ.
+O: Yangi alifboda [[sh]] o'rniga qaysi harf yoziladi? || ş || Şş.
+O: Yangi alifboda [[ch]] o'rniga qaysi harf yoziladi? || ç || Çç.
+O: Yangi alifboda o'zgarmay qolgan harf birikmasini yozing. || ng || tong, ming.
+O: [[O'zbekiston]] so'zini yangi alifboda yozing. || O'zbekiston; Özbekiston || o' → ö.
+O: [[Qushcha]] so'zini yangi alifboda yozing. || qushcha; quşça || sh → ş, ch → ç.
+O: [[G'o'za]] so'zini yangi alifboda yozing. || g'o'za; ğöza || g' → ğ, o' → ö.
+O: [[Choyxona]] so'zini yangi alifboda yozing. || choyxona; çoyxona || ch → ç.
+O: [[Bosh]] so'zini yangi alifboda yozing. || bosh; boş || sh → ş.
+O: O'zbek yozuvi 1940-yilda qaysi yozuvga o'tgan? || kirill || 1940 — kirill.
+O: O'zbek yozuvi 1929-yilda qaysi yozuvga o'tgan? || lotin || 1929 — lotin.
+O: Lotin yozuviga asoslangan o'zbek alifbosi qaysi yili qabul qilingan? (raqam bilan) || 1993 || 1993-yil.
+O: «Alifbo» so'zi qaysi yozuvning harf nomlaridan olingan? || arab || alif va bo.
+O: Yozuv belgilari va ularning tovushga munosabatini o'rganadigan bo'lim nima deb ataladi? || grafika || Grafika.
+O: "Is'hoq" so'zidagi s va h ni qaysi belgi ajratib turadi? || tutuq; tutuq belgisi || Tutuq belgisi.
+O: Ikki harf bilan yoziladigan, lekin bitta tovushni bildiruvchi birikmani yozing. || ng || ng — bitta tovush.
+O: Qaysi harf jo'ja va jurnal so'zlarida turli tovushni bildiradi? || j || j — qorishiq va sirg'aluvchi.
+O: [[Ko'cha]] so'zini yangi alifboda yozing. || ko'cha; köça || o' → ö, ch → ç.
+O: [[Sh]] harf birikmasi yangi alifboda nechta harf bilan yoziladi? (raqam bilan) || 1; bitta; bir || ş — bitta harf.

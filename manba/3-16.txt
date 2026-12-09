@@ -1,0 +1,73 @@
+@id 3-16
+@goal Eskirgan so'zlar, ularning ikki turi — tarixiy so'zlar va arxaizmlarni farqlash, ma'nosini izohlash va badiiy matnda qo'llanishini o'rganish.
+## 1. Eskirgan so'zlar
+**Eskirgan so'zlar** — hozirgi kunda **faol foydalanilmaydigan** so'zlar. Ular tarixiy asarlarda, eski matnlarda, she'riyatda uchraydi.
+Eskirish sababiga ko'ra **2 turga** bo'linadi: **tarixiy so'zlar** va **arxaik so'zlar (arxaizmlar)**.
+## 2. Tarixiy so'zlar
+**Tarixiy so'zlar** — o'zi ifodalagan **tushuncha bilan birgalikda** eskirgan so'zlar. Bunday narsa yoki tushuncha hozir yo'q, shuning uchun ularning **hozirgi muqobili ham yo'q**.
+Masalan: **mingboshi, sovut** (jang kiyimi), **dubulg'a** (temir bosh kiyim), **botmon** (og'irlik o'lchovi), **o'lpon** (soliq), **tanob** (yer o'lchovi), **suvoriy** (otliq askar), **paranji, chachvon, mudarris**.
+## 3. Arxaik so'zlar (arxaizmlar)
+**Arxaik so'zlar** — tushuncha hali ham bor, lekin so'z **o'z o'rnini boshqa so'zga bo'shatib bergan**.
+Masalan: **cherik** (askar), **oraz** (yuz), **tilmoch** (tarjimon), **ulus** (el, xalq), **ziroat** (dehqonchilik), **andalib** (bulbul), **yov** (dushman), **bitik** (yozuv, kitob).
+## 4. Farqlash usuli
+So'zning **hozirgi muqobili bormi?** Bor bo'lsa — **arxaizm** (cherik → askar). Yo'q bo'lsa, narsaning o'zi yo'qolgan bo'lsa — **tarixiy so'z** (sovut, mingboshi).
+## 5. Qo'llanishi
+Eskirgan so'zlar tarixiy davr ruhini berish, nutqqa ko'tarinkilik baxsh etish uchun badiiy asarlarda ishlatiladi: **Eshik sharaqlab ochilib, qilich yalang'ochlagan ikki sipoh ko'rindi.**
+## 6. Esda tuting
+Eskirgan so'z ma'nosini **izohli lug'at**dan topish mumkin. Kundalik nutqda ularning hozirgi muqobilini ishlating.
+E: "Sovut" qaysi turga kiradi? || Tarixiy so'z — narsaning o'zi yo'q. || tarixiy
+E: "Cherik" qaysi turga kiradi? || Arxaizm — hozir "askar". || arxaizm
+E: "Oraz" ning hozirgi muqobili? || yuz || yuz
+E: "Tilmoch" ning hozirgi muqobili? || tarjimon || tarjimon
+E: "Botmon" nima? || Eski og'irlik o'lchovi — tarixiy so'z. || tarixiy
+E: Eskirgan so'z ma'nosi qaysi lug'atdan topiladi? || Izohli lug'at. || izohli
+M: Eskirgan so'zlar qanday so'zlar? || hozir faol ishlatilmaydigan so'zlar || yangi paydo bo'lgan so'zlar || chet tildan kirgan so'zlar || sheva so'zlari || Faol emas.
+M: Eskirgan so'zlar necha turga bo'linadi? || 2 || 3 || 4 || 1 || Tarixiy va arxaik.
+M: Tushuncha bilan birga eskirgan so'zlar? || tarixiy so'zlar || arxaizmlar || neologizmlar || dialektizmlar || Tushuncha ham yo'q.
+M: O'rnini boshqa so'zga bo'shatib bergan so'zlar? || arxaizmlar || tarixiy so'zlar || neologizmlar || atamalar || Muqobili bor.
+M: Qaysi so'z tarixiy so'z? || mingboshi || cherik || oraz || tilmoch || Lavozim yo'q.
+M: Qaysi so'z tarixiy so'z? || dubulg'a || ulus || yov || andalib || Temir bosh kiyim.
+M: Qaysi so'z tarixiy so'z? || o'lpon || cherik || oraz || ziroat || Eski soliq.
+M: Qaysi so'z arxaizm? || cherik || sovut || botmon || mingboshi || askar.
+M: Qaysi so'z arxaizm? || oraz || paranji || tanob || dubulg'a || yuz.
+M: Qaysi so'z arxaizm? || tilmoch || sovut || o'lpon || suvoriy || tarjimon.
+M: "Cherik" so'zining hozirgi muqobili? || askar || dushman || podshoh || qishloq || Arxaizm.
+M: "Oraz" so'zining hozirgi muqobili? || yuz || ko'z || qosh || qo'l || Arxaizm.
+M: "Tilmoch" so'zining hozirgi muqobili? || tarjimon || o'qituvchi || shoir || hakim || Arxaizm.
+M: "Ulus" so'zining hozirgi muqobili? || el, xalq || shahar || daryo || qo'shin || Arxaizm.
+M: "Ziroat" so'zining hozirgi muqobili? || dehqonchilik || savdo || hunarmandchilik || chorvachilik || Arxaizm.
+M: "Andalib" so'zining hozirgi muqobili? || bulbul || qaldirg'och || laylak || burgut || Arxaizm.
+M: "Yov" so'zining hozirgi muqobili? || dushman || do'st || qo'shni || mehmon || Arxaizm.
+M: "Sovut" nima? || jangda kiyiladigan temir kiyim || bosh kiyim || soliq turi || o'lchov birligi || Tarixiy.
+M: "Botmon" nima? || og'irlik o'lchovi || soliq || kiyim || lavozim || Tarixiy.
+M: "Mudarris" kim? || madrasa o'qituvchisi || askar || dehqon || savdogar || Tarixiy.
+M: "Suvoriy" kim? || otliq askar || piyoda askar || dehqon || tarjimon || Tarixiy.
+M: "Tanob" nima? || yer o'lchovi || og'irlik o'lchovi || soliq || kiyim || Tarixiy.
+M: Qaysi qatorda faqat tarixiy so'zlar bor? || sovut, mingboshi, botmon || sovut, cherik, botmon || oraz, mingboshi, botmon || tilmoch, cherik, oraz || Tushuncha yo'q.
+M: Qaysi qatorda faqat arxaizmlar bor? || cherik, oraz, tilmoch || cherik, sovut, tilmoch || mingboshi, oraz, tilmoch || botmon, o'lpon, tanob || Muqobili bor.
+M: Arxaizmni tarixiy so'zdan qanday farqlash mumkin? || hozirgi muqobili bor-yo'qligiga qarab || uzunligiga qarab || urg'usiga qarab || harflar soniga qarab || Muqobil.
+M: Eskirgan so'zlar ko'proq qayerda uchraydi? || tarixiy asarlarda || texnik qo'llanmalarda || reklama matnlarida || telefon xabarlarida || Davr ruhi.
+M: Eskirgan so'z ma'nosini qaysi lug'atdan topish mumkin? || izohli lug'at || imlo lug'ati || orfoepik lug'at || chastotali lug'at || Izoh.
+M: "Ikki sipoh ko'rindi" gapida eskirgan so'z? || sipoh || ikki || ko'rindi || gapda yo'q || Askar.
+M: "Paranji" qaysi turga kiradi? || tarixiy so'z || arxaizm || neologizm || atama || Narsa yo'qolgan.
+M: Qaysi so'z eskirgan emas? || askar || cherik || sipoh || suvoriy || Faol so'z.
+O: Hozir faol ishlatilmaydigan so'zlar qanday ataladi? || eskirgan so'zlar; eskirgan || Eskirgan so'zlar.
+O: Eskirgan so'zlar necha turga bo'linadi? (raqamda) || 2; ikki || 2.
+O: Tushuncha bilan birga eskirgan so'zlar qanday ataladi? || tarixiy so'zlar; tarixiy || Tarixiy so'zlar.
+O: Boshqa so'zga o'rnini bo'shatgan so'zlar qanday ataladi? || arxaizmlar; arxaizm; arxaik so'zlar; arxaik || Arxaizmlar.
+O: "Cherik" ning hozirgi muqobilini yozing. || askar || askar.
+O: "Oraz" ning hozirgi muqobilini yozing. || yuz || yuz.
+O: "Tilmoch" ning hozirgi muqobilini yozing. || tarjimon || tarjimon.
+O: "Ziroat" ning hozirgi muqobilini yozing. || dehqonchilik || dehqonchilik.
+O: "Andalib" ning hozirgi muqobilini yozing. || bulbul || bulbul.
+O: "Yov" ning hozirgi muqobilini yozing. || dushman || dushman.
+O: "Ulus" ning hozirgi muqobilini yozing. || el; xalq || el, xalq.
+O: "Sovut" qaysi turdagi eskirgan so'z? || tarixiy; tarixiy so'z || Tarixiy.
+O: "Cherik" qaysi turdagi eskirgan so'z? || arxaizm; arxaik; arxaik so'z || Arxaizm.
+O: "Mingboshi" qaysi turdagi eskirgan so'z? || tarixiy; tarixiy so'z || Tarixiy.
+O: "Oraz" qaysi turdagi eskirgan so'z? || arxaizm; arxaik; arxaik so'z || Arxaizm.
+O: "Botmon" qaysi turdagi eskirgan so'z? || tarixiy; tarixiy so'z || Tarixiy.
+O: Bitta tarixiy so'z yozing. || sovut; mingboshi; botmon; dubulg'a; o'lpon; tanob; suvoriy; paranji; chachvon; mudarris || Masalan, sovut.
+O: Bitta arxaizm yozing. || cherik; oraz; tilmoch; ulus; ziroat; andalib; yov; bitik || Masalan, cherik.
+O: Eskirgan so'z ma'nosini qaysi lug'atdan topasiz? (bir so'z) || izohli || Izohli lug'at.
+O: "Suvoriy" so'zining ma'nosini yozing (ikki so'z). || otliq askar || Otliq askar.

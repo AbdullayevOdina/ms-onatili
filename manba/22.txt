@@ -1,0 +1,78 @@
+@id 22
+@goal Fe'l nisbatlarini — aniq, majhul, o'zlik, birgalik, orttirma — qo'shimchalari va ma'nosiga ko'ra farqlash.
+## 1. Nisbat nima?
+**Nisbat** — harakatning bajaruvchiga (subyektga) va obyektga munosabatini bildiruvchi fe'l shakli. Nisbat qo'shimchalari **shakl yasovchi** hisoblanadi.
+Fe'lning beshta nisbati bor: **aniq, majhul, o'zlik, birgalik, orttirma**.
+## 2. Aniq va majhul nisbat
+**Aniq nisbat** — maxsus qo'shimchasi yo'q, bajaruvchi aniq: **Bola xat yozdi**.
+**Majhul nisbat** — bajaruvchi noma'lum, harakat obyektga qaratiladi: **-il, -in, -n**: **Xat yozildi**, **Uy qurildi**, **Ish bajarildi**, **Kitob o'qildi** (unli bilan tugagan asosga **-l**).
+Majhul nisbatda gapning egasi harakatni bajarmaydi, balki harakat unga yo'naladi: **Kitob o'qildi**.
+## 3. O'zlik nisbati
+**O'zlik nisbati** — harakat bajaruvchining o'ziga qaytadi: **-in, -n, -il, -l**: **yuvindi, kiyindi, taraldi, maqtandi, o'ylandi**.
+Majhul va o'zlik qo'shimchalari bir xil bo'lgani uchun ma'noga qarab ajratiladi: **Bola yuvindi** (o'zini yuvdi — o'zlik); **Idishlar yuvildi** (kimdir yuvdi — majhul).
+## 4. Birgalik nisbati
+**Birgalik nisbati** — harakat bir necha shaxs tomonidan birga yoki o'zaro bajariladi: **-sh, -ish**: **ko'rishdi, yozishdi, quchoqlashdi, so'rashdi**.
+Ba'zan yordam ma'nosini bildiradi: **Onasiga ovqat pishirishdi** (yordamlashdi).
+Diqqat: **-ish** harakat nomi qo'shimchasi ham bo'ladi: **o'qish foydali** — bu birgalik emas.
+## 5. Orttirma nisbat
+**Orttirma nisbat** — harakat boshqa shaxs vositasida bajariladi (majbur qilish, buyurish): **-dir, -tir, -t, -giz, -kiz, -qiz, -g'iz, -ir, -ar, -iz**.
+Misollar: **yozdir, kuldir, o'qit, yurgiz, ketkiz, chiqar, bitir, oqiz**.
+Orttirma nisbat o'timsiz fe'lni o'timli qiladi: **kul → bolani kuldirdi**. Bir fe'lga ikki orttirma qo'shilishi mumkin: **yoz-dir-t**.
+## 6. Nisbatlarni aniqlash tartibi
+Qo'shimchani toping, so'ng ma'noni tekshiring: kim bajardi? Bajaruvchi noma'lum — **majhul**; o'ziga qaytdi — **o'zlik**; birga — **birgalik**; boshqaga bajartirdi — **orttirma**; qo'shimchasiz — **aniq**.
+E: "Xat yozildi" gapidagi fe'l nisbati? || Bajaruvchi noma'lum — majhul. || majhul
+E: "Bola yuvindi" gapidagi fe'l nisbati? || Harakat o'ziga qaytgan — o'zlik. || o'zlik
+E: "Ular ko'rishdi" gapidagi fe'l nisbati? || -sh — birgalik. || birgalik
+E: "Ustoz xat yozdirdi" gapidagi fe'l nisbati? || -dir — orttirma. || orttirma
+E: "Bola kitob o'qidi" gapidagi fe'l nisbati? || Qo'shimchasiz — aniq. || aniq
+E: "Kul" fe'lini orttirma nisbatda yozing. || kul + -dir. || kuldir
+M: Harakatning bajaruvchi va obyektga munosabatini bildiruvchi shakl? || nisbat || mayl || zamon || shaxs-son || Fe'l nisbati.
+M: Fe'lning nechta nisbati bor? || 5 || 4 || 3 || 6 || Aniq, majhul, o'zlik, birgalik, orttirma.
+M: Maxsus qo'shimchasi bo'lmagan nisbat? || aniq || majhul || o'zlik || orttirma || Bola yozdi.
+M: Bajaruvchisi noma'lum nisbat? || majhul || aniq || birgalik || orttirma || Uy qurildi.
+M: Harakat bajaruvchining o'ziga qaytadigan nisbat? || o'zlik || majhul || birgalik || aniq || Kiyindi.
+M: Harakat bir necha kishi tomonidan birga bajariladigan nisbat? || birgalik || orttirma || o'zlik || majhul || Ko'rishdi.
+M: Harakat boshqa shaxs vositasida bajariladigan nisbat? || orttirma || birgalik || majhul || aniq || Yozdirdi.
+M: Qaysi qo'shimcha birgalik nisbati qo'shimchasi? || -sh || -dir || -il || -giz || Ko'rishdi.
+M: Qaysi qatorda faqat orttirma nisbat qo'shimchalari? || -dir, -t, -giz, -ar || -il, -in, -n || -sh, -ish || -la, -lan, -ay || Orttirma.
+M: "Uy qurildi" gapidagi fe'l nisbati? || majhul || o'zlik || aniq || birgalik || Kim qurgani noma'lum.
+M: "U kiyindi" gapidagi fe'l nisbati? || o'zlik || majhul || orttirma || birgalik || O'zini kiyintirdi.
+M: "Do'stlar quchoqlashdi" gapidagi fe'l nisbati? || birgalik || o'zlik || orttirma || majhul || -sh.
+M: "O'qituvchi o'quvchini o'qitdi" gapidagi "o'qitdi" nisbati? || orttirma || aniq || majhul || birgalik || -t.
+M: "Idishlar yuvildi" gapidagi fe'l nisbati? || majhul || o'zlik || aniq || birgalik || Kim yuvgani noma'lum.
+M: "Bola yuvindi" gapidagi fe'l nisbati? || o'zlik || majhul || aniq || orttirma || O'zini yuvdi.
+M: Qaysi so'zda -ish birgalik nisbati qo'shimchasi emas? || o'qish (foydali) || yozishdi || so'rashdi || ko'rishdi || Harakat nomi.
+M: Qaysi fe'l orttirma nisbatda? || yurgiz || yurdi || yurishdi || yurildi || -giz.
+M: Qaysi fe'l majhul nisbatda? || bajarildi || bajardi || bajartirdi || bajarishdi || -il.
+M: Qaysi fe'l o'zlik nisbatda? || maqtandi || maqtadi || maqtatdi || maqtashdi || O'zini maqtadi.
+M: Qaysi fe'l birgalik nisbatda? || yozishdi || yozdirdi || yozildi || yozdi || -ish.
+M: Qaysi fe'l aniq nisbatda? || o'qidi || o'qildi || o'qitdi || o'qishdi || Qo'shimchasiz.
+M: O'timsiz fe'lni o'timli qiluvchi nisbat? || orttirma || majhul || o'zlik || birgalik || Kuldirdi.
+M: "Chiqar" fe'lidagi nisbat qo'shimchasi? || -ar || -iq || -ch || -qar || chiq + -ar.
+M: "Yozdirt" fe'lida nechta orttirma qo'shimchasi bor? || 2 || 1 || 3 || 0 || -dir va -t.
+M: "Ketkiz" fe'lidagi orttirma qo'shimchasi? || -kiz || -giz || -iz || -tkiz || ket + -kiz.
+M: Nisbat qo'shimchalari qanday qo'shimchalar turiga kiradi? || shakl yasovchi || so'z yasovchi || so'z o'zgartuvchi || prefiks || Lug'aviy ma'no saqlanadi.
+M: Majhul va o'zlik nisbatlar qanday farqlanadi? || ma'nosiga ko'ra || qo'shimchasiga ko'ra || urg'usiga ko'ra || yozilishiga ko'ra || Qo'shimchalari bir xil.
+M: "Ish bajarildi" gapida harakatni kim bajargan? || noma'lum || ish || bajaruvchi aniq || gapda aytilgan || Majhul.
+M: "Bit" fe'lining orttirma shakli? || bitir || bitil || bitish || bitin || bit + -ir.
+M: "Oq" fe'lining orttirma shakli? || oqiz || oqil || oqish || oqin || oq + -iz.
+O: Fe'lning nechta nisbati bor? || 5; besh || Beshta.
+O: Bajaruvchisi noma'lum nisbat qanday ataladi? || majhul; majhul nisbat || Majhul.
+O: Harakat bajaruvchining o'ziga qaytadigan nisbat? || o'zlik; o'zlik nisbati || O'zlik.
+O: Harakat birgalikda bajariladigan nisbat? || birgalik; birgalik nisbati || Birgalik.
+O: Harakat boshqa shaxs vositasida bajariladigan nisbat? || orttirma; orttirma nisbat || Orttirma.
+O: Maxsus qo'shimchasiz nisbat? || aniq; aniq nisbat || Aniq.
+O: Birgalik nisbati qo'shimchasini yozing. || sh; -sh; ish; -ish; -sh/-ish || -sh (-ish).
+O: "Yoz" fe'lini orttirma nisbatda yozing. || yozdir || Yozdir.
+O: "Yoz" fe'lini majhul nisbatda yozing. || yozil || Yozil.
+O: "Ko'r" fe'lini birgalik nisbatda yozing. || ko'rish || Ko'rish.
+O: "Kul" fe'lini orttirma nisbatda yozing. || kuldir || Kuldir.
+O: "O'qi" fe'lini orttirma nisbatda yozing. || o'qit || O'qit.
+O: "Yur" fe'lini orttirma nisbatda yozing. || yurgiz || Yurgiz.
+O: "Chiq" fe'lini orttirma nisbatda yozing. || chiqar || Chiqar.
+O: "Uy qurildi" gapidagi fe'l qaysi nisbatda? || majhul || Majhul.
+O: "U kiyindi" gapidagi fe'l qaysi nisbatda? || o'zlik || O'zlik.
+O: "Ular so'rashdi" gapidagi fe'l qaysi nisbatda? || birgalik || Birgalik.
+O: "Ona bolani uxlatdi" gapidagi fe'l qaysi nisbatda? || orttirma || Orttirma.
+O: "Bola xat yozdi" gapidagi fe'l qaysi nisbatda? || aniq || Aniq.
+O: Nisbat qo'shimchalari qaysi qo'shimchalar turiga kiradi? || shakl yasovchi || Shakl yasovchi.

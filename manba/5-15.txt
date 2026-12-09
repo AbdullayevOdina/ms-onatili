@@ -1,0 +1,75 @@
+@id 5-15
+@goal Jadid adabiyoti (Behbudiy, Avloniy, Fitrat, Cho'lpon, Qodiriy, Hamza) va XX asr o'zbek adabiyoti (Oybek, G'afur G'ulom, Hamid Olimjon, Abdulla Qahhor, Zulfiya, Said Ahmad, Erkin Vohidov, Abdulla Oripov, O'tkir Hoshimov) vakillari va asarlarini o'rganish.
+@fakt Mahmudxo'ja Behbudiyning **“Padarkush”** asari birinchi o'zbek dramasi hisoblanadi; u 1914 yilda sahnaga qo'yilgan.
+## 1. Jadidchilik
+**Jadidchilik** (“jadid” — yangi) — XIX asr oxiri — XX asr boshida Turkistondagi **ma'rifatparvarlik** harakati. Maqsadi: **yangi usul maktablari**, matbuot, teatr orqali xalqni **ilm-ma'rifatga** chorlash, millat ozodligi.
+## 2. Jadid adiblari
+**Mahmudxo'ja Behbudiy** — **“Padarkush”** (birinchi o'zbek dramasi, 1911).
+**Abdulla Avloniy** — **“Turkiy guliston yoxud axloq”** darsligi; “Ilm — hayot, ilm — najot” g'oyasi.
+**Abdurauf Fitrat** — **“Abulfayzxon”** (tragediya), “Hind ixtilolchilari”, “Qiyomat”.
+**Abdulhamid Cho'lpon** — **“Kecha va kunduz”** (roman), she'rlar (“Buzilgan o'lkaga”, “Go'zal”).
+**Abdulla Qodiriy** — **“O'tkan kunlar”** (birinchi o'zbek romani), **“Mehrobdan chayon”**, “Obid ketmon”.
+**Hamza Hakimzoda Niyoziy** — “Boy ila xizmatchi”, “Maysaraning ishi”.
+**Qatag'on**: 1937–1938-yillarda **Qodiriy, Cho'lpon, Fitrat** va boshqa ko'plab adiblar otib o'ldirilgan; ular keyinchalik oqlangan.
+## 3. XX asr o'rtalari
+**Oybek** — **“Navoiy”** (roman), **“Qutlug' qon”**. **G'afur G'ulom** — **“Shum bola”** (qissa), “Sen yetim emassan” (she'r). **Hamid Olimjon** — **“Zaynab va Omon”, “Oygul bilan Baxtiyor”** (dostonlar). **Zulfiya** — shoira, Hamid Olimjonning rafiqasi. **Abdulla Qahhor** — **“Sarob”** (roman), **“Sinchalak”** (qissa), “O'tmishdan ertaklar”, hikoyalar (“Anor”, “O'g'ri”), komediyalar. **Said Ahmad** — **“Ufq”** (trilogiya), **“Kelinlar qo'zg'oloni”** (komediya).
+## 4. XX asr ikkinchi yarmi
+**Erkin Vohidov** — **“Ruhlar isyoni”** (doston), “O'zbegim” qasidasi. **Abdulla Oripov** — **“O'zbekiston”** she'ri, O'zbekiston Respublikasi **Davlat madhiyasi** matni muallifi. **O'tkir Hoshimov** — **“Dunyoning ishlari”, “Ikki eshik orasi”, “Tushda kechgan umrlar”**. **Xudoyberdi To'xtaboyev** — **“Sariq devni minib”**. **Chingiz Aytmatov** (qirg'iz adibi, o'zbek tiliga ko'p tarjima qilingan) — “Oq kema”, “Qiyomat”.
+## 5. Esda tuting
+Jadidlar — ma'rifat va ozodlik; Qodiriy — birinchi roman; Behbudiy — birinchi drama; Abdulla Oripov — Davlat madhiyasi matni.
+E: Birinchi o'zbek romani muallifi? || Abdulla Qodiriy. || Qodiriy
+E: “Padarkush” muallifi? || Mahmudxo'ja Behbudiy. || Behbudiy
+E: “Shum bola” muallifi? || G'afur G'ulom. || G'afur G'ulom
+E: Davlat madhiyasi matni muallifi? || Abdulla Oripov. || Abdulla Oripov
+E: “Navoiy” romani muallifi? || Oybek. || Oybek
+E: “Jadid” so'zi ma'nosi? || Yangi. || yangi
+M: “Jadid” so'zining ma'nosi? || yangi || eski || ilm || ozod || Jadid.
+M: Jadidchilik harakatining asosiy maqsadi? || ilm-ma'rifat va yangi usul maktablari || savdoni rivojlantirish || urush || eski tartibni saqlash || Ma'rifat.
+M: “Padarkush” muallifi? || Mahmudxo'ja Behbudiy || Abdulla Avloniy || Fitrat || Hamza || Behbudiy.
+M: “Turkiy guliston yoxud axloq” muallifi? || Abdulla Avloniy || Behbudiy || Cho'lpon || Qodiriy || Avloniy.
+M: “Abulfayzxon” tragediyasi muallifi? || Abdurauf Fitrat || Cho'lpon || Hamza || Oybek || Fitrat.
+M: “Kecha va kunduz” muallifi? || Cho'lpon || Qodiriy || Oybek || Qahhor || Cho'lpon.
+M: “Mehrobdan chayon” muallifi? || Abdulla Qodiriy || Cho'lpon || Oybek || Said Ahmad || Qodiriy.
+M: Birinchi o'zbek romani? || “O'tkan kunlar” || “Mehrobdan chayon” || “Kecha va kunduz” || “Navoiy” || Qodiriy.
+M: Qodiriy, Cho'lpon, Fitrat qaysi yillarda qatag'on qilingan? || 1937–1938 || 1917–1918 || 1941–1945 || 1991–1992 || Qatag'on.
+M: “Navoiy” romani muallifi? || Oybek || Qodiriy || Abdulla Qahhor || Hamid Olimjon || Oybek.
+M: “Qutlug' qon” muallifi? || Oybek || G'afur G'ulom || Said Ahmad || Cho'lpon || Oybek.
+M: “Shum bola” muallifi? || G'afur G'ulom || Abdulla Qahhor || Oybek || Xudoyberdi To'xtaboyev || G'afur G'ulom.
+M: “Sen yetim emassan” she'ri muallifi? || G'afur G'ulom || Hamid Olimjon || Zulfiya || Erkin Vohidov || G'afur G'ulom.
+M: “Zaynab va Omon” dostoni muallifi? || Hamid Olimjon || G'afur G'ulom || Oybek || Abdulla Oripov || Hamid Olimjon.
+M: “Oygul bilan Baxtiyor” muallifi? || Hamid Olimjon || Zulfiya || Cho'lpon || Mashrab || Doston.
+M: Hamid Olimjonning rafiqasi, shoira? || Zulfiya || Nodira || Uvaysiy || Halima Xudoyberdiyeva || Zulfiya.
+M: “Sarob” romani muallifi? || Abdulla Qahhor || Abdulla Qodiriy || Said Ahmad || Oybek || Qahhor.
+M: “Sinchalak” qissasi muallifi? || Abdulla Qahhor || O'tkir Hoshimov || Said Ahmad || G'afur G'ulom || Qahhor.
+M: “Ufq” trilogiyasi muallifi? || Said Ahmad || Oybek || Abdulla Qahhor || Erkin Vohidov || Said Ahmad.
+M: “Kelinlar qo'zg'oloni” komediyasi muallifi? || Said Ahmad || Sharof Boshbekov || Abdulla Qahhor || Hamza || Said Ahmad.
+M: “Ruhlar isyoni” dostoni muallifi? || Erkin Vohidov || Abdulla Oripov || Hamid Olimjon || Cho'lpon || Vohidov.
+M: O'zbekiston Davlat madhiyasi matni muallifi? || Abdulla Oripov || Erkin Vohidov || G'afur G'ulom || Zulfiya || Oripov.
+M: “Dunyoning ishlari” muallifi? || O'tkir Hoshimov || Said Ahmad || Abdulla Qahhor || Oybek || Hoshimov.
+M: “Ikki eshik orasi” muallifi? || O'tkir Hoshimov || Tog'ay Murod || Murod Muhammad Do'st || Erkin A'zam || Hoshimov.
+M: “Sariq devni minib” muallifi? || Xudoyberdi To'xtaboyev || G'afur G'ulom || Abdulla Qahhor || Erkin Vohidov || To'xtaboyev.
+M: “Boy ila xizmatchi” muallifi? || Hamza || Fitrat || Behbudiy || Cho'lpon || Hamza.
+M: Qaysi adib jadidlarga mansub? || Abdulla Avloniy || Abdulla Oripov || Erkin Vohidov || O'tkir Hoshimov || XX asr boshi.
+M: Qaysi juftlik to'g'ri? || Oybek — “Navoiy” || Qodiriy — “Sarob” || Cho'lpon — “Shum bola” || Qahhor — “O'tkan kunlar” || Moslik.
+M: Qaysi juftlik noto'g'ri? || Fitrat — “O'tkan kunlar” || Qodiriy — “O'tkan kunlar” || Cho'lpon — “Kecha va kunduz” || Behbudiy — “Padarkush” || Xato.
+M: “O'zbegim” qasidasi muallifi? || Erkin Vohidov || Abdulla Oripov || Cho'lpon || Hamid Olimjon || Vohidov.
+O: “Jadid” so'zining ma'nosini yozing. || yangi || Yangi.
+O: Birinchi o'zbek romani muallifining familiyasini yozing. || Qodiriy; qodiriy || Qodiriy.
+O: “Padarkush” muallifining familiyasini yozing. || Behbudiy; behbudiy || Behbudiy.
+O: “Kecha va kunduz” muallifining taxallusini yozing. || Cho'lpon; cho'lpon || Cho'lpon.
+O: “Abulfayzxon” muallifining taxallusini yozing. || Fitrat; fitrat || Fitrat.
+O: “Turkiy guliston yoxud axloq” muallifining familiyasini yozing. || Avloniy; avloniy || Avloniy.
+O: “Navoiy” romani muallifining taxallusini yozing. || Oybek; oybek || Oybek.
+O: “Shum bola” muallifini yozing. || G'afur G'ulom; g'afur g'ulom || G'afur G'ulom.
+O: “Zaynab va Omon” muallifini yozing. || Hamid Olimjon; hamid olimjon || Hamid Olimjon.
+O: “Sarob” muallifini yozing. || Abdulla Qahhor; Qahhor; abdulla qahhor; qahhor || Abdulla Qahhor.
+O: “Ufq” muallifini yozing. || Said Ahmad; said ahmad || Said Ahmad.
+O: “Ruhlar isyoni” muallifini yozing. || Erkin Vohidov; Vohidov; erkin vohidov; vohidov || Erkin Vohidov.
+O: Davlat madhiyasi matni muallifini yozing. || Abdulla Oripov; Oripov; abdulla oripov; oripov || Abdulla Oripov.
+O: “Dunyoning ishlari” muallifini yozing. || O'tkir Hoshimov; Hoshimov; o'tkir hoshimov; hoshimov || O'tkir Hoshimov.
+O: Qatag'on qaysi yillarda avjiga chiqqan? (yillarni tire bilan) || 1937–1938; 1937-1938 || 1937–1938.
+O: “Mehrobdan chayon” muallifining familiyasini yozing. || Qodiriy; qodiriy || Qodiriy.
+O: Hamid Olimjonning rafiqasi bo'lgan shoira kim? || Zulfiya; zulfiya || Zulfiya.
+O: “Sariq devni minib” muallifining familiyasini yozing. || To'xtaboyev; to'xtaboyev || To'xtaboyev.
+O: Jadidlar qanday maktablar ochgan? (ikki so'z) || yangi usul; usuli jadid; yangi usul maktablari || Yangi usul maktablari.
+O: “Qutlug' qon” muallifining taxallusini yozing. || Oybek; oybek || Oybek.

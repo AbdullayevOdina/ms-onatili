@@ -1,0 +1,74 @@
+@id 2-16
+@goal Atoqli va turdosh otlarni farqlash, kishi ismi-familiyasi, laqab, taxallus, hayvon nomlari, asar va tashkilot nomlarida bosh harf imlosini to'g'ri qo'llash.
+## 1. Atoqli va turdosh otlar
+**Turdosh ot** — bir xil narsalarning umumiy nomi: **bola, shahar, daryo, it, kitob**. Kichik harf bilan yoziladi.
+**Atoqli ot** — yakka narsaning maxsus nomi: **Aziz, Samarqand, Amudaryo, Olapar**. **Bosh harf** bilan yoziladi.
+## 2. Kishi nomlari
+**Ism, familiya, otasining ismi** bosh harf bilan: **Alisher Navoiy, Abdulla Qodiriy, Aziza Karimova**.
+**Taxallus** va **laqab**lar ham bosh harf bilan: **Cho'lpon, Oybek, Hamza, Zulfiya**.
+**-jon, -xon, -bek, -oy** qo'shilgan ismlar qo'shib yoziladi: **Azizjon, Lolaxon, Sardorbek**.
+## 3. Hayvon nomlari va laqablari
+Hayvon **turi** — kichik harf: **it, mushuk, ot**. Hayvonning **laqabi** — bosh harf: **Olapar, Mosh, G'irko'k, Momiq**.
+## 4. Asar, gazeta, tashkilot nomlari
+**Asar, kitob, gazeta, jurnal nomlari** — qo'shtirnoqda, birinchi so'zi bosh harf bilan: **"O'tkan kunlar", "Shum bola", "Gulxan" jurnali**.
+**Tashkilot nomlarida** birinchi so'z bosh harf bilan: **O'zbekiston Respublikasi Oliy Majlisi, Toshkent davlat universiteti**.
+## 5. Bayram va tarixiy sanalar
+Bayram nomlarida birinchi so'z bosh harf bilan: **Mustaqillik kuni, Navro'z, Xotira va qadrlash kuni, Yangi yil**.
+## 6. Turdosh otning atoqliga o'tishi
+Turdosh ot ism sifatida kelsa, bosh harf bilan yoziladi: **lola** (gul) — **Lola** (qiz ismi); **sher** (hayvon) — **Sherzod**; **bahor** — **Bahor** (ism).
+E: "Daryo" va "Amudaryo" qanday otlar? || Daryo — turdosh; Amudaryo — atoqli. || turdosh; atoqli
+E: Itning laqabi qanday yoziladi? || Bosh harf bilan: Olapar. || bosh harf
+E: Asar nomi qanday yoziladi? || Qo'shtirnoqda, bosh harf bilan: "Shum bola". || "Shum bola"
+E: "Aziz + jon" qanday yoziladi? || Qo'shib: Azizjon. || Azizjon
+E: "Mustaqillik kuni" qanday yoziladi? || Birinchi so'z bosh harf bilan. || Mustaqillik kuni
+E: "Lola ochildi" va "Lola keldi" — farqi? || Birinchisi gul (turdosh), ikkinchisi ism (atoqli). || turdosh; atoqli
+M: Yakka narsaning maxsus nomi? || atoqli ot || turdosh ot || sifat || fe'l || Atoqli.
+M: Bir xil narsalarning umumiy nomi? || turdosh ot || atoqli ot || olmosh || son || Turdosh.
+M: Atoqli otlar qanday harf bilan yoziladi? || bosh harf || kichik harf || faqat katta harflar bilan || qo'shtirnoqda || Bosh.
+M: Qaysi so'z atoqli ot? || Samarqand || shahar || daryo || tog' || Joy nomi.
+M: Qaysi so'z turdosh ot? || mushuk || Momiq || Olapar || Toshkent || Umumiy nom.
+M: Qaysi so'z to'g'ri yozilgan? || Alisher Navoiy || alisher navoiy || Alisher navoiy || alisher Navoiy || Bosh harf.
+M: Qaysi so'z to'g'ri yozilgan? || Azizjon || Aziz-jon || Aziz jon || azizjon || Qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || Lolaxon || Lola-xon || Lola xon || lolaxon || Qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || Sardorbek || Sardor-bek || Sardor bek || sardorbek || Qo'shib.
+M: Hayvon laqabi qanday yoziladi? || bosh harf bilan || kichik harf bilan || qo'shtirnoqda || chiziqcha bilan || Olapar.
+M: Qaysi gapda hayvon laqabi to'g'ri yozilgan? || Bizning itimiz Olapar. || Bizning itimiz olapar. || Bizning Itimiz Olapar. || Bizning itimiz "olapar". || Laqab — bosh harf.
+M: Asar nomi qanday yoziladi? || qo'shtirnoqda, bosh harf bilan || kichik harf bilan || qavs ichida || chiziqcha bilan || "Shum bola".
+M: Qaysi asar nomi to'g'ri yozilgan? || "O'tkan kunlar" || "o'tkan kunlar" || O'tkan kunlar || "O'tkan Kunlar" || Birinchi so'z bosh harf.
+M: Qaysi jurnal nomi to'g'ri yozilgan? || "Gulxan" jurnali || Gulxan jurnali || "gulxan" jurnali || "Gulxan" Jurnali || Qo'shtirnoq.
+M: Tashkilot nomida qaysi so'z bosh harf bilan yoziladi? || birinchi so'z (va atoqli otlar) || hamma so'zlar || oxirgi so'z || hech qaysi || Toshkent davlat universiteti.
+M: Qaysi nom to'g'ri yozilgan? || Toshkent davlat universiteti || Toshkent Davlat Universiteti || toshkent davlat universiteti || Toshkent davlat Universiteti || Birinchi so'z.
+M: Qaysi bayram nomi to'g'ri yozilgan? || Mustaqillik kuni || mustaqillik kuni || Mustaqillik Kuni || mustaqillik Kuni || Birinchi so'z.
+M: Qaysi bayram nomi to'g'ri yozilgan? || Navro'z || navro'z || NAVRO'Z || Navro'Z || Bosh harf.
+M: Qaysi so'z taxallus? || Cho'lpon || cho'pon || yulduz || shoir || Abdulhamid Sulaymon o'g'li.
+M: Qaysi gapda "lola" turdosh ot? || Bog'da lola ochildi. || Lola maktabga bordi. || Lola a'lo baho oldi. || Lola bilan o'ynadik. || Gul.
+M: Qaysi gapda "Lola" atoqli ot? || Lola darsga keldi. || Dalada lola ko'p. || Qizil lola terdim. || Lola gullari ochildi. || Ism.
+M: Qaysi qatorda faqat atoqli otlar? || Buxoro, Zarafshon, Aziza || shahar, daryo, qiz || it, mushuk, ot || kitob, daftar, ruchka || Maxsus nomlar.
+M: Qaysi qatorda faqat turdosh otlar? || tog', daryo, shahar || Toshkent, Chirchiq || Olapar, Momiq || Aziz, Lola || Umumiy nomlar.
+M: "Sher" so'zidan yasalgan ism? || Sherzod || sherlar || sherdek || sheri || Atoqli.
+M: Familiya qanday yoziladi? || bosh harf bilan || kichik harf bilan || qo'shtirnoqda || qisqartirib || Karimova.
+M: "Abdulla Qodiriy" — bu? || adibning ismi va taxallusi || turdosh ot || kitob nomi || shahar nomi || Atoqli.
+M: Qaysi so'z kichik harf bilan yoziladi? || ot (hayvon turi) || G'irko'k || Mosh || Momiq || Tur nomi.
+M: "Yangi yil" bayram nomi qanday yoziladi? || Yangi yil || yangi yil || Yangi Yil || YANGI YIL || Birinchi so'z.
+M: Qaysi gapda bosh harf xatosi bor? || men samarqandda yashayman. || Men Samarqandda yashayman. || Ukam Toshkentga bordi. || Aziz kitob o'qidi. || Gap boshi va shahar.
+M: "Shum bola" — bu? || asar nomi || shahar || hayvon laqabi || bayram || G'afur G'ulom qissasi.
+O: Yakka narsaning maxsus nomi qanday ataladi? || atoqli ot; atoqli || Atoqli ot.
+O: Bir xil narsalarning umumiy nomi qanday ataladi? || turdosh ot; turdosh || Turdosh ot.
+O: Atoqli otlar qanday harf bilan yoziladi? || bosh; bosh harf || Bosh harf.
+O: "Aziz" ismiga -jon qo'shib yozing. || Azizjon || Azizjon.
+O: "Lola" ismiga -xon qo'shib yozing. || Lolaxon || Lolaxon.
+O: "Sardor" ismiga -bek qo'shib yozing. || Sardorbek || Sardorbek.
+O: Asar nomlari qanday belgi ichida yoziladi? || qo'shtirnoq; qo'shtirnoqda || Qo'shtirnoq.
+O: "Bog'da lola ochildi" gapida "lola" qanday ot? || turdosh || Turdosh.
+O: "Lola darsga keldi" gapida "Lola" qanday ot? || atoqli || Atoqli.
+O: "Daryo" so'zi qanday ot? || turdosh || Turdosh.
+O: "Amudaryo" so'zi qanday ot? || atoqli || Atoqli.
+O: "mustaqillik kuni" bayram nomini to'g'ri yozing. || Mustaqillik kuni || Mustaqillik kuni.
+O: "toshkent davlat universiteti" nomini to'g'ri yozing. || Toshkent davlat universiteti || Toshkent davlat universiteti.
+O: "o'tkan kunlar" asar nomini qo'shtirnoq bilan to'g'ri yozing. || "O'tkan kunlar" || "O'tkan kunlar".
+O: Itning laqabiga misol yozing (bosh harf bilan). || Olapar; Bo'ribosar; Qoplon; Bahodir; Tarzan; Reks || Olapar.
+O: Hayvon turi (masalan, mushuk) qanday harf bilan yoziladi? || kichik; kichik harf || Kichik harf.
+O: Kishi ismidan keyin keladigan familiya qanday harf bilan yoziladi? || bosh; bosh harf || Bosh harf.
+O: Abdulhamid Sulaymon o'g'lining taxallusi? || Cho'lpon || Cho'lpon.
+O: "Sher" so'zidan ism yasang (-zod bilan). || Sherzod || Sherzod.
+O: "navro'z" bayram nomini to'g'ri yozing. || Navro'z || Navro'z.

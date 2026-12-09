@@ -1,0 +1,68 @@
+@id 4-22
+@goal “Yashamoq”ning 2-qismi (141–281 bet): ocharchilik yillari, Youqing va Chunsheng fojiasi, Madaniy inqilob, Fengxia va Erxi, Jiazhen va Kugenning o'limi hamda Fuguining ho'kizi orqali “yashash” falsafasini o'rganish.
+@fakt Yu Xua yozuvchilikdan oldin besh yil **tish shifokori** bo'lib ishlagan; “Yashamoq” uning eng ko'p tarjima qilingan asari.
+## 1. Ocharchilik va Youqing
+Jiazhen **suyak kasalligi**ga chalinadi. **Ocharchilik** yillari oila zo'rg'a jon saqlaydi. **Youqing** maktabda **yugurish** musobaqalarida g'olib. **Tuman boshlig'i**ning xotini tug'ruqda ko'p qon yo'qotadi; maktab o'quvchilari **qon topshirishga** chaqiriladi. Youqingdan **haddan ortiq qon** olinadi va u **halok bo'ladi**. Tuman boshlig'i — Fuguining frontdagi do'sti **Chunsheng** bo'lib chiqadi.
+## 2. Madaniy inqilob va Chunsheng
+**Madaniy inqilob**da Chunsheng “**kapitalistik yo'lchi**” deb **ta'qibga** uchraydi. U Fugui uyiga keladi; Jiazhen unga: “**Sen bizga bir jon qarzdorsan, yashashing kerak**”, deydi. Ammo Chunsheng **o'z joniga qasd** qiladi.
+## 3. Fengxia va Erxi
+Brigada boshlig'i yordamida **Fengxia** shahardagi yuk tashuvchi — **bo'yni qiyshiq** **Erxi**ga turmushga chiqadi. Erxi mehribon er bo'ladi. Fengxia **tug'ruqda** ko'p qon yo'qotib — Youqing o'lgan **kasalxona**da — **vafot etadi**; o'g'li **Kugen** tug'iladi. Ko'p o'tmay **Jiazhen** ham olamdan o'tadi.
+## 4. Erxi va Kugen
+Erxi qurilishda **beton plitalar** ostida qolib **halok bo'ladi**. Fugui nevarasi **Kugen**ni qishloqqa olib ketadi. Kugen kasal bo'lganda, Fugui unga ko'p **dukkak (loviya)** pishiradi; och qolgan bola haddan ortiq yeb **vafot etadi**.
+## 5. Ho'kiz Fugui
+Yolg'iz qolgan Fugui **so'yilish** arafasidagi **keksa ho'kiz**ni sotib oladi va uni ham **“Fugui”** deb ataydi. Haydash paytida u ho'kizni “aldab”, **Jiazhen, Youqing, Fengxia, Erxi, Kugen** ham ishlayapti deb gapiradi. Fugui shikoyatsiz yashaydi: hayot — **yashashning o'zi** uchun. Hikoyachi kech kirganda cholni tark etadi.
+E: Youqing qanday halok bo'ladi? || Qon topshirayotganda haddan ortiq qon olinib. || qon topshirib
+E: Tuman boshlig'i kim bo'lib chiqadi? || Chunsheng. || Chunsheng
+E: Fengxia kimga turmushga chiqadi? || Erxiga. || Erxi
+E: Fengxianing o'g'li kim? || Kugen. || Kugen
+E: Fugui ho'kizni qanday ataydi? || Fugui. || Fugui
+M: Jiazhen qanday kasallikka chalinadi? || suyak kasalligi || ko'rlik || bezgak || yurak xastaligi || Og'ir dard.
+M: Youqing maktabda nimada g'olib? || yugurishda || kurashda || matematikada || qo'shiqda || Chaqqon bola.
+M: Qon kimga kerak bo'ladi? || tuman boshlig'ining xotiniga || Jiazhenga || Fengxiaga || Erxiga || Tug'ruqda qon yo'qotgan.
+M: Youqingning o'limiga sabab? || haddan ortiq qon olinishi || kasallik || urush || ochlik || Shifokorlar beparvoligi.
+M: Tuman boshlig'i kim bo'lib chiqadi? || Chunsheng || Long Er || Erxi || Lao Quan || Frontdagi do'st.
+M: Madaniy inqilobda Chunshengga qanday ayb qo'yiladi? || kapitalistik yo'lchi || pomeshchik || josus || qimorboz || Ta'qib.
+M: Jiazhen Chunshengga nima deydi? || bizga bir jon qarzdorsan, yashashing kerak || ket bu yerdan || seni kechirdim || seni o'ldiraman || Kechirim va talab.
+M: Chunshengning taqdiri? || o'z joniga qasd qiladi || qamoqda o'ladi || chet elga ketadi || Fugui bilan yashaydi || Fojia.
+M: Fengxiani Erxi bilan kim tanishtiradi? || brigada boshlig'i || Chunsheng || Jiazhen || Long Er || Sovchilik.
+M: Erxining tashqi belgisi? || bo'yni qiyshiq || ko'r || cho'loq || soqov || Qiyshiq bo'yin.
+M: Erxi qayerda ishlaydi? || shaharda yuk tashuvchi || qishloqda dehqon || maktabda || armiyada || Hammol.
+M: Erxi qanday er bo'ladi? || mehribon || zolim || ichkilikboz || qimorboz || Fengxiani ardoqlaydi.
+M: Fengxia qanday vafot etadi? || tug'ruqda qon yo'qotib || ochlikdan || isitmadan || baxtsiz hodisada || Youqing o'lgan kasalxonada.
+M: Fengxiadan qolgan farzand? || Kugen || Youqing || Erxi || Chunsheng || O'g'il.
+M: Fengxiadan keyin kim vafot etadi? || Jiazhen || Fugui || Long Er || Kugen || Ona.
+M: Erxi qanday halok bo'ladi? || beton plitalar ostida qolib || suvga cho'kib || kasallikdan || urushda || Qurilishda.
+M: Erxidan keyin Kugenni kim boqadi? || Fugui || Chunsheng || qo'shnilar || bolalar uyi || Bobosi.
+M: Kugen qanday vafot etadi? || ko'p loviya yeb || isitmadan || suvga tushib || ilondan || Ochlikdan keyin.
+M: Kugenga ovqatni kim pishiradi? || Fugui || Jiazhen || Erxi || qo'shni || Bobosi.
+M: Fugui qanday ho'kiz sotib oladi? || so'yilish arafasidagi keksa ho'kiz || yosh buqa || sigir || ot || Rahm qilib.
+M: Ho'kizning ismi? || Fugui || Kugen || Youqing || Erxi || O'z ismi.
+M: Fugui ho'kizni qanday aldaydi? || boshqa ho'kizlar ham ishlayapti deb || ovqat va'da qilib || urib || kuylab emas || Oila a'zolari ismlarini aytadi.
+M: Fugui hayotga qanday munosabatda? || shikoyatsiz, sabr bilan || g'azab bilan || nafrat bilan || loqayd || Yashashning qadri.
+M: Hikoyachi cholni qachon tark etadi? || kech kirganda || ertalab || tushda || yil o'tib || Kechki manzara.
+M: Romanning asosiy g'oyasi? || inson yashash uchun yashaydi || boylik baxt keltiradi || urush zarur || qimor foydali || Hayot falsafasi.
+M: Romanda nechta yaqinini Fugui yo'qotadi? || barcha yaqinlarini || hech kimni || faqat xotinini || faqat o'g'lini || Yolg'iz qoladi.
+M: Madaniy inqilob nimani anglatadi? || XX asr Xitoyidagi siyosiy ta'qiblar davri || urush || bayram || dehqonchilik usuli || Tarixiy fon.
+M: Romanni ekranlashtirgan rejissyor? || Chjan Imou || Kurosava || Spilberg || Bondarchuk || 1994.
+M: Youqing va Fengxia qayerda vafot etgan? || bir kasalxonada || uyda || dalada || maktabda || Taqdir takrori.
+M: Fugui hikoyasi qanday ohangda? || sodda, vazmin || hazil-mutoyiba || patetik || g'azabli || Vazmin hikoya.
+O: Qon topshirib halok bo'lgan o'g'il? || Youqing || Maktab o'quvchisi.
+O: Tuman boshlig'i? || Chunsheng || Frontdoshi.
+O: Chunsheng qaysi davrda ta'qib qilinadi? || Madaniy inqilob || Siyosiy kampaniya.
+O: Jiazhen kasalligi? || suyak kasalligi; suyak || Og'ir dard.
+O: Fengxianing eri? || Erxi || Qiyshiq bo'yin.
+O: Erxining nuqsoni? || bo'yni qiyshiq; qiyshiq bo'yin || Tashqi belgi.
+O: Erxining kasbi? || yuk tashuvchi; hammol || Shaharda.
+O: Fengxia qanday vafot etadi? || tug'ruqda; tug'ruq || Qon yo'qotib.
+O: Fengxianing o'g'li? || Kugen || Nevara.
+O: Erxi nima ostida qoladi? || beton plitalar; plitalar; beton || Qurilish.
+O: Kugen ko'p yeb qo'ygan ovqat? || loviya; dukkak || Ochlikdan keyin.
+O: Fugui sotib olgan hayvon? || ho'kiz || Keksa.
+O: Ho'kizga berilgan ism? || Fugui || O'z ismi.
+O: Youqing qaysi sport turida g'olib? || yugurish || Chaqqon.
+O: Chunsheng qanday o'ladi? || o'z joniga qasd qiladi; o'zini o'ldiradi || Fojia.
+O: Fengxiani turmushga uzatishda vositachi? || brigada boshlig'i || Sovchi.
+O: Kugenni oxirida kim boqadi? || Fugui; bobosi || Bobo.
+O: Romanning muallifi? || Yu Xua || Xitoy.
+O: Fugui ho'kizni qanday holatdan qutqaradi? || so'yilishdan; so'yish || Rahm.
+O: Fuguining hayot falsafasi: inson nima uchun yashaydi? || yashash uchun; yashash || G'oya.

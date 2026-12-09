@@ -1,0 +1,77 @@
+@id 18
+@goal O'zbek tilida so'z yasash usullarini — affiksatsiya (qo'shimcha qo'shish), kompozitsiya (so'z qo'shish), juftlash, takrorlash, qisqartma va konversiyani (bir turkumdan boshqasiga o'tish) farqlash.
+## 1. So'z yasalishi
+Yasama so'z — mavjud so'zdan ma'lum usul bilan hosil qilingan yangi so'z: **ishchi, gulzor, belbog', qisqartma BMT**.
+Yasalish uchun asos bo'lgan so'z **yasovchi asos** deyiladi: **ishchi** ← **ish**.
+## 2. Affiksatsiya (qo'shimcha qo'shish) usuli
+Eng sermahsul usul: asosga **so'z yasovchi qo'shimcha** qo'shiladi: **ish → ishchi**, **bil → bilim**, **tuz → tuzla**, **aql → aqlli**.
+Prefiks bilan yasalishi ham shu usulga kiradi: **odob → beodob**, **tanish → notanish**, **hosil → serhosil**.
+## 3. Kompozitsiya (so'z qo'shish) usuli
+Ikki mustaqil so'zning birikib, bir tushuncha bildirishi: **bel + bog' → belbog'**, **osh + qozon → oshqozon**, **kun + boqar → kungaboqar**, **ko'z + oynak → ko'zoynak**.
+Qo'shma so'zlar qo'shib yoki ajratib yoziladi: **toshbaqa, oshqozon** — qo'shib; **olib kelmoq, sotib olmoq** — ajratib (qo'shma fe'l).
+## 4. Juftlash va takrorlash usullari
+**Juftlash**: ma'nodosh, zid yoki yaqin ma'noli so'zlarni juftlash: **ota-ona, oldi-berdi, qozon-tovoq, kiyim-kechak**. Chiziqcha bilan yoziladi.
+**Takrorlash**: so'zni takrorlash: **katta-katta, uy-uy, sekin-sekin, oppoq** (qisman takror). To'liq takror chiziqcha bilan yoziladi.
+## 5. Qisqartma (abbreviatsiya)
+So'z birikmasini qisqartirib yangi so'z hosil qilish: **BMT** (Birlashgan Millatlar Tashkiloti), **OTM** (oliy ta'lim muassasasi), **ToshDU**.
+Bosh harflardan tuzilgan qisqartmalar bosh harf bilan yoziladi; qo'shimcha chiziqchasiz qo'shiladi: **BMTga**, **OTMlar**.
+## 6. Konversiya (so'z turkumining o'zgarishi)
+So'z hech qanday qo'shimchasiz boshqa turkumga o'tadi: **yaxshi** (sifat) **→ yaxshilar** (ot: yaxshilarga ergash); **kuz** (ot) **→ kuz** kelishi; **oq** (sifat) **→ oqni qoradan ajratmoq** (ot).
+Sifatdoshning otlashishi ham shunga kiradi: **o'qiganlar**, **kelganlar** (kim?).
+Testda: "qaysi usul bilan yasalgan" deyilsa, so'z tarkibini tekshiring: qo'shimcha bormi (affiksatsiya), ikki o'zak bormi (kompozitsiya), chiziqcha bormi (juftlash/takror), bosh harflarmi (qisqartma).
+E: "Belbog'" qaysi usulda yasalgan? || Ikki so'z birikkan — kompozitsiya (so'z qo'shish). || kompozitsiya
+E: "Ishchi" qaysi usulda yasalgan? || ish + -chi — affiksatsiya. || affiksatsiya
+E: "Ota-ona" qaysi usulda yasalgan? || Juftlash. || juftlash
+E: "Sekin-sekin" qaysi usulda yasalgan? || Takrorlash. || takrorlash
+E: "BMT" qaysi usulda yasalgan? || Qisqartma (abbreviatsiya). || qisqartma
+E: "Yaxshilarga ergash" gapidagi "yaxshilar" qanday yasalgan? || Sifat otga o'tgan — konversiya. || konversiya
+M: Eng sermahsul so'z yasash usuli? || affiksatsiya (qo'shimcha qo'shish) || kompozitsiya || qisqartma || konversiya || Qo'shimcha orqali.
+M: "Oshqozon" qaysi usulda yasalgan? || kompozitsiya || affiksatsiya || juftlash || takrorlash || osh + qozon.
+M: "Bilim" qaysi usulda yasalgan? || affiksatsiya || kompozitsiya || qisqartma || juftlash || bil + -im.
+M: "Kiyim-kechak" qaysi usulda yasalgan? || juftlash || takrorlash || kompozitsiya || qisqartma || Ma'nodosh so'zlar jufti.
+M: "Katta-katta" qaysi usulda yasalgan? || takrorlash || juftlash || kompozitsiya || affiksatsiya || Bir so'z takrorlangan.
+M: "OTM" qaysi usulda yasalgan? || qisqartma || kompozitsiya || affiksatsiya || konversiya || Oliy ta'lim muassasasi.
+M: "Kungaboqar" qaysi usulda yasalgan? || kompozitsiya || affiksatsiya || juftlash || takrorlash || Qo'shma so'z.
+M: "Beodob" qaysi usulda yasalgan? || affiksatsiya (prefiks) || kompozitsiya || juftlash || konversiya || be- + odob.
+M: Qaysi so'z juftlash usulida yasalgan? || oldi-berdi || belbog' || ishchi || BMT || Zid ma'noli juft.
+M: Qaysi so'z takrorlash usulida yasalgan? || uy-uy || ota-ona || toshbaqa || bilim || Bir so'z takrori.
+M: Qaysi so'z kompozitsiya usulida yasalgan? || ko'zoynak || ko'zli || ko'z-qosh || ko'zcha || ko'z + oynak.
+M: Qaysi so'z affiksatsiya usulida yasalgan? || tuzla || tuz-non || tuztuz || tuzbosar || tuz + -la.
+M: "Qozon-tovoq" so'zi qanday yoziladi? || chiziqcha bilan || qo'shib || ajratib || qo'shtirnoqda || Juft so'z.
+M: "BMT" ga jo'nalish kelishigi qo'shimchasi qanday qo'shiladi? || BMTga || BMT-ga || BMT ga || BMTka || Qo'shimcha chiziqchasiz.
+M: So'zning qo'shimchasiz boshqa turkumga o'tishi qanday usul? || konversiya || affiksatsiya || kompozitsiya || juftlash || Turkum almashuvi.
+M: "Oqni qoradan ajratmoq" birikmasidagi "oq" qaysi turkumda? || ot || sifat || ravish || fe'l || Sifat otlashgan.
+M: Qaysi gapda sifatdosh otlashgan? || O'qiganlar o'zib ketadi || O'qigan kitobim yo'qoldi || Kitobni o'qigan bola keldi || O'qigan sari bilasan || Kim? — o'qiganlar.
+M: "Oppoq" qanday yasalgan? || qisman takrorlash || juftlash || kompozitsiya || qisqartma || Oq so'zining qisman takrori.
+M: Yasovchi asos nima? || yangi so'z yasaladigan so'z || qo'shimcha || prefiks || bo'g'in || Ishchi ← ish.
+M: "Ishchi" so'zining yasovchi asosi? || ish || ishch || -chi || ishchi || Ish + -chi.
+M: Qaysi qatorda faqat juft so'zlar berilgan? || ota-ona, oldi-berdi, kiyim-kechak || katta-katta, uy-uy, sekin-sekin || belbog', oshqozon, toshbaqa || ishchi, bilim, tuzla || Juftlash.
+M: Qaysi qatorda faqat qo'shma so'zlar berilgan? || belbog', oshqozon, toshbaqa || ota-ona, oldi-berdi, qozon-tovoq || ishchi, gulzor, bilim || BMT, OTM, ToshDU || Kompozitsiya.
+M: "Gulzor" qaysi usulda yasalgan? || affiksatsiya || kompozitsiya || juftlash || konversiya || gul + -zor.
+M: Qaysi so'z qisqartma? || ToshDU || toshbaqa || tosh-metin || toshloq || Toshkent davlat universiteti.
+M: Qaysi so'zda ikki usul (kompozitsiya va affiksatsiya) birgalikda bor? || ko'zoynakchi || ko'zoynak || ko'zli || ko'z-qosh || ko'z + oynak + -chi.
+M: "Sekin-sekin" so'zi qanday yoziladi? || chiziqcha bilan || qo'shib || ajratib || vergul bilan || Takroriy so'z.
+M: "Aqlli" qaysi turkumni yasagan? || sifat || ot || fe'l || ravish || aql (ot) → aqlli (sifat).
+M: Qaysi so'z yasama emas? || tosh || toshloq || toshbaqa || toshchi || Tub so'z.
+M: "Kelganlarni kutib oldik" gapida "kelganlar" so'zi qaysi turkum vazifasida? || ot || fe'l || sifat || ravish || Otlashgan sifatdosh.
+M: "Ko'zoynak" so'zi qanday yoziladi? || qo'shib || chiziqcha bilan || ajratib || bosh harf bilan || Qo'shma ot.
+O: Qo'shimcha qo'shib so'z yasash usuli qanday ataladi? || affiksatsiya; affiksatsiya usuli; qo'shimcha qo'shish || Affiksatsiya.
+O: Ikki so'zni qo'shib so'z yasash usuli qanday ataladi? || kompozitsiya; so'z qo'shish; kompozitsiya usuli || Kompozitsiya.
+O: "Ota-ona" qaysi usulda yasalgan? || juftlash || Juftlash.
+O: "Sekin-sekin" qaysi usulda yasalgan? || takrorlash; takror || Takrorlash.
+O: "BMT" qaysi usulda yasalgan? || qisqartma; abbreviatsiya; qisqartirish || Qisqartma.
+O: So'zning qo'shimchasiz boshqa turkumga o'tishi nima deyiladi? || konversiya; turkum almashuvi || Konversiya.
+O: "Belbog'" so'zi qaysi ikki so'zdan tuzilgan? (vergul bilan) || bel, bog'; bel bog' || bel, bog'.
+O: "Ishchi" so'zining yasovchi asosini yozing. || ish || Ish.
+O: "Oshqozon" so'zini tashkil etgan ikki so'zni yozing. (vergul bilan) || osh, qozon; osh qozon || osh, qozon.
+O: "Beodob" so'zi qaysi usulda yasalgan? || affiksatsiya; prefiks qo'shish; qo'shimcha qo'shish || Affiksatsiya.
+O: Juft so'zlar qanday belgi bilan yoziladi? || chiziqcha; defis || Chiziqcha.
+O: "BMT" so'ziga jo'nalish kelishigini qo'shib yozing. || BMTga || BMTga.
+O: "Oliy ta'lim muassasasi" birikmasining qisqartmasini yozing. || OTM || OTM.
+O: "Gulzor" so'zining yasovchi qo'shimchasini yozing. || zor; -zor || -zor.
+O: "Oppoq" so'zi qanday takror: to'liq yoki qisman? || qisman || Qisman.
+O: "Ko'zoynak" so'zi qanday yoziladi: qo'shib, ajratib yoki chiziqcha bilan? || qo'shib || Qo'shib.
+O: "Yaxshilarga ergash" gapida "yaxshilar" qaysi turkumda qo'llangan? || ot || Ot.
+O: "Kiyim-kechak" so'zi qaysi usulda yasalgan? || juftlash || Juftlash.
+O: "Tuz" so'zidan fe'l yasang. || tuzla; tuzlamoq || Tuzla.
+O: "Aql" so'zidan -li qo'shimchasi bilan sifat yasang. || aqlli || Aqlli.

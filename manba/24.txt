@@ -1,0 +1,82 @@
+@id 24
+@goal Fe'lning vazifa shakllarini — sifatdosh, ravishdosh va harakat nomini — qo'shimchalari, so'roqlari va gapdagi vazifasiga ko'ra farqlash.
+## 1. Fe'lning vazifa shakllari
+Fe'l kesimdan boshqa vazifalarda kelishi uchun maxsus shakllarga kiradi: **sifatdosh, ravishdosh, harakat nomi**.
+Bu shakllar fe'llik belgilarini saqlaydi (nisbat, bo'lishsizlik, o'timlilik): **kitobni o'qigan bola** — o'qigan o'timli, "kitobni" ni boshqaradi.
+## 2. Sifatdosh
+**Sifatdosh** — fe'lning sifatga xos belgi bildiruvchi shakli: **qanday? qaysi?** so'rog'iga javob beradi.
+Qo'shimchalari: **-gan (-kan, -qan)**, **-yotgan**, **-r (-ar), -mas**, **-digan (-adigan)**, **-uvchi (-vchi)**, **-ajak**.
+Misollar: **o'qigan kitob, kelayotgan poyezd, oqar suv, tinmas mehnat, ishlaydigan odam, o'qiyotgan bola, yozuvchi qalam**.
+Sifatdosh **otlashishi** mumkin: **O'qiganlar ko'p biladi** (kim?). Gapda aniqlovchi, ega, kesim bo'lishi mumkin.
+## 3. Ravishdosh
+**Ravishdosh** — harakatning belgisini, holatini bildiradi: **qanday? qay holda? qachon? nima uchun?**
+Qo'shimchalari: **-b (-ib)**, **-a (-y)**, **-gach (-kach, -qach)**, **-guncha (-kuncha, -quncha)**, **-gani**, **-gudek**, **-may, -masdan**, **-gani sari** (**-gan sari**).
+Misollar: **kulib gapirdi, yugura-yugura keldi, ishni tugatgach dam oldi, kelguncha kutdi, o'qigan sari bildi, gapirmasdan chiqdi**.
+Gapda asosan **hol** vazifasida keladi. **-b (-ib)** ko'makchi fe'l bilan birikib qo'shma fe'l ham hosil qiladi: **o'qib chiqdi**.
+## 4. Harakat nomi
+**Harakat nomi** — harakatning nomini bildiradi, ot kabi turlanadi: **nima?** so'rog'iga javob beradi.
+Qo'shimchalari: **-sh (-ish)**, **-moq**, **-v (-uv)**: **o'qish, yozmoq, yozuv, o'quv**.
+Harakat nomi kelishik va egalik oladi: **o'qishni yaxshi ko'radi, yozishim, sportga qatnashish**. Gapda ega, to'ldiruvchi, kesim bo'ladi: **Kitob o'qish — foydali**.
+## 5. Farqlash usullari
+Otdan oldin kelib, belgisini bildirsa — **sifatdosh**: **kelgan mehmon**.
+Fe'lga bog'lanib, harakatni izohlasa — **ravishdosh**: **kelib ketdi, kulib qaradi**.
+O'zi harakat nomi bo'lib, "nima?"ga javob bersa — **harakat nomi**: **Yugurish foydali**.
+Diqqat: **-ish** birgalik nisbati ham bo'ladi: **ko'rishdi** — fe'l; **ko'rish** (nima?) — harakat nomi.
+## 6. Esse uchun eslatma
+Ravishdosh oborotlari vergul bilan ajratilmaydi, agar gap bo'lagi bo'lib kelsa: **Kitobni o'qib bo'lgach dam oldim.** Murakkab gaplarda sifatdosh oborotlarini to'g'ri bog'lang, aks holda gap mazmuni chalkashadi.
+E: "O'qigan kitob" birikmasida "o'qigan" qanday shakl? || Otga bog'lanib belgi bildiradi — sifatdosh. || sifatdosh
+E: "Kulib gapirdi" gapida "kulib" qanday shakl? || Harakat holati — ravishdosh. || ravishdosh
+E: "Kitob o'qish foydali" gapida "o'qish" qanday shakl? || Nima? — harakat nomi. || harakat nomi
+E: "Ishni tugatgach dam oldi" gapida "tugatgach" qanday shakl? || -gach — ravishdosh. || ravishdosh
+E: "O'qiganlar ko'p biladi" gapida "o'qiganlar" qanday so'z? || Otlashgan sifatdosh. || sifatdosh
+E: "Yozuv" so'zidagi harakat nomi qo'shimchasi? || -uv. || -uv
+M: Fe'lning vazifa shakllari qaysilar? || sifatdosh, ravishdosh, harakat nomi || mayl, zamon, nisbat || ot, sifat, ravish || kelishik, egalik, ko'plik || Uchta shakl.
+M: Sifatdosh qaysi so'roqqa javob beradi? || qanday? qaysi? || nima? || qay holda? || qachon? || Belgi.
+M: Qaysi so'z sifatdosh? || kelayotgan (poyezd) || kelib (ketdi) || kelish (nima?) || kelgach (dam oldi) || -yotgan.
+M: Qaysi so'z ravishdosh? || yugurib || yugurgan || yugurish || yuguruvchi || -ib.
+M: Qaysi so'z harakat nomi? || yozuv || yozgan || yozib || yozgach || -uv.
+M: Qaysi qatorda faqat sifatdosh qo'shimchalari? || -gan, -yotgan, -digan, -uvchi || -b, -a, -gach, -guncha || -sh, -moq, -v || -di, -yap, -sa || Sifatdosh.
+M: Qaysi qatorda faqat ravishdosh qo'shimchalari? || -b, -gach, -guncha, -masdan || -gan, -yotgan, -digan || -sh, -moq, -uv || -dir, -t, -giz || Ravishdosh.
+M: Qaysi qatorda faqat harakat nomi qo'shimchalari? || -sh, -moq, -uv || -gan, -r, -mas || -b, -a, -gach || -sa, -sin, -ay || Harakat nomi.
+M: "Oqar suv" birikmasida "oqar" qanday shakl? || sifatdosh || ravishdosh || harakat nomi || ot || -ar.
+M: "Tinmas mehnat" birikmasida "tinmas" qanday shakl? || sifatdosh || ravishdosh || harakat nomi || ravish || -mas.
+M: "Kelguncha kutdi" gapida "kelguncha" qanday shakl? || ravishdosh || sifatdosh || harakat nomi || ko'makchi || -guncha.
+M: "O'qigan sari bildi" gapida "o'qigan sari" qanday shakl? || ravishdosh || sifatdosh || harakat nomi || ot || -gan sari.
+M: Ravishdosh gapda asosan qanday bo'lak bo'ladi? || hol || aniqlovchi || ega || to'ldiruvchi || Harakat belgisi.
+M: Sifatdosh gapda asosan qanday bo'lak bo'ladi? || aniqlovchi || hol || kesim || undalma || Otga bog'lanadi.
+M: Qaysi gapda sifatdosh otlashgan? || Kelganlar o'tirdi || Kelgan mehmon o'tirdi || Kelib o'tirdi || Kelish oson emas || Kim? — kelganlar.
+M: Qaysi gapda harakat nomi ega vazifasida? || Yugurish sog'liqqa foydali || U yugurib keldi || Yugurgan bola yiqildi || Yugurgach charchadi || Nima foydali?
+M: "Ko'rishdi" va "ko'rish" farqi? || ko'rishdi — birgalik nisbati; ko'rish — harakat nomi || ikkalasi harakat nomi || ikkalasi sifatdosh || ikkalasi birgalik || -ish ikki xil.
+M: Qaysi so'zda -uvchi sifatdosh qo'shimchasi? || yozuvchi (qalam) || yozuv || yozib || yozgach || Belgi bildiradi.
+M: "Gapirmasdan chiqdi" gapida "gapirmasdan" qanday shakl? || ravishdosh || sifatdosh || harakat nomi || bo'lishsiz fe'l kesim || -masdan.
+M: Harakat nomi qaysi turkum kabi turlanadi? || ot || sifat || ravish || son || Kelishik va egalik oladi.
+M: Qaysi so'z harakat nomi va egalik oldi? || yozishim || yozdim || yozganim (kitob) || yozib || -ish + -im.
+M: "Ishlaydigan odam" birikmasida "ishlaydigan" qanday shakl? || sifatdosh || ravishdosh || harakat nomi || fe'l kesim || -digan.
+M: "Yugura-yugura keldi" gapida "yugura-yugura" qanday shakl? || ravishdosh || sifatdosh || harakat nomi || ravish || -a takrori.
+M: Qaysi birikmada sifatdosh bor? || o'qiyotgan bola || o'qib chiqdi || o'qish zali || o'qigach ketdi || -yotgan.
+M: Vazifa shakllarida fe'llik belgilari saqlanadimi? || ha, saqlanadi || yo'q, yo'qoladi || faqat sifatdoshda || faqat harakat nomida || Kitobni o'qigan bola.
+M: Qaysi so'z ravishdosh emas? || kelgan (mehmon) || kelib || kelgach || kelguncha || Sifatdosh.
+M: Qaysi so'z sifatdosh emas? || o'qib || o'qigan || o'qiyotgan || o'qiydigan || Ravishdosh.
+M: "Sportga qatnashish" birikmasida "qatnashish" qanday shakl? || harakat nomi || sifatdosh || ravishdosh || birgalik nisbati || Nima?
+M: "Kelajak" so'zi qanday hosil bo'lgan? || kel + -ajak (sifatdosh, otlashgan) || kel + -a + -jak || tub so'z || kel + -ajak (ravishdosh) || -ajak eskirgan qo'shimcha.
+M: "O'qib chiqdi" birikmasida "o'qib" nima hosil qilgan? || ko'makchi fe'l bilan qo'shma fe'l || sifatdosh || harakat nomi || juft fe'l || -ib + ko'makchi fe'l.
+O: Fe'lning sifatga xos belgi bildiruvchi shakli? || sifatdosh || Sifatdosh.
+O: Fe'lning harakat holatini bildiruvchi, hol bo'lib keladigan shakli? || ravishdosh || Ravishdosh.
+O: Harakatning nomini bildiruvchi shakl? || harakat nomi || Harakat nomi.
+O: "Kel" fe'lidan -gan bilan sifatdosh yasang. || kelgan || Kelgan.
+O: "Kul" fe'lidan -ib bilan ravishdosh yasang. || kulib || Kulib.
+O: "O'qi" fe'lidan -sh bilan harakat nomi yasang. || o'qish || O'qish.
+O: "Yoz" fe'lidan -uv bilan harakat nomi yasang. || yozuv || Yozuv.
+O: "Tugat" fe'lidan -gach bilan ravishdosh yasang. || tugatgach || Tugatgach.
+O: "Kel" fe'lidan -yotgan bilan sifatdosh yasang. || kelayotgan || Kelayotgan.
+O: "Yoz" fe'lidan -uvchi bilan sifatdosh yasang. || yozuvchi || Yozuvchi.
+O: "Kel" fe'lidan -guncha bilan ravishdosh yasang. || kelguncha || Kelguncha.
+O: "Gapir" fe'lidan -masdan bilan ravishdosh yasang. || gapirmasdan || Gapirmasdan.
+O: Ravishdosh gapda asosan qaysi bo'lak vazifasida keladi? || hol || Hol.
+O: Sifatdosh gapda asosan qaysi bo'lak vazifasida keladi? || aniqlovchi || Aniqlovchi.
+O: Harakat nomi qaysi so'roqqa javob beradi? || nima; nima? || Nima?
+O: "Oqar suv" birikmasidagi sifatdosh qo'shimchasini yozing. || ar; -ar; r; -r || -ar.
+O: "Tinmas" so'zidagi sifatdosh qo'shimchasini yozing. || mas; -mas || -mas.
+O: "Kitob o'qish foydali" gapidagi harakat nomini yozing. || o'qish || O'qish.
+O: "Kulib gapirdi" gapidagi ravishdoshni yozing. || kulib || Kulib.
+O: "O'qigan kitob" birikmasidagi sifatdoshni yozing. || o'qigan || O'qigan.

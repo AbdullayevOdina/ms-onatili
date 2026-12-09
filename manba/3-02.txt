@@ -1,0 +1,75 @@
+@id 3-02
+@goal Q va g' undoshlarining talaffuzi va imlosini, q–k, g'–g farqini, so'z oxirida va qo'shimcha oldida q–g' almashinuvi hamda -qa/-g'a emas -ga/-qa qoidasini o'rganish.
+## 1. Q undoshi
+**Q** — chuqur til orqa, jarangsiz undosh: **qalam, qor, quloq, qishloq, tuproq**.
+**Q** va **k** ma'noni farqlaydi: **qul** (qaram) — **kul** (yonish qoldig'i); **qo'l** — **ko'l**; **qir** (tepalik) — **kir** (iflos).
+**Q** odatda **a, o, u** (yo'g'on) unlilar bilan, **k** **e, i** (ingichka) unlilar bilan keladi: **qora, quyosh** — **kech, kim**. Lekin **qizil, qish** kabi istisnolar ko'p.
+## 2. G' undoshi
+**G'** — chuqur til orqa, jarangli undosh: **g'isht, tog', bog', bug'doy, og'iz**.
+**G'** va **g** ma'noni farqlaydi: **tog', g'oz, bog'** so'zlarini **g** bilan yozish xato.
+Yangi alifboda **g'** — **Ğ ğ** harfi bilan yoziladi.
+## 3. Q va g' almashinuvi
+Ko'p bo'g'inli so'z oxiridagi **q** unli bilan boshlanuvchi qo'shimcha oldida **g'** ga aylanadi: **tuproq → tuprog'i, quloq → qulog'i, qishloq → qishlog'i**.
+## 4. G' bilan tugagan so'zga -ga qo'shilganda
+**G'** bilan tugagan so'zga jo'nalish kelishigi qo'shilganda **g' + g → qq**: **tog' → toqqa, bog' → boqqa, bug' → buqqa**.
+**Q** bilan tugagan so'zga **-qa**: **qishloq → qishloqqa, quloq → quloqqa**.
+## 5. So'z oxirida
+So'z oxirida **g'** ba'zan **q** kabi eshitiladi: **tog'** [toq] — **tog'** yoziladi; tekshirish: **tog'i, tog'lar**.
+## 6. Esda tuting
+**Q** va **k**, **g'** va **g** ni almashtirsangiz ma'no o'zgaradi yoki xato bo'ladi. Shubhada — imlo lug'ati.
+E: "Qul" va "kul" farqi? || Qul — qaram; kul — yonish qoldig'i. || q va k
+E: "Tog'" so'ziga -ga qo'shing. || g' + g → qq: toqqa. || toqqa
+E: "Quloq" so'ziga -i qo'shing. || q → g': qulog'i. || qulog'i
+E: [toq] (baland yer) qanday yoziladi? || tog'i — g': tog'. || tog'
+E: Yangi alifboda g' qaysi harf? || Ğ. || Ğ
+E: "Qo'l" va "ko'l" farqi? || Qo'l — a'zo; ko'l — suv havzasi. || q va k
+M: Qaysi so'z q bilan boshlanadi? || qalam || kalit || g'isht || gul || Q.
+M: Qaysi so'z g' bilan boshlanadi? || g'isht || gul || qalam || kitob || G'.
+M: Qaysi juftlikda q va k ma'noni farqlaydi? || qul — kul || qalam — kalam || qor — kor || qum — kum || Qul/kul.
+M: Qaysi juftlikda q va k ma'noni farqlaydi? || qo'l — ko'l || qosh — kosh || qiz — kiz || qush — kush || Qo'l/ko'l.
+M: "Kul" so'zining ma'nosi? || yonish qoldig'i || qaram kishi || tepalik || suv || Kul.
+M: "Qir" so'zining ma'nosi? || tepalik || iflos || qirmoq || kirmoq || Qir.
+M: "Tog'" so'ziga jo'nalish kelishigi qo'shilgan shakl? || toqqa || tog'ga || tog'qa || toqga || Qq.
+M: "Bog'" so'ziga jo'nalish kelishigi qo'shilgan shakl? || boqqa || bog'ga || bog'qa || bokka || Qq.
+M: "Qishloq" so'ziga jo'nalish kelishigi qo'shilgan shakl? || qishloqqa || qishloqga || qishlog'ga || qishloqka || -qa.
+M: "Quloq" so'ziga III shaxs egalik qo'shilgan shakl? || qulog'i || quloqi || qulogi || quloqqi || q → g'.
+M: "Tuproq" so'ziga III shaxs egalik qo'shilgan shakl? || tuprog'i || tuproqi || tuprogi || tuproqqi || q → g'.
+M: Qaysi so'z to'g'ri yozilgan? || tog' || tog || toq (baland yer) || tok || G'.
+M: Qaysi so'z to'g'ri yozilgan? || bug'doy || bugdoy || buqdoy || bug'doyy || G'.
+M: Qaysi so'z to'g'ri yozilgan? || g'oz || goz || qoz || koz || G'.
+M: Qaysi so'z to'g'ri yozilgan? || og'iz || ogiz || oqiz || okiz || G'.
+M: Qaysi so'z to'g'ri yozilgan? || quyosh || kuyosh || g'uyosh || quyos || Q.
+M: Qaysi so'z to'g'ri yozilgan? || qishloq || kishloq || qishlok || g'ishloq || Q.
+M: Qaysi undosh jarangli? || g' || q || k || x || Jarangli.
+M: Qaysi undosh jarangsiz? || q || g' || g || b || Jarangsiz.
+M: Yangi alifboda g' qaysi harf bilan yoziladi? || Ğ || Ç || Ş || Ö || Ğ.
+M: "Tog'" so'zini tekshirish uchun qaysi shakl qulay? || tog'i || toqqa || tog'dan || tog'da || Unli.
+M: Q odatda qaysi unlilar bilan keladi? || a, o, u || e, i || faqat i || faqat e || Yo'g'on.
+M: Qaysi so'zda g' yo'q? || kalit || tog' || bog' || og'iz || Kalit.
+M: Qaysi so'zda q yo'q? || kecha || qor || qum || quloq || Kecha.
+M: "Bug'" so'ziga jo'nalish kelishigi qo'shilgan shakl? || buqqa || bug'ga || bug'qa || bukka || Qq.
+M: Qaysi qatorda xato bor? || tog, bog', qor || tog', bog', qor || qum, qish, qir || og'iz, g'oz, bug'doy || Tog'.
+M: Qaysi qatorda xato yo'q? || qalam, g'isht, toqqa || kalam, g'isht, toqqa || qalam, gisht, toqqa || qalam, g'isht, tog'ga || Hammasi to'g'ri.
+M: "Qul" so'zining ma'nosi? || qaram kishi || yonish qoldig'i || qo'l || ko'l || Qul.
+M: "Ko'l" so'zining ma'nosi? || suv havzasi || a'zo || tepalik || iflos || Ko'l.
+M: "Qo'l" so'zining ma'nosi? || tana a'zosi || suv havzasi || tepalik || kul || Qo'l.
+O: "Tog'" so'ziga jo'nalish kelishigini qo'shib yozing. || toqqa || Toqqa.
+O: "Bog'" so'ziga jo'nalish kelishigini qo'shib yozing. || boqqa || Boqqa.
+O: "Qishloq" so'ziga jo'nalish kelishigini qo'shib yozing. || qishloqqa || Qishloqqa.
+O: "Quloq" so'ziga III shaxs egalik qo'shib yozing. || qulog'i || Qulog'i.
+O: "Tuproq" so'ziga III shaxs egalik qo'shib yozing. || tuprog'i || Tuprog'i.
+O: [toq] (baland yer) so'zini to'g'ri yozing. || tog' || Tog'.
+O: [bugdoy] so'zini to'g'ri yozing. || bug'doy || Bug'doy.
+O: [ogiz] so'zini to'g'ri yozing. || og'iz || Og'iz.
+O: [kishloq] so'zini to'g'ri yozing. || qishloq || Qishloq.
+O: "Qul" so'zidagi q ni k ga almashtirsak qanday so'z hosil bo'ladi? || kul || Kul.
+O: "Qo'l" so'zidagi q ni k ga almashtirsak qanday so'z hosil bo'ladi? || ko'l || Ko'l.
+O: "Qir" so'zidagi q ni k ga almashtirsak qanday so'z hosil bo'ladi? || kir || Kir.
+O: Yangi alifboda g' qaysi harf bilan yoziladi? || ğ || Ğ.
+O: "Tog'" so'ziga III shaxs egalik qo'shib yozing. || tog'i || Tog'i.
+O: "Tog'" so'ziga ko'plik qo'shimchasini qo'shib yozing. || tog'lar || Tog'lar.
+O: Jarangli chuqur til orqa undoshni yozing. || g' || G'.
+O: Jarangsiz chuqur til orqa undoshni yozing. || q || Q.
+O: "Bug'" so'ziga jo'nalish kelishigini qo'shib yozing. || buqqa || Buqqa.
+O: [goz] (qush) so'zini to'g'ri yozing. || g'oz || G'oz.
+O: "Qishloq" so'ziga III shaxs egalik qo'shib yozing. || qishlog'i || Qishlog'i.

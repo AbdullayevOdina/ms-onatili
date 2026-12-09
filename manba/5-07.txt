@@ -1,0 +1,76 @@
+@id 5-07
+@goal Badiiy obraz, uning turlari (bosh, ikkinchi darajali, epizodik; ijobiy, salbiy; ramziy), xarakter, tip, prototip va badiiy detal tushunchalarini o'rganish.
+@fakt “Xarakter” so'zi yunoncha bo'lib, asli **“tamg'a, belgi, iz”** degan ma'noni bildiradi.
+## 1. Badiiy obraz
+**Badiiy obraz** — yozuvchi tomonidan badiiy to'qima asosida yaratilgan **inson (yoki narsa) siymosi**. Asardagi har bir ishtirokchi **personaj** deyiladi.
+## 2. Obraz turlari
+Asardagi o'rniga ko'ra: **bosh qahramon** (voqealar markazida: **Otabek, Kumush** — “O'tkan kunlar”), **ikkinchi darajali** (**Yusufbek hoji**), **epizodik** (bir-ikki o'rinda ko'rinadigan).
+Muallif munosabatiga ko'ra: **ijobiy** (**Otabek**) va **salbiy** (**Homid**) obrazlar.
+**Ramziy obraz (timsol)** — biror g'oyani ifodalovchi obraz: “Oq kema”dagi **Shoxdor ona bug'u** — mehr va ezgulik timsoli.
+## 3. Xarakter va tip
+**Xarakter** — qahramonning **fe'l-atvori, ichki dunyosi**, uning qilmish va nutqida namoyon bo'ladigan xususiyatlari.
+**Tip** — bir guruh kishilarga xos belgilarni o'zida **umumlashtirgan** obraz: **Xameleon** — sharoitga qarab fikrini o'zgartiradigan amaldorlar tipi.
+**Prototip** — obrazni yaratishda yozuvchiga **asos bo'lgan real shaxs**.
+## 4. Obraz yaratish vositalari
+**Portret** (tashqi qiyofa), **nutqiy tavsif** (qahramon nutqi orqali), **ruhiy tahlil (psixologizm)** — ichki kechinmalar tasviri, **qilmish va harakat**, boshqa qahramonlarning unga **munosabati**.
+## 5. Badiiy detal
+**Badiiy detal** — kichik, lekin chuqur ma'noli **tafsilot**. U qahramon xarakterini yoki g'oyani ochadi.
+Masalan: Chexovning **“Xameleon”**ida politsiya nazoratchisi Ochumelovning **shinelini goh yechib, goh kiyishi** — uning ruhiy holati, sotqinligini ko'rsatuvchi detal.
+## 6. Esda tuting
+Obraz — siymo; xarakter — fe'l-atvor; tip — umumlashma; prototip — real asos; detal — ma'noli tafsilot.
+E: Asardagi har bir ishtirokchi? || Personaj. || personaj
+E: Obrazga asos bo'lgan real shaxs? || Prototip. || prototip
+E: Qahramonning fe'l-atvori? || Xarakter. || xarakter
+E: Kichik, ma'noli tafsilot? || Badiiy detal. || detal
+E: “O'tkan kunlar”dagi salbiy obraz? || Homid. || Homid
+E: Bir guruh kishilarni umumlashtirgan obraz? || Tip. || tip
+M: Badiiy obraz nima? || yozuvchi yaratgan inson siymosi || asar tuzilishi || qofiya turi || asar nomi || Siymo.
+M: Asardagi har bir ishtirokchi qanday ataladi? || personaj || prototip || muallif || detal || Ishtirokchi.
+M: Voqealar markazidagi qahramon? || bosh qahramon || epizodik obraz || ikkinchi darajali || prototip || Markaz.
+M: Bir-ikki o'rinda ko'rinadigan obraz? || epizodik || bosh || ramziy || tip || Epizod.
+M: “O'tkan kunlar”ning bosh qahramonlari? || Otabek va Kumush || Homid va Zaynab || Yusufbek hoji va O'zbek oyim || Kalvak mahzum va Toshpo'lat || Markaz.
+M: “O'tkan kunlar”dagi salbiy obraz? || Homid || Otabek || Kumush || Yusufbek hoji || Salbiy.
+M: “O'tkan kunlar”da Otabekning otasi? || Yusufbek hoji || Mirzakarim qutidor || Homid || Hasanali || Ota.
+M: Biror g'oyani ifodalovchi obraz? || ramziy obraz (timsol) || epizodik || prototip || salbiy || Timsol.
+M: “Oq kema”dagi Shoxdor ona bug'u nimaning timsoli? || mehr va ezgulik || yovuzlik || boylik || qo'rquv || Timsol.
+M: Qahramonning fe'l-atvori, ichki dunyosi? || xarakter || portret || peyzaj || syujet || Xarakter.
+M: Bir guruh kishilarga xos belgilarni umumlashtirgan obraz? || tip || prototip || detal || epizod || Umumlashma.
+M: Obrazga asos bo'lgan real shaxs? || prototip || tip || personaj || epizodik || Real asos.
+M: Kichik, lekin chuqur ma'noli tafsilot? || badiiy detal || syujet || kompozitsiya || epilog || Detal.
+M: “Xameleon”da Ochumelovning shinelini yechib-kiyishi nima? || badiiy detal || peyzaj || prolog || epigraf || Ruhiy holat.
+M: “Xameleon” muallifi? || Anton Chexov || Nikolay Gogol || Lev Tolstoy || Mixail Lermontov || Chexov.
+M: Xameleon obrazi qanday tip? || sharoitga qarab fikrini o'zgartiruvchi amaldor || mard jangchi || mehribon ona || dono chol || Laganbardor.
+M: Qahramon nutqi orqali uni tasvirlash? || nutqiy tavsif || portret || peyzaj || interyer || Nutq.
+M: Ichki kechinmalar tasviri? || ruhiy tahlil (psixologizm) || peyzaj || portret || prolog || Ruhiyat.
+M: Qaysi biri obraz yaratish vositasi emas? || qofiya || portret || nutqiy tavsif || qilmish || Qofiya — she'r.
+M: Muallif munosabatiga ko'ra obraz turlari? || ijobiy va salbiy || bosh va epizodik || real va fantastik || katta va kichik || Munosabat.
+M: Asardagi o'rniga ko'ra obraz turlari? || bosh, ikkinchi darajali, epizodik || ijobiy va salbiy || ramziy va real || tip va prototip || O'rin.
+M: Otabek qanday obraz? || ijobiy || salbiy || epizodik || ramziy || Ijobiy.
+M: Xarakter qayerda namoyon bo'ladi? || qilmish va nutqda || faqat ismda || faqat sarlavhada || faqat epigrafda || Harakat.
+M: Personaj va prototip farqi? || personaj — asardagi, prototip — hayotdagi asos || farqi yo'q || prototip — asardagi || personaj — muallif || Real.
+M: Portret obraz yaratishda nimani beradi? || tashqi qiyofani || ichki monologni || voqea yechimini || asar nomini || Tashqi.
+M: Qaysi juftlik to'g'ri? || tip — umumlashma || detal — asar nomi || prototip — to'qima || epizodik — bosh qahramon || Tip.
+M: Boshqa qahramonlarning unga munosabati nima vazifani bajaradi? || obrazni ochadi || qofiya yasaydi || vaznni belgilaydi || hech nima || Vosita.
+M: Ramziy obraz yana qanday ataladi? || timsol || tip || prototip || epizod || Timsol.
+M: Kumush qaysi asar qahramoni? || “O'tkan kunlar” || “Kecha va kunduz” || “Mehrobdan chayon” || “Oq kema” || Qodiriy.
+M: Badiiy detalning vazifasi? || xarakter yoki g'oyani ochish || qofiya hosil qilish || asar hajmini oshirish || sarlavha bo'lish || Ma'no.
+O: Asardagi har bir ishtirokchi qanday ataladi? || personaj || Personaj.
+O: Obrazga asos bo'lgan real shaxs qanday ataladi? || prototip || Prototip.
+O: Qahramonning fe'l-atvori qanday ataladi? || xarakter || Xarakter.
+O: Umumlashma obraz qanday ataladi? || tip || Tip.
+O: Kichik, ma'noli tafsilot qanday ataladi? (ikki so'z) || badiiy detal; detal || Badiiy detal.
+O: G'oyani ifodalovchi obraz qanday ataladi? || timsol; ramziy obraz || Timsol.
+O: Bir-ikki o'rinda ko'rinadigan obraz qanday ataladi? || epizodik; epizodik obraz || Epizodik.
+O: “O'tkan kunlar”dagi bosh qahramon yigitning ismi? || Otabek; otabek || Otabek.
+O: “O'tkan kunlar”dagi bosh qahramon qizning ismi? || Kumush; kumush || Kumush.
+O: “O'tkan kunlar”dagi salbiy qahramon ismini yozing. || Homid; homid || Homid.
+O: “Xameleon” muallifining familiyasini yozing. || Chexov; chexov || Chexov.
+O: Ochumelov “Xameleon”da qaysi kiyimini yechib-kiyadi? || shinel; shinelini; palto || Shinel.
+O: “Oq kema”dagi mehr timsoli bo'lgan hayvon? (uch so'z) || Shoxdor ona bug'u; shoxdor ona bug'u; ona bug'u; bug'u || Shoxdor ona bug'u.
+O: Ichki kechinmalar tasviri boshqacha qanday ataladi? || psixologizm; ruhiy tahlil || Psixologizm.
+O: Qahramon nutqi orqali tasvirlash qanday ataladi? (ikki so'z) || nutqiy tavsif || Nutqiy tavsif.
+O: Muallif ijobiy baholagan obraz qanday ataladi? || ijobiy; ijobiy obraz || Ijobiy.
+O: Muallif qoralagan obraz qanday ataladi? || salbiy; salbiy obraz || Salbiy.
+O: Otabekning otasi ismini yozing. || Yusufbek hoji; yusufbek hoji; Yusufbek; yusufbek || Yusufbek hoji.
+O: Qahramonning tashqi qiyofasi tasviri qanday ataladi? || portret || Portret.
+O: Voqealar markazidagi qahramon qanday ataladi? (ikki so'z) || bosh qahramon || Bosh qahramon.

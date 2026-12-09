@@ -1,0 +1,79 @@
+@id 38
+@goal Gapning bosh bo'laklari — ega va kesimni —, ularning ifodalanishini, kesim turlarini (fe'l va ot kesim; sodda va murakkab) hamda ega–kesim orasida tire qo'yish qoidasini bilish.
+## 1. Bosh bo'laklar
+Gapning grammatik asosini **ega** va **kesim** tashkil etadi. Ular **bosh bo'laklar** deyiladi.
+**Ega** — gapda kim yoki nima haqida gap borayotganini bildiradi: **kim? nima? qayer?** **Kesim** — ega haqida xabar beradi: **nima qildi? kim? qanday?**
+## 2. Eganing ifodalanishi
+Ega bosh kelishikdagi **ot** bilan: **Bola keldi.** **Olmosh** bilan: **Men o'qiyman.** **Otlashgan so'zlar** bilan: **Yaxshilar ko'p. Kelganlar o'tirdi. Beshtasi qoldi.**
+**Harakat nomi** bilan: **O'qish — kelajak.**
+Ega tushib qolishi mumkin, lekin kesimdagi shaxs-son qo'shimchasidan tiklanadi: **Kitob o'qidim** (men).
+## 3. Kesim turlari
+**Fe'l kesim** — fe'l bilan: **Qor yog'di. O'qimoqchiman.**
+**Ot kesim** — ot, sifat, son, olmosh, ravish bilan (bog'lama bilan yoki bog'lamasiz): **U — o'qituvchi. Kun issiq. Men beshinchiman. Bu kitob meniki.**
+**Sodda kesim** — bir so'zdan: **keldi, issiq**. **Murakkab (qo'shma) kesim** — ikki va undan ortiq so'zdan: **o'qib chiqdi** (ko'makchi fe'l), **kelishi kerak, borishi mumkin, o'qituvchi bo'ldi, talaba edi**.
+## 4. Ega va kesimning moslashuvi
+Kesim ega bilan **shaxs-sonda** moslashadi: **Men keldim. Biz keldik.** III shaxs ko'plikda kesim ba'zan birlikda: **Bolalar keldi** (keldilar — hurmat yoki ta'kid).
+Jonsiz narsalarni bildiruvchi ko'plikdagi ega bilan kesim birlikda: **Daraxtlar gulladi.**
+## 5. Ega va kesim orasida tire
+Ikkalasi ham **bosh kelishikdagi ot** (yoki son, harakat nomi) bilan ifodalanib, bog'lama yo'q bo'lsa — **tire** qo'yiladi: **Toshkent — poytaxt. Kitob — bilim manbai. O'qish — baxt. Ikki karra ikki — to'rt.**
+Ega **olmosh** bo'lsa, odatda tire qo'yilmaydi: **U talaba.** (Ta'kid uchun qo'yilishi mumkin: **U — shoir.**)
+Kesim oldida **inkor (emas), o'xshatish (kabi, go'yo, xuddi)**, yoki **kesim sifat** bo'lsa tire qo'yilmaydi: **Bu ish oson. Ko'zlari xuddi yulduz.**
+## 6. Bosh bo'laklarni topish tartibi
+Avval **kesimni** toping (fikr markazi), so'ng unga **kim? nima?** so'rog'ini bering — javob **ega** bo'ladi.
+Ega doim gap boshida bo'lavermaydi: **Kecha bog'imizga mehmonlar keldi** — ega: mehmonlar.
+E: "Kitob — bilim manbai" gapida nega tire qo'yilgan? || Ega va kesim bosh kelishikdagi ot, bog'lama yo'q. || tire
+E: "U talaba" gapida tire qo'yiladimi? || Ega olmosh — odatda qo'yilmaydi. || yo'q
+E: "Kun issiq" gapida kesim qanday? || Sifat bilan ifodalangan — ot kesim. || ot kesim
+E: "U kelishi kerak" gapida kesim qanday? || Ikki so'zdan — murakkab kesim. || murakkab
+E: "O'qish — kelajak" gapida ega qanday ifodalangan? || Harakat nomi bilan. || harakat nomi
+E: "Kecha bog'imizga mehmonlar keldi" gapining egasi? || Kim keldi? — mehmonlar. || mehmonlar
+M: Gapning grammatik asosi? || ega va kesim || aniqlovchi va hol || to'ldiruvchi va hol || ega va aniqlovchi || Bosh bo'laklar.
+M: Kim yoki nima haqida gap borayotganini bildiruvchi bo'lak? || ega || kesim || to'ldiruvchi || hol || Kim? nima?
+M: Ega haqida xabar beruvchi bo'lak? || kesim || ega || aniqlovchi || hol || Nima qildi?
+M: Ega asosan qaysi kelishikda bo'ladi? || bosh || tushum || qaratqich || jo'nalish || Bola keldi.
+M: "Kelganlar o'tirdi" gapida ega qanday ifodalangan? || otlashgan sifatdosh || ot || olmosh || son || Kelganlar.
+M: "Beshtasi qoldi" gapida ega qanday ifodalangan? || otlashgan son || ot || sifat || fe'l || Beshtasi.
+M: Fe'l bilan ifodalangan kesim? || fe'l kesim || ot kesim || murakkab ega || atov || Qor yog'di.
+M: Qaysi gapda ot kesim bor? || Kun issiq. || Kun isidi. || Kun isiyapti. || Kun isimoqda. || Sifat bilan.
+M: Qaysi gapda fe'l kesim bor? || Bolalar o'ynadi. || Bolalar quvnoq. || U talaba. || Bu meniki. || Fe'l bilan.
+M: Qaysi gapda murakkab kesim bor? || U borishi mumkin. || U bordi. || U talaba. || Kun issiq. || Ikki so'z.
+M: Qaysi gapda sodda kesim bor? || Qor yog'di. || U o'qituvchi bo'ldi. || U kelishi kerak. || U o'qib chiqdi. || Bir so'z.
+M: Qaysi gapda ega va kesim orasida tire qo'yilishi kerak? || Toshkent poytaxt. || U talaba. || Bu ish oson. || Kitob qiziq emas. || Ikkalasi ot.
+M: Qaysi gapda tire to'g'ri qo'yilgan? || Kitob — bilim manbai. || Kitob — qiziq. || U — kelmadi. || Bu — ish oson. || Ot + ot.
+M: Qaysi gapda tire qo'yilmaydi? || Bu ish oson. || O'qish — baxt. || Toshkent — poytaxt. || Ikki karra ikki — to'rt. || Kesim sifat.
+M: Kesim oldida "emas" bo'lsa tire qo'yiladimi? || yo'q || ha || faqat she'rda || doim || Bu oson ish emas.
+M: Kesim oldida "xuddi, go'yo, kabi" bo'lsa tire qo'yiladimi? || yo'q || ha || doim || faqat so'roqda || O'xshatish.
+M: Ega olmosh bo'lsa, tire odatda qo'yiladimi? || yo'q (ta'kidda qo'yilishi mumkin) || doim qo'yiladi || hech qachon || faqat ko'plikda || U talaba.
+M: "Ikki karra ikki — to'rt" gapida tire nima uchun qo'yilgan? || ega va kesim son bilan ifodalangan || kirish so'z bor || uyushiq bo'lak bor || undalma bor || Son + son.
+M: Ega tushib qolsa, u qayerdan tiklanadi? || kesimdagi shaxs-son qo'shimchasidan || aniqlovchidan || to'ldiruvchidan || holdan || O'qidim → men.
+M: "Kitob o'qidim" gapida ega qaysi? || tushib qolgan (men) || kitob || o'qidim || ega yo'q va tiklanmaydi || -m → men.
+M: Kesim ega bilan nimada moslashadi? || shaxs-sonda || kelishikda || egalikda || darajada || Men keldim.
+M: Qaysi gapda moslashuv buzilgan? || Biz keldim. || Biz keldik. || Men keldim. || Siz keldingiz. || Biz — I shaxs ko'plik.
+M: "Daraxtlar gulladi" gapida kesim nima uchun birlikda? || jonsiz narsa ko'plikda kesim birlikda kelaveradi || xato || hurmat uchun || ta'kid uchun || Me'yor.
+M: Bosh bo'laklarni topishda avval qaysi bo'lak topiladi? || kesim || ega || aniqlovchi || hol || Fikr markazi.
+M: "Bu kitob meniki" gapida kesim qaysi turkum bilan ifodalangan? || olmosh || ot || sifat || fe'l || Meniki.
+M: "U o'qituvchi bo'ldi" gapida kesim? || o'qituvchi bo'ldi || bo'ldi || o'qituvchi || U || Murakkab ot kesim.
+M: "Men beshinchiman" gapida kesim qaysi turkum bilan ifodalangan? || son || ot || sifat || olmosh || Tartib son.
+M: "Yaxshilar ko'p" gapida ega qanday ifodalangan? || otlashgan sifat || ot || olmosh || fe'l || Yaxshilar.
+M: Qaysi gapda ega harakat nomi bilan ifodalangan? || Yugurish foydali. || Yuguruvchi keldi. || U yugurdi. || Yugurib keldi. || Yugurish.
+M: Qaysi gapda tire qo'yish shart emas? || Ko'zlari xuddi yulduz. || Vatan — ona. || O'qish — baxt. || Toshkent — poytaxt. || O'xshatish so'zi bor.
+O: Gapning grammatik asosini tashkil etuvchi bo'laklar? || ega va kesim; ega, kesim; bosh bo'laklar || Ega va kesim.
+O: Kim? nima? so'rog'iga javob beruvchi bosh bo'lak? || ega || Ega.
+O: Ega haqida xabar beruvchi bosh bo'lak? || kesim || Kesim.
+O: Fe'l bilan ifodalangan kesim qanday ataladi? || fe'l kesim || Fe'l kesim.
+O: Ot, sifat, son bilan ifodalangan kesim qanday ataladi? || ot kesim || Ot kesim.
+O: Ikki va undan ortiq so'zdan iborat kesim qanday ataladi? || murakkab; murakkab kesim; qo'shma kesim || Murakkab kesim.
+O: "Kitob bilim manbai" gapida ega va kesim orasiga qaysi belgi qo'yiladi? || tire || Tire.
+O: "Bu ish oson" gapida tire qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "Kun issiq" gapining kesimini yozing. || issiq || Issiq.
+O: "Kecha bog'imizga mehmonlar keldi" gapining egasini yozing. || mehmonlar || Mehmonlar.
+O: "Kecha bog'imizga mehmonlar keldi" gapining kesimini yozing. || keldi || Keldi.
+O: "Kitob o'qidim" gapidagi tushib qolgan egani yozing. || men || Men.
+O: "O'qish — kelajak" gapida ega qanday ifodalangan? || harakat nomi; harakat nomi bilan || Harakat nomi.
+O: "U kelishi kerak" gapining kesimini yozing. || kelishi kerak || Kelishi kerak.
+O: "Biz keldim" gapini to'g'rilab yozing. || Biz keldik; biz keldik || Biz keldik.
+O: Kesim ega bilan nimada moslashadi? || shaxs-son; shaxs-sonda; shaxs va son || Shaxs-son.
+O: Kesim oldida qaysi inkor so'z bo'lsa tire qo'yilmaydi? || emas || Emas.
+O: Ega asosan qaysi kelishikda bo'ladi? || bosh; bosh kelishik || Bosh kelishik.
+O: Bosh bo'laklarni topishda avval qaysi bo'lak aniqlanadi? || kesim || Kesim.
+O: "Men beshinchiman" gapida kesim qaysi turkum bilan ifodalangan? || son || Son.

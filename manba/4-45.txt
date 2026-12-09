@@ -1,0 +1,73 @@
+@id 4-45
+@goal Abduqayum Yo'ldoshning “Puankare” hikoyasi: olim domlaning orzu va taqdiri, ilm va maishat ziddiyati, kompozitsiya (qo'lyozma va ramka), Perelman voqeasi va hikoya g'oyasini o'rganish.
+@fakt Grigoriy Perelman Puankare gipotezasini isbotlagani uchun berilgan **Filds medalidan (2006)** ham, **million dollarlik** Mingyillik mukofotidan (2010) ham voz kechgan.
+## 1. Asar haqida
+**“Puankare”** — zamonaviy o'zbek yozuvchisi **Abduqayum Yo'ldosh**ning (1962-y. tug'ilgan) **hikoyasi**. Hikoya **to'qqiz qism**dan (I–IX) iborat.
+**Kompozitsiya**: I–VII qismlar — keksa **matematik domla**ning **qo'lyozmasi** (birinchi shaxsdagi iqror); VIII–IX qismlar — **ramka**: domlaning **shogirdi (talaba)** va **shifokor** suhbati, domla esa **ruhiy kasalxona**da. Qo'lyozma hikoyachining **ichki monologi**, kesatiqli, **kinoyali** tili bilan yozilgan.
+Nom — fransuz matematigi **Anri Puankare** ilgari surgan mashhur **gipoteza** (topologiya fanining markaziy muammosi)dan olingan.
+## 2. Qo'lyozma: orzu va maishat
+Hikoya eski **portfel** bilan boshlanadi: domla uni **o'ttiz besh yil** oldin **Moskva**da **bir yuz yigirma rubl**ga sotib olgan; sotuvchi “**yuz yil xizmat qiladi**” degan, ammo u **egasiga o'xshab qarigan**, qulfi buzuq. Domla “**Vaqt ta'sirini o'tkazmaydigan narsaning o'zi qolmapti**” deb o'ylaydi.
+Do'sti — **tog'begi Tirkash** — unga “omad keltiradigan” **tumor** (urg'ochi bo'rining a'zosi) olib keladi; olim **dahriylik** bilan rad etadi. Keyin umri omadsizlikda o'tgach, bu haqda **pushaymon** aralash kinoya bilan eslaydi.
+Institutni bitirish arafasida u **Puankare gipotezasi**ning **shaydosi**ga aylanadi. Ammo **yetti farzandli** oilaning **to'ng'ichi** sifatida **yigirma olti** yoshida majburan **uylantiriladi**; xotini “**Vatan kerak**” — ya'ni **uy kerak** deb talab qiladi, **qaynonasi** ta'na qiladi. Ukalarining **qo'shaloq to'yi**, qarzlar (**to'rt ming rubl**), oila tashvishi uni **uch joyda ishlash**ga majbur qiladi — ilm **chetda** qoladi.
+## 3. Fojia
+Domla har yili talabalar orasidan **iqtidorli shogird** izlaydi; bir **zukko talaba** topiladi, lekin u **to'y-marosimlar** bilan band. Domla **kasalga solib**, yashirincha gipotezani yechishga kirishadi — yechim **juda yaqin**.
+Shunda **internet**da o'qiydi: **Sankt-Peterburg**lik **41 yoshli Grigoriy Perelman** gipotezani **isbotlabdi**; **Science** jurnali uni “**Yil kashfiyoti**” deb e'lon qilibdi, **Filds medali** bilan taqdirlanibdi. Perelman maqolalarini o'qigan domla dahshatga tushadi: “**Bu to'qson to'qqiz butun-u yuzdan to'qson to'qqiz foiz mening yechimim-ku!**” Qo'lyozma ingrash bilan tugaydi: “**Xudoyim! Meni o'ttiz yil orqaga qaytar...**”
+## 4. Ramka va g'oya
+**Shifokor** talabaga: bemor **soqolli odam** — Perelman — **suratiga** tikilgani-tikilgan, shogirdini **yigirma marta** so'ragan. Uchrashuvda domla yangi qog'oz ko'tarib: “**Bu sizga Puankare emas! Buni Sharq deb qo'yibdilar...**” — birgalikda yangi gipotezani yechishga undaydi: “**Bahona qidirmang, sababni mahkam ushlang, orzuga intilishdan cho'chimang. Matematika va faqat matematika.**”
+Talaba esa **shoshyapti** — tashqarida **kelinchagi** kutmoqda. **Sanitarlar** domlani olib ketadi; domla otgan **formulalar yozilgan qog'oz yerda qoladi**; talaba bir zum o'ylab, uni **olmay** chiqib ketadi. Yo'lakdan: “**Xudoyim, meni o'ttiz yil orqaga qaytar...**”
+G'oya: **iste'dod va orzu** maishat tashvishlari, “**bahona**”lar ostida **so'nadi**; **vaqt** — eng shafqatsiz kuch; ilm **fidoyilik** talab qiladi; tarix **takrorlanmoqda** — talaba ham ustozining **xatosini** qaytaradi.
+E: Hikoya muallifi? || Abduqayum Yo'ldosh. || Abduqayum Yo'ldosh
+E: Domla nimani isbotlamoqchi edi? || Puankare gipotezasini. || Puankare gipotezasi
+E: Gipotezani kim isbotlaydi? || Grigoriy Perelman. || Perelman
+E: Domla qayerda? || Ruhiy kasalxonada. || kasalxona
+E: Domlaning eski buyumi? || Portfel. || portfel
+M: “Puankare” hikoyasining muallifi kim? || Abduqayum Yo'ldosh || Nazar Eshonqul || Odil Yoqubov || Xurshid Do'stmuhammad || Abduqayum Yo'ldosh.
+M: Hikoya nechta qismdan iborat? || To'qqizta || Uchta || Beshta || O'n ikkita || I–IX.
+M: I–VII qismlar nima? || Domlaning qo'lyozmasi || Talabaning kundaligi || Shifokor xulosasi || Gazeta maqolasi || Birinchi shaxsdagi iqror.
+M: VIII–IX qismlarda kimlar suhbatlashadi? || Talaba va shifokor || Domla va xotini || Tirkash va domla || Perelman va domla || Ramka hikoya.
+M: Hikoya nomi qaysi olimning ismidan olingan? || Anri Puankare || Grigoriy Perelman || Albert Eynshteyn || Al-Xorazmiy || Fransuz matematigi.
+M: Puankare gipotezasi qaysi fanning markaziy muammosi? || Topologiya || Algebra || Kimyo || Astronomiya || Jismlarning handasaviy xususiyatlari.
+M: Hikoya qaysi buyum bilan boshlanadi? || Eski portfel || Soat || Kitob || Ko'zoynak || “Yuz yil xizmat qiladi” degan portfel.
+M: Domla portfelni qayerda va qancha pulga olgan? || Moskvada, 120 rublga || Toshkentda, 10 so'mga || Parijda, 100 frankka || Samarqandda, 50 so'mga || 35 yil oldin.
+M: “Vaqt ta'sirini o'tkazmaydigan narsaning o'zi qolmapti” — bu gap nimaga nisbatan? || Portfelga va inson umriga || Kitobga || Uyga || Mashinaga || Mol ham egasiga o'xshaydi.
+M: Tirkash kim? || Domlaning do'sti, tog'begi || Shogirdi || Shifokor || Qaynotasi || Tumor olib kelgan jo'ra.
+M: Domla Tirkashning tumorini nega rad etadi? || Dahriylik e'tiqodi tufayli irim-sirimga ishonmaydi || Qimmat bo'lgani uchun || Allaqachon bor edi || Xotini taqiqlagan || Keyin pushaymon kinoya bilan eslaydi.
+M: Domla qachon Puankare gipotezasiga shaydo bo'ladi? || Institutni bitirish arafasida || Maktabda || Nafaqada || Armiyada || Talabaligi oxirida.
+M: Domla oilada nechanchi farzand? || Yetti farzandning to'ng'ichi || Yolg'iz o'g'il || Kenjasi || Uchinchisi || Uni uylanishga majburlashadi.
+M: Domla necha yoshida uylantiriladi? || Yigirma oltida || O'n sakkizda || O'ttiz beshda || Qirqda || Ukalari g'ingshiyveradi.
+M: Xotinining “Vatan kerak” degani nima? || Uy kerak || Ko'chib ketish || Vatanparvarlik || Ish kerak || Yotoqxonada yashashni istamaydi.
+M: Domlani ilmdan chalg'itgan sabablar? || Uy, qarz, to'ylar, oila tashvishi || Kasallik || Urush || Sport || Uch joyda ishlashga majbur bo'ladi.
+M: Domla qancha qarzga botadi? || To'rt ming rubl || Yuz rubl || Million so'm || O'n ming dollar || “O'sha la'nati to'rt ming rubl”.
+M: Domla har yili talabalar orasidan kimni izlaydi? || Iqtidorli shogirdni || Kelin || Yordamchi ishchi || Sportchi || “Lakmus qog'ozi” savoli.
+M: Domla gipotezani qanday sharoitda yechishga kirishadi? || Kasalga solib, yashirincha || Ijodiy ta'tilda || Institutda ochiq || Chet elda || Uydagilardan yashirinib.
+M: Gipotezani kim isbotlaganini domla qayerdan biladi? || Internetdan || Radiodan || Talabadan || Shifokordan || Science jurnali haqida o'qiydi.
+M: Gipotezani isbotlagan olim kim? || Grigoriy Perelman || Anri Puankare || Andrey Kolmogorov || Lev Landau || 41 yoshli matematik.
+M: Perelman qaysi shaharda yashaydi (hikoyada)? || Sankt-Peterburg || Moskva || Kiyev || Novosibirsk || Institutda katta ilmiy xodim.
+M: Perelman qanday mukofot bilan taqdirlanadi? || Filds medali || Nobel mukofoti || Oskar || Pulitser || Matematikadagi “Nobel”.
+M: Domla Perelman yechimini o'qib nima deydi? || “To'qson to'qqiz butun-u yuzdan to'qson to'qqiz foiz mening yechimim” || “Men xato qilgan ekanman” || “Juda yaxshi” || “Tushunmadim” || Ozginagina qolgan ekan.
+M: Domlaning takrorlanadigan iltijosi? || “Xudoyim, meni o'ttiz yil orqaga qaytar” || “Meni kechiring” || “Men yengdim” || “Puankare, kechir” || Hikoya shu nido bilan tugaydi.
+M: Kasalxonada domla kimning suratiga tikiladi? || Perelmanning || Puankarening || Xotinining || Shogirdining || “Soqolli odam”.
+M: Domla shogirdiga qanday yangi masalani taklif qiladi? || “Sharq” deb atalgan gipotezani || Ferma teoremasini || Puankare gipotezasini qayta || Kvadrat tenglamani || “Bu sizga Puankare emas!”
+M: Talaba nega shoshyapti? || Tashqarida kelinchagi kutmoqda || Imtihonga kech qoldi || Kasal || Ishga ketyapti || To'y tashvishlari.
+M: Domla shogirdiga qanday maslahat beradi? || “Bahona qidirmang, sababni mahkam ushlang” || “Ilmni tashlang” || “Boylik orttiring” || “Chet elga keting” || “Matematika va faqat matematika.”
+M: Talaba yerda qolgan qog'ozni nima qiladi? || Olmay chiqib ketadi || Olib ketadi || Yirtadi || Shifokorga beradi || Tarix takrorlanadi.
+O: Hikoya muallifining ismi va familiyasini yozing. || Abduqayum Yo'ldosh; Yo'ldosh; Abduqayum Yo'ldoshev || Abduqayum Yo'ldosh.
+O: Hikoya nechta qismdan iborat? (raqamda) || 9; to'qqiz || 9.
+O: Domlaning orzusi — qaysi gipotezani isbotlash? || Puankare; Puankare gipotezasi || Puankare gipotezasi.
+O: Puankare gipotezasi qaysi fanga tegishli? || topologiya || Topologiya.
+O: Gipotezani isbotlagan olimning familiyasi? || Perelman || Perelman.
+O: Perelmanning ismi? || Grigoriy || Grigoriy.
+O: Perelman olgan medal? || Filds; Filds medali || Filds medali.
+O: Kashfiyotni “Yil kashfiyoti” deb e'lon qilgan jurnal? || Science || Science.
+O: Domlaning tog'begi do'sti? || Tirkash || Tirkash.
+O: Domla portfelni qaysi shaharda olgan? || Moskva; Maskov || Moskva.
+O: Portfel narxi: necha rubl? (raqamda) || 120; bir yuz yigirma || 120.
+O: Xotinining talabi: “... kerak” (uy ma'nosida). || Vatan || “Vatan kerak”.
+O: Domla oiladagi nechta farzandning to'ng'ichi? (raqamda) || 7; yetti || 7.
+O: Domla necha yoshida uylantiriladi? (raqamda) || 26; yigirma olti || 26.
+O: Domlaning qarzi: necha ming rubl? (raqamda) || 4; to'rt || To'rt ming rubl.
+O: Domla oxirida qayerda? (ikki so'z) || ruhiy kasalxona; kasalxona; shifoxona || Ruhiy kasalxona.
+O: Domla shogirdiga taklif qilgan yangi gipoteza nomi? || Sharq || “Sharq”.
+O: Domlaning iltijosi: “Meni o'ttiz yil ... qaytar” || orqaga || Orqaga.
+O: Talabani tashqarida kim kutmoqda? || kelinchak; kelini; xotini || Kelinchagi.
+O: Domla kasalxonadagi suhbatda shogirdiga nimani mahkam ushlashni aytadi? || sababni; sabab || Sababni (bahonani emas).

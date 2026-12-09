@@ -1,0 +1,81 @@
+@id 44
+@goal Ko'chirma gap va muallif gapi, ularning joylashish holatlaridagi tinish belgilari, ko'chirma gapni o'zlashtirma gapga aylantirish, dialog va iqtibos yozish qoidalarini bilish.
+## 1. Ko'chirma va muallif gapi
+**Ko'chirma gap** — o'zganing gapi **aynan**, o'zgarishsiz beriladi: **Ustoz: "Kitob o'qinglar", — dedi.**
+**Muallif gapi** — ko'chirma kimga tegishli ekanini bildiradi: **ustoz dedi, u so'radi**.
+**O'zlashtirma gap** — o'zganing gapi **mazmunan**, muallif tilidan beriladi: **Ustoz kitob o'qishimizni aytdi.**
+## 2. Ko'chirma gap tinish belgilari
+**Muallif gapi oldin**: **A: "K."** — **Ustoz dedi: "Kitob o'qing."** (muallif gapidan keyin ikki nuqta, ko'chirma qo'shtirnoqda, bosh harf bilan).
+**Muallif gapi keyin**: **"K", — a.** — **"Kitob o'qing", — dedi ustoz.** So'roq yoki undov bo'lsa: **"Kelasanmi?" — so'radi u.** **"Ura!" — qichqirdi bolalar.**
+**Muallif gapi o'rtada**: **"K, — a, — k."** — **"Kitob, — dedi ustoz, — eng yaxshi do'st."** Agar ko'chirmaning birinchi qismi tugal gap bo'lsa: **"K, — a. — K."** — **"Men keldim, — dedi u. — Endi boshlaymiz."**
+## 3. Dialog
+**Dialog** (suhbat) har bir replika **yangi satrdan** va **tire** bilan yoziladi, qo'shtirnoq qo'yilmaydi:
+**— Qayerga ketyapsan?**
+**— Kutubxonaga, — javob berdi Ali.**
+## 4. Ko'chirmani o'zlashtirmaga aylantirish
+Qo'shtirnoq va undov/so'roq olib tashlanadi, **shaxs** o'zgartiriladi, **-ligini, -ishini, -sin deb, deb** vositalari qo'llanadi.
+**Ali: "Men ertaga kelaman", — dedi.** → **Ali ertaga kelishini aytdi.** / **Ali ertaga kelaman dedi.**
+So'roq: **"Qachon kelasan?" — so'radi onam.** → **Onam qachon kelishimni so'radi.** Buyruq: **"Kitobni olib kel", — dedi.** → **Kitobni olib kelishimni aytdi.**
+## 5. Iqtibos
+**Iqtibos** — boshqa manbadan aynan olingan parcha. Qo'shtirnoqda beriladi, manba ko'rsatiladi: **Navoiy aytganidek: "Odamiy ersang, demagil odamiy..."**
+Iqtibos gapning qismi bo'lib kelsa, kichik harf bilan boshlanishi mumkin: **Navoiy "do'st kulfatda bilinadi" deb yozgan.**
+Esseda iqtibosni aniq keltiring, muallifini to'g'ri ayting; noaniq bo'lsa — mazmunan (o'zlashtirib) bering.
+## 6. Yodda tutish
+Ko'chirmadan keyin **vergul va tire** (**", —**); muallif gapidan keyin ko'chirma kelsa **ikki nuqta**.
+Ko'chirma oxiridagi **nuqta** muallif gapi keyin kelganda **vergulga** aylanadi: **"Kitob o'qing", — dedi.** (So'roq va undov belgisi saqlanadi.)
+E: "Ustoz dedi: "Kitob o'qing."" — qanday tartib? || Muallif gapi oldin: A: "K." || A: "K."
+E: "Kitob o'qing", — dedi ustoz. — qanday tartib? || Muallif gapi keyin: "K", — a. || "K", — a.
+E: Ali: "Men kelaman", — dedi. O'zlashtirmaga aylantiring. || Shaxs o'zgaradi: Ali kelishini aytdi. || Ali kelishini aytdi
+E: Dialog qanday yoziladi? || Har replika yangi satrdan, tire bilan, qo'shtirnoqsiz. || tire bilan
+E: "Qachon kelasan?" — so'radi onam. O'zlashtirmaga aylantiring. || Onam qachon kelishimni so'radi. || Onam qachon kelishimni so'radi
+E: Iqtibos qanday beriladi? || Qo'shtirnoqda, manbasi bilan. || qo'shtirnoqda
+M: O'zganing gapini aynan beruvchi gap? || ko'chirma gap || o'zlashtirma gap || muallif gapi || kirish gap || Aynan.
+M: O'zganing gapini mazmunan beruvchi gap? || o'zlashtirma gap || ko'chirma gap || dialog || iqtibos || Mazmunan.
+M: Ko'chirma kimga tegishli ekanini bildiruvchi gap? || muallif gapi || ko'chirma || undalma || kirish so'z || Dedi u.
+M: Muallif gapi oldin kelsa undan keyin qaysi belgi? || ikki nuqta || vergul || tire || nuqta || A: "K."
+M: Qaysi yozuv to'g'ri? || U dedi: "Men tayyorman." || U dedi, "Men tayyorman." || U dedi — "Men tayyorman." || U dedi "Men tayyorman." || Ikki nuqta.
+M: Qaysi yozuv to'g'ri? || "Men tayyorman", — dedi u. || "Men tayyorman." — dedi u. || "Men tayyorman" dedi u. || "Men tayyorman": dedi u. || Vergul va tire.
+M: Qaysi yozuv to'g'ri? || "Kelasanmi?" — so'radi u. || "Kelasanmi", — so'radi u. || "Kelasanmi?", — so'radi u. || "Kelasanmi?": so'radi u. || So'roq saqlanadi.
+M: Qaysi yozuv to'g'ri? || "Kitob, — dedi ustoz, — eng yaxshi do'st." || "Kitob", dedi ustoz, "eng yaxshi do'st." || "Kitob — dedi ustoz — eng yaxshi do'st." || "Kitob, dedi ustoz, eng yaxshi do'st." || Muallif gapi o'rtada.
+M: "K", — a. sxemasida muallif gapi qayerda? || keyin || oldin || o'rtada || yo'q || Ko'chirmadan keyin.
+M: A: "K." sxemasida muallif gapi qayerda? || oldin || keyin || o'rtada || yo'q || Ko'chirmadan oldin.
+M: Dialogda har bir replika qanday boshlanadi? || yangi satrdan, tire bilan || qo'shtirnoq bilan || ikki nuqta bilan || vergul bilan || — Salom.
+M: Dialogda qo'shtirnoq qo'yiladimi? || yo'q || ha || faqat birinchi replikada || faqat so'roqda || Tire yetarli.
+M: Ali: "Men ertaga kelaman", — dedi. To'g'ri o'zlashtirma? || Ali ertaga kelishini aytdi. || Ali men ertaga kelaman dedi. || Ali: ertaga kelaman dedi. || Ali ertaga keldi. || Shaxs o'zgaradi.
+M: "Qachon kelasan?" — so'radi onam. To'g'ri o'zlashtirma? || Onam qachon kelishimni so'radi. || Onam qachon kelasan so'radi. || Onam: qachon kelaman, so'radi. || Onam keldi. || So'roq belgisi olib tashlanadi.
+M: "Kitobni olib kel", — dedi ustoz. To'g'ri o'zlashtirma? || Ustoz kitobni olib kelishimni aytdi. || Ustoz kitobni olib kel dedi: || Ustoz: kitobni olib kel. || Ustoz kitobni oldi. || Buyruq — -ishimni.
+M: O'zlashtirmada qanday vositalar ishlatiladi? || -ligini, -ishini, deb || qo'shtirnoq || ikki nuqta || tire || Mazmunan.
+M: Boshqa manbadan aynan olingan parcha? || iqtibos || dialog || o'zlashtirma || kiritma || Qo'shtirnoqda.
+M: Ko'chirma oxiridagi nuqta muallif gapi keyin kelganda nimaga aylanadi? || vergulga || ikki nuqtaga || tirega || o'zgarmaydi || "...", — dedi.
+M: Ko'chirma oxiridagi so'roq belgisi muallif gapi keyin kelganda? || saqlanadi || vergulga aylanadi || olib tashlanadi || nuqtaga aylanadi || "...?" — so'radi.
+M: Qaysi yozuv to'g'ri? || "Men keldim, — dedi u. — Endi boshlaymiz." || "Men keldim — dedi u — endi boshlaymiz." || "Men keldim" — dedi u — "Endi boshlaymiz." || "Men keldim, dedi u. Endi boshlaymiz." || Birinchi qism tugal gap.
+M: Ko'chirma gap qanday harf bilan boshlanadi (muallif gapidan keyin)? || bosh harf || kichik harf || farqi yo'q || raqam || "Kitob..."
+M: Qaysi yozuv to'g'ri? || "Ura!" — qichqirdi bolalar. || "Ura!", — qichqirdi bolalar. || "Ura" — qichqirdi bolalar! || "Ura": qichqirdi bolalar. || Undov saqlanadi.
+M: Esseda iqtibos keltirishda nima muhim? || muallif va matnni aniq berish || iqtibosni uzun qilish || manbani yashirish || qo'shtirnoqsiz yozish || Aniqlik.
+M: Iqtibos gap qismi bo'lib kelsa, qanday boshlanishi mumkin? || kichik harf bilan || doim bosh harf || raqam bilan || tire bilan || ... "do'st kulfatda bilinadi" deb...
+M: Qaysi gap o'zlashtirma gap? || Do'stim kech qolishini aytdi. || Do'stim: "Kech qolaman", — dedi. || "Kech qolaman", — dedi do'stim. || — Kech qolaman, — dedi do'stim. || Mazmunan.
+M: Qaysi gap ko'chirma gap? || Onam: "Ehtiyot bo'l", — dedi. || Onam ehtiyot bo'lishimni aytdi. || Onam ehtiyot bo'l dedi. || Onam ehtiyotkor. || Aynan.
+M: Ko'chirma gap qanday belgi ichida yoziladi? || qo'shtirnoq || qavs || tire || ikki nuqta || "..."
+M: Muallif gapi o'rtada bo'lsa, u qanday ajratiladi? || ikki tomondan vergul va tire bilan || qavs bilan || ikki nuqta bilan || qo'shtirnoq bilan || ", — a, — ".
+M: "U menga keldi dedi" kabi gap qanday? || deb/dedi bilan o'zlashtirma || ko'chirma || dialog || iqtibos || Qo'shtirnoqsiz.
+M: Ko'chirmani o'zlashtirmaga aylantirganda nima o'zgaradi? || shaxs va tinish belgilari || faqat zamon || faqat ega || hech narsa || Men → u.
+O: O'zganing gapini aynan beruvchi gap? || ko'chirma; ko'chirma gap || Ko'chirma gap.
+O: O'zganing gapini mazmunan beruvchi gap? || o'zlashtirma; o'zlashtirma gap || O'zlashtirma gap.
+O: Ko'chirma kimga tegishli ekanini ko'rsatuvchi gap? || muallif gapi || Muallif gapi.
+O: Ko'chirma gap qaysi belgi ichida yoziladi? || qo'shtirnoq || Qo'shtirnoq.
+O: Muallif gapi oldin kelsa, undan keyin qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: Ko'chirmadan keyin muallif gapi kelsa, ko'chirmadan keyin qaysi belgilar? || vergul va tire; vergul, tire; ", —" || Vergul va tire.
+O: Dialogda har bir replika qaysi belgi bilan boshlanadi? || tire || Tire.
+O: Boshqa manbadan aynan olingan parcha? || iqtibos || Iqtibos.
+O: Ko'chirma oxiridagi so'roq belgisi muallif gapi keyin kelganda saqlanadimi (ha yoki yo'q)? || ha || Ha.
+O: Ko'chirma oxiridagi nuqta muallif gapi keyin kelganda qaysi belgiga aylanadi? || vergul || Vergul.
+O: "K", — a. sxemasida muallif gapi ko'chirmadan oldinmi yoki keyin? || keyin || Keyin.
+O: A: "K." sxemasida muallif gapi ko'chirmadan oldinmi yoki keyin? || oldin || Oldin.
+O: Dialogda qo'shtirnoq qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: O'zlashtirma gapda qo'shtirnoq qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Ko'chirma gap muallif gapidan keyin qanday harf bilan boshlanadi? || bosh; bosh harf || Bosh harf.
+O: Muallif gapi ko'chirma ichida kelsa, qanday ataladi (oldin, keyin yoki o'rtada)? || o'rtada || O'rtada.
+O: "Men kelaman" ko'chirmasini o'zlashtirganda "kelaman" qanday shaklga o'tadi (u haqida)? || kelishini || Kelishini.
+O: Iqtibosda nima albatta ko'rsatilishi kerak? || manba; muallif; manbasi; muallifi || Manba (muallif).
+O: Muallif gapi o'rtada kelsa, uning ikki tomoniga qaysi belgilar qo'yiladi? || vergul va tire; vergul, tire; tire || Vergul va tire.
+O: O'zlashtirmada buyruq ma'nosi qaysi qo'shimcha bilan beriladi (olib kel → olib ...)? || kelishimni; -ishimni; ishimni || -ishimni.

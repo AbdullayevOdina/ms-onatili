@@ -1,0 +1,75 @@
+@id 3-13
+@goal -ta qo'shimchasining so'z va raqamdan keyin yozilishi, bitta, ikkov, oltinchi kabi shakllar, juft sonlar va murakkab sonlar imlosini o'rganish.
+## 1. -ta qo'shimchasi
+**-ta** miqdor sonlarga qo'shilib, sanoqni bildiradi: **beshta kitob, uchta qalam**.
+Son **so'z bilan** yozilsa, -ta **qo'shib** yoziladi: **beshta, o'nta, yuzta**.
+Son **raqam bilan** yozilsa, -ta **ajratib** yoziladi: **5 ta kitob, 12 ta o'quvchi**.
+-ta dan keyin kelgan kelishik qo'shimchasi -ta ga **qo'shib** yoziladi: **beshtaga, 5 taga, 10 tasini**.
+## 2. O'zgarib yoziladigan shakllar
+**bir + ta = bitta** (r o'rniga t): **bitta olma**. **Birinchi** (tartib son) esa o'zgarmaydi.
+**Unli bilan tugagan sonlar**: **ikki + ta = ikkita, olti + ta = oltita, yetti + ta = yettita**.
+**-ov** qo'shilganda oxirgi **i** tushadi: **ikki — ikkov, olti — oltov, yetti — yettov**; undosh bilan tugaganda: **uchov, beshov, to'rtov**.
+**-nchi**: unlidan keyin **-nchi** (ikkinchi, oltinchi, yettinchi), undoshdan keyin **-inchi** (uchinchi, beshinchi, to'rtinchi).
+## 3. Murakkab va juft sonlar
+**Murakkab sonlar ajratib** yoziladi: **o'n besh, bir yuz yigirma, uch ming**.
+**Juft sonlar** (taxmin) **chiziqcha** bilan yoziladi: **bir-ikki kun, uch-to'rt kishi, besh-olti marta**.
+## 4. Kasr va o'nli sonlar
+O'nli kasrda butun va kasr qismi **vergul** bilan ajratiladi: **2,5 kg, 0,75 litr**.
+## 5. Esda tuting
+So'z bilan — **beshta**; raqam bilan — **5 ta**. **Bir** dan — **bitta**. Taxminiy juft son — chiziqcha.
+E: "Besh" + -ta qanday yoziladi? || beshta (qo'shib). || beshta
+E: "5" + -ta qanday yoziladi? || 5 ta (ajratib). || 5 ta
+E: "Bir" + -ta? || bitta. || bitta
+E: "Ikki" + -ov? || ikkov (i tushadi). || ikkov
+E: "Uch-to'rt kishi" qanday yoziladi? || Chiziqcha bilan. || chiziqcha
+E: "Ikki yarim kilogramm" ni raqamda yozing. || 2,5 kg. || 2,5 kg
+M: Son so'z bilan yozilganda -ta qanday yoziladi? || qo'shib || ajratib || chiziqcha bilan || qavsda || beshta.
+M: Son raqam bilan yozilganda -ta qanday yoziladi? || ajratib || qo'shib || chiziqcha bilan || yozilmaydi || 5 ta.
+M: Qaysi yozuv to'g'ri? || beshta kitob || besh ta kitob || besh-ta kitob || beshtta kitob || Qo'shib.
+M: Qaysi yozuv to'g'ri? || 5 ta kitob || 5ta kitob || 5-ta kitob || 5-inchi kitob || Ajratib.
+M: Qaysi yozuv to'g'ri? || 12 ta o'quvchi || 12ta o'quvchi || 12-ta o'quvchi || o'n ikki-ta o'quvchi || Ajratib.
+M: Qaysi yozuv to'g'ri? || bitta olma || birta olma || bir ta olma || bita olma || bir + ta.
+M: Qaysi yozuv to'g'ri? || ikkita || ikita || ikkitta || ikki ta || ikki + ta.
+M: Qaysi yozuv to'g'ri? || oltita || oltta || olti ta || oltitta || olti + ta.
+M: Qaysi yozuv to'g'ri? || to'rtta || to'rta || to'rt ta || to'rtita || to'rt + ta.
+M: Qaysi yozuv to'g'ri? || ikkov || ikkiov || ikkkov || ikov || i tushadi.
+M: Qaysi yozuv to'g'ri? || oltov || oltiov || oltiyov || olttov || i tushadi.
+M: Qaysi yozuv to'g'ri? || yettinchi || yettiinchi || yetinchi || yettnchi || -nchi.
+M: Qaysi yozuv to'g'ri? || oltinchi || oltiinchi || oltnchi || oltinchiy || -nchi.
+M: Qaysi yozuv to'g'ri? || to'rtinchi || to'rtnchi || to'rtunchi || to'rttinchi || -inchi.
+M: Qaysi yozuv to'g'ri? || beshtaga || besh taga || beshta ga || beshta-ga || Qo'shib.
+M: Qaysi yozuv to'g'ri? || 5 taga || 5 ta ga || 5taga || 5-taga || Kelishik -ta ga qo'shiladi.
+M: Qaysi yozuv to'g'ri? || o'n besh || o'nbesh || o'n-besh || o'nn besh || Murakkab son.
+M: Qaysi yozuv to'g'ri? || uch ming || uchming || uch-ming || uchmming || Ajratib.
+M: Qaysi yozuv to'g'ri? || bir-ikki kun || bir ikki kun || birikki kun || bir–ikki-kun || Juft son.
+M: Qaysi yozuv to'g'ri? || uch-to'rt kishi || uch to'rt kishi || uchto'rt kishi || uch, to'rt kishi || Chiziqcha.
+M: Qaysi yozuv to'g'ri? || 2,5 kg || 2.5 kg || 2:5 kg || 2-5 kg || Vergul.
+M: Qaysi yozuv to'g'ri? || 0,75 litr || 0.75 litr || 0:75 litr || 075 litr || Vergul.
+M: Juft sonlar qanday ma'no beradi? || taxmin || aniq miqdor || tartib || kasr || bir-ikki kun.
+M: Qaysi gapda imlo xatosi bor? || Menda besh ta kitob bor. || Menda beshta kitob bor. || Menda 5 ta kitob bor. || Menda kitob bor. || Qo'shib yoziladi.
+M: Qaysi gapda imlo xatosi bor? || Sinfda 25ta o'quvchi bor. || Sinfda 25 ta o'quvchi bor. || Sinfda yigirma beshta o'quvchi bor. || Sinfda o'quvchilar bor. || Ajratib yoziladi.
+M: Qaysi gapda imlo xatosi bor? || Birta savol qoldi. || Bitta savol qoldi. || 1 ta savol qoldi. || Savol qoldi. || bitta.
+M: Qaysi gapda imlo xatosi bor? || Bir ikki kun kutamiz. || Bir-ikki kun kutamiz. || Ikki kun kutamiz. || Bir kun kutamiz. || Chiziqcha.
+M: "Yetti" ga -ta qo'shilsa? || yettita || yetta || yettta || yetti ta || Unli saqlanadi.
+M: "Ikki" ga -nchi qo'shilsa? || ikkinchi || ikkiinchi || ikknchi || ikkichi || -nchi.
+M: Qaysi qatorda hammasi to'g'ri? || bitta, ikkita, oltita || birta, ikkita, oltita || bitta, ikita, oltita || bitta, ikkita, oltta || Imlo.
+O: Son so'z bilan yozilsa, -ta qanday yoziladi: qo'shib yoki ajratib? || qo'shib || Qo'shib.
+O: Son raqam bilan yozilsa, -ta qanday yoziladi: qo'shib yoki ajratib? || ajratib || Ajratib.
+O: "Besh" ga -ta qo'shib yozing. || beshta || beshta.
+O: "Bir" ga -ta qo'shib yozing. || bitta || bitta.
+O: "Ikki" ga -ta qo'shib yozing. || ikkita || ikkita.
+O: "Olti" ga -ta qo'shib yozing. || oltita || oltita.
+O: "To'rt" ga -ta qo'shib yozing. || to'rtta || to'rtta.
+O: "Ikki" ga -ov qo'shib yozing. || ikkov || ikkov.
+O: "Olti" ga -ov qo'shib yozing. || oltov || oltov.
+O: "Yetti" ni tartib songa aylantiring. || yettinchi || yettinchi.
+O: "To'rt" ni tartib songa aylantiring. || to'rtinchi || to'rtinchi.
+O: "Besh ta kitob" ni to'g'ri yozing. || beshta kitob || beshta kitob.
+O: "25ta o'quvchi" ni to'g'ri yozing. || 25 ta o'quvchi || 25 ta o'quvchi.
+O: "Beshta" ga -ga qo'shib yozing. || beshtaga || beshtaga.
+O: "Bir ikki kun" ni to'g'ri yozing. || bir-ikki kun || bir-ikki kun.
+O: "Uch to'rt kishi" ni to'g'ri yozing. || uch-to'rt kishi || uch-to'rt kishi.
+O: Juft sonlar qaysi belgi bilan yoziladi? || chiziqcha || Chiziqcha.
+O: O'nli kasrda butun va kasr qismi qaysi belgi bilan ajratiladi? || vergul || Vergul.
+O: "Ikki yarim kg" ni raqamda yozing. || 2,5 kg || 2,5 kg.
+O: "15" ni so'z bilan yozing. || o'n besh || o'n besh.

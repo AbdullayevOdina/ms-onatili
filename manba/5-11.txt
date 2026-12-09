@@ -1,0 +1,75 @@
+@id 5-11
+@goal Barmoq vazni: bo'g'in (hijo) sanash, turoq va turoqlanish, misralardagi bo'g'inlar tengligi hamda barmoq vazni turlarini aniqlashni o'rganish.
+@fakt Barmoq vazni nomi bo'g'inlarni **barmoq bukib sanash**dan kelib chiqqan deb tushuntiriladi.
+## 1. Vazn
+**Vazn** — she'rdagi **ohang, ritm** asosi. O'zbek she'riyatida ikki asosiy vazn bor: **barmoq** va **aruz**.
+## 2. Barmoq vazni
+**Barmoq vazni** — misralardagi **bo'g'inlar sonining tengligi** va ularning **turoqlarga** bir xil bo'linishiga asoslangan vazn. Bo'g'inlarni barmoq bilan sanash mumkinligidan shunday nomlangan.
+Bu **turkiy xalqlarning milliy vazni**: xalq og'zaki ijodi (qo'shiq, doston, maqol), shuningdek **Hamid Olimjon, G'afur G'ulom, Zulfiya, Erkin Vohidov** she'rlarining ko'pi barmoqda.
+## 3. Bo'g'in (hijo)
+**Bo'g'in** — bir nafas zarbi bilan aytiladigan tovush(lar); har bo'g'inda **bitta unli**. Misradagi bo'g'inlar soni = undagi **unlilar soni**.
+Masalan: **O-na yur-tim, sen go'-zal-san** — 8 bo'g'in.
+## 4. Turoq
+**Turoq** — misra ichidagi **pauza (to'xtam)** bilan ajraladigan bo'g'inlar guruhi.
+**O-na yur-tim | sen go'-zal-san** → **4 + 4 = 8**.
+**Tog'-lar ba-land | yo'l-lar uzoq** → **4 + 4 = 8**.
+## 5. Barmoq vazni turlari
+**7 bo'g'inli** (4 + 3), **8 bo'g'inli** (4 + 4 yoki 5 + 3), **11 bo'g'inli** (4 + 4 + 3 yoki 6 + 5), **12 bo'g'inli** (4 + 4 + 4 yoki 6 + 6). Xalq qo'shiqlari va dostonlarda **7–8 bo'g'inli**, zamonaviy she'riyatda **11–12 bo'g'inli** vaznlar ko'p.
+## 6. Esda tuting
+Barmoqda **bo'g'inlar soni** va **turoq** muhim; aruzda esa bo'g'inlarning **qisqa-cho'ziqligi** muhim. Bo'g'inni sanash uchun unlilarni sanang.
+E: Bo'g'inlar sonining tengligiga asoslangan vazn? || Barmoq vazni. || barmoq
+E: Misra ichidagi pauza bilan ajralgan guruh? || Turoq. || turoq
+E: “O-na yur-tim, sen go'-zal-san” necha bo'g'in? || 8 || 8
+E: 8 bo'g'inli misra qanday turoqlanadi? || 4 + 4 (yoki 5 + 3). || 4+4
+E: Barmoq qaysi xalqlarning milliy vazni? || Turkiy xalqlarning. || turkiy
+E: Bo'g'inlar sonini qanday topamiz? || Unlilarni sanaymiz. || unlilar
+M: Misralardagi bo'g'inlar sonining tengligiga asoslangan vazn? || barmoq || aruz || erkin vazn || sarbast || Barmoq.
+M: Barmoq vazni qaysi xalqlarning milliy vazni? || turkiy || arab || fors || yunon || Milliy.
+M: Misra ichidagi pauza bilan ajralgan bo'g'inlar guruhi? || turoq || rukn || bahr || bayt || Turoq.
+M: Bo'g'inning boshqacha nomi? || hijo || rukn || raviy || radif || Hijo.
+M: Misradagi bo'g'inlar soni nimaga teng? || unlilar soniga || undoshlar soniga || so'zlar soniga || harflar soniga || Unli.
+M: “O-na yur-tim, sen go'-zal-san” misrasi necha bo'g'in? || 8 || 7 || 9 || 6 || 2+2+1+3.
+M: “Tog'-lar ba-land, yo'l-lar u-zoq” misrasi necha bo'g'in? || 8 || 7 || 9 || 10 || 2+2+2+2.
+M: “Bahor keldi” necha bo'g'in? || 4 || 3 || 5 || 6 || ba-hor kel-di.
+M: “Ona” so'zi necha bo'g'in? || 2 || 1 || 3 || 4 || o-na.
+M: “O'zbekiston” so'zi necha bo'g'in? || 4 || 3 || 5 || 2 || o'z-be-kis-ton.
+M: 8 bo'g'inli barmoqning keng tarqalgan turoqlanishi? || 4 + 4 || 2 + 6 || 1 + 7 || 3 + 3 + 2 + 0 || Teng.
+M: 7 bo'g'inli barmoqning turoqlanishi? || 4 + 3 || 5 + 5 || 6 + 6 || 4 + 4 + 4 || Yetti.
+M: 11 bo'g'inli barmoqning turoqlanishi? || 4 + 4 + 3 || 4 + 3 || 6 + 6 || 4 + 4 || O'n bir.
+M: 12 bo'g'inli barmoqning turoqlanishi? || 4 + 4 + 4 || 4 + 3 || 4 + 4 + 3 || 5 + 3 || O'n ikki.
+M: Xalq qo'shiqlarida ko'proq necha bo'g'inli vazn uchraydi? || 7–8 || 15–16 || 2–3 || 20 dan ortiq || Qisqa.
+M: Barmoq vaznida nima muhim? || bo'g'inlar soni va turoq || bo'g'inning qisqa-cho'ziqligi || rukn va bahr || faqat qofiya || Son.
+M: Aruz vaznida nima muhim? || bo'g'inlarning qisqa-cho'ziqligi || faqat bo'g'inlar soni || faqat turoq || faqat qofiya || Aruz.
+M: Barmoq vazni nomi nimadan kelib chiqqan? || bo'g'inni barmoq bilan sanashdan || arab so'zidan || shoir ismidan || cholg'u nomidan || Sanash.
+M: Barmoqda yozgan shoir? || Hamid Olimjon || Umar Xayyom || Firdavsiy || Jomiy || XX asr.
+M: Qaysi juftlik to'g'ri? || barmoq — bo'g'in soni; aruz — qisqa-cho'ziqlik || barmoq — qisqa-cho'ziqlik; aruz — bo'g'in soni || ikkalasi ham bir xil || barmoq — qofiya; aruz — radif || Farq.
+M: “Ki-tob o'-qiy-miz” necha bo'g'in? || 5 || 4 || 6 || 3 || 2+3.
+M: “Qu-yosh chiq-di” necha bo'g'in? || 4 || 3 || 5 || 6 || 2+2.
+M: Misralari 8 bo'g'inli she'r qanday vazn? || 8 bo'g'inli barmoq || aruzning hazaj bahri || erkin vazn || sarbast || Son.
+M: “Bog'-da gul-lar | o-chil-di” turoqlanishi? || 4 + 3 || 3 + 4 || 4 + 4 || 2 + 5 || 7 bo'g'in.
+M: Turoq qayerda bo'ladi? || misra ichida || bayt oxirida || she'r sarlavhasida || band orasida || Pauza.
+M: “Va-ta-nim” necha bo'g'in? || 3 || 2 || 4 || 5 || va-ta-nim.
+M: Barmoqda misralar orasida nima teng bo'lishi kerak? || bo'g'inlar soni || so'zlar soni || harflar soni || undoshlar soni || Bo'g'in.
+M: Ikki asosiy o'zbek she'riy vazni? || barmoq va aruz || sarbast va erkin || hazaj va ramal || qofiya va radif || Ikki vazn.
+M: “Maktab” so'zi necha bo'g'in? || 2 || 3 || 1 || 4 || mak-tab.
+M: Dostonlar qaysi vaznda ko'p? || barmoq || aruz || sarbast || nasr || Xalq.
+O: Bo'g'inlar sonining tengligiga asoslangan vazn qanday ataladi? || barmoq; barmoq vazni || Barmoq.
+O: Misra ichidagi pauza bilan ajralgan bo'g'inlar guruhi qanday ataladi? || turoq || Turoq.
+O: Bo'g'inning boshqacha nomi? || hijo || Hijo.
+O: Barmoq qaysi xalqlarning milliy vazni? || turkiy || Turkiy.
+O: “O-na yur-tim, sen go'-zal-san” misrasida necha bo'g'in bor? (raqamda) || 8 || 8.
+O: “Bahor keldi” birikmasida necha bo'g'in bor? (raqamda) || 4 || 4.
+O: “O'zbekiston” so'zida necha bo'g'in bor? (raqamda) || 4 || 4.
+O: “Vatanim” so'zida necha bo'g'in bor? (raqamda) || 3 || 3.
+O: “Tog'lar baland, yo'llar uzoq” misrasida necha bo'g'in bor? (raqamda) || 8 || 8.
+O: Bo'g'inlar sonini topish uchun qaysi tovushlar sanaladi? || unlilar; unli || Unlilar.
+O: 8 bo'g'inli misraning keng tarqalgan turoqlanishini yozing (masalan, 2+6). || 4+4; 4 + 4 || 4+4.
+O: 7 bo'g'inli misraning turoqlanishini yozing. || 4+3; 4 + 3 || 4+3.
+O: 12 bo'g'inli misraning turoqlanishini yozing. || 4+4+4; 4 + 4 + 4; 6+6; 6 + 6 || 4+4+4.
+O: 11 bo'g'inli misraning turoqlanishini yozing. || 4+4+3; 4 + 4 + 3; 6+5; 6 + 5 || 4+4+3.
+O: O'zbek she'riyatidagi ikkinchi asosiy vazn (barmoqdan tashqari)? || aruz || Aruz.
+O: Barmoqda nima muhim: bo'g'inlar soni yoki qisqa-cho'ziqligi? || soni; bo'g'inlar soni || Bo'g'inlar soni.
+O: Barmoqda yozgan bitta XX asr shoirini yozing. || Hamid Olimjon; G'afur G'ulom; Zulfiya; Erkin Vohidov; Abdulla Oripov; Cho'lpon || Masalan, Hamid Olimjon.
+O: “Bog'da gullar ochildi” misrasida necha bo'g'in bor? (raqamda) || 7 || 7.
+O: “Quyosh chiqdi” birikmasida necha bo'g'in bor? (raqamda) || 4 || 4.
+O: “Kitob o'qiymiz” birikmasida necha bo'g'in bor? (raqamda) || 5 || ki-tob o'-qiy-miz.

@@ -1,0 +1,70 @@
+@id 4-16
+@goal “Asrga tatigulik kun”ning 1-qismi (1–147 bet, I–V boblar): Kazangapning vafoti, Bo'ronli bekati hayoti, Edigey va Kazangapning tanishuvi, “Paritet” fazoviy chizig'i va Abutolib Quttiboyev oilasining kelishini o'rganish.
+@fakt Romanga epigraf qilib X asr arman shoiri **Grigor Narekatsi**ning “**Musibatnoma**”sidan misralar olingan: “Bul kitob jismu fig'onimdir mening...”
+## 1. Kazangapning vafoti
+Roman **tulki** tasviri bilan ochiladi: oziq izlagan tulki poyezd gumburidan qochadi. Kechasi **Bo'ronli bekati**da **Kazangap** vafot etadi. **Edigey** xotini **Ukkubola**ga bekat boshlig'i **O'span**ni uyg'otishni tayinlaydi: “**qirq to'rt yil** bir joyda ishlagan” odam o'ldi. Edigey Kazangapning farzandlari — o'g'li **Sobitjon** va qizi **Oyzoda** — dan naf yo'qligini aytadi. Oyzoda **Qumbel** bekatida **aroqxo'r** eri bilan yashaydi.
+Kazangap vasiyati: “**Edigey, sen meni Ona Bayitga dafn etasan**”. **Ona Bayit** — **Nayman**dagi ajdodlar qabristoni, Bo'ronlidan **o'ttiz chaqirim**cha. Edigey **Qoranor Bo'ron** nortuyasiga minib, dafn karvonini boshlaydi; marhum **traktorning tirkalma aravachasi**da olib boriladi.
+## 2. Bo'ronli va Sario'zak
+Leytmotiv: “**Poyezdlar mashriqdan mag'ribga, mag'ribdan mashriqqa paydar-pay qatnab turadi**”. **Sario'zak** dashtida faqat **tuyalar** ko'rinadi. **Shubat** (tuya suti qimizi) — “**Sario'zak pivosi**”. Yaqinda **kosmodrom** bor; bolalar “**Biz dunyoda eng baxtli bolalarmiz**” deb kuylaydi, lekin u **yopiq zona**.
+**Sobitjon** — **internat** va **institut**da o'qigan, ammo **vaysaqi**, ichib maqtanadi; Edigey: “**odam qilisholmadi**”. **Qoranor**ni Edigeyga **bo'taloq**ligida **Kazangap sovg'a** qilgan. Tuyalarning ajdodi — **Oqmoya**, uning egasi — **Nayman ona** (rivoyat).
+## 3. “Paritet” — fazoviy chiziq
+**Sovet–Amerika** qo'shma dasturi bo'yicha “**Tramplin**” orbitasida “**Paritet**” samoviy bekati ishlaydi. Bekatning ikki fazogiri **To'qayto'sh** sayyorasidan kelgan signal bo'yicha u yerga ruxsatsiz uchib ketadi. To'qayto'shliklar **moviy sochli**, shaharlari **Manxetten**dan ham ulug'vor; homiladorlik **o'n bir oy**. Aviabardor “**Konventsiya**”da **Qo'shmarbosh** (boshqaruv) favqulodda holat e'lon qiladi.
+## 4. Edigey va Kazangap tanishuvi
+Edigey **1944-yil oxiri**da **kontuziya** bilan frontdan qaytadi; bir vrach unga ochiq havoda jismoniy mehnatni maslahat beradi. Uning go'dak o'g'li urush yillarida vafot etgan. Edigey va Ukkubola **Qumbel** bekatida **Kazangap** bilan uchrashadi — ular **Orolbo'yi qozoqlari**dan. Kazangap ularni **Bo'ronli**ga olib keladi.
+## 5. Abutolib Quttiboyev
+Qishda bekatga **Abutolib Quttiboyev**, xotini **Zarifa** va o'g'illari **Dovul** (5 yosh), **Ermak** (3 yosh) ko'chib keladi. Abutolib urushgacha **ovul maktabi**da muallim bo'lgan, **asirlik**dan qochib, **Yugoslaviya partizanlari** bilan jang qilgan; konslagerdan qochgan **12** kishidan **4** tasi tirik qolgan. Shu “shubhali” o'tmishi uchun u Sario'zakka surgun qilingandek yashaydi.
+E: Bo'ronlida kim vafot etadi? || Kazangap. || Kazangap
+E: Kazangap qayerga dafn etilishini so'ragan? || Ona Bayit qabristoniga. || Ona Bayit
+E: Edigeyning tuyasi qanday ataladi? || Qoranor Bo'ron. || Qoranor
+E: Fazoviy bekat nomi? || “Paritet”. || Paritet
+E: Abutolibning xotini kim? || Zarifa. || Zarifa
+M: Roman qaysi jonivor tasviri bilan ochiladi? || tulki || bo'ri || tuya || burgut || Tulki poyezddan qochadi.
+M: Bo'ronli bekatida kim vafot etadi? || Kazangap || Edigey || O'span || Abutolib || Edigeyning do'sti.
+M: Edigeyning xotini? || Ukkubola || Zarifa || Oyzoda || Nayman ona || Ukkubola.
+M: Bekat boshlig'i? || O'span || Sobitjon || Edilboy || Abutolib || Edigey uni uyg'otishni buyuradi.
+M: Kazangap bir joyda necha yil ishlagan? || 44 || 20 || 30 || 50 || “Qirq to'rt yil.”
+M: Kazangapning o'g'li? || Sobitjon || Ermak || Dovul || O'span || Shaharda yashaydi.
+M: Kazangapning qizi? || Oyzoda || Zarifa || Ukkubola || Sabira || Qumbelda yashaydi.
+M: Oyzodaning eri qanday odam? || aroqxo'r || olim || bekat boshlig'i || fazogir || Bolalari qarovsiz.
+M: Ona Bayit nima? || ajdodlar qabristoni || bekat || tog' || ko'l || Naymandagi qabriston.
+M: Ona Bayit Bo'ronlidan qancha uzoqda? || o'ttiz chaqirim || besh chaqirim || yuz chaqirim || ming chaqirim || Kamida 30 chaqirim.
+M: Romandagi leytmotiv qaysi? || Poyezdlar mashriqdan mag'ribga qatnab turadi || Bo'ron tinmaydi || Tuyalar o'tadi || Dasht jimjit || Takrorlanuvchi jumla.
+M: Shubat nima? || tuya suti qimizi || ot suti || qo'y go'shti || choy turi || “Sario'zak pivosi.”
+M: Bolalar nega o'zini “eng baxtli” deydi? || fazogirlar ularning yeridan uchgani uchun || bekat bor bo'lgani uchun || maktab yaxshi bo'lgani uchun || dengiz yaqinligi uchun || Kosmodrom yaqinida.
+M: Sobitjon qanday odam? || o'qigan, lekin vaysaqi va maqtanchoq || mehnatkash || tuyachi || yetim || “Odam qilisholmadi.”
+M: Qoranorni Edigeyga kim sovg'a qilgan? || Kazangap || Abutolib || O'span || Ukkubola || Bo'taloqligida.
+M: Rivoyatdagi tuyalar ajdodi? || Oqmoya || Qoranor || Bo'ron || Nayman || Oqmoya.
+M: Kazangapning jasadi nimada olib boriladi? || traktor aravachasida || poyezdda || tuyada || mashinada || Tirkalma aravacha.
+M: “Paritet” bekati qaysi orbitada? || Tramplin || Konventsiya || Sario'zak || To'qayto'sh || Shartli nom.
+M: “Paritet” qaysi dastur asosida ishlaydi? || Sovet–Amerika qo'shma dasturi || faqat Sovet || faqat Amerika || BMT || Qo'shma dastur.
+M: Fazogirlar uchib ketgan sayyora? || To'qayto'sh || Mars || Paritet || Konventsiya || Signallar asosida nomlangan.
+M: To'qayto'shliklarning sochi qanday? || moviy || oq || qora || malla || Moviy sochli.
+M: To'qayto'shda homiladorlik necha oy? || o'n bir || to'qqiz || olti || o'n ikki || 11 oy.
+M: Aviabardorning nomi? || Konventsiya || Paritet || Tramplin || Bo'ron || “Konventsiya.”
+M: Edigey frontdan qanday qaytadi? || kontuziya bilan || oyog'idan yaralanib || asirlikdan || sog'-salomat || 1944-yil oxirida.
+M: Edigey Kazangap bilan qayerda tanishadi? || Qumbel bekatida || Bo'ronlida || frontda || Orolda || Birinchi uchrashuv.
+M: Edigey va Kazangap qaysi yurtdan? || Orolbo'yi qozoqlari || Sario'zak tuyachilari || Turkman || Qirg'iz || Bir yurtdan.
+M: Abutolibning o'g'illari? || Dovul va Ermak || Sobitjon va O'span || Kenjash va Igor || Edilboy va Shoymardon || 5 va 3 yoshda.
+M: Abutolib urushdan oldin kim bo'lgan? || ovul maktabida muallim || temir yo'lchi || harbiy || jurnalist || Bir yil muallim.
+M: Abutolib qaysi partizanlar bilan jang qilgan? || Yugoslaviya partizanlari || Fransuz || Polsha || Italiya || Asirlikdan qochib.
+M: Konslagerdan qochgan 12 kishidan nechtasi omon qoladi? || 4 || 12 || 1 || 8 || To'rttasi.
+O: Edigeyning laqabi: Edigey ... || Bo'ron || Bo'ronli Edigey.
+O: Vafot etgan do'st? || Kazangap || 44 yil ishlagan.
+O: Edigeyning xotini? || Ukkubola || Ukkubola.
+O: Bekat boshlig'i? || O'span || Bekat.
+O: Kazangapning o'g'li? || Sobitjon || Vaysaqi.
+O: Kazangapning qizi? || Oyzoda || Qumbelda.
+O: Ajdodlar qabristoni? || Ona Bayit || Naymanda.
+O: Sario'zak pivosi deb ataladigan ichimlik? || shubat || Tuya suti.
+O: Edigeyning nortuyasi? || Qoranor; Qoranor Bo'ron || Ikki o'rkachli.
+O: Tuyalarning afsonaviy ajdodi? || Oqmoya || Rivoyat.
+O: Romandagi dasht nomi? || Sario'zak || Qozog'iston.
+O: Fazoviy bekat? || Paritet || Samoviy bekat.
+O: Orbita nomi? || Tramplin || Shartli nom.
+O: Begona sayyora? || To'qayto'sh || Moviy sochlilar.
+O: Edigey frontdan qanday jarohat bilan qaytgan? || kontuziya || 1944-yil.
+O: Edigey Kazangap bilan tanishgan bekat? || Qumbel || Birinchi uchrashuv.
+O: Abutolibning familiyasi? || Quttiboyev || Muallim.
+O: Abutolibning xotini? || Zarifa || Muallima.
+O: Abutolibning katta o'g'li? || Dovul || 5 yosh.
+O: Abutolib birga jang qilgan partizanlar mamlakati? || Yugoslaviya || Asirlikdan keyin.

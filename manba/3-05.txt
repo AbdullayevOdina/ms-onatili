@@ -1,0 +1,78 @@
+@id 3-05
+@goal Ko'plik qo'shimchasi -lar ning ma'nolari (ko'plik, hurmat, taxmin, oila), uning qo'shilish tartibi, -lar olmaydigan holatlar va imlosini o'rganish.
+## 1. Birlik va ko'plik
+Ot **birlikda** bitta narsani: **kitob, bola**; **ko'plikda** bir nechta narsani bildiradi: **kitoblar, bolalar**.
+Ko'plik **-lar** qo'shimchasi bilan yasaladi. U har qanday so'zga **bir xil** qo'shiladi: **uylar, olmalar, qushlar, mushuklar**.
+## 2. -lar ning qo'shimcha ma'nolari
+**Hurmat**: **Dadamlar keldilar. Ustozlar aytdilar.** (bir kishi, lekin hurmat).
+**Taxmin**: **Soat beshlarda keldi. Yigirmalarda edi.**
+**Oila, birga yashovchilar**: **Akramlarnikiga bordik** (Akram va oilasi).
+**Kuchaytirish**: **Qorlar yog'di, yo'llar yopildi.**
+## 3. -lar olmaydigan holatlar
+**Son bilan kelgan ot** -lar olmaydi: **beshta kitob** (beshta kitoblar — xato), **uch bola**.
+**Ko'p, oz, bir necha, qancha** so'zlari bilan ham odatda -lar qo'shilmaydi: **ko'p odam, bir necha kitob**.
+**Jamlovchi otlar** (**xalq, oila, poda, sinf**) o'zi ko'plik ma'nosiga ega.
+## 4. Qo'shimchalar tartibi
+-lar odatda o'zakdan keyin, egalik va kelishikdan oldin keladi: **kitob-lar-im-ni**, **bola-lar-imiz-ga**.
+Hurmat ma'nosida egalikdan keyin ham kelishi mumkin: **aka-m-lar, opa-m-lar**.
+## 5. Imlo
+**-lar** qo'shimchasi talaffuzda o'zgarsa ham doim **-lar** yoziladi: **tuzlar** [tuzzar emas], **ellar**, **gullar** (ikkita **l**: gul + lar).
+**L** bilan tugagan so'zga -lar qo'shilganda ikkita **l** yoziladi: **yo'llar, qo'llar, tillar, gullar**.
+## 6. Esda tuting
+Son va **-ta** bilan kelgan otga **-lar** qo'shmang. Hurmat ma'nosidagi **-lar** ni kattalar haqida gapirganda ishlating.
+E: "Kitob" so'zini ko'plikka qo'ying. || -lar: kitoblar. || kitoblar
+E: "Dadamlar keldilar" gapida -lar qanday ma'no? || Hurmat. || hurmat
+E: "Soat beshlarda" — -lar ma'nosi? || Taxmin. || taxmin
+E: "Beshta kitoblar" to'g'rimi? || Yo'q — beshta kitob. || beshta kitob
+E: "Gul" + -lar qanday yoziladi? || Ikkita l: gullar. || gullar
+E: "Akramlarnikiga bordik" — -lar ma'nosi? || Oila (Akram va oilasi). || oila
+M: Ko'plik qo'shimchasi? || -lar || -ga || -ni || -chi || -lar.
+M: "Olma" so'zining ko'plik shakli? || olmalar || olmaler || olmallar || olmalor || -lar.
+M: "Dadamlar keldilar" gapida -lar qanday ma'no beradi? || hurmat || ko'plik || taxmin || kuchaytirish || Bir kishi.
+M: "Soat ikkilarda keldi" gapida -lar ma'nosi? || taxmin || hurmat || oila || ko'plik || Taxminan.
+M: "Karimlarnikiga bordik" gapida -lar ma'nosi? || oila || taxmin || hurmat || kuchaytirish || Karim va oilasi.
+M: "Qorlar yog'di" gapida -lar ma'nosi? || kuchaytirish || hurmat || taxmin || oila || Ko'p qor.
+M: Qaysi birikma to'g'ri? || beshta kitob || beshta kitoblar || besh kitoblar || beshta-kitob || Son bilan -lar yo'q.
+M: Qaysi birikma to'g'ri? || ko'p odam || ko'p odamlar (son bilan) || ko'pta odam || ko'plar odam || Ko'p bilan.
+M: Qaysi birikma noto'g'ri? || uchta bolalar || uchta bola || uch bola || bolalar || -lar ortiqcha.
+M: Qaysi so'z jamlovchi ot? || xalq || odam || bola || o'quvchi || To'da ma'nosi.
+M: Qaysi so'z to'g'ri yozilgan? || gullar || gular || gulllar || gulor || L + lar.
+M: Qaysi so'z to'g'ri yozilgan? || yo'llar || yo'lar || yo'llor || yollar || L + lar.
+M: Qaysi so'z to'g'ri yozilgan? || tillar || tilar || tilllar || tiller || L + lar.
+M: Qaysi so'z to'g'ri yozilgan? || tuzlar || tuzzar || tuzler || tuslar || -lar.
+M: Qo'shimchalarning to'g'ri tartibi qaysi so'zda? || kitoblarimni || kitobimlarni || kitobnilarim || kitobimnilar || -lar, egalik, kelishik.
+M: Qaysi so'zda -lar egalikdan keyin kelgan? || akamlar || akalarim || akalar || akaga || Hurmat.
+M: "Ustozlar aytdilar" — ustoz nechta? || bitta bo'lishi mumkin (hurmat) || albatta ko'p || ikkita || noma'lum emas || Hurmat.
+M: Birlik nimani bildiradi? || bitta narsani || ko'p narsani || hurmatni || taxminni || Birlik.
+M: "Bir necha kitob" birikmasi to'g'rimi? || ha || yo'q, kitoblar kerak || yo'q, kitobta || yo'q, necha kitoblar || Necha bilan.
+M: Qaysi gapda -lar ko'plik ma'nosida? || Bog'da qushlar sayrayapti. || Dadamlar keldilar. || Soat beshlarda keling. || Akramlarnikiga bordik. || Ko'p qush.
+M: Qaysi gapda -lar hurmat ma'nosida? || Buvimlar duo qildilar. || Bolalar o'ynadi. || Daraxtlar gulladi. || Kitoblar stolda. || Hurmat.
+M: "Sinf" so'zi qanday ot? || jamlovchi || mavhum || atoqli || yasama || O'quvchilar to'plami.
+M: Qaysi birikma to'g'ri? || o'nta o'quvchi || o'nta o'quvchilar || o'n o'quvchilar || o'nta-o'quvchi || Son bilan.
+M: "Qushlar" so'zida nechta qo'shimcha? || 1 || 2 || 0 || 3 || Qush + -lar.
+M: "Bolalarimizga" so'zida -lar qayerda? || o'zakdan keyin || oxirida || boshida || egalikdan keyin || Bola-lar-imiz-ga.
+M: Ko'plik qo'shimchasi qaysi so'zlarga qo'shilmaydi? || son bilan kelgan otlarga || barcha otlarga || fe'llarga ham || sifatlarga ham || Son.
+M: "Opamlar" so'zida -lar ma'nosi? || hurmat || ko'plik || taxmin || kuchaytirish || Bir opa.
+M: Qaysi gapda xato bor? || Ikkita daftarlar oldim. || Ikkita daftar oldim. || Daftarlar oldim. || Bir necha daftar oldim. || Son + -lar.
+M: "Qo'l" so'zining ko'plik shakli? || qo'llar || qo'lar || qo'lllar || qollar || L + lar.
+M: "El" so'zining ko'plik shakli? || ellar || elar || eller || elllar || L + lar.
+O: Ko'plik qo'shimchasini yozing. || lar; -lar || -lar.
+O: "Kitob" so'zini ko'plikda yozing. || kitoblar || Kitoblar.
+O: "Gul" so'zini ko'plikda yozing. || gullar || Gullar.
+O: "Yo'l" so'zini ko'plikda yozing. || yo'llar || Yo'llar.
+O: "Til" so'zini ko'plikda yozing. || tillar || Tillar.
+O: "Bola" so'zini ko'plikda yozing. || bolalar || Bolalar.
+O: "Dadamlar keldilar" gapida -lar qanday ma'no beradi? || hurmat || Hurmat.
+O: "Soat beshlarda" birikmasida -lar qanday ma'no beradi? || taxmin; taxminiylik || Taxmin.
+O: "Akramlarnikiga" so'zida -lar qanday ma'no beradi? || oila; oilaviylik || Oila.
+O: "Beshta kitoblar" birikmasini to'g'rilab yozing. || beshta kitob || Beshta kitob.
+O: "Uchta bolalar" birikmasini to'g'rilab yozing. || uchta bola || Uchta bola.
+O: "Kitob" so'ziga -lar, -im, -ni qo'shib yozing. || kitoblarimni || Kitoblarimni.
+O: "Bola" so'ziga -lar, -imiz, -ga qo'shib yozing. || bolalarimizga || Bolalarimizga.
+O: Bitta narsani bildiruvchi shakl qanday ataladi? || birlik || Birlik.
+O: Bir nechta narsani bildiruvchi shakl qanday ataladi? || ko'plik || Ko'plik.
+O: Son bilan kelgan otga -lar qo'shiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "Xalq" so'zi qanday ot (jamlovchi yoki yakka)? || jamlovchi || Jamlovchi.
+O: "Qo'l" so'zini ko'plikda yozing. || qo'llar || Qo'llar.
+O: "Qorlar yog'di" gapida -lar qanday ma'no beradi? || kuchaytirish; ko'plik; mo'llik || Kuchaytirish.
+O: "Aka" so'ziga -m va hurmat -lar qo'shib yozing. || akamlar || Akamlar.

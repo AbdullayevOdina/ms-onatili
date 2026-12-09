@@ -1,0 +1,68 @@
+@id 4-21
+@goal “Yashamoq”ning 1-qismi (1–140 bet): hikoyachi va chol Fugui uchrashuvi, Fuguining qimorbozligi va xonavayron bo'lishi, otasining o'limi, armiyaga majburan olinishi, uyga qaytishi, yer islohoti va “Buyuk sakrash” yillarini o'rganish.
+@fakt Romanning xitoycha nomi “**Huozhe**” — “tirik qolmoq, yashab qolmoq” ma'nosini beradi; Yu Xua uni Amerika xalq qo'shig'i “**Qari qora qul**”ni tinglab yozganini aytgan.
+## 1. Hikoyachi va chol
+Yosh **hikoyachi** qishloqlarda **xalq qo'shiqlarini yig'ib** yuradi. Dalada keksa **ho'kiz** bilan yer haydayotgan chol — **Fugui** — o'z umrini so'zlab beradi. Asosiy matn — Fuguining **birinchi shaxsdagi** hikoyasi.
+## 2. Qimorboz boyvachcha
+Fugui — boy **yer egasi**ning yagona o'g'li; yoshligida **qimorboz**, **bekorchi**, fohishaxonalarda yuradi. Xotini **Jiazhen** (tarjimada **Jiashen**) — shahardagi **guruch do'koni** egasining qizi; u erini qimordan qaytarishga urinadi. Fugui qimorda **Long Er**ga (tarjimada **Longer**) butun **yerlari va uyi**ni yutqazadi. Otasi qarzni yerlar bilan uzadi va tez orada **hojatxona** chetidan yiqilib **vafot etadi**. Jiazhenni otasi olib ketadi; u keyinroq chaqaloq o'g'li **Youqing** bilan qaytadi.
+## 3. Dehqon Fugui
+Fugui Long Erdan **besh mu** yerni ijaraga olib, haqiqiy **dehqon**ga aylanadi. Onasi kasal bo'lganda u shaharga **tabib** chaqirgani borib, **gomindan armiyasi**ga majburan olinadi. Frontda yosh askar **Chunsheng** va keksa **Lao Quan** bilan do'stlashadi; Lao Quan halok bo'ladi. **Xalq ozodlik armiyasi** asirga olgach, Fuguiga **yo'l puli** berib uyiga jo'natadi.
+## 4. Uyga qaytish
+Ikki yildan so'ng uyga qaytsa — **onasi vafot etgan**, qizi **Fengxia** isitmadan keyin **soqov va kar** bo'lib qolgan. Qashshoqlik sabab Youqingni o'qitish uchun Fengxiani **boshqa oilaga berishadi**, ammo qiz qochib keladi va Fugui uni qayta bermaydi.
+## 5. Yer islohoti va kommuna
+**Yer islohoti**da **Long Er** “**pomeshchik**” deb **otib tashlanadi**; u: “**Fugui, men sening o'rningga o'lyapman!**” deb qichqiradi. Fugui tushunadi: qimorda yutqazgani **hayotini saqlab qolgan**. Keyin **xalq kommunasi**, **umumiy oshxona**, “**Buyuk sakrash**”da **po'lat eritish** boshlanadi: qozonning tagi teshiladi, kasal Jiazhen **o'zini aybdor** sanaydi. Youqing maktabga **yugurib** boradi, **qo'zilar** boqadi.
+E: Fugui umrini kimga so'zlab beradi? || Xalq qo'shiqlarini yig'uvchi yosh hikoyachiga. || hikoyachiga
+E: Fugui mulkini kimga yutqazadi? || Long Erga. || Long Er
+E: Fuguining xotini kim? || Jiazhen (Jiashen). || Jiazhen
+E: Fugui qaysi armiyaga majburan olinadi? || Gomindan armiyasiga. || gomindan
+E: Long Er qanday qismatga uchraydi? || Pomeshchik sifatida otib tashlanadi. || otib tashlanadi
+M: Hikoyachi qishloqlarda nima bilan shug'ullanadi? || xalq qo'shiqlarini yig'adi || yer haydaydi || savdo qiladi || o'qitadi || Folklor to'plovchi.
+M: Hikoyachi Fuguini qayerda uchratadi? || dalada ho'kiz bilan yer haydayotganda || bozorda || kasalxonada || poyezdda || Keksa chol.
+M: Asosiy hikoya kimning tilidan? || Fuguining || hikoyachining || Jiazhenning || Long Erning || Birinchi shaxs.
+M: Fuguining yoshlikdagi holati? || qimorboz, bekorchi boyvachcha || mehnatkash dehqon || askar || o'qituvchi || Boy oila.
+M: Jiazhen kimning qizi? || guruch do'koni egasining || pomeshchikning || askarning || tabibning || Shahar savdogari.
+M: Fugui qimorda kimga yutqazadi? || Long Erga || Chunshengga || Erxiga || otasiga || Long Er.
+M: Fugui nimalarini yutqazadi? || yerlari va uyini || otini || xotinini || faqat pulini || Butun mol-mulk.
+M: Fuguining otasi qanday vafot etadi? || hojatxona chetidan yiqilib || urushda || ocharchilikda || qimorda || Alamdan keyin.
+M: Fugui qimordan keyin xotinini nima qiladi? || otasi olib ketadi || o'zi haydaydi || sotadi || u qochadi || Keyin qaytadi.
+M: Jiazhen qaysi farzandi bilan qaytadi? || Youqing || Fengxia || Kugen || Erxi || Chaqaloq o'g'il.
+M: Fugui Long Erdan qancha yer ijaraga oladi? || besh mu || yuz mu || bir mu || o'n mu || 5 mu.
+M: Fugui nega shaharga boradi? || kasal onasiga tabib chaqirish uchun || qimor uchun || sotish uchun || ishlash uchun || Ona kasalligi.
+M: Shaharda Fugui bilan nima bo'ladi? || gomindan armiyasiga olinadi || qamaladi || boyib ketadi || uylanadi || Majburiy safarbarlik.
+M: Frontdagi yosh do'sti? || Chunsheng || Long Er || Erxi || Kugen || Keyin tuman boshlig'i bo'ladi.
+M: Frontda halok bo'lgan keksa askar? || Lao Quan || Chunsheng || Fugui || Youqing || Keksa do'st.
+M: Fuguini asirga olgan armiya uni nima qiladi? || yo'l puli berib uyga jo'natadi || otadi || qamaydi || o'z safiga oladi || Xalq ozodlik armiyasi.
+M: Fugui necha yildan keyin uyga qaytadi? || ikki || o'n || besh || bir oy || Ikki yil.
+M: Qaytganda onasi qanday? || vafot etgan || sog'aygan || ketib qolgan || qamalgan || Judolik.
+M: Fengxiaga nima bo'lgan? || soqov va kar bo'lib qolgan || ko'r bo'lgan || turmushga chiqqan || vafot etgan || Isitmadan keyin.
+M: Fengxiani nega boshqa oilaga berishadi? || Youqingni o'qitish uchun || kasalligi uchun || u xohlagani uchun || turmushga || Qashshoqlik.
+M: Fengxia boshqa oiladan nima qiladi? || qochib keladi || u yerda qoladi || turmushga chiqadi || o'ladi || Fugui qayta bermaydi.
+M: Yer islohotida Long Erga qanday tamg'a bosiladi? || pomeshchik || dehqon || askar || savdogar || Sinfiy dushman.
+M: Long Er oxirgi so'zida nima deydi? || “Fugui, men sening o'rningga o'lyapman!” || “Kechiring” || “Men aybsizman” || “Yashasin!” || Taqdir kinoyasi.
+M: Fugui nimani tushunadi? || qimorda yutqazgani uni o'limdan qutqargan || boylik baxt || qimor yaxshi || Long Er do'st || Taqdir o'yini.
+M: Kommuna davrida nima tashkil etiladi? || umumiy oshxona || bozor || maktab yopiladi || qimorxona || Jamoa ovqati.
+M: “Buyuk sakrash”da qishloqda nima qilinadi? || po'lat eritiladi || paxta ekiladi || ko'mir qaziladi || ibodatxona quriladi || Qozonda temir eritish.
+M: Po'lat eritishda qanday falokat yuz beradi? || qozonning tagi teshiladi || yong'in || toshqin || portlash || Jiazhen o'zini aybdor sanaydi.
+M: Youqing qanday bola? || chaqqon, maktabga yugurib boradi || dangasa || kasalmand || qimorboz || Qo'zilar boqadi.
+M: Jiazhen erini qimordan qanday qaytarishga urinadi? || iltimos qilib, unga yolvorib || politsiya chaqirib || qimorxonani yoqib || uydan qochib || Sadoqatli xotin.
+M: Romanning asosiy g'oyasi qaysi so'z bilan ifodalanadi? || yashamoq || boylik || urush || qimor || Yashashning o'zi qadr.
+O: Romanning bosh qahramoni? || Fugui || Chol.
+O: Fuguining xotini? || Jiazhen; Jiashen || Guruch savdogari qizi.
+O: Fugui yutqazgan kishi? || Long Er; Longer || Qimor.
+O: Fuguining o'g'li? || Youqing || Chaqqon bola.
+O: Fuguining qizi? || Fengxia || Soqov.
+O: Fuguining otasi qayerdan yiqilib o'ladi? || hojatxona; hojatxonadan || Alam.
+O: Fugui ijaraga olgan yer necha mu? || besh; 5 || Ijara.
+O: Fuguini majburan olgan armiya? || gomindan; gomindan armiyasi || Fuqarolar urushi.
+O: Frontdagi yosh do'st? || Chunsheng || Askar.
+O: Frontda halok bo'lgan keksa askar? || Lao Quan; Laoquan || Do'st.
+O: Fengxia qanday kasallikdan keyin soqov bo'ladi? || isitma || Kasallik.
+O: Fengxia qanday nogironlikka uchraydi? || soqov va kar; soqov; kar || Isitmadan.
+O: Long Erga berilgan tamg'a? || pomeshchik || Yer islohoti.
+O: Long Er qanday o'ldiriladi? || otib tashlanadi; otiladi || Hukm.
+O: “Buyuk sakrash”da eritilgan metall? || po'lat; temir || Qozonda.
+O: Jamoa oshxonasi qaysi tuzum davrida? || kommuna; xalq kommunasi || Jamoa.
+O: Hikoyachi to'playdigan narsa? || xalq qo'shiqlari; qo'shiqlar || Folklor.
+O: Fugui dalada nima bilan yer haydaydi? || ho'kiz || Keksa ho'kiz.
+O: Roman muallifi? || Yu Xua || Xitoy adibi.
+O: Romanning nomi? || Yashamoq || Huozhe.

@@ -1,0 +1,75 @@
+@id 4-36
+@goal Antuan de Sent-Ekzyuperining “Kichkina shahzoda” asari: uchuvchi va shahzoda uchrashuvi, sayyoralardagi kattalar obrazlari, Gul va Tulki timsollari, do'stlik, mas'uliyat va qalb ko'zi g'oyalarini o'rganish.
+@fakt Kitobdagi rasmlarni **Ekzyuperining o'zi chizgan**. Asar dunyodagi eng ko'p tilga tarjima qilingan kitoblardan biri.
+## 1. Asar haqida
+**“Kichkina shahzoda”** — fransuz yozuvchisi va uchuvchisi **Antuan de Sent-Ekzyuperi**ning falsafiy **ertak-qissasi** (1943). Muallif asarni **Leon Vert**ga — “bir paytlar yosh bola bo'lgan do'stiga” bag'ishlagan, rasmlarini ham **o'zi chizgan**. O'zbek tiliga ruschadan **Xayriddin Sultonov** tarjima qilgan.
+## 2. Uchuvchi va rasm
+Hikoyachi **olti yoshida** fil yutgan **bo'g'ma ilon** rasmini chizadi, kattalar uni **shlyapa** deb o'ylaydi. Shundan keyin rassomlikdan voz kechib, **uchuvchi** bo'ladi.
+Samolyoti **Sahroi Kabir** (sahro)da buziladi. U yerda **Kichkina shahzoda** paydo bo'lib: **“Menga qo'zichoq chizib bering”**, deydi. Uchuvchi oxiri **quti** chizib, qo'zichoq uning ichida deydi.
+## 3. Shahzodaning sayyorasi
+Shahzoda kichkina **asteroid B-612**dan kelgan. U yerda uchta vulqon bor; u har kuni **baobab** nihollarini yulib tashlaydi, quyosh botishini tomosha qilishni yaxshi ko'radi. Sayyorasida **injiq, mag'rur Gul** (atirgul) o'sadi; shahzoda uni sevadi, lekin tushunolmay, sayohatga chiqib ketadi.
+## 4. Oltita sayyora — kattalar timsollari
+**Podsho** — hammaga buyruq beradi (hokimiyatparastlik). **Shuhratparast** — faqat maqtovni eshitadi. **Ichkilikboz** — ichishdan uyalgani uchun ichadi. **Ishbilarmon** — yulduzlarni “meniki” deb sanaydi. **Chiroq yoquvchi (fonuschi)** — o'z burchiga sodiq yagona odam. **Geograf** — o'z sayyorasini ham ko'rmagan olim. **Yettinchi sayyora — Yer.**
+## 5. Yerdagi uchrashuvlar
+**Ilon** (Yerdagi birinchi suhbatdosh), **besh ming atirgulli bog'** — shahzoda o'z Guli yagona emasligidan qayg'uradi. **Tulki** unga **“qo'lga o'rgatish”** (do'stlashish) sirini o'rgatadi: **“Faqat qalb hushyor. Eng muhim narsani ko'z bilan ko'rib bo'lmaydi.”** **“Sen qo'lga o'rgatganing uchun umrbod javobgarsan.”** Shahzoda o'z Guli boshqalaridan nega azizligini tushunadi: unga vaqt sarflagan, uni parvarish qilgan.
+## 6. Yakun va g'oya
+Uchuvchi va shahzoda sahroda **quduq** topadi. Bir yil o'tgach, shahzoda **Ilon** chaqishi orqali o'z sayyorasiga, Guli yoniga “qaytadi”. Uchuvchi endi yulduzlarga qarab, shahzodaning kulgisini eslaydi.
+G'oya: **do'stlik, muhabbat, mas'uliyat**; kattalarning quruq hisob-kitobga berilib, **qalb ko'zi**ni yo'qotishi tanqid qilinadi.
+## 7. Esda tuting
+Muallif — Ekzyuperi (fransuz uchuvchi); sayyora — B-612; Gul — muhabbat; Tulki — do'stlik va mas'uliyat sabog'i; 7-sayyora — Yer.
+E: Asar muallifi? || Antuan de Sent-Ekzyuperi. || Ekzyuperi
+E: Shahzoda qaysi asteroiddan kelgan? || B-612. || B-612
+E: Shahzoda uchuvchidan nimani chizib berishni so'raydi? || Qo'zichoq. || qo'zichoq
+E: Shahzodaga do'stlik sirini kim o'rgatadi? || Tulki. || Tulki
+E: Uchuvchining samolyoti qayerda buziladi? || Sahroi Kabirda. || sahro
+E: Asar kimga bag'ishlangan? || Leon Vertga. || Leon Vert
+M: “Kichkina shahzoda” muallifi? || Antuan de Sent-Ekzyuperi || Jonatan Svift || Jek London || Frans Kafka || Fransuz uchuvchi.
+M: Muallif qaysi millat vakili? || fransuz || ingliz || nemis || rus || Fransiya.
+M: Muallifning kasbi (yozuvchilikdan tashqari)? || uchuvchi || shifokor || dengizchi || o'qituvchi || Samolyot.
+M: Asar kimga bag'ishlangan? || Leon Vertga || onasiga || Kichkina shahzodaga || o'g'liga || Do'stiga.
+M: Asar qachon yozilgan? || 1943 || 1899 || 1960 || 1922 || XX asr.
+M: Hikoyachi olti yoshida nimani chizgan? || fil yutgan bo'g'ma ilonni || qo'zichoqni || samolyotni || atirgulni || 1-rasm.
+M: Kattalar hikoyachining birinchi rasmini nima deb o'ylaydi? || shlyapa || tog' || bulut || tosh || Shlyapa.
+M: Uchuvchining samolyoti qayerda buziladi? || Sahroi Kabirda || dengizda || tog'da || o'rmonda || Sahro.
+M: Shahzoda uchuvchidan birinchi bo'lib nimani so'raydi? || qo'zichoq chizib berishni || suv berishni || samolyotni tuzatishni || uyiga olib borishni || Qo'zichoq.
+M: Uchuvchi oxiri qo'zichoq o'rniga nima chizadi? || quti || uy || o'tloq || daraxt || Ichida qo'zichoq.
+M: Shahzoda qaysi asteroiddan kelgan? || B-612 || B-325 || A-100 || C-7 || Kichkina sayyora.
+M: Shahzoda o'z sayyorasida har kuni nimani yulib tashlaydi? || baobab nihollarini || atirgullarni || o'tlarni || gullarni || Baobab.
+M: Shahzoda sayyorasidagi Gul qanday edi? || go'zal, lekin injiq va mag'rur || xunuk va yovuz || jim va kamtar || zaharli || Atirgul.
+M: Shahzoda nega sayyorasidan ketadi? || Gulni tushunolmay, xafa bo'lib || baobablar bosib ketgani uchun || vulqon portlagani uchun || Tulki chaqirgani uchun || Gul.
+M: Hammaga buyruq beradigan sayyora egasi? || podsho || shuhratparast || ishbilarmon || geograf || Hokimiyat.
+M: Faqat maqtovni eshitadigan odam? || shuhratparast || podsho || ichkilikboz || chiroq yoquvchi || Shuhrat.
+M: Ichishdan uyalgani uchun ichadigan odam? || ichkilikboz || ishbilarmon || geograf || podsho || Ichkilikboz.
+M: Yulduzlarni “meniki” deb sanaydigan odam? || ishbilarmon || geograf || shuhratparast || podsho || Mulk.
+M: O'z burchiga sodiq bo'lgani uchun shahzodaga yoqqan odam? || chiroq yoquvchi || ishbilarmon || shuhratparast || ichkilikboz || Fonuschi.
+M: O'z sayyorasini ham ko'rmagan olim? || geograf || chiroq yoquvchi || podsho || ishbilarmon || Geograf.
+M: Shahzoda tashrif buyurgan yettinchi sayyora? || Yer || Mars || Oy || B-612 || Yer.
+M: Shahzoda Yerda birinchi bo'lib kim bilan gaplashadi? || Ilon || Tulki || uchuvchi || Gul || Ilon.
+M: Shahzoda bog'da nechta atirgul ko'radi? || besh ming || bitta || yuzta || ming || 5000.
+M: Shahzodaga “qo'lga o'rgatish” sirini kim o'rgatadi? || Tulki || Ilon || uchuvchi || geograf || Tulki.
+M: “Qo'lga o'rgatish” nimani anglatadi? || do'stlashish, rishta bog'lash || hayvonni ovlash || buyruq berish || sotib olish || Do'stlik.
+M: Tulkining siri? || Eng muhim narsani ko'z bilan ko'rib bo'lmaydi, faqat qalb hushyor || Pul hamma narsani hal qiladi || Kuchli doim haq || Ko'p bilgan ko'p yashaydi || Qalb ko'zi.
+M: “Sen qo'lga o'rgatganing uchun umrbod ...” davomi? || javobgarsan || baxtlisan || yolg'izsan || ozodsan || Mas'uliyat.
+M: Uchuvchi va shahzoda sahroda nimani topadi? || quduq || vohani || karvonni || samolyotni || Suv.
+M: Shahzoda o'z sayyorasiga qanday “qaytadi”? || Ilon chaqishi orqali || samolyotda || qushlar bilan || Tulki yordamida || Ilon.
+M: Asarning asosiy g'oyasi? || do'stlik, muhabbat va mas'uliyat || boylik to'plash || urushni ulug'lash || sayohat zavqi || Qalb.
+O: Asar muallifining familiyasini yozing. || Sent-Ekzyuperi; Ekzyuperi; sent-ekzyuperi; ekzyuperi || Sent-Ekzyuperi.
+O: Muallif qaysi millat vakili? || fransuz || Fransuz.
+O: Muallifning kasbi (yozuvchilikdan tashqari)? || uchuvchi || Uchuvchi.
+O: Asar kimga bag'ishlangan? (ism va familiya) || Leon Vert; leon vert; Vert || Leon Vert.
+O: Shahzoda kelgan asteroid raqamini yozing. || B-612; b-612; B612 || B-612.
+O: Shahzoda uchuvchidan nimani chizib berishni so'raydi? || qo'zichoq || Qo'zichoq.
+O: Uchuvchi qo'zichoq o'rniga nima chizadi? || quti || Quti.
+O: Kattalar bo'g'ma ilon rasmini nima deb o'ylaydi? || shlyapa || Shlyapa.
+O: Samolyot qaysi sahroda buziladi? (ikki so'z) || Sahroi Kabir; sahroi kabir || Sahroi Kabir.
+O: Shahzoda sayyorasida qaysi daraxt nihollarini yulib tashlaydi? || baobab || Baobab.
+O: Shahzoda sayyorasidagi sevgan o'simligi? || Gul; gul; atirgul || Gul.
+O: Shahzodaga do'stlik sirini o'rgatgan hayvon? || Tulki; tulki || Tulki.
+O: Yulduzlarni sanaydigan odam asarda qanday ataladi? || ishbilarmon || Ishbilarmon.
+O: O'z burchiga sodiq, chiroq yoqadigan odam? (ikki so'z) || chiroq yoquvchi; fonuschi || Chiroq yoquvchi.
+O: Shahzoda tashrif buyurgan yettinchi sayyora? || Yer; yer || Yer.
+O: Bog'da nechta atirgul bor edi? (raqamda) || 5000; 5 000; besh ming || 5000.
+O: “Eng muhim narsani ko'z bilan ko'rib bo'lmaydi, faqat ... hushyor.” Bo'sh o'rinni to'ldiring. || qalb; dil; yurak || Qalb.
+O: “Sen qo'lga o'rgatganing uchun umrbod ...” Bo'sh o'rinni to'ldiring. || javobgarsan || javobgarsan.
+O: Asarni o'zbek tiliga tarjima qilgan adib? || Xayriddin Sultonov; Hayriddin Sultonov; Sultonov; sultonov || Xayriddin Sultonov.
+O: Shahzoda o'z sayyorasiga kim yordamida “qaytadi”? || Ilon; ilon || Ilon.

@@ -1,0 +1,78 @@
+@id 5-05
+@goal Xalq og'zaki ijodi (folklor)ning belgilari, epik, lirik va dramatik janrlari, kichik janrlar (maqol, topishmoq), dostonlar va baxshilar haqida bilim olish.
+@fakt 1999 yilda **“Alpomish” dostonining 1000 yilligi** keng nishonlangan.
+## 1. Folklor nima?
+**Xalq og'zaki ijodi (folklor)** — xalq tomonidan yaratilib, **og'izdan og'izga** o'tib kelgan asarlar.
+Belgilari: **og'zakilik**, **jamoaviylik** (muallifi noma'lum — **anonim**), **variantlilik** (bir asarning turli nusxalari), **an'anaviylik**.
+## 2. Epik janrlar
+**Doston** — she'riy-nasriy yirik asar; **baxshi** do'mbira jo'rligida ijro etadi. **Qahramonlik dostonlari**: **“Alpomish”**, **“Go'ro'g'li”** turkumi; **romanik dostonlar**: **“Kuntug'mish”, “Ravshan”**.
+**Ertak** — to'qima voqealar: **hayvonlar haqida**, **sehrli**, **maishiy** ertaklar.
+**Afsona** — fantastik, g'ayritabiiy voqealar haqida; **rivoyat** — tarixiy shaxs yoki joy bilan bog'liq, hayotga yaqin hikoya.
+**Latifa** — kulgili qisqa hikoya: **Nasriddin Afandi**.
+## 3. Lirik janrlar
+**Qo'shiqlar**: **alla** (beshik qo'shig'i), **yor-yor** (to'y qo'shig'i), **lapar** (aytishuv qo'shig'i), **o'lan**.
+**Marosim qo'shiqlari**: **“Sust xotin”** (yomg'ir chaqirish), **“Boychechak”** (bahor kelishi), **yig'i-yo'qlov**.
+## 4. Dramatik janrlar
+**Askiya** — so'z o'yiniga asoslangan hazil-mutoyiba bellashuvi (Farg'ona vodiysida mashhur). **Qo'g'irchoq teatri**, **masxarabozlik**.
+## 5. Kichik janrlar
+**Maqol** — hayotiy tajriba xulosasi, ibratli to'liq hukm: **Mehnat — mehnatning tagi rohat.** **Topishmoq** — narsa belgisi yashirin aytilib, topish talab etiladi. **Tez aytish** — talaffuzni mashq qildiruvchi. **Matal** — ko'chma ma'noli, lekin to'liq xulosa bermaydigan ibora.
+## 6. Baxshilar
+**Baxshi** — doston ijrochisi va ijodkori. Mashhur baxshilar: **Ergash Jumanbulbul o'g'li, Fozil Yo'ldosh o'g'li, Islom shoir**. “Alpomish”ning mashhur varianti **Fozil Yo'ldosh o'g'li**dan yozib olingan.
+## 7. Esda tuting
+Folklor — og'zaki, anonim, variantli. Doston — baxshi; alla — beshik; yor-yor — to'y; askiya — so'z o'yini.
+E: Folklorning muallifi kim? || Xalq — muallifi noma'lum (anonim). || xalq
+E: Doston ijrochisi qanday ataladi? || Baxshi. || baxshi
+E: Beshik qo'shig'i? || Alla. || alla
+E: To'y qo'shig'i? || Yor-yor. || yor-yor
+E: So'z o'yiniga asoslangan bellashuv? || Askiya. || askiya
+E: “Alpomish” qanday doston? || Qahramonlik dostoni. || qahramonlik
+M: Folklor nima? || xalq og'zaki ijodi || yozma adabiyot || ilmiy adabiyot || jurnalistika || Og'zaki.
+M: Folklorning asosiy belgisi? || og'zakilik va jamoaviylik || bitta muallif || faqat yozma shakl || o'zgarmaslik || Xalq.
+M: Folklor asarining turli nusxalari bo'lishi qanday ataladi? || variantlilik || anonimlik || og'zakilik || an'anaviylik || Variant.
+M: Muallifi noma'lum bo'lish qanday ataladi? || anonimlik || variantlilik || jamoaviylik || og'zakilik || Anonim.
+M: Doston ijrochisi kim? || baxshi || askiyachi || masxaraboz || hofiz || Do'mbira.
+M: Baxshi qaysi cholg'u jo'rligida ijro etadi? || do'mbira || nay || g'ijjak || surnay || Do'mbira.
+M: “Alpomish” qanday doston? || qahramonlik || romanik || tarixiy-hujjatli || marosim || Qahramon.
+M: “Kuntug'mish” qanday doston? || romanik || qahramonlik || marosim || dramatik || Ishq-sarguzasht.
+M: “Go'ro'g'li” nima? || dostonlar turkumi || ertak || maqol || askiya || Turkum.
+M: “Alpomish”ning mashhur varianti kimdan yozib olingan? || Fozil Yo'ldosh o'g'li || Alisher Navoiy || Abdulla Qodiriy || Hamza || Baxshi.
+M: Beshik qo'shig'i? || alla || yor-yor || lapar || o'lan || Alla.
+M: To'y qo'shig'i? || yor-yor || alla || “Sust xotin” || yo'qlov || To'y.
+M: Yomg'ir chaqirish qo'shig'i? || “Sust xotin” || “Boychechak” || alla || yor-yor || Marosim.
+M: Bahor kelishi bilan bog'liq qo'shiq? || “Boychechak” || “Sust xotin” || alla || yo'qlov || Bahor.
+M: Aytishuv qo'shig'i? || lapar || alla || yo'qlov || doston || Lapar.
+M: So'z o'yiniga asoslangan dramatik janr? || askiya || ertak || doston || maqol || Hazil.
+M: Askiya qaysi hududda ayniqsa mashhur? || Farg'ona vodiysi || Xorazm || Qoraqalpog'iston || Surxondaryo || Vodiy.
+M: Fantastik, g'ayritabiiy voqealar haqidagi hikoya? || afsona || rivoyat || latifa || maqol || Afsona.
+M: Tarixiy shaxs yoki joy bilan bog'liq, hayotga yaqin hikoya? || rivoyat || afsona || ertak || topishmoq || Rivoyat.
+M: Ertak turlari qaysi qatorda to'g'ri? || hayvonlar haqida, sehrli, maishiy || qahramonlik, romanik || lirik, epik || tragik, komik || Uch tur.
+M: Hayotiy tajriba xulosasi, ibratli to'liq hukm? || maqol || topishmoq || tez aytish || ertak || Maqol.
+M: Narsa belgisi yashirin aytilib, topish talab etiladigan janr? || topishmoq || maqol || matal || latifa || Topish.
+M: Talaffuzni mashq qildiruvchi janr? || tez aytish || maqol || doston || alla || Tez.
+M: Qaysi biri dramatik folklor janri? || qo'g'irchoq teatri || alla || doston || maqol || Sahna.
+M: Qaysi biri lirik folklor janri? || yor-yor || ertak || askiya || latifa || Qo'shiq.
+M: Qaysi biri epik folklor janri? || ertak || alla || lapar || askiya || Hikoya.
+M: Nasriddin Afandi qaysi janr qahramoni? || latifa || doston || alla || askiya || Kulgi.
+M: Mashhur baxshi? || Ergash Jumanbulbul o'g'li || Abdulla Qahhor || Cho'lpon || Oybek || Baxshi.
+M: Qaysi maqol? || Mehnat — mehnatning tagi rohat. || Qo'li ochiq. || Ko'zi to'rt bo'ldi. || Og'zi qulog'ida. || Hukm.
+M: Marhumni eslab aytiladigan qo'shiq? || yo'qlov (yig'i) || yor-yor || lapar || alla || Marosim.
+O: Xalq og'zaki ijodi boshqacha qanday ataladi? || folklor || Folklor.
+O: Doston ijrochisi qanday ataladi? || baxshi || Baxshi.
+O: Beshik qo'shig'i qanday ataladi? || alla || Alla.
+O: To'y qo'shig'i qanday ataladi? || yor-yor || Yor-yor.
+O: So'z o'yiniga asoslangan hazil bellashuvi qanday ataladi? || askiya || Askiya.
+O: Muallifi noma'lum asar qanday ataladi? || anonim || Anonim.
+O: Bitta qahramonlik dostoni nomini yozing (qo'shtirnoqsiz). || Alpomish; alpomish; Go'ro'g'li; go'ro'g'li || “Alpomish”.
+O: Bitta romanik doston nomini yozing (qo'shtirnoqsiz). || Kuntug'mish; kuntug'mish; Ravshan; ravshan || “Kuntug'mish”.
+O: “Alpomish”ning mashhur varianti qaysi baxshidan yozib olingan? (ism) || Fozil Yo'ldosh o'g'li; Fozil; fozil; Fozil Yo'ldosh; fozil yo'ldosh o'g'li || Fozil Yo'ldosh o'g'li.
+O: Yomg'ir chaqirish qo'shig'i nomini yozing (qo'shtirnoqsiz). || Sust xotin; sust xotin || “Sust xotin”.
+O: Bahor qo'shig'i nomini yozing (qo'shtirnoqsiz). || Boychechak; boychechak || “Boychechak”.
+O: Fantastik voqealar haqidagi xalq hikoyasi qanday ataladi? || afsona || Afsona.
+O: Tarixiy shaxs bilan bog'liq xalq hikoyasi qanday ataladi? || rivoyat || Rivoyat.
+O: Hayotiy tajriba xulosasi bo'lgan ibratli hukm qanday ataladi? || maqol || Maqol.
+O: Yashirin belgisi bo'yicha narsani topish janri qanday ataladi? || topishmoq || Topishmoq.
+O: Latifalar qahramonining ismini yozing. || Nasriddin Afandi; Afandi; afandi; nasriddin afandi || Nasriddin Afandi.
+O: Baxshi qaysi cholg'u bilan doston aytadi? || do'mbira || Do'mbira.
+O: Ertakning bitta turini yozing. || sehrli; maishiy; hayvonlar haqida || Masalan, sehrli.
+O: Bir asarning turli nusxalari bo'lishi qanday ataladi? || variantlilik; variantlik || Variantlilik.
+O: Aytishuv qo'shig'i qanday ataladi? || lapar || Lapar.

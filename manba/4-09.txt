@@ -1,0 +1,71 @@
+@id 4-09
+@goal “Ikki eshik orasi”ning 2-qismi (romanning 3- va 4-qismlari boshi, 113–215 bet): urushdan keyingi to'y va Muzaffarning yangi onasi, urush yillaridagi qishloq — Kimsanning xatlari, “qoraxat”lar, Shomurodning frontga ketishi, Umar zakunchi va Oqsoqol to'qnashuvini o'rganish.
+@fakt Romanda frontdan keladigan o'lim xabari xalq tilida “**qoraxat**” deb ataladi; asar qahramonlari uni “**sovuq so'z**” deydi — urush yillarida bu so'z qishloqda tobora ko'payib boradi.
+## 1. Ikki zamon, ikki hikoya
+Bu mavzu kitobning **113–215-betlari**ni qamraydi. Hikoya **ikki zamon**da kechadi: **kichkintoy Muzaffar** — urushdan keyingi yillarni, **Robiya** va **“Qora amma”** — urush yillarini hikoya qiladi. O'quvchi voqealarni turli ko'zlar bilan ko'rib, ularni o'zi bog'laydi.
+## 2. “To'y” (Kichkintoy Muzaffar hikoyasi)
+Muzaffar **qo'li singani** bahona **uch hafta** ammasinikida qoladi; otasi to'satdan kelmay qo'yadi. **Yong'oq pishgan** kezlari uyda **to'y** bo'ladi: Abduvalining otasi **“Tuya” sartarosh** qo'y so'yadi, sozanda “**mujdika**” chaladi, **Ilhom choyxonachi** “**Katta ashula**” aytadi.
+Kelin — **Robi opa**: qoshiga o'sma tortilgan, ko'zlari **ma'yus**. Shomurod uni belidan quchoqlab ko'taradi. Shunday qilib **Robiya Muzaffarning yangi onasi** bo'ladi; keyinroq Robiya o'zi: “**Shomurod tog'am (endi mening erim bo'lib qolgan Shomurod aka)**” deb eslaydi. **“Qora amma”** Muzaffarga sandig'idan yangi **amirkon etikcha** olib beradi. Keyinroq oilada **chaqaloq** — Muzaffarning ukasi tug'iladi; doya ayol tilaydi: “**Insofli bo'l. Mehnatkash bo'l.**”
+## 3. Urush yillari (Robiya hikoyasi)
+Robiya uchun “**mening yulduzim — Kimsan akam edi**”. Kimsandan **uchburchak xat** keladi: “**Chimkent** yaqinida mashq qilyapmiz”; xatda “**Robiyaga**” so'zining tagiga chizilgan. Xatlarni **pochtachi Rashid abzi** olib keladi.
+Qishloqda “**qoraxat**” ko'payadi: **do'mbirobodlik Rahim sassiq**ning yolg'iz o'g'lidan qoraxat keladi; **Xolposh xola**ga ketma-ket ikki qoraxat — o'g'illari **Zokir** va **Shokir Oripov** halok bo'lgani haqida. **Voyenkomat**da esa “qoraxat yozishda **adashuvlar** bo'lib turadi” degan gap yuradi.
+**Shomurod tog'a** ham **urushga jo'naydi**: u **Ko'tarma**da yashaydi; xabarni kichik qiz **Oypopuk** keltiradi. **Vokzal**da Robiya **yarim buxanka non** o'g'irlagan ochiqqan bolani olomondan himoya qiladi; bolaning onasi: “**Erimdan qoraxat kelgan!**” deydi.
+## 4. Front uchun mehnat va Umar zakunchi
+Qishloq ayollari **front uchun** ishlaydi: omborda **piyoz saralash**, qor ostidan **kartoshka qazish** (“**Oppoq tong**”). **Bashorat** (Bashor opa), **Fotima va Zuhra kelin**lar, gapdon **Parcha opa** — Robiyaning hamkasblari.
+**Umar zakunchi** jiyron ot minib yuradi, odamlarni qiynaydi. U hatto **Oqsoqol**ga sansirab: “**Ikkita keliningni so'qimga boqib qo'yibsanmi?!**” deydi — butun No'g'ayqo'rg'onda Oqsoqolga hech kim bunday gapirmagan edi.
+Kimsanning keyingi xatida urushning dahshati: bomba, qasos, va ota yurt udumi — doya chaqaloqqa “**Insofli bo'l**” deydi; Kimsan insoniylik va urush o'rtasidagi ziddiyatni anglaydi.
+E: Muzaffar nima sababdan ammasinikida qolib ketadi? || Qo'li singani bahona uch hafta qoladi. || Qo'li singani uchun
+E: To'yda kelin kim? || Robi opa — Robiya. || Robiya
+E: Kimsan qayerdan xat yozadi? || Chimkent yaqinidagi mashq joyidan. || Chimkent yaqinidan
+E: “Qoraxat” nima? || Frontdan keladigan o'lim xabari. || O'lim xabari
+E: Umar zakunchi Oqsoqolga qanday haqoratli gap aytadi? || “Ikkita keliningni so'qimga boqib qo'yibsanmi?!” || Kelinlari haqida
+M: Bu qismda voqealar qaysi ikki zamonda kechadi? || urushdan keyin va urush yillarida || inqilob va urush || Temuriylar va hozir || faqat bugun || Muzaffar — keyingi, Robiya — urush yillarini hikoya qiladi.
+M: Muzaffar ammasinikida necha hafta qoladi? || uch || bir || olti || o'n || “Uch haftacha ammamnikida qolib ketdim.”
+M: Muzaffar nima bahona bilan qolib ketadi? || qo'li singani || kasal bo'lgani || maktab yopilgani || otasi urushga ketgani || “Qo'lim singani bahona.”
+M: To'y qaysi faslda bo'ladi? || yong'oq pishgan kezlari || qishda || bahorda || hosil ekilganda || “Yong'oq pishgan kezlari uyimizda to'y bo'ldi.”
+M: To'yda qo'y so'ygan kim? || “Tuya” sartarosh || Ilhom choyxonachi || Umar zakunchi || Rashid abzi || Abduvalining dadasi “Tuya” sartarosh.
+M: To'yda “Katta ashula”ni kim aytadi? || Ilhom choyxonachi || Shomurod || Kimsan || Abduvali || Ilhom choyxonachi o'rtaga chiqadi.
+M: To'yda chalingan qiziq soz qanday nomlanadi? || mujdika || dutor || karnay || g'ijjak || “Umpo-umpo, vort-vort!”
+M: To'ydagi kelin kim? || Robi opa || Zuhra || Bashorat || Parcha || Qoshiga o'sma tortilgan Robi opa.
+M: Kelinning ko'zlari qanday tasvirlanadi? || ma'yus || quvnoq || g'azabli || befarq || “Ko'zlari ma'yus...”
+M: Robiya kimga turmushga chiqadi? || Shomurodga || Kimsanga || Ochilboyga || Umar zakunchiga || “Endi mening erim bo'lib qolgan Shomurod aka.”
+M: “Qora amma” Muzaffarga nima sovg'a qiladi? || amirkon etikcha || do'ppi || kitob || pichoq || Sandiqdan yap-yangi etikcha chiqaradi.
+M: Robiya uchun “yulduzim” deb atalgan kishi kim? || Kimsan || Shomurod || Muzaffar || Oqsoqol || “Mening yulduzim — Kimsan akam edi.”
+M: Kimsan dastlab qayerda mashq qiladi? || Chimkent yaqinida || Moskvada || Toshkentda || Qo'qonda || “Chimkent yaqinida mashq qilyapmiz.”
+M: Kimsanning xatida qaysi so'zning tagiga chizilgan? || “Robiyaga” || “Onamga” || “Dadamga” || “Salom” || Robiyaning yuragi gupillab ketadi.
+M: Qishloqqa xatlarni kim olib keladi? || Rashid abzi || Oqsoqol || Umar zakunchi || Parcha opa || Pochtachi Rashid abzi.
+M: Frontdan keladigan o'lim xabari qanday ataladi? || “qoraxat” || “oqxat” || “ko'kxat” || “sariqxat” || “Qoraxat... sovuq so'z.”
+M: Do'mbirobodlik kimning yolg'iz o'g'lidan qoraxat keladi? || Rahim sassiqning || Husan buvaning || Oqsoqolning || Rashid abzining || “Rahim sassiqning o'g'lidan qoraxat kepti.”
+M: Xolposh xolaga necha qoraxat keladi? || ikki || bitta || uchta || to'rtta || Zokir va Shokir Oripov haqida.
+M: Voyenkomatda qoraxat haqida qanday gap aytiladi? || yozishda adashuvlar bo'lib turadi || hammasi to'g'ri || ular yashirin || faqat ofitserlarga keladi || Guliston mahallalik leytenant voqeasi.
+M: Shomurod tog'a qayerda yashaydi? || Ko'tarmada || No'g'ayqo'rg'onda || Toshkentda || Do'mbirobodda || “Shomurod tog'amniki eng chekkada.”
+M: Shomurodning urushga ketayotgani haqida xabarni kim keltiradi? || kichik qiz Oypopuk || Abzi || Bashorat || Kimsan || “To'xta, Oypopuk!”
+M: Vokzalda bola nimani o'g'irlab qochadi? || yarim buxanka non || pul || etik || qand || Bola nonni ikki qo'llab og'ziga tiqadi.
+M: Bolaning onasi Robiyaga nima deydi? || “Erimdan qoraxat kelgan!” || “Rahmat!” || “Uni qamanglar!” || “U mening bolam emas” || Ikki yetimchasini boqolmay qolgan ayol.
+M: Ayollar omborda front uchun nimani saralaydi? || piyoz || paxta || bug'doy || olma || Yirik piyoz frontga jo'natiladi.
+M: “Oppoq tong” bobida qanday ish qilinadi? || qor ostidan kartoshka qaziladi || to'y || paxta teriladi || maktab quriladi || Kechasi yer yaxlamasdan kartoshka olinadi.
+M: Robiyaning gapdon hamkasbi kim? || Parcha opa || Xolposh || Oypopuk || Lazakat || Parcha opa yangiliklarni tarqatadi.
+M: Umar zakunchi qanday otda yuradi? || jiyron || qora || oq || saman || Jiyron otining chovlari ko'pirib ketgan.
+M: Oqsoqolga “Ikkita keliningni so'qimga boqib qo'yibsanmi?!” degan kim? || Umar zakunchi || Rashid abzi || Husan buva || Shomurod || Zakunchi Oqsoqolga sansiraydi.
+M: Muzaffarning ukasi tug'ilganda uni beshikka kim bog'laydi? || Lazakat xola || Qora amma || Bashorat || Xolposh || Lazakat xola duo qiladi.
+M: Doya chaqaloqqa qanday tilak bildiradi? || “Insofli bo'l. Mehnatkash bo'l.” || “Boy bo'l” || “Amaldor bo'l” || “Pahlavon bo'l” || Bu udumni Kimsan ham xatida eslaydi.
+O: Muzaffar ammasinikida necha hafta qoladi? (raqamda) || 3; uch || 3.
+O: To'y qaysi meva pishgan kezda bo'ladi? || yong'oq || Yong'oq.
+O: Qo'y so'ygan sartaroshning laqabi. || Tuya || “Tuya”.
+O: “Katta ashula” aytgan choyxonachi. || Ilhom; Ilhom choyxonachi || Ilhom.
+O: To'ydagi kelinning ismi. || Robiya; Robi || Robiya.
+O: Robiya kimga turmushga chiqadi? || Shomurod || Shomurod.
+O: “Qora amma” Muzaffarga qanday poyabzal beradi? (ikki so'z) || amirkon etikcha; etikcha; etik || Amirkon etikcha.
+O: Robiyaning “yulduzi” kim? || Kimsan || Kimsan.
+O: Kimsan qaysi shahar yaqinida mashq qiladi? || Chimkent || Chimkent.
+O: Qishloqqa xat tashuvchi kim? (ikki so'z) || Rashid abzi; Abzi || Rashid abzi.
+O: Frontdan kelgan o'lim xabari nomi. || qoraxat || “Qoraxat”.
+O: Xolposh xolaning halok bo'lgan o'g'illaridan biri. || Zokir; Shokir || Zokir (Shokir).
+O: Xolposh xola o'g'illarining familiyasi. || Oripov || Oripov.
+O: Shomurod yashaydigan qishloq. || Ko'tarma || Ko'tarma.
+O: Shomurodning ketishini xabar qilgan qizcha. || Oypopuk || Oypopuk.
+O: Vokzalda bola o'g'irlagan narsa. || non; buxanka || Non.
+O: Ayollar front uchun omborda nimani saralaydi? || piyoz || Piyoz.
+O: Umar zakunchining otining rangi. || jiyron || Jiyron.
+O: Chaqaloqni beshikka bog'lagan xola. || Lazakat; Lazakat xola || Lazakat xola.
+O: Doyaning tilagi: “... bo'l. Mehnatkash bo'l.” || Insofli || “Insofli”.

@@ -1,0 +1,71 @@
+@id 4-46
+@goal Jek Londonning “Hayotga muhabbat” hikoyasi: Shimol sahrosidagi kurash, qahramon va Bill obrazlari, oltin ramzi, bo'ri bilan olishuv va yashash irodasini o'rganish.
+@fakt Rivoyat qilinishicha, Vladimir Lenin hayotining so'nggi kunlarida unga aynan “Hayotga muhabbat” hikoyasini o'qib berishgan.
+## 1. Asar haqida
+**“Hayotga muhabbat”** — amerikalik yozuvchi **Jek London**ning **1905-yil**da yozilgan hikoyasi. Voqealar **Shimoliy Amerika**ning qahraton sahrosida — **Kanada**da, **Shimoliy Qutb doirasi** yaqinida bo'ladi.
+Bosh qahramonning **ismi aytilmaydi** — u shunchaki “**odam**”. Bu uni har qanday insonning, **yashash irodasi**ning ramziga aylantiradi. Hikoya **uchinchi shaxs**da, qahramonning his-tuyg'ulari orqali beriladi.
+## 2. Boshlanish: xiyonat
+Ikki oltin izlovchi — qahramon va **Bill** — og'ir yuk, bittadan **o'qsiz miltiq** bilan soydan kechib o'tadi. Qahramon toshda toyib, **oyog'ini chiqaradi** (to'pig'i shishib ketadi). U yordam so'rab “**Bill!**” deb qichqiradi, lekin Bill **orqasiga qaramay** ketib qoladi.
+Qahramon **Titchinichili ko'li**, so'ng **Diz daryosi** bo'yidagi **to'nkarib qo'yilgan qayiq** ostidagi yashirin oziq-ovqat va o'qlarga yetishni, u yerda Bill kutib turishini o'ylaydi. Mo'ljal — **Katta Ayiq ko'li**, keyin janub.
+## 3. Ochlik va kurash
+Qahramon **botqoq mevalari**, ildizlar yeydi, qo'li bilan **baliqcha** tutolmaydi, **kaklik bolalari**ni tiriklayin yeydi. Uning **67 dona gugurti** bor, ularni uch joyga bo'lib saqlaydi. **Bug'u**ga o'qsiz miltiqni o'qtaladi. Duch kelgan **ayiq**dan o'zini dadil tutib, qo'rqmagandek ko'rsatadi; ayiq qaytib ketadi.
+Eng og'ir yuk — **bug'u terisidan tikilgan xaltachadagi oltin**. Avval uni **ikkiga bo'ladi**, keyin butunlay **tashlab** ketadi: hayot oltindan qimmat. Yo'lda u **Billning suyaklari**ni va yonida oltin xaltasini ko'radi. Bill uni tashlab ketgan bo'lsa ham, qahramon **Billning oltinini olmaydi, suyaklarini kemirmaydi**.
+## 4. Bo'ri bilan olishuv va yakun
+Uning izidan **kasal, oriq bo'ri** ergashadi: ikkalasi ham bir-birining o'limini kutadi. Qahramon **emaklab** soatiga **yigirma qadam**cha yuradi, uzoqda **dengiz** va **kema**ni ko'radi. Oxirgi olishuvda u kuchi yetmagani uchun **tishi bilan bo'rining tomog'iga** yopishadi va uning **qonini** ichib, tirik qoladi.
+Uni **kit ovlovchi “Bedford” kemasi**dagi **ilmiy ekspeditsiya** a'zolari qirg'oqda “g'alati maxluq” sifatida topib olishadi. **Uch hafta**dan so'ng u o'zini tanishtira oladi. Kemada ochlik qo'rquvi uni tark etmaydi: **suxari** yig'ib, karavoti ostiga va **to'shagi ichiga** yashiradi; olimlar bu o'tib ketishini aytishadi.
+G'oyasi: **hayotga muhabbat** va **iroda** inson uchun eng kuchli qurol; **oltin** (boylik) hayot oldida qadrsiz; **xiyonat** va **sadoqat** qarshi qo'yiladi.
+E: Hikoya muallifi? || Jek London. || Jek London
+E: Qahramonni kim tashlab ketadi? || Sherigi Bill. || Bill
+E: Qahramon oltinni nima qiladi? || Avval ikkiga bo'lib, keyin butunlay tashlab ketadi. || Tashlaydi
+E: Qahramon bo'rini qanday yengadi? || Tishi bilan tomog'iga yopishib. || Tishlab
+E: Uni qaysi kema qutqaradi? || Kit ovlovchi “Bedford” kemasi. || Bedford
+M: “Hayotga muhabbat” hikoyasining muallifi kim? || Jek London || Ernest Xeminguey || Mark Tven || Anton Chexov || Amerikalik yozuvchi Jek London.
+M: Hikoya qaysi yilda yozilgan? || 1905 || 1884 || 1939 || 1867 || 1905-yil.
+M: Voqealar qayerda bo'lib o'tadi? || Kanadaning shimoliy sahrosida || Afrika cho'lida || Sibir o'rmonida || Amazonka bo'yida || Shimoliy Qutb doirasi yaqinidagi Kanada sahrosida.
+M: Bosh qahramonning ismi nima? || ismi aytilmaydi || Bill || Jek || Martin || Muallif uni shunchaki “odam” deb ataydi.
+M: Qahramonning sherigi kim? || Bill || Tom || Jim || Sem || Uning hamrohi — Bill.
+M: Hikoya boshida qahramon bilan nima yuz beradi? || oyog'ini chiqarib oladi || miltig'ini yo'qotadi || ayiqqa duch keladi || adashib qoladi || Silliq toshda toyib, oyog'ini chiqaradi.
+M: Bill sherigi chaqirganda nima qiladi? || orqasiga qaramay ketib qoladi || qaytib keladi || uni ko'tarib oladi || o'q uzadi || Bill qayrilib ham qaramadi.
+M: Qahramonlarning miltiqlarida nima yo'q edi? || o'q || qundoq || tepki || nishon || “Qani endi yashirgan o'qlardan ikkitaginasi bo'lsa”.
+M: Oziq-ovqat va o'qlar qayerga yashirilgan edi? || Diz daryosi bo'yidagi to'nkarilgan qayiq ostiga || ko'l tubiga || g'orga || daraxt kovagiga || Ustiga tosh bostirilgan to'nkarilgan qayiq ostiga.
+M: Qahramon qaysi ko'lga borishni mo'ljallaydi? || Katta Ayiq ko'li || Baykal || Ontario || Orol || Diz daryosi orqali Katta Ayiq ko'liga.
+M: Qahramonda nechta gugurt cho'pi bor edi? || oltmish yetti || o'n ikki || yuz || besh || Hammasi bo'lib oltmish yetti dona.
+M: Qahramon qushlardan kimni tiriklayin yeydi? || kaklik bolalarini || o'rdakni || g'ozni || qarg'ani || Kaklik bolalarining suyaklari tishlari orasida qasirlardi.
+M: Oltin qanday xaltada edi? || bug'u terisidan tikilgan xaltachada || charm hamyonda || temir qutida || mato qopda || Bug'u terisidan tikilgan xaltachada.
+M: Qahramon oltinni avval nima qiladi? || ikkiga bo'ladi || yerga ko'madi || Billga beradi || daryoga tashlaydi || Oltinni bab-baravar ikki qismga bo'ladi.
+M: Oltinni tashlab ketishi nimani anglatadi? || hayot oltindan qimmat ekanini || qahramon boyib ketganini || oltin soxta ekanini || Billdan qo'rqqanini || Yashash uchun og'ir yukdan voz kechadi.
+M: Qahramon ayiqqa duch kelganda o'zini qanday tutadi? || qo'rqmagandek dadil turadi || qochib ketadi || o'q uzadi || o'lik bo'lib yotadi || Qo'rquvini yashirib, dadil turadi; ayiq ketadi.
+M: Qahramon yo'lda kimning suyaklarini ko'radi? || Billning || bug'uning || ayiqning || o'zining itining || Kemirilgan suyaklar — Billniki.
+M: Qahramon Billning oltinini nima qiladi? || olmaydi || o'ziga oladi || ko'mib qo'yadi || ikkiga bo'ladi || Bill uni tashlab ketgan bo'lsa ham, uning oltinini olmaydi.
+M: Qahramonning izidan qanday hayvon ergashadi? || kasal bo'ri || ayiq || bug'u || it || Aksa urib, yo'talayotgan kasal bo'ri.
+M: Qahramon va bo'ri bir-biridan nimani kutadi? || bir-birining o'limini || ovqat ulashishni || do'stlikni || yordamni || Har biri ikkinchisining o'lishini kutadi.
+M: So'nggi kunlarda qahramon qanday harakatlanadi? || emaklab, soatiga yigirma qadam || otda || qayiqda || chang'ida || Soatiga yigirma qadamdan yo'l bosardi.
+M: Qahramon bo'rini qanday o'ldiradi? || tishi bilan tomog'iga yopishib || pichoq bilan || miltiqdan otib || tosh bilan urib || Kuchi yetmagach, tishi bilan bo'rining tomog'iga yopishadi.
+M: Qahramonni qaysi kema qutqaradi? || kit ovlovchi “Bedford” || “Titanik” || “Pekod” || “Bigl” || Kit ovlovchi “Bedford” kemasi.
+M: Kemadagi qaysi kishilar uni topib olishadi? || ilmiy ekspeditsiya a'zolari || qaroqchilar || oltin izlovchilar || harbiylar || Kemada ilmiy ekspeditsiya a'zolari bor edi.
+M: Qahramon necha haftadan keyin o'zining kimligini aytib bera oladi? || uch || bir || olti || o'n || Uch hafta o'tgandan keyin.
+M: Kemada qahramon nimani yashiradi? || suxari (non quruqlari) || oltin || pichoq || gugurt || Karavoti ostiga va to'shagi ichiga suxari yashiradi.
+M: Suxari yashirishi nimadan dalolat beradi? || ochlik qo'rquvi hali tark etmaganidan || ochko'zlikdan || o'g'rilikdan || boylikka hirsdan || Ochlik dahshati ongiga o'rnashib qolgan.
+M: Qahramonning ismsizligi nimani ifodalaydi? || u har qanday insonning ramzi ekanini || muallif ismini unutganini || u qochoq ekanini || u bola ekanini || Umumlashma obraz — yashash irodasi ramzi.
+M: Hikoyada Bill obrazi nimaning timsoli? || xiyonat va xudbinlikning || sadoqatning || mardlikning || hayotga muhabbatning || Bill sherigini tashlab ketadi.
+M: Hikoyaning asosiy g'oyasi qaysi? || yashash irodasi har qanday qiyinchilikdan kuchli || oltin eng katta boylik || tabiat insondan kuchsiz || yolg'izlik yaxshi || Hayotga muhabbat insonni o'limdan qutqaradi.
+O: Hikoya muallifining ismi va familiyasini yozing. || Jek London; London || Jek London.
+O: Qahramonni tashlab ketgan sherigining ismini yozing. || Bill || Bill.
+O: Qahramonning qaysi a'zosi shikastlanadi? || oyog'i; oyoq; to'pig'i; to'piq || Oyog'i (to'pig'i).
+O: Yashirin qayiq qaysi daryo bo'yida edi? || Diz; Diz daryosi || Diz daryosi.
+O: Qahramonda nechta gugurt bor edi? (raqamda) || 67; oltmish yetti || 67.
+O: Oltin solingan xalta qaysi hayvon terisidan tikilgan? || bug'u; bug'uning || Bug'u.
+O: Qahramon oltinni dastlab necha qismga bo'ladi? (raqamda) || 2; ikki || 2.
+O: Qahramon qaysi qushning bolalarini tiriklayin yeydi? || kaklik; kaklikning || Kaklik.
+O: Qahramonga duch kelgan katta yirtqich kim? || ayiq || Ayiq.
+O: Qahramonning izidan ergashgan hayvon kim? || bo'ri || Bo'ri.
+O: Qahramon kimning oltinini olmaydi? || Bill; Billning || Billning.
+O: Qahramon bo'rini nimasi bilan yengadi? || tishi; tishlari; tish || Tishi bilan.
+O: Qahramon bo'rining nimasini ichadi? || qonini; qon || Qonini.
+O: So'nggi kunlarda qahramon soatiga necha qadam yuradi? (raqamda) || 20; yigirma || 20.
+O: Qahramonni qutqargan kemaning nomini yozing. || Bedford || “Bedford”.
+O: “Bedford” qanday kema edi? (ikki so'z) || kit ovlovchi; kit ovlovchi kema || Kit ovlovchi.
+O: Qahramon necha haftadan keyin o'zining kimligini aytadi? (raqamda) || 3; uch || 3.
+O: Kemada qahramon to'shagi ichiga nima yashiradi? || suxari; non; quruq non || Suxari.
+O: Bill obrazi qaysi illat timsoli? (bitta so'z) || xiyonat; xudbinlik; sotqinlik || Xiyonat.
+O: Hikoyaning asosiy mavzusini sarlavhadan oling (ikki so'z). || hayotga muhabbat || Hayotga muhabbat.

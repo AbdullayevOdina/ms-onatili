@@ -1,0 +1,72 @@
+@id 4-34
+@goal Chingiz Aytmatovning “Oq kema” qissasi: bola obrazi, Shoxdor ona bug'u afsonasi, Mo'min chol va O'razqul ziddiyati, ramzlar va g'oyani o'rganish.
+@fakt “Oq kema” (1970) asosida 1976 yilda shu nomli film suratga olingan.
+## 1. Asar haqida
+**“Oq kema”** (o'zbekcha nashrlarda “**Oqkema**”) — qirg'iz adibi **Chingiz Aytmatov**ning (1928–2008) **qissasi** (**1970**). O'zbekchaga **Asil Rashidov** tarjima qilgan.
+Qissa shunday boshlanadi: “**Uning ikki ertagi bo'lardi. Biri o'ziniki bo'lib, uni hech kim bilmasdi. Ikkinchisini bobosi so'zlab bergandi. Keyin birontasi ham qolmadi.**”
+Voqealar tog'dagi **San-Tosh** o'rmon **qorovulxonasi**da kechadi. Uzoqda **Issiqko'l** ko'rinadi.
+## 2. Qahramonlar
+**Bola** — yetti yoshdan sakkizga qadam qo'ygan, **ismi aytilmaydi**. Otasi va onasi uni tashlab ketgan; u **bobosi Mo'min chol** qo'lida o'sadi. Bobosi unga **ko'chma do'kon**dan **portfel** olib beradi — “hamma narsa shundan boshlangan”.
+Bola **durbin**da Issiqko'ldagi **oq kema**ni kuzatadi va otasi o'sha kemada **matros** deb o'ylaydi; uning orzusi — **baliqqa aylanib**, daryo bo'ylab Issiqko'lgacha suzib borib, otasiga “**Salom, oq kema, bu men!**” deyish. U toshlarga ism qo'yadi (“**Tuya**”, “Egar”, “Tank”), ular bilan gaplashadi.
+**Mo'min chol** — sodda, mehnatkash, hamma ishga yuguradigan kamtar inson; urug'ining kelib chiqishi haqidagi **afsona**ni muqaddas biladi. **O'razqul** — qorovulxona boshlig'i, bobosining **kuyovi**; **farzandsizligi** uchun xotini **Bekey**ni (Mo'minning qizi) ichib kelib **uradi**; zolim, manmansiroq odam. **Seydahmad** — qorovulxonadagi ishchi, xotini **Guljamol**. **Qulibek** — bola havas qilgan yosh **haydovchi-askar**.
+## 3. Shoxdor ona bug'u afsonasi
+Bobosi aytgan ertak: qadim zamonda **Enasoy** daryosi bo'yida dushmanlar **qirg'iz urug'ini qirib** tashlaydi; faqat **qiz va bola** qoladi. Ularni o'ldirish **Cho'tir kampir**ga (Baymoq kampir) topshiriladi. Shunda **Shoxdor ona bug'u** paydo bo'lib, bolalarni **o'z bolasi** deb asrab oladi va olis **Issiqko'l** bo'yiga olib keladi. Ulardan **Bug'u urug'i** tarqaladi. Avlodlar keyinchalik **bug'ularni ovlay** boshlagach, Ona bug'u **xafa bo'lib** tog'lardan ketib qoladi.
+## 4. Fojia va g'oya
+Yillar o'tib tog'da yana **marallar** paydo bo'ladi. O'razqul Mo'min cholni **majburlab** Shoxdor ona bug'uni **otishga** undaydi; uning go'shti bilan **ziyofat** qilinadi. Bu xiyonatni ko'rgan bola **isitmalab** qoladi; u baliqqa aylanish ilinjida **daryoga kiradi** va **oqib ketadi**.
+Yakunda muallif: “**Sen oqib ketding... Sening go'dak qalbing nimani nohush ko'rgan bo'lsa, hammasini rad etding.**”
+G'oya: **bolalik vijdoni** — insoniylik urug'i; **tabiat va ajdodlar xotirasi**ga xiyonat — ma'naviy halokat. **Oq kema** — **orzu, poklik, umid** ramzi; bolaning ketishi — **yovuzlik bilan murosaga kelmaslik**.
+E: Qissa muallifi? || Chingiz Aytmatov. || Aytmatov
+E: Tarjimon? || Asil Rashidov. || Asil Rashidov
+E: Bolaning bobosi? || Mo'min chol. || Mo'min
+E: Bolaning orzusi? || Baliqqa aylanib oq kemaga suzish. || baliqqa aylanish
+E: Afsonadagi xaloskor? || Shoxdor ona bug'u. || Shoxdor ona bug'u
+M: “Oq kema” qissasining muallifi kim? || Chingiz Aytmatov || Abdulla Qahhor || Tog'ay Murod || Mixail Sholoxov || Qirg'iz adibi Chingiz Aytmatov.
+M: Qissa qachon yozilgan? || 1970-yilda || 1950-yilda || 1990-yilda || 1980-yilda || 1970.
+M: Qissani o'zbekchaga kim tarjima qilgan? || Asil Rashidov || Ibrohim G'afurov || Abdulla Qahhor || T. Rustamov || Asil Rashidov tarjimasi.
+M: Qissa qanday so'zlar bilan boshlanadi? || “Uning ikki ertagi bo'lardi” || “Bir bor ekan” || “Yoz edi” || “Oq kema ketdi” || Biri o'ziniki, biri bobosiniki.
+M: Bosh qahramon bolaning ismi qanday? || Ismi aytilmaydi || Qulibek || Seydahmad || Mo'min || Bola — nomsiz qahramon.
+M: Bola necha yoshda edi? || Yetti yoshdan sakkizga qadam qo'ygan || O'n ikki || Besh || O'n besh || “Yettiga to'lib, sakkizga qadam qo'ygandi.”
+M: Bobosi bolaga ko'chma do'kondan nima olib beradi? || Portfel || Durbin || Velosiped || Kitob || Qora dermantin portfel.
+M: Bola oq kemani nima orqali kuzatardi? || Durbin || Derazadan || Teleskop || Ko'zoynak || Durbin bilan Issiqko'lga qaraydi.
+M: Bola otasini qayerda deb o'ylardi? || Oq kemada matros || Shaharda || Askarlikda || Qamoqda || Otasi oq kemada deb o'ylaydi.
+M: Bolaning orzusi qanday edi? || Baliqqa aylanib Issiqko'lgacha suzish || Uchuvchi bo'lish || Bobosidek bo'lish || Shaharga ketish || “Salom, oq kema, bu men!”
+M: Oq kema qaysi ko'lda suzadi? || Issiqko'l || Orol || Balxash || Sarez || Issiqko'l.
+M: Qissa voqealari qayerda kechadi? || Tog'dagi o'rmon qorovulxonasida || Shaharda || Qishloq maktabida || Kemada || San-Tosh qorovulxonasi.
+M: Bolaning bobosi kim? || Mo'min chol || O'razqul || Seydahmad || Qulibek || Sodda, mehnatkash chol.
+M: O'razqul kim? || Qorovulxona boshlig'i, Mo'minning kuyovi || Bolaning otasi || Askar || Qishloq muallimi || Zolim, manman kimsa.
+M: O'razqul xotini Bekeyni nima uchun uradi? || Farzandsizligi uchun || Ovqat pishirmagani uchun || Mo'minni yoqlagani uchun || Kasal bo'lgani uchun || Bolasi bo'lmagani alami.
+M: Bekey Mo'min cholga kim bo'ladi? || Qizi || Singlisi || Kelini || Onasi || Bolaning xolasi.
+M: Seydahmadning xotini? || Guljamol || Bekey || Mariya || Kunsuluv || Guljamol.
+M: Bola havas qilgan yosh haydovchi-askar? || Qulibek || O'razqul || Seydahmad || Mo'min || Unga harbiy nishon beradi.
+M: Bola toshlarga qanday munosabatda? || Ularga ism qo'yib gaplashadi || Ularni otadi || Yig'adi || Sotadi || “Tuya”, “Egar”, “Tank”.
+M: Afsonada dushmanlar qaysi daryo bo'yida urug'ni qirib tashlaydi? || Enasoy || Sirdaryo || Volga || Chu || Enasoy bo'yida.
+M: Afsonada omon qolgan bolalarni o'ldirish kimga topshiriladi? || Cho'tir kampirga || Ona bug'uga || Xonning o'g'liga || Qorovulga || Baymoq kampir.
+M: Bolalarni kim qutqaradi? || Shoxdor ona bug'u || Mo'min chol || Bo'ri || Burgut || O'z bolasi deb asrab oladi.
+M: Ona bug'u bolalarni qayerga olib keladi? || Issiqko'l bo'yiga || Enasoy bo'yiga || Osmonga || Dengizga || Olis Issiqko'l.
+M: Afsonaga ko'ra Ona bug'u nega tog'lardan ketib qoladi? || Avlodlar bug'ularni ovlay boshlagani uchun || Qish kelgani uchun || Bolalari ulg'aygani uchun || Kasal bo'lgani uchun || Insonlar noshukurligi.
+M: Ona bug'u bolalaridan tarqalgan urug' nomi? || Bug'u urug'i || Mang'it || Qipchoq || Saroy || Mo'min shu urug'dan.
+M: O'razqul Mo'min cholni nima qilishga majburlaydi? || Shoxdor ona bug'uni otishga || Uydan ketishga || Daraxt kesishga || Bolani urishga || Maral go'shti bilan ziyofat.
+M: Bolaning taqdiri qanday yakunlanadi? || Daryoga kirib oqib ketadi || Shaharga ketadi || Otasini topadi || Oq kemaga chiqadi || Baliqqa aylanish ilinjida.
+M: “Oq kema” ramzi nimani bildiradi? || Orzu, poklik, umid || Boylik || Urush || Mansab || Bolaning ezgu orzusi.
+M: Qissaning asosiy g'oyasi qaysi? || Bolalik vijdoni insoniylik urug'i, yovuzlik bilan murosa yo'q || Kuch hamma narsani hal qiladi || Afsonalar foydasiz || Tabiatdan foydalanish kerak || Ajdodlar xotirasiga xiyonat — halokat.
+M: Muallif yakunda bolaga qanday murojaat qiladi? || “Sen oqib ketding” || “Sen qaytib kelasan” || “Sen yengding” || “Sen ulg'aydingmi?” || Go'dak qalbing nohushni rad etdi.
+O: Qissa muallifining familiyasini yozing. || Aytmatov; Chingiz Aytmatov || Aytmatov.
+O: Qissa yozilgan yil? || 1970 || 1970.
+O: Tarjimonning ismi va familiyasi? || Asil Rashidov; Rashidov || Asil Rashidov.
+O: Bolaning bobosi ismi? || Mo'min; Mo'min chol || Mo'min chol.
+O: Qorovulxona boshlig'i, bobosining kuyovi? || O'razqul || O'razqul.
+O: O'razqulning xotini ismi? || Bekey || Bekey.
+O: Seydahmadning xotini? || Guljamol || Guljamol.
+O: Bobosi ko'chma do'kondan olib bergan buyum? || portfel || Portfel.
+O: Bola oq kemani nima bilan kuzatadi? || durbin || Durbin.
+O: Oq kema suzadigan ko'l? || Issiqko'l; Issiq ko'l || Issiqko'l.
+O: Bola nimaga aylanishni orzu qiladi? || baliq; baliqqa || Baliqqa.
+O: Bolaning oq kemaga aytmoqchi bo'lgan so'zlari: “Salom, oq kema, ...” || bu men || “Bu men!”
+O: Afsonadagi xaloskor hayvon? (uch so'z) || Shoxdor ona bug'u; ona bug'u; bug'u || Shoxdor ona bug'u.
+O: Afsonadagi daryo nomi? || Enasoy || Enasoy.
+O: Bolalarni o'ldirishi kerak bo'lgan kampir qanday ataladi? || Cho'tir kampir; Baymoq kampir; Baymoq || Cho'tir (Baymoq) kampir.
+O: Ona bug'u bolalaridan tarqalgan urug'? || Bug'u; Bug'u urug'i || Bug'u urug'i.
+O: Bola havas qilgan yosh askar-haydovchi? || Qulibek || Qulibek.
+O: Qissa voqealari kechadigan joy? (bir so'z) || qorovulxona; San-Tosh; Santosh || O'rmon qorovulxonasi.
+O: Bolaning ismi qissada aytiladimi? (ha/yo'q) || yo'q || Yo'q — u nomsiz.
+O: Qissa janri? || qissa || Qissa.

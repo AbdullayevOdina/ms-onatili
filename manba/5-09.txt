@@ -1,0 +1,78 @@
+@id 5-09
+@goal Badiiy tasvir vositalari: o'xshatish, sifatlash, jonlantirish, metafora, metonimiya, mubolag'a, kichraytirish, kinoya, ritorik so'roq va zidlashni matnda aniqlash.
+@fakt “Metafora” yunoncha **“ko'chirish”** degan ma'noni beradi — ma'no bir narsadan boshqasiga ko'chiriladi.
+## 1. O'xshatish
+**O'xshatish** — bir narsani boshqasiga **qiyoslash**. Vositalari: **-dek, -day, -simon, -cha, kabi, singari, go'yo, xuddi**: **Oydek yuz. Qo'llari temirday qattiq. Sherdek mard.**
+## 2. Sifatlash (epitet)
+**Sifatlash** — narsaning belgisini **obrazli, badiiy** ifodalovchi aniqlovchi: **oltin kuz, kumush qor, shirin xayol, sokin kecha**.
+## 3. Jonlantirish
+**Jonlantirish** — jonsiz narsa, tabiat, hayvonlarga **insonga xos** xususiyat berish: **Shamol kuylaydi. Daraxtlar shivirlashdi. Quyosh jilmaydi.**
+## 4. Metafora
+**Metafora** — o'xshatish vositasisiz, **yashirin o'xshatish** asosida nom ko'chishi: **Bog'imizning lolasi** (qiz haqida), **tilla qo'llar** (mohir usta), **hayot bahori** (yoshlik).
+## 5. Metonimiya
+**Metonimiya** — narsalar orasidagi **aloqadorlik** asosida nom ko'chishi: **Navoiyni o'qidim** (asarlarini), **Zal qarsak chaldi** (zaldagi odamlar), **Bir kosa ichdi** (kosadagini).
+## 6. Mubolag'a va kichraytirish
+**Mubolag'a (giperbola)** — belgini **haddan tashqari kuchaytirish**: **Ming yil kutdim. Ko'z yoshi daryo bo'ldi.**
+**Kichraytirish (litota)** — belgini **haddan tashqari kamaytirish**: **Belining ingichkaligi qil bilan barobar. Chumolidek odam.**
+## 7. Kinoya, ritorik so'roq, zidlash
+**Kinoya** — so'zni **teskari ma'noda** qo'llab, kesatish: (dangasaga) **Barakalla, juda “mehnatkash”san!**
+**Ritorik so'roq** — javob talab qilmaydigan, **ta'sirni kuchaytiruvchi** so'roq: **Vatanni sevmagan inson bormi?**
+**Zidlash (antiteza)** — qarama-qarshi tushunchalarni yonma-yon qo'yish: **Kecha va kunduz. Yaxshilik va yomonlik.**
+## 8. Esda tuting
+**-dek/-day/kabi** bor — o'xshatish; vositasiz yashirin qiyos — metafora; aloqadorlik — metonimiya; kuchaytirish — mubolag'a; teskari ma'no — kinoya.
+E: “Oydek yuz” qanday vosita? || O'xshatish (-dek). || o'xshatish
+E: “Shamol kuylaydi” qanday vosita? || Jonlantirish. || jonlantirish
+E: “Oltin kuz” qanday vosita? || Sifatlash. || sifatlash
+E: “Navoiyni o'qidim” qanday vosita? || Metonimiya. || metonimiya
+E: “Ming yil kutdim” qanday vosita? || Mubolag'a. || mubolag'a
+E: “Vatanni sevmagan inson bormi?” || Ritorik so'roq. || ritorik so'roq
+M: Bir narsani boshqasiga -dek, kabi bilan qiyoslash? || o'xshatish || metafora || jonlantirish || kinoya || Qiyos.
+M: Narsaning belgisini obrazli ifodalovchi aniqlovchi? || sifatlash || o'xshatish || metonimiya || mubolag'a || Epitet.
+M: Jonsiz narsaga insonga xos xususiyat berish? || jonlantirish || sifatlash || metafora || kinoya || Insonlashtirish.
+M: Vositasiz, yashirin o'xshatish asosida nom ko'chishi? || metafora || o'xshatish || metonimiya || ritorik so'roq || Yashirin.
+M: Aloqadorlik asosida nom ko'chishi? || metonimiya || metafora || sifatlash || zidlash || Aloqa.
+M: Belgini haddan tashqari kuchaytirish? || mubolag'a || kichraytirish || kinoya || sifatlash || Giperbola.
+M: Belgini haddan tashqari kamaytirish? || kichraytirish || mubolag'a || metafora || o'xshatish || Litota.
+M: So'zni teskari ma'noda qo'llab kesatish? || kinoya || ritorik so'roq || metonimiya || jonlantirish || Ironiya.
+M: Javob talab qilmaydigan ta'sirchan so'roq? || ritorik so'roq || kinoya || zidlash || mubolag'a || Ritorik.
+M: Qarama-qarshi tushunchalarni yonma-yon qo'yish? || zidlash || o'xshatish || sifatlash || metonimiya || Antiteza.
+M: “Oydek yuz” qanday vosita? || o'xshatish || metafora || jonlantirish || mubolag'a || -dek.
+M: “Sherdek mard” qanday vosita? || o'xshatish || sifatlash || kinoya || metonimiya || -dek.
+M: “Shamol kuylaydi” qanday vosita? || jonlantirish || o'xshatish || mubolag'a || zidlash || Insonga xos.
+M: “Daraxtlar shivirlashdi” qanday vosita? || jonlantirish || metonimiya || kichraytirish || kinoya || Insonga xos.
+M: “Oltin kuz” qanday vosita? || sifatlash || jonlantirish || metonimiya || ritorik so'roq || Epitet.
+M: “Kumush qor” qanday vosita? || sifatlash || mubolag'a || kinoya || zidlash || Epitet.
+M: “Bog'imizning lolasi” (qiz haqida) qanday vosita? || metafora || o'xshatish || metonimiya || sifatlash || Yashirin qiyos.
+M: “Tilla qo'llar” (mohir usta) qanday vosita? || metafora || metonimiya || jonlantirish || zidlash || Ko'chma.
+M: “Navoiyni o'qidim” qanday vosita? || metonimiya || metafora || jonlantirish || mubolag'a || Asarlarini.
+M: “Zal qarsak chaldi” qanday vosita? || metonimiya || o'xshatish || kinoya || kichraytirish || Odamlar.
+M: “Ming yil kutdim” qanday vosita? || mubolag'a || kichraytirish || o'xshatish || sifatlash || Kuchaytirish.
+M: “Ko'z yoshi daryo bo'ldi” qanday vosita? || mubolag'a || kichraytirish || metonimiya || ritorik so'roq || Kuchaytirish.
+M: “Chumolidek odam” (juda kichik) qanday vosita? || kichraytirish || mubolag'a || jonlantirish || zidlash || Litota.
+M: Dangasaga “Barakalla, juda mehnatkashsan!” deyish? || kinoya || ritorik so'roq || sifatlash || o'xshatish || Teskari.
+M: “Vatanni sevmagan inson bormi?” qanday vosita? || ritorik so'roq || kinoya || zidlash || metafora || Javobsiz.
+M: “Yaxshilik va yomonlik” juftligi qanday vosita? || zidlash || o'xshatish || jonlantirish || metonimiya || Antiteza.
+M: O'xshatish vositasi emas? || -lar || -dek || kabi || go'yo || Ko'plik qo'shimchasi.
+M: O'xshatish va metaforaning farqi? || metaforada o'xshatish vositasi yo'q || metaforada -dek bor || o'xshatishda qiyos yo'q || farqi yo'q || Vosita.
+M: “Bir kosa ichdi” qanday vosita? || metonimiya || mubolag'a || o'xshatish || sifatlash || Kosadagini.
+M: “Quyosh jilmaydi” qanday vosita? || jonlantirish || kichraytirish || kinoya || zidlash || Insonga xos.
+O: -dek, -day, kabi bilan qiyoslash qanday ataladi? || o'xshatish || O'xshatish.
+O: Obrazli aniqlovchi qanday ataladi? || sifatlash; epitet || Sifatlash.
+O: Jonsiz narsaga insonga xos xususiyat berish qanday ataladi? || jonlantirish || Jonlantirish.
+O: Yashirin o'xshatish asosida nom ko'chishi qanday ataladi? || metafora || Metafora.
+O: Aloqadorlik asosida nom ko'chishi qanday ataladi? || metonimiya || Metonimiya.
+O: Haddan tashqari kuchaytirish qanday ataladi? || mubolag'a; giperbola || Mubolag'a.
+O: Haddan tashqari kamaytirish qanday ataladi? || kichraytirish; litota || Kichraytirish.
+O: Teskari ma'noda kesatish qanday ataladi? || kinoya; ironiya || Kinoya.
+O: Javob talab qilmaydigan so'roq qanday ataladi? (ikki so'z) || ritorik so'roq || Ritorik so'roq.
+O: Qarama-qarshi tushunchalarni yonma-yon qo'yish qanday ataladi? || zidlash; antiteza; tazod || Zidlash.
+O: “Oy” so'ziga -dek qo'shib o'xshatish hosil qiling. || oydek || oydek.
+O: “Sher” so'ziga -dek qo'shib o'xshatish hosil qiling. || sherdek || sherdek.
+O: “Shamol kuylaydi” qanday vosita? || jonlantirish || Jonlantirish.
+O: “Oltin kuz” qanday vosita? || sifatlash; epitet || Sifatlash.
+O: “Navoiyni o'qidim” qanday vosita? || metonimiya || Metonimiya.
+O: “Ming yil kutdim” qanday vosita? || mubolag'a; giperbola || Mubolag'a.
+O: “Bog'imizning lolasi” (qiz haqida) qanday vosita? || metafora || Metafora.
+O: Bitta o'xshatish vositasini (so'z yoki qo'shimcha) yozing. || -dek; -day; -simon; kabi; singari; go'yo; xuddi; dek; day || Masalan, -dek.
+O: “Chumolidek odam” (juda kichik) qanday vosita? || kichraytirish; litota || Kichraytirish.
+O: “Zal qarsak chaldi” qanday vosita? || metonimiya || Metonimiya.

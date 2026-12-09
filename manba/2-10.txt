@@ -1,0 +1,76 @@
+@id 2-10
+@goal Tasviriy (tasvirlash) matn va hikoya matnini farqlash, ularning tuzilishi va til vositalarini bilish; reja asosida tasvir va hikoya yozish.
+## 1. Nutq turlari
+Matnlar maqsadiga ko'ra uch turga bo'linadi: **hikoya**, **tasvir**, **muhokama**. 5-sinfda asosan hikoya va tasvir yoziladi.
+## 2. Hikoya
+**Hikoya** — voqeaning **ketma-ket** bayoni: nima bo'ldi, keyin nima bo'ldi, qanday tugadi.
+Hikoyada **fe'llar** ko'p (keldi, ko'rdi, yugurdi), voqealar odatda **o'tgan zamonda** beriladi. **Keyin, so'ng, birdan, nihoyat** kabi so'zlar voqealarni bog'laydi.
+Hikoya tuzilishi: **boshlanma** (qachon, qayerda, kim) → **voqea rivoji** → **avj nuqta** (eng qiziq joy) → **yakun**.
+## 3. Tasvir
+**Tasvir** — narsa, joy, odam yoki tabiatning **belgilarini** ko'rsatish: qanday ko'rinadi, qanday rangda, qanday hidli, qanday tovushli.
+Tasvirda **sifatlar** ko'p (yam-yashil, oppoq, mayin), **o'xshatishlar** (qordek oppoq, oydek go'zal) va **jonlantirish** (shamol kuylardi) ishlatiladi.
+Tasvir tuzilishi: **umumiy taassurot** → **qismlar tasviri** (ko'rinish, rang, tovush, hid) → **muallifning munosabati**.
+## 4. Hikoya va tasvirni farqlash
+Hikoya **"Nima bo'ldi?"** savoliga javob beradi — harakat. Tasvir **"Qanday?"** savoliga javob beradi — belgi.
+Ko'pincha ular aralash keladi: hikoya ichida joy yoki qahramon tasvirlanadi.
+## 5. Reja tuzish
+Yozishdan oldin **reja** tuzing: 1) Kirish. 2) Asosiy qism (2–3 band). 3) Xulosa. Har bir band — alohida **xatboshi**.
+Misol: "Bizning bog'" tasviri — 1) Bog'ga kirganda. 2) Daraxtlar va gullar. 3) Qushlar ovozi. 4) Bog'ni nega sevaman.
+## 6. Yaxshi matn uchun maslahat
+Bir so'zni takrorlamang, ma'nodoshlardan foydalaning. Sezgilaringizdan foydalaning: nima ko'rdingiz, eshitdingiz, his qildingiz? Yozib bo'lgach, qayta o'qing va xatolarni tuzating.
+E: "Bog'dagi daraxtlar yam-yashil, gullar xushbo'y" — qaysi nutq turi? || Belgilar ko'rsatilgan — tasvir. || tasvir
+E: "Ertalab turdim, yuvindim, maktabga yo'l oldim" — qaysi nutq turi? || Voqealar ketma-ket — hikoya. || hikoya
+E: Hikoyada qaysi turkum so'zlar ko'p? || Fe'llar. || fe'l
+E: Tasvirda qaysi turkum so'zlar ko'p? || Sifatlar. || sifat
+E: "Qordek oppoq" qanday vosita? || O'xshatish. || o'xshatish
+E: Hikoyaning eng qiziq joyi qanday ataladi? || Avj nuqta. || avj nuqta
+M: Voqealarning ketma-ket bayoni qanday matn? || hikoya || tasvir || muhokama || e'lon || Hikoya.
+M: Narsa yoki joy belgilarini ko'rsatuvchi matn? || tasvir || hikoya || muhokama || ariza || Tasvir.
+M: Hikoya qaysi savolga javob beradi? || Nima bo'ldi? || Qanday? || Nega? || Kim yozgan? || Voqea.
+M: Tasvir qaysi savolga javob beradi? || Qanday? || Nima bo'ldi? || Nega? || Qachon tugadi? || Belgi.
+M: Hikoyada qaysi so'zlar ko'p qo'llanadi? || fe'llar || sifatlar || sonlar || undovlar || Harakat.
+M: Tasvirda qaysi so'zlar ko'p qo'llanadi? || sifatlar || fe'llar || ko'makchilar || bog'lovchilar || Belgi.
+M: Qaysi matn tasvir? || Kuzgi bog' sap-sariq, havo salqin, barglar mayin shitirlaydi. || U uyg'ondi, yuvindi, nonushta qildi. || Kitob o'qish foydali, chunki bilim beradi. || Ertaga majlis bo'ladi. || Belgilar.
+M: Qaysi matn hikoya? || Bola eshikni ochdi, ichkariga kirdi va to'xtab qoldi. || Osmon moviy, bulutlar oppoq. || Bog' keng va chiroyli. || Gul qizil va xushbo'y. || Ketma-ket harakat.
+M: Hikoyada voqealar odatda qaysi zamonda beriladi? || o'tgan || kelasi || buyruq || shart || O'tgan.
+M: Voqealarni bog'lovchi so'zlar qaysilar? || keyin, so'ng, nihoyat || qizil, sariq || bir, ikki || oh, voy || Ketma-ketlik.
+M: Hikoyaning eng qiziq, keskin joyi? || avj nuqta || boshlanma || yakun || sarlavha || Avj.
+M: Hikoya qaysi qism bilan boshlanadi? || boshlanma || avj nuqta || yakun || xulosa || Boshlanma.
+M: Boshlanmada nima aytiladi? || qachon, qayerda, kim || voqea yakuni || muallif xulosasi || eng qiziq joy || Kirish.
+M: "Qordek oppoq" qanday tasvir vositasi? || o'xshatish || jonlantirish || takror || savol || -dek.
+M: "Shamol kuylardi" qanday tasvir vositasi? || jonlantirish || o'xshatish || sifatlash || mubolag'a || Shamol insondek.
+M: Tasvirda qaysi sezgilardan foydalanish kerak? || ko'rish, eshitish, hid, his || faqat ko'rish || faqat eshitish || hech qaysi || Sezgilar.
+M: Yozishdan oldin nima tuziladi? || reja || sarlavha o'chiriladi || xatolar || lug'at || Reja.
+M: Rejadagi har bir band qanday yoziladi? || alohida xatboshida || bir gapda || sarlavhada || qavs ichida || Xatboshi.
+M: "Bizning bog'" tasvirining oxirida nima yoziladi? || bog'ni nega sevishim || bog'ning manzili || birinchi daraxt || kirish so'zi || Munosabat.
+M: Qaysi biri muhokama matniga xos? || Nega? savoliga javob, dalil || voqea ketma-ketligi || rang va hid tasviri || dialog || Muhokama.
+M: Hikoya ichida joy tasvirlansa, bu? || aralash matn || faqat tasvir || faqat muhokama || e'lon || Aralash.
+M: "Nihoyat" so'zi hikoyaning qaysi qismida ko'proq uchraydi? || yakunida || boshlanmasida || sarlavhada || rejada || Oxirida.
+M: Tasvirning birinchi qismi? || umumiy taassurot || muallif xulosasi || avj nuqta || dialog || Umumiy ko'rinish.
+M: Qaysi so'z tasvirda o'rinli? || yam-yashil || yugurdi || keyin || ertaga || Sifat.
+M: Qaysi so'z hikoyada voqeani bog'laydi? || so'ng || oppoq || mayin || xushbo'y || Ketma-ketlik.
+M: "Oydek go'zal" qanday vosita? || o'xshatish || jonlantirish || takror || undov || -dek.
+M: Matnni yozib bo'lgach nima qilish kerak? || qayta o'qib tuzatish || o'chirib tashlash || sarlavhani olib tashlash || yangi mavzu boshlash || Tahrir.
+M: Bir so'zni takrorlamaslik uchun nima ishlatiladi? || ma'nodosh so'z || bir xil so'z || raqam || nuqta || Sinonim.
+M: Qaysi gap jonlantirishga misol? || Daraxtlar shivirlashardi. || Daraxtlar baland. || Daraxtlar yashil. || Daraxtlar ko'p. || Insonga xos harakat.
+M: 5-sinfda asosan qaysi matn turlari yoziladi? || hikoya va tasvir || faqat muhokama || ariza || maqola || Hikoya, tasvir.
+O: Voqealarning ketma-ket bayoni qanday matn? || hikoya || Hikoya.
+O: Narsa, joy belgilarini ko'rsatuvchi matn? || tasvir || Tasvir.
+O: Hikoyada qaysi turkum so'zlar ko'p? || fe'l; fe'llar || Fe'l.
+O: Tasvirda qaysi turkum so'zlar ko'p? || sifat; sifatlar || Sifat.
+O: Hikoyaning eng qiziq joyi qanday ataladi? || avj nuqta; avj || Avj nuqta.
+O: Hikoyaning birinchi qismi? || boshlanma; kirish || Boshlanma.
+O: "Qordek oppoq" qanday tasvir vositasi? || o'xshatish || O'xshatish.
+O: "Shamol kuylardi" qanday tasvir vositasi? || jonlantirish || Jonlantirish.
+O: Hikoya qaysi savolga javob beradi? || nima bo'ldi; nima bo'ldi? || Nima bo'ldi?
+O: Tasvir qaysi savolga javob beradi? || qanday; qanday? || Qanday?
+O: Voqealarni bog'lovchi so'zlardan birini yozing. || keyin; so'ng; birdan; nihoyat; so'ngra || Keyin.
+O: Yozishdan oldin nima tuziladi? || reja || Reja.
+O: Hikoya odatda qaysi zamonda yoziladi? || o'tgan; o'tgan zamon || O'tgan.
+O: "Oy" so'zidan -dek bilan o'xshatish yasang. || oydek || Oydek.
+O: "Qor" so'zidan -dek bilan o'xshatish yasang. || qordek || Qordek.
+O: Rejadagi har bir band qayerda yoziladi? || xatboshi; alohida xatboshida; abzats; xatboshida || Alohida xatboshida.
+O: Tasvirda qaysi sezgidan foydalaniladi? (birini yozing) || ko'rish; eshitish; hid; his; ta'm; hid bilish || Ko'rish.
+O: Matnlar maqsadiga ko'ra nechta turga bo'linadi? || 3; uch; uchta || Uchta.
+O: "Nega?" savoliga javob beruvchi matn turi? || muhokama; mulohaza || Muhokama.
+O: "Yashil" so'zidan kuchaytirilgan sifat yasang (yam-...). || yam-yashil || Yam-yashil.

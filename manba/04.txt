@@ -1,0 +1,83 @@
+@id 04
+@goal So'zga qo'shimcha qo'shilganda yuz beradigan fonetik hodisalarni — tovush tushishi, almashishi va ortishini — tanib olish va ular bilan bog'liq so'zlarni to'g'ri yozish.
+## 1. Fonetik hodisa nima?
+So'zga qo'shimcha qo'shilganda yoki so'zlar qo'shilganda ayrim tovushlar o'zgaradi. Bu **fonetik (tovush) hodisa** deyiladi. Asosiy turlari uchta: **tovush tushishi, tovush almashishi, tovush ortishi**.
+Testlarda ko'pincha shunday so'raladi: «Qaysi so'zda tovush tushishi bor?», «Qaysi juftlikda tovush almashgan?». Buning uchun so'zni **asos + qo'shimcha**ga ajratib ko'rish kerak.
+## 2. Tovush tushishi
+Egalik qo'shimchasi qo'shilganda ikkinchi bo'g'indagi **i, u, a** unlisi tushib qoladi: **o'g'il+im → o'g'lim**, **singil+im → singlim**, **ko'ngil+i → ko'ngli**, **shahar+i → shahri**, **zahar+i → zahri**, **og'iz+im → og'zim**, **bag'ir+im → bag'rim**, **burun+i → burni**, **qorin+i → qorni**, **o'rin+i → o'rni**.
+Fe'l yasalishida: **past+ay → pasay**, **sust+ay → susay**, **ulug'+ay → ulg'ay**, **ayir+il → ayril**, **qayir+il → qayril**, **yig'i+la → yig'la**, **yori+qin → yorqin**, **ayir+im → ayrim**.
+Sonlarda: **ikki+ov → ikkov**, **olti+ov → oltov**, **yetti+ovlon → yettovlon**.
+To'liqsiz fe'l va ko'makchi fe'llarda: **o'qigan edi → o'qigandi**, **ayta oldi → aytoldi**, **bora oldi → boroldi**.
+Olmoshlarda: **men+ning → mening**, **sen+ning → sening**.
+O'zlashma so'zlarda qo'sh undoshdan biri tushadi: **metall+lar → metallar**, **gramm+mi → grammi**, **kongress+siz → kongressiz**.
+## 3. Tovush almashishi
+**k → g** va **q → g'**: ko'p bo'g'inli so'zlarga unli bilan boshlangan qo'shimcha qo'shilsa: **eshik+i → eshigi**, **yurak+i → yuragi**, **tilak+im → tilagim**, **o'zbek+im → o'zbegim**, **quloq+i → qulog'i**, **o'rtoq+im → o'rtog'im**, **buloq+i → bulog'i**.
+Bir bo'g'inli so'zlarda va ba'zi o'zlashmalarda almashish bo'lmaydi: **ko'k+i → ko'ki**, **huquq+i → huquqi**, **farq+i → farqi**, **idrok+i → idroki**, **zavq+i → zavqi**.
+Fe'l yasalishida unli almashadi: **o'qi+v → o'quv**, **to'qi+v → to'quv**, **ishla+v → ishlov**, **to'la+v → to'lov**, **bo'ya+q → bo'yoq**, **tara+q → taroq**, **son+a → sana**, **yosh+a → yasha**.
+## 4. Tovush ortishi
+Unli bilan tugagan ayrim so'zlarga egalik qo'shilsa **y** orttiriladi: **obro'+im → obro'yim**, **parvo+i → parvoyi**, **mavqe+i → mavqeyi**.
+**u, bu, shu, o'sha** olmoshlariga kelishik qo'shilganda **n** orttiriladi: **bu+ga → bunga**, **shu+da → shunda**, **u+dan → undan**; egalik ikki marta qo'shiladi: **unisi, bunisi**.
+**ye** va **de** fe'llariga nisbat qo'shimchasi qo'shilsa **y** orttiriladi: **de+il → deyil**, **ye+il → yeyil**.
+## 5. Qo'shimchalarning tovush o'zgarishi
+**-ga, -gi, -gan, -guncha** qo'shimchalari **k** bilan tugagan so'zga **-ka, -ki, -kan** shaklida, **q** bilan tugagan so'zga **-qa, -qi, -qan** shaklida qo'shiladi: **etak+ga → etakka**, **qishloq+ga → qishloqqa**, **tog'+ga → toqqa**, **bog'+ga → boqqa**.
+**g'** bilan tugagan bir bo'g'inli so'zga **-ga** qo'shilsa, **g'** ham **q** ga aylanadi: **tog' → toqqa, bog' → boqqa, sog' → soqqa**.
+## 6. Yozuvdagi tuzoqlar
+Tovush tushishi yozuvda **aks etadi**: **o'g'lim** yoziladi, [[o'g'ilim]] xato. **Shahri** to'g'ri, [[shahari]] xato.
+Almashish ham yoziladi: **eshigi** to'g'ri, [[eshiki]] xato; **qulog'i** to'g'ri, [[quloqi]] xato.
+Lekin kesimlik va ayrim qo'shimchalarda almashish bo'lmaydi: **yurakdir, eshikka**.
+E: "O'g'il" so'ziga -im qo'shing va hodisani ayting. || i unlisi tushadi: o'g'il+im → o'g'lim. || o'g'lim, tovush tushishi
+E: "Quloq" so'ziga -i qo'shing. || q → g' almashadi: qulog'i. || qulog'i, tovush almashishi
+E: "Obro'" so'ziga -im qo'shing. || y orttiriladi: obro'yim. || obro'yim, tovush ortishi
+E: "Past" + "-ay" qanday yoziladi? || t tushadi: pasay. || pasay
+E: "Bu" + "-ga" qanday yoziladi? || n orttiriladi: bunga. || bunga
+E: "Huquq" so'ziga -i qo'shilsa nima bo'ladi? || O'zlashma so'z, almashish bo'lmaydi: huquqi. || huquqi
+M: "Singil+im" qaysi shaklda yoziladi? || singlim || singilim || singlimi || singilm || i tushadi: singlim.
+M: "Shahar+i" qaysi shaklda yoziladi? || shahri || shahari || shahrri || shaharri || a tushadi: shahri.
+M: Qaysi so'zda tovush tushishi bor? || og'zim || eshigi || obro'yim || bunga || og'iz+im → og'zim: i tushgan.
+M: Qaysi so'zda tovush almashishi bor? || yuragi || burni || obro'yim || ikkov || yurak+i → yuragi: k → g.
+M: Qaysi so'zda tovush ortishi bor? || obro'yim || o'g'lim || tilagim || pasay || obro'+im → obro'yim: y orttirilgan.
+M: "Ulug'+ay" qanday yoziladi? || ulg'ay || ulug'ay || uluqay || ulg'ayy || u tushadi: ulg'ay.
+M: "Ayir+il" qanday yoziladi? || ayril || ayiril || ayrill || ayirl || i tushadi: ayril.
+M: "Ikki+ov" qanday yoziladi? || ikkov || ikkiov || ikkiyov || ikov || i tushadi: ikkov.
+M: "Tilak+im" qanday yoziladi? || tilagim || tilakim || tilakgim || tilag'im || k → g: tilagim.
+M: "O'rtoq+im" qanday yoziladi? || o'rtog'im || o'rtoqim || o'rtogim || o'rtoqqim || q → g': o'rtog'im.
+M: Qaysi so'zda k → g almashishi bo'lmaydi? || ko'ki || eshigi || yuragi || o'zbegim || Bir bo'g'inli ko'k so'zida almashish yo'q.
+M: Qaysi so'zda almashish bo'lmaydi (o'zlashma)? || huquqi || qulog'i || bulog'i || o'rtog'i || huquq — o'zlashma so'z.
+M: "Bu+da" qanday yoziladi? || bunda || buda || buyda || bu-da || n orttiriladi: bunda.
+M: "Etak+ga" qanday yoziladi? || etakka || etakga || etagga || etakqa || k dan keyin -ga → -ka.
+M: "Bog'+ga" qanday yoziladi? || boqqa || bog'ga || boqga || bog'qa || g' → q, -ga → -qa.
+M: "O'qi+v" qanday so'z hosil qiladi? || o'quv || o'qiv || o'qov || o'quv' || i → u almashadi.
+M: "Bo'ya+q" qanday so'z hosil qiladi? || bo'yoq || bo'yaq || bo'yuq || bo'yoqq || a → o almashadi.
+M: "Ayta oldi" qisqargan shakli qaysi? || aytoldi || aytaoldi || aytooldi || aytildi || a tushadi: aytoldi.
+M: "Men+ning" qanday yoziladi? || mening || menning || meni || menig || n tushadi: mening.
+M: "Metall+lar" qanday yoziladi? || metallar || metalllar || metalar || metall-lar || Qo'sh l dan biri tushadi.
+M: "Mavqe+i" qanday yoziladi? || mavqeyi || mavqei || mavqesi || mavqi || y orttiriladi.
+M: "De+il" qanday yoziladi? || deyil || deil || dil || deyl || y orttiriladi.
+M: Qaysi juftlikda tovush tushishi bor? || burun — burni || yurak — yuragi || obro' — obro'yim || bu — bunga || u tushgan: burni.
+M: Qaysi juftlikda tovush ortishi bor? || u — undan || ko'ngil — ko'ngli || eshik — eshigi || sust — susay || n orttirilgan.
+M: Qaysi so'z xato yozilgan? || [[o'g'ilim]] || o'g'lim || og'zim || bag'rim || To'g'risi: o'g'lim.
+M: Qaysi so'z xato yozilgan? || [[eshiki]] || eshigi || yuragi || tilagi || To'g'risi: eshigi.
+M: Qaysi so'z to'g'ri yozilgan? || qorni || qorini || qornni || qoriny || qorin+i → qorni.
+M: "Yori+qin" qanday so'z hosil qiladi? || yorqin || yoriqin || yorkin || yoriqqin || i tushadi: yorqin.
+M: Unli bilan tugagan so'zga egalik qo'shilganda y orttiriladigan so'zni toping. || parvo || kitob || yurak || o'g'il || parvo+i → parvoyi.
+M: Tovush tushishi qaysi so'zlarda ko'proq uchraydi? || ikkinchi bo'g'inida i, u, a bo'lgan so'zlarda || bir bo'g'inli so'zlarda || o'zlashma so'zlarda faqat || unli bilan boshlangan so'zlarda || o'g'il, burun, shahar kabi.
+O: "O'g'il + im" ni yozing. || o'g'lim || i tushadi.
+O: "Ko'ngil + i" ni yozing. || ko'ngli || i tushadi.
+O: "Og'iz + im" ni yozing. || og'zim || i tushadi.
+O: "Burun + i" ni yozing. || burni || u tushadi.
+O: "Eshik + i" ni yozing. || eshigi || k → g.
+O: "Quloq + i" ni yozing. || qulog'i || q → g'.
+O: "O'zbek + im" ni yozing. || o'zbegim || k → g.
+O: "Obro' + im" ni yozing. || obro'yim || y orttiriladi.
+O: "Shu + ga" ni yozing. || shunga || n orttiriladi.
+O: "Sust + ay" ni yozing. || susay || t tushadi.
+O: "Olti + ov" ni yozing. || oltov || i tushadi.
+O: "Tog' + ga" ni yozing. || toqqa || g' → q, -qa.
+O: "Qishloq + ga" ni yozing. || qishloqqa || -ga → -qa.
+O: "Bora oldi" ning qisqa shaklini yozing. || boroldi || a tushadi.
+O: "To'la + v" dan hosil bo'lgan so'zni yozing. || to'lov || a → o.
+O: "Yig'i + la" dan hosil bo'lgan fe'lni yozing. || yig'la || i tushadi.
+O: O'g'il → o'g'lim hodisasi qanday ataladi? (ikki so'z) || tovush tushishi || Unli tushib qoladi.
+O: Yurak → yuragi hodisasi qanday ataladi? (ikki so'z) || tovush almashishi || k → g.
+O: Obro' → obro'yim hodisasi qanday ataladi? (ikki so'z) || tovush ortishi; tovush orttirilishi || y orttiriladi.
+O: "Huquq + i" ni yozing. || huquqi || O'zlashma so'zda almashish yo'q.

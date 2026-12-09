@@ -1,0 +1,72 @@
+@id 3-12
+@goal Sanalar, yillar, soat, o'yin hisobi va oraliqlarni raqam bilan to'g'ri yozish: chiziqcha, nuqta, ikki nuqta va tire qo'llash qoidalari.
+## 1. Tartib sonni raqam bilan yozish
+Arab raqami bilan yozilgan tartib son **chiziqcha** bilan beriladi: **5-sinf, 18-yanvar, 2024-yil, 3-qavat**. Chiziqchadan keyin **-inchi** yozilmaydi: **5-sinf** (5-inchi sinf emas).
+Undan keyingi qo'shimchalar so'zga qo'shiladi: **5-sinfga, 1-sentabrda, 2024-yilning**.
+**Rim raqami** bilan yozilgan tartib son **chiziqchasiz** yoziladi: **XXI asr, IV bob, II jahon urushi**.
+## 2. Oy nomlari
+Sanada oy nomi **kichik harf** bilan yoziladi: **1-sentabr, 21-mart, 9-may**.
+## 3. Sanani qisqa yozish
+Sanani qisqa yozishda kun, oy, yilni bildiruvchi sonlardan so'ng **nuqta** qo'yiladi. **Bir xonali** sonlar oldiga **0** qo'shiladi: **01.09.2024** (2024-yil 1-sentabr), **05.03.2025**.
+## 4. Soat va o'yin hisobi
+Soat va o'yin hisobi **ikki nuqta** bilan yoziladi: **O'yin 20:15 da boshlandi. Jamoamiz 3:1 hisobida g'alaba qozondi.**
+## 5. Oraliqni ko'rsatish
+Boshlanish va yakun oralig'i (**...dan ...gacha**) **tire** bilan ko'rsatiladi: **5–9-sinflar** (5-, 6-, 7-, 8-, 9-sinflar), **1441–1501-yillar**, **10–15 kishi**.
+## 6. Esda tuting
+Arab raqami + chiziqcha (**5-sinf**); Rim raqami — chiziqchasiz (**XXI asr**); qisqa sana — nuqta va **0**; soat — ikki nuqta; oraliq — tire.
+E: "Beshinchi sinf" ni raqam bilan yozing. || 5-sinf || 5-sinf
+E: "Yigirma birinchi asr" ni Rim raqami bilan yozing. || XXI asr || XXI asr
+E: "2024-yil 1-sentabr" ni qisqa yozing. || 01.09.2024 || 01.09.2024
+E: Soat yigirmadan o'n besh daqiqa o'tganini raqamda yozing. || 20:15 || 20:15
+E: "Beshinchidan to'qqizinchigacha sinflar" ni qisqa yozing. || 5–9-sinflar || 5–9-sinflar
+E: "1-Sentabr" to'g'rimi? || Yo'q: 1-sentabr (kichik harf). || 1-sentabr
+M: Arab raqami bilan yozilgan tartib son qanday beriladi? || chiziqcha bilan || chiziqchasiz || nuqta bilan || qavs bilan || 5-sinf.
+M: Qaysi yozuv to'g'ri? || 5-sinf || 5 sinf || 5-inchi sinf || 5inchi sinf || Chiziqcha.
+M: Qaysi yozuv to'g'ri? || 2024-yil || 2024 yil || 2024-inchi yil || 2024yil || Chiziqcha.
+M: Qaysi yozuv to'g'ri? || 18-yanvar || 18 yanvar || 18-Yanvar || 18-inchi yanvar || Kichik harf, chiziqcha.
+M: Qaysi yozuv to'g'ri? || 1-sentabrda || 1-sentabr-da || 1 sentabrda || 1-Sentabrda || Qo'shimcha so'zga qo'shiladi.
+M: Qaysi yozuv to'g'ri? || 5-sinfga || 5-sinf-ga || 5 sinfga || 5-inchi sinfga || Qo'shib.
+M: Rim raqami bilan tartib son qanday yoziladi? || chiziqchasiz || chiziqcha bilan || nuqta bilan || qo'shtirnoqda || XXI asr.
+M: Qaysi yozuv to'g'ri? || XXI asr || XXI-asr || XXI-inchi asr || 21 asr || Rim raqami.
+M: Qaysi yozuv to'g'ri? || IV bob || IV-bob || 4 bob || IV-inchi bob || Chiziqchasiz.
+M: Sanada oy nomi qanday harf bilan yoziladi? || kichik harf || bosh harf || ixtiyoriy || qo'shtirnoqda || 1-sentabr.
+M: Qisqa sanada sonlar orasiga qaysi belgi qo'yiladi? || nuqta || vergul || ikki nuqta || tire || 01.09.2024.
+M: Qisqa sanada bir xonali son oldiga nima qo'shiladi? || 0 || 1 || nuqta || chiziqcha || 05.03.2025.
+M: "2024-yil 5-mart" ning qisqa yozuvi? || 05.03.2024 || 5.3.2024 || 05:03:2024 || 05-03-2024 || Nuqta va 0.
+M: "2025-yil 9-may" ning qisqa yozuvi? || 09.05.2025 || 9.5.2025 || 09:05:2025 || 9-5-2025 || Nuqta va 0.
+M: Soat qanday yoziladi? || 20:15 || 20.15 || 20-15 || 20,15 || Ikki nuqta.
+M: O'yin hisobi qanday yoziladi? || 3:1 || 3-1 || 3.1 || 3,1 || Ikki nuqta.
+M: Oraliq qaysi belgi bilan ko'rsatiladi? || tire || ikki nuqta || nuqta || vergul || 5–9-sinflar.
+M: Qaysi yozuv to'g'ri? || 5–9-sinflar || 5-9 sinflar || 5:9-sinflar || 5,9-sinflar || Tire va chiziqcha.
+M: Qaysi yozuv to'g'ri? || 1441–1501-yillar || 1441:1501-yillar || 1441–1501 yillar || 1441.1501-yillar || Tire.
+M: "5–9-sinflar" qaysi sinflarni bildiradi? || 5, 6, 7, 8, 9-sinflar || faqat 5- va 9-sinflar || 5 dan 9 gacha bo'lmagan sinflar || 59-sinf || Oraliq.
+M: Qaysi gapda imlo xatosi bor? || Men 5 sinfda o'qiyman. || Men 5-sinfda o'qiyman. || Men beshinchi sinfda o'qiyman. || Men 5-“A” sinfda o'qiyman. || Chiziqcha yo'q.
+M: Qaysi gapda imlo xatosi bor? || Dars 1-Sentabrda boshlandi. || Dars 1-sentabrda boshlandi. || Dars sentabrda boshlandi. || Dars birinchi sentabrda boshlandi. || Oy kichik harf.
+M: Qaysi gapda imlo xatosi bor? || Biz XXI-asrda yashaymiz. || Biz XXI asrda yashaymiz. || Biz yigirma birinchi asrda yashaymiz. || Biz 21-asrda yashaymiz. || Rim raqami chiziqchasiz.
+M: Qaysi gapda imlo xatosi bor? || O'yin 20.15 da boshlandi. || O'yin 20:15 da boshlandi. || O'yin kechqurun boshlandi. || O'yin soat sakkizda boshlandi. || Soat — ikki nuqta.
+M: Qaysi gapda imlo xatosi bor? || Jamoamiz 3-1 hisobida yutdi. || Jamoamiz 3:1 hisobida yutdi. || Jamoamiz uch-bir hisobida yutdi. || Jamoamiz yutdi. || Hisob — ikki nuqta.
+M: "2024-yilning" so'zida qo'shimcha qayerga qo'shilgan? || "yil" so'ziga || raqamga || chiziqchaga || alohida || Qo'shib.
+M: "3-qavat" qanday son? || tartib son || miqdor son || kasr || jam || Nechanchi?
+M: "10–15 kishi" nimani bildiradi? || taxminiy oraliqni || aniq 10 kishini || 1015 kishini || 10- va 15-kishini || Tire.
+M: Qaysi Rim raqami 21 ni bildiradi? || XXI || XIX || XII || XXII || 10+10+1.
+M: Qaysi Rim raqami 4 ni bildiradi? || IV || VI || IIII || VIV || 5−1.
+O: "Beshinchi sinf" ni raqam bilan yozing. || 5-sinf || 5-sinf.
+O: "Yigirma birinchi asr" ni Rim raqami bilan yozing. || XXI asr || XXI asr.
+O: "Ikki ming yigirma beshinchi yil" ni raqam bilan yozing. || 2025-yil || 2025-yil.
+O: "O'n sakkizinchi yanvar" ni raqam bilan yozing. || 18-yanvar || 18-yanvar.
+O: "2024-yil 1-sentabr" ni qisqa sana shaklida yozing. || 01.09.2024 || 01.09.2024.
+O: "2025-yil 5-mart" ni qisqa sana shaklida yozing. || 05.03.2025 || 05.03.2025.
+O: Soat "yigirmadan o'n besh daqiqa o'tdi" ni raqamda yozing. || 20:15 || 20:15.
+O: "Uch–bir" o'yin hisobini raqamda yozing. || 3:1 || 3:1.
+O: Qisqa sanada bir xonali son oldiga qaysi raqam qo'shiladi? || 0; nol || 0.
+O: Soat va hisobda qaysi tinish belgisi ishlatiladi? || ikki nuqta || Ikki nuqta.
+O: Oraliqni ko'rsatishda qaysi belgi ishlatiladi? || tire || Tire.
+O: Arab raqamidan keyin tartib son qaysi belgi bilan beriladi? || chiziqcha || Chiziqcha.
+O: Rim raqamidan keyin chiziqcha qo'yiladimi? (ha/yo'q) || yo'q || XXI asr.
+O: Sanada oy nomi qanday harf bilan yoziladi: kichik yoki bosh? || kichik; kichik harf || Kichik.
+O: "5 sinfda" ni to'g'ri yozing. || 5-sinfda || 5-sinfda.
+O: "1-Sentabr" ni to'g'ri yozing. || 1-sentabr || 1-sentabr.
+O: "XXI-asr" ni to'g'ri yozing. || XXI asr || XXI asr.
+O: "To'rtinchi bob" ni Rim raqami bilan yozing. || IV bob || IV bob.
+O: "Beshinchidan to'qqizinchigacha sinflar" ni raqam bilan qisqa yozing. || 5–9-sinflar; 5-9-sinflar || 5–9-sinflar.
+O: "Uchinchi qavat" ni raqam bilan yozing. || 3-qavat || 3-qavat.

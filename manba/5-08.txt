@@ -1,0 +1,74 @@
+@id 5-08
+@goal Badiiy asarning mavzusi, g'oyasi, muammosi va konflikti tushunchalarini farqlash, konflikt turlarini aniqlash va asar sarlavhasining vazifasini o'rganish.
+@fakt “Konflikt” lotincha **conflictus** — “to'qnashuv” so'zidan olingan.
+## 1. Mavzu
+**Mavzu** — asarda **nima haqida** so'z borishi, tasvirlangan hayotiy material: **ishq, vatan, urush, ota-ona va farzand, tabiat**. Masalan, “O'tkan kunlar”ning mavzusi — XIX asr o'rtalaridagi Turkiston hayoti, Otabek va Kumush muhabbati.
+## 2. G'oya
+**G'oya** — asarning **asosiy fikri**, yozuvchi o'quvchiga **nimani aytmoqchi** ekani; muallifning tasvirlanayotgan voqeaga munosabati. G'oya ko'pincha ochiq aytilmaydi, voqealar va obrazlar orqali anglashiladi.
+Masalan: **“Padarkush”** — ilmsizlik jinoyatga olib keladi, farzandni o'qitish zarur.
+## 3. Muammo
+**Muammo** — asarda **qo'yilgan savol**, yechim talab qiladigan hayotiy masala: **ota-bola munosabati, insof, vijdon, tabiatni asrash**.
+## 4. Konflikt
+**Konflikt** — asardagi **to'qnashuv, ziddiyat**; syujetni harakatga keltiruvchi kuch.
+**Tashqi konflikt**: **inson — inson** (Otabek — Homid), **inson — jamiyat** (qahramon va eskicha urf-odatlar), **inson — tabiat** (J. London, “Hayotga muhabbat”: inson va shafqatsiz tabiat).
+**Ichki (ruhiy) konflikt**: qahramonning **o'z-o'zi bilan** kurashi, ikkilanishi.
+## 5. Sarlavha
+**Sarlavha** asar mavzusi yoki g'oyasiga ishora qiladi, ba'zan **ramziy** bo'ladi: **“Oq kema”** — orzu, poklik ramzi; **“Kecha va kunduz”** — zulmat va yorug'lik ziddiyati.
+## 6. Esda tuting
+Mavzu — **nima haqida**; g'oya — **nima demoqchi**; muammo — **qanday savol**; konflikt — **kim/nima bilan to'qnashuv**.
+E: Asar nima haqida ekanligi? || Mavzu. || mavzu
+E: Asarning asosiy fikri? || G'oya. || g'oya
+E: Asardagi to'qnashuv? || Konflikt. || konflikt
+E: Qahramonning o'z-o'zi bilan kurashi? || Ichki konflikt. || ichki
+E: Otabek va Homid to'qnashuvi qaysi tur? || Inson — inson (tashqi). || inson — inson
+E: “Hayotga muhabbat”dagi konflikt? || Inson — tabiat. || inson — tabiat
+M: Asarda nima haqida so'z borishi? || mavzu || g'oya || konflikt || kompozitsiya || Nima haqida.
+M: Asarning asosiy fikri, muallif aytmoqchi bo'lgan narsa? || g'oya || mavzu || syujet || detal || Nima demoqchi.
+M: Asarda qo'yilgan, yechim talab qiladigan masala? || muammo || mavzu || epigraf || prolog || Savol.
+M: Asardagi to'qnashuv, ziddiyat? || konflikt || g'oya || mavzu || portret || Ziddiyat.
+M: Syujetni harakatga keltiruvchi kuch? || konflikt || peyzaj || epigraf || sarlavha || To'qnashuv.
+M: G'oya odatda qanday ifodalanadi? || voqea va obrazlar orqali || faqat sarlavhada ochiq || faqat epilogda || umuman ifodalanmaydi || Yashirin.
+M: Qahramonning o'z-o'zi bilan kurashi? || ichki konflikt || tashqi konflikt || kulminatsiya || ekspozitsiya || Ruhiy.
+M: Otabek va Homid o'rtasidagi konflikt? || inson — inson || inson — tabiat || ichki konflikt || inson — taqdir || Ikki shaxs.
+M: Jek Londonning “Hayotga muhabbat” hikoyasidagi asosiy konflikt? || inson — tabiat || inson — inson || inson — jamiyat || ichki konflikt yo'q || Shimol tabiati.
+M: Qahramon eskicha urf-odatlarga qarshi chiqsa? || inson — jamiyat || inson — tabiat || ichki konflikt || konflikt yo'q || Jamiyat.
+M: Qaysi biri tashqi konflikt emas? || qahramonning ikkilanishi || inson — inson || inson — jamiyat || inson — tabiat || Ichki.
+M: “Padarkush” g'oyasi? || ilmsizlik jinoyatga olib keladi || urush yaxshi || boylik baxt keltiradi || sevgi hamma narsadan ustun || Ilm.
+M: “O'tkan kunlar” mavzusi? || XIX asr Turkiston hayoti va Otabek–Kumush muhabbati || kosmik sayohat || Ikkinchi jahon urushi || zamonaviy shahar hayoti || Tarixiy.
+M: Mavzu va g'oyaning farqi? || mavzu — nima haqida, g'oya — nima demoqchi || farqi yo'q || g'oya — nima haqida || mavzu — muallif xulosasi || Farq.
+M: Sarlavha nimaga ishora qiladi? || mavzu yoki g'oyaga || faqat nashr yiliga || faqat muallif ismiga || hech nimaga || Ishora.
+M: “Oq kema” sarlavhasi nimaning ramzi? || orzu, poklik || urush || boylik || qo'rquv || Ramziy.
+M: “Kecha va kunduz” sarlavhasi nimani anglatadi? || zulmat va yorug'lik ziddiyatini || ob-havoni || kun tartibini || sayohatni || Ramziy.
+M: “Kecha va kunduz” muallifi? || Abdulhamid Cho'lpon || Abdulla Qodiriy || Oybek || Hamza || Cho'lpon.
+M: “Hayotga muhabbat” muallifi? || Jek London || Anton Chexov || Frans Kafka || Konan Doyl || London.
+M: Qaysi biri mavzu bo'la oladi? || vatan || kulminatsiya || epigraf || remarka || Hayotiy material.
+M: Qaysi biri g'oya? || Mehnat insonni ulug'laydi. || Mehnat || Dala || Bahor || To'liq fikr.
+M: Muammo qanday ifodalanadi? || savol, masala sifatida || qofiya sifatida || rang sifatida || raqam sifatida || Savol.
+M: Konfliktsiz syujet bo'ladimi? || deyarli yo'q, konflikt syujetni harakatlantiradi || doim bo'ladi || faqat dramada yo'q || faqat romanda yo'q || Asos.
+M: Inson va shafqatsiz tabiat kurashi tasvirlangan hikoya? || “Hayotga muhabbat” || “Xameleon” || “Anor” || “Semiz va ozg'in” || London.
+M: Muallifning tasvirlanayotgan voqeaga munosabati qayerda ko'rinadi? || g'oyada || qofiyada || sarlavha shriftida || nashriyotda || G'oya.
+M: “Ota-bola munosabati” asarda nima bo'lishi mumkin? || muammo yoki mavzu || kulminatsiya || remarka || epilog || Masala.
+M: Ichki konflikt qaysi asarda yaqqol? || qahramon vijdon va manfaat orasida ikkilanadigan asarda || faqat tabiat tasvirida || faqat jang sahnasida || faqat peyzajda || Ruhiy.
+M: Konflikt qaysi adabiy turda ayniqsa muhim? || drama || lirika || folklor kichik janrlari || publitsistika || Sahna.
+M: Asardagi tasvirlangan hayotiy material? || mavzu || g'oya || detal || prototip || Nima haqida.
+M: Qaysi juftlik to'g'ri? || konflikt — to'qnashuv || g'oya — qahramon ismi || mavzu — asar oxiri || muammo — tasvir || Ta'rif.
+O: Asar nima haqida ekanligi qanday ataladi? || mavzu || Mavzu.
+O: Asarning asosiy fikri qanday ataladi? || g'oya || G'oya.
+O: Asardagi to'qnashuv qanday ataladi? || konflikt; ziddiyat || Konflikt.
+O: Asarda qo'yilgan savol qanday ataladi? || muammo || Muammo.
+O: Qahramonning o'z-o'zi bilan kurashi qanday konflikt? || ichki; ruhiy; ichki konflikt || Ichki.
+O: Otabek va Homid konflikti qaysi tur? (uch so'z, tire bilan) || inson — inson; inson-inson; inson - inson || Inson — inson.
+O: “Hayotga muhabbat” muallifining familiyasini yozing. || London; london || London.
+O: “Hayotga muhabbat”da qahramon kim bilan kurashadi? || tabiat; tabiat bilan || Tabiat.
+O: “Kecha va kunduz” muallifining taxallusini yozing. || Cho'lpon; cho'lpon || Cho'lpon.
+O: “Padarkush” g'oyasi nimaning zarurligini ko'rsatadi? || ilm; ilm olish; o'qish; ta'lim || Ilm.
+O: Konflikt syujetni nima qiladi? (bir so'z) || harakatlantiradi; harakatga keltiradi; rivojlantiradi || Harakatlantiradi.
+O: Ota-bola munosabati asarda qanday masala sifatida qo'yilsa, u nima deyiladi? || muammo || Muammo.
+O: Tashqi konflikt turlaridan birini yozing. || inson — inson; inson — jamiyat; inson — tabiat; inson-inson; inson-jamiyat; inson-tabiat || Masalan, inson — tabiat.
+O: Asar mavzusi yoki g'oyasiga ishora qiluvchi nom qanday ataladi? || sarlavha || Sarlavha.
+O: “Oq kema” muallifining familiyasini yozing. || Aytmatov; aytmatov || Aytmatov.
+O: G'oya odatda ochiq aytiladimi? (ha/yo'q) || yo'q || Voqealar orqali.
+O: “Nima haqida?” savoliga javob beruvchi tushuncha? || mavzu || Mavzu.
+O: “Muallif nima demoqchi?” savoliga javob beruvchi tushuncha? || g'oya || G'oya.
+O: Qahramon jamiyat urf-odatlariga qarshi chiqsa, konflikt turi? (ikki so'z, tire bilan) || inson — jamiyat; inson-jamiyat; inson - jamiyat || Inson — jamiyat.
+O: Konflikt qaysi adabiy turda asosiy hisoblanadi? || drama || Drama.

@@ -1,0 +1,86 @@
+@id 02
+@goal O'zbek tilidagi undosh tovushlarni, ularning hosil bo'lish o'rni va usuliga, ovoz va shovqinning ishtirokiga ko'ra tasnifini bilish; jarangli-jarangsiz juftliklarni ajrata olish.
+## 1. Undosh tovush nima?
+Undosh talaffuz qilinganda havo og'iz bo'shlig'ida **to'siqqa uchraydi** (lab, til, tish yordamida). Undoshlar **shovqindan** yoki **ovoz va shovqindan** iborat.
+Undoshlar bo'g'in hosil qilmaydi, ular unli bilan birga keladi. O'zbek adabiy tilida **24 ta undosh** bor: b, p, v, f, m, d, t, z, s, j, sh, ch, l, n, r, y, k, g, q, g', x, h, ng, j (dj).
+Eslatma: **j** harfi ikki xil tovushni ifodalaydi: **jo'ja, jon** ([[dj]] — qorishiq) va **jurnal, ajdar** ([[j]] — sirg'aluvchi).
+## 2. Ovoz va shovqinning ishtirokiga ko'ra
+**Jarangli undoshlar** — ovoz va shovqindan iborat: b, v, g, g', d, z, j, l, m, n, ng, r, y.
+**Jarangsiz undoshlar** — faqat shovqindan iborat: p, f, k, q, t, s, sh, ch, x, h.
+**Sonor (ovoz ustun) undoshlar:** l, m, n, ng, r, y — ularda ovoz shovqindan ustun.
+## 3. Jarangli — jarangsiz juftliklar
+Bir-biriga mos juftliklar: **b — p, v — f, d — t, z — s, g — k, g' — q, j — sh, j (dj) — ch**.
+Juftligi yo'q undoshlar: **x, h** (jarangsiz) va sonorlar **l, m, n, ng, r, y**.
+Bu juftliklar imloda muhim: **kitob** so'zi oxirida [[p]] eshitilsa ham **b** yoziladi; **ozod** so'zida [[t]] eshitilsa ham **d** yoziladi.
+## 4. Hosil bo'lish o'rniga ko'ra
+**Lab undoshlari:** b, p, m (lab-lab), v, f (lab-tish).
+**Til oldi undoshlari:** d, t, z, s, n, l, r, j, sh, ch.
+**Til o'rta undoshi:** y.
+**Til orqa undoshlari:** k, g, ng.
+**Chuqur til orqa undoshlari:** q, g', x.
+**Bo'g'iz undoshi:** h.
+## 5. Hosil bo'lish usuliga ko'ra
+**Portlovchi:** b, p, d, t, g, k, q — to'siq birdan ochiladi.
+**Sirg'aluvchi:** v, f, z, s, j, sh, g', x, h, y — havo tor oraliqdan sirg'alib chiqadi.
+**Qorishiq (affrikata):** ch, j (dj) — portlovchi va sirg'aluvchining qo'shilishi.
+**Burun undoshlari:** m, n, ng — havo burun orqali chiqadi.
+**Yon undosh:** l; **titroq undosh:** r.
+## 6. Yangi alifboda undoshlar
+Yangi alifboda **sh** va **ch** bitta harf bilan yoziladi: **sh, ch** (masalan: **shahar, choy, qushcha**). **g'** ham bitta harf: **g'alaba, tog'**. Harf birikmasi faqat **ng** da qoladi: **tong, ming, singil**.
+Shuning uchun so'zdagi harf va tovush sanog'ida **ng** ga e'tibor bering: **tong** — 4 harf, 3 tovush.
+E: "Kitob" so'zi oxirida qaysi tovush eshitiladi va qaysi harf yoziladi? || So'z oxirida jarangli b jarangsizlashib [[p]] eshitiladi, lekin b yoziladi. || [[p]] eshitiladi, b yoziladi
+E: Jarangsiz undoshlarni sanang. || p, f, k, q, t, s, sh, ch, x, h. || 10 ta
+E: "Qishloq" so'zidagi chuqur til orqa undoshlarni toping. || q-i-sh-l-o-q: q va q. || q, q
+E: Qaysi undoshlar burun undoshi? || Havo burun orqali chiqadi: m, n, ng. || m, n, ng
+E: "G'oz" so'zidagi undoshlarni ovoz-shovqin jihatidan aniqlang. || g' — jarangli, z — jarangli. || ikkalasi jarangli
+E: "Jo'ja" va "jurnal" so'zlaridagi j tovushlarining farqi nima? || jo'ja — qorishiq [[dj]], jurnal — sirg'aluvchi [[j]]. || turli tovushlar
+M: O'zbek adabiy tilida nechta undosh tovush bor? || 24 ta || 23 ta || 25 ta || 29 ta || Adabiy tilda 24 ta undosh tovush bor.
+M: Jarangsiz undoshlar qatorini toping. || p, t, k, s || b, d, g, z || m, n, l, r || v, z, j, g' || p, t, k, s — faqat shovqindan iborat.
+M: Jarangli undoshlar qatorini toping. || b, d, z, g' || p, t, s, q || f, x, h, sh || k, ch, t, s || b, d, z, g' — ovoz va shovqindan iborat.
+M: Sonor undoshlar qatorini toping. || l, m, n, r || b, d, g, z || p, t, k, q || s, sh, ch, x || Sonorlarda ovoz shovqindan ustun: l, m, n, ng, r, y.
+M: "b" undoshining jarangsiz juftini toping. || p || f || d || m || b — p juftligi.
+M: "g'" undoshining jarangsiz juftini toping. || q || k || x || h || g' — q juftligi.
+M: "z" undoshining jarangsiz juftini toping. || s || sh || ch || t || z — s juftligi.
+M: "v" undoshining jarangsiz juftini toping. || f || p || b || h || v — f juftligi.
+M: Qaysi undoshning jarangli jufti yo'q? || h || t || k || s || x va h ning jarangli jufti yo'q.
+M: Lab undoshlari qatorini toping. || b, p, m || d, t, n || k, g, ng || q, g', x || Lab-lab undoshlari: b, p, m.
+M: Lab-tish undoshlari qaysilar? || v, f || b, p || m, n || d, t || Pastki lab va yuqori tishlar ishtirokida: v, f.
+M: Chuqur til orqa undoshlarini toping. || q, g', x || k, g, ng || d, t, n || s, z, sh || Chuqur til orqa: q, g', x.
+M: Bo'g'iz undoshini toping. || h || x || q || g' || h — bo'g'izda hosil bo'ladi.
+M: Burun undoshlari qatorini toping. || m, n, ng || l, r, y || b, p, m || d, t, n || Havo burun orqali chiqadi: m, n, ng.
+M: Titroq undosh qaysi? || r || l || n || y || r — titroq undosh.
+M: Yon undosh qaysi? || l || r || m || y || l — havo til yonlaridan chiqadi.
+M: Qorishiq (affrikata) undoshlarni toping. || ch, j (dj) || sh, j || s, z || k, g || ch va jo'ja so'zidagi j — qorishiq.
+M: Portlovchi undoshlar qatorini toping. || b, p, d, t || v, f, z, s || m, n, ng || l, r, y || To'siq birdan ochiladi: b, p, d, t, g, k, q.
+M: Sirg'aluvchi undoshlar qatorini toping. || s, z, sh, x || b, d, g, q || ch, j, t, k || m, n, l, r || Havo tor oraliqdan sirg'aladi: s, z, sh, x...
+M: Qaysi so'zda yozilishi bilan aytilishi farq qiladi (undosh jarangsizlashadi)? || kitob || bola || olma || tilla || kitob — oxirida [[p]] eshitiladi, b yoziladi.
+M: Qaysi so'zda harflar soni tovushlar sonidan ko'p? || singil || sigir || shahar || choy || singil: s-i-n-g-i-l — 6 harf, ng bitta tovush, 5 tovush.
+M: "Jurnal" so'zidagi j qanday tovush? || sirg'aluvchi jarangli || qorishiq jarangli || portlovchi jarangsiz || burun undoshi || jurnal so'zida j sirg'aluvchi.
+M: "Jo'ja" so'zidagi j qanday tovush? || qorishiq jarangli || sirg'aluvchi jarangsiz || portlovchi jarangsiz || sonor || jo'ja so'zida j qorishiq [[dj]].
+M: Undosh tovush qanday hosil bo'ladi? || havo og'izda to'siqqa uchraydi || havo to'siqsiz chiqadi || faqat ovozdan iborat || bo'g'in hosil qiladi || Undoshlarda havo to'siqqa uchraydi.
+M: "Ozod" so'zi oxirida qaysi tovush eshitiladi? || [[t]] || [[d]] || [[z]] || [[s]] || d jarangsizlashib [[t]] eshitiladi, d yoziladi.
+M: "Qushcha" so'zida nechta jarangsiz undosh bor? || 3 ta || 2 ta || 4 ta || 1 ta || q, sh, ch — 3 ta jarangsiz undosh.
+M: "Tog'" so'zidagi g' qanday undosh? || chuqur til orqa, jarangli || til orqa, jarangsiz || lab undoshi || bo'g'iz undoshi || g' — chuqur til orqa, jarangli, sirg'aluvchi.
+M: Qaysi qatorda faqat til orqa undoshlari bor? || k, g, ng || q, g', x || d, t, n || b, p, m || Til orqa: k, g, ng.
+M: Qaysi qatorda faqat til oldi undoshlari bor? || d, t, s, z || k, g, q || b, p, v || x, h, q || Til oldi: d, t, z, s, n, l, r, j, sh, ch.
+M: Qaysi gap to'g'ri? || Undoshlar bo'g'in hosil qilmaydi. || Undoshlar faqat ovozdan iborat. || Undoshlar 6 ta. || Barcha undoshlar jarangli. || Bo'g'inni unli hosil qiladi; undosh esa unli bilan birga keladi.
+O: O'zbek adabiy tilida nechta undosh bor? (raqam bilan) || 24; yigirma to'rt || 24 ta undosh.
+O: "d" undoshining jarangsiz juftini yozing. || t || d — t.
+O: "g" undoshining jarangsiz juftini yozing. || k || g — k.
+O: "g'" undoshining jarangsiz juftini yozing. || q || g' — q.
+O: "z" undoshining jarangsiz juftini yozing. || s || z — s.
+O: "b" undoshining jarangsiz juftini yozing. || p || b — p.
+O: Bo'g'iz undoshini yozing. || h || h — bo'g'iz undoshi.
+O: Titroq undoshni yozing. || r || r — titroq.
+O: Yon undoshni yozing. || l || l — yon undosh.
+O: Til o'rta undoshini yozing. || y || y — til o'rta.
+O: Faqat shovqindan iborat undoshlar qanday ataladi? || jarangsiz; jarangsiz undoshlar || Jarangsiz undoshlar.
+O: Ovoz va shovqindan iborat undoshlar qanday ataladi? || jarangli; jarangli undoshlar || Jarangli undoshlar.
+O: Ovoz shovqindan ustun bo'lgan undoshlar qanday ataladi? || sonor; sonorlar; sonor undoshlar || l, m, n, ng, r, y — sonorlar.
+O: Havo burun orqali chiqadigan undoshlar qanday ataladi? (ikki so'z) || burun undoshlari; burun undoshi || m, n, ng.
+O: "Kitob" so'zining oxirida qaysi harf yoziladi? || b || [[p]] eshitilsa ham b yoziladi.
+O: "Singil" so'zida nechta tovush bor? (raqam bilan) || 5; besh || s-i-ng-i-l — 5 tovush.
+O: "Tong" so'zida nechta harf bor? (raqam bilan) || 4; to'rt || t-o-n-g — 4 harf, 3 tovush.
+O: "Choy" so'zidagi birinchi undosh jarangli yoki jarangsiz? || jarangsiz || ch — jarangsiz.
+O: Portlovchi va sirg'aluvchining qo'shilishidan hosil bo'lgan undoshlar qanday ataladi? || qorishiq; affrikata; qorishiq undoshlar || ch, j (dj) — qorishiq.
+O: x undoshi hosil bo'lish o'rniga ko'ra qanday undosh? (uch so'z) || chuqur til orqa; chuqur til orqa undoshi || q, g', x — chuqur til orqa.

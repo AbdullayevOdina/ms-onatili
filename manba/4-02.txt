@@ -1,0 +1,74 @@
+@id 4-02
+@goal “O'tkan kunlar”ning 2-qismi (1–17-boblar, 72–154 bet): O'zbek oyimning orzusi va Zaynab bilan nikoh, soxta xat va taloq, Otabekning Marg'ilonga yashirin qatnovlari, usta Alim, Homidning halokatini o'rganish.
+@fakt Roman muallifi asar oxiridagi “Yozg'uchidan” qismida o'zini voqealarni **otasidan eshitgan** kishi sifatida ko'rsatadi — “O'tkan kunlar hikoyalarini otam marhumdan necha qaytalab eshitsam ham zerikmas edim”.
+## 1. Ota-ona orzusi (1–4-boblar)
+2-qism **Toshkent**da boshlanadi. **O'zbek oyim** — ellik besh yoshlardagi, Toshkent xotinlari orasida “**o'tkir**”ligi bilan mashhur ayol. U o'g'lini **toshkentlik qiz**ga uylantirishni orzu qiladi va allaqachon biravni ishontirib qo'ygan. **Yusufbek hoji** andisha qilib, xotinining gapini qaytarmaydi.
+Otabek “**jonsiz haykal**”dek rozilik beradi, ammo to'ydan oldin **Marg'ilonga borib**, Kumushga aytib kelishni shart qiladi. Kumush bilan xayrlashuvda Kumush: “**Meni unutmaysizmi?**” deb so'raydi (2-bob).
+Toshkentda **Zaynab** bilan to'y o'tadi. **Qovoq devona** — beli qovoqlarga to'la mashhur devona choyxonada “to'y o'tganda kelibsan” deb uylanish xabarini aytib qo'yadi. **O'zbek oyim** o'g'lini Marg'ilondan sovutish uchun **juhud domla**ga **jodu** qildiradi (“**Jodugar hindi**”).
+## 2. Xiyonat va quvlanish (4–8-boblar)
+Otabek Marg'ilondan **zaharli xat** oladi: “**Kumush emas, Tuproqbibi** yozdim. 17-javzo, **1265**-inchi yil”. Bu xat **soxta** edi — Kumushning xatini **puchuq xotin** olib ketadi, uning o'rniga **xiyonat** bilan boshqa xat yetkaziladi (“**Xiyonat**”).
+Fitna boshida yana **Homid**: u **Sodiq** degan yigit bilan til biriktiradi, unga **avg'oni xanjar** va'da qiladi, sirni hatto **Jannat**dan ham yashiradi. Natijada Kumushga **g'ayri mashru' (soxta) taloq xati** tegadi.
+Marg'ilonga kelgan Otabek qutidor eshigidan **quvlanadi** (“**Quvlanish**”). Uni **usta Alim** degan bo'zchi uyiga olib boradi, may ichiradi va o'z hayoti — xotini **Saodat**, o'g'li **Sayfi** haqida so'zlab beradi (“**Baxt va baxtsizlik**”).
+## 3. Unutolmaslik (9–13-boblar)
+O'zbek oyim o'g'lining tez qaytganini **jodu** kuchiga yo'yadi. Otabek esa **mehmonxona**da yotib, sirini faqat **Hasanali**ga ochadi; so'ng Hasanali bilan **Oqmasjid**ga savdo uchun ketadi.
+Taloqqa **olti oy** o'tib, Kumushga **sovchilar** — avvalo **Homid**ning sovchisi keladi. Kumush “**er qilmayman**” deydi; nihoyat ota-onasi rizoligi uchun **Salim sharbatdor**ning o'g'li **Komilbek**ka kuzda unashtiriladi.
+Otabek esa sir saqlab Marg'ilonga **qayta-qayta** qatnaydi; usta Alim uyida u “**Shokirbek**” degan nom bilan yuradi. **1267**-yil kuzi — **yettinchi** qatnovda u **Xo'ja Ma'oz** ziyoratxonasida tunaydi.
+## 4. Raqib izidan va qasos (14–17-boblar)
+Otabek Homid qutidor uyiga **tunda bostirib kirmoqchi** ekanini bilib qoladi. U na odam yollaydi, na hukumatga aytadi: raqib bilan **yolg'iz olishishni** tanlaydi — “**Shirin o'lim**”.
+**“Dushanba kun kechasi”** **Malikboy maydoni**da Otabek **Homid**ni, so'ng uning sheriklari **Sodiq** va **Mutal**ni o'ldiradi. Homid o'lim oldida ham “**Haqli edim!**” deb xanjarini otadi; Otabekning **bosh barmog'i** yaralanadi.
+Ertasi Otabek usta Alim orqali **ikki xat** qoldiradi — biri qayin otasiga, biri Kumushga — va Marg'ilondan ketadi. Qutidor so'roqdan **oqlanib** qaytadi; haqiqat ochilgach, Kumushni qish o'tgach **Toshkentga** olib borishga qaror qilinadi (“**Xayrixoh qotil**”).
+E: O'zbek oyim o'g'lini kimga uylantirmoqchi? || Toshkentlik qizga — Zaynabga. || Zaynabga
+E: Otabek olgan xat ostida qanday imzo bor? || “Kumush emas, Tuproqbibi”. || Tuproqbibi
+E: Homid fitnada qaysi yigitdan foydalanadi? || Sodiqdan. || Sodiq
+E: Otabek Marg'ilonda kimning uyida yashirinadi? || Bo'zchi usta Alimning. || Usta Alim
+E: Homid qayerda halok bo'ladi? || Malikboy maydonida, Otabek qo'lida. || Malikboy maydonida
+M: 2-qism asosan qaysi shaharda boshlanadi? || Toshkentda || Marg'ilonda || Qo'qonda || Oqmasjidda || 2-qism O'zbek oyimning Toshkentdagi orzusi bilan ochiladi.
+M: O'zbek oyim qanday ayol sifatida ta'riflanadi? || o'tkir, Toshkent xotinlari orasida obro'li || yuvosh va kamgap || kambag'al beva || kasalmand || U “o'tkirligi bilan mashhur” edi.
+M: O'zbek oyimning orzusi nima? || o'g'lini toshkentlik qizga uylantirish || Marg'ilonga ko'chish || hajga borish || Kumushni Toshkentga olib kelish || U toshkentlik kelin istaydi.
+M: Yusufbek hoji xotinining gapiga nega qarshi chiqmaydi? || oiladan va'dasizlik chiqmasin deb andisha qiladi || o'zi ham Zaynabni yaxshi ko'radi || qo'rqadi || Qo'qonda bo'ladi || “Biz hozir andishaning bandasi.”
+M: Otabek rozilik berishda qanday shart qo'yadi? || to'ydan oldin Marg'ilonga borib aytib kelish || to'yni kuzga qoldirish || Kumushni ham olib kelish || to'yni Marg'ilonda qilish || Avval Marg'ilonga borib, ularga aytib o'tishni ahd qiladi.
+M: Xayrlashuvda Kumush qanday savol beradi? || “Meni unutmaysizmi?” || “Qachon qaytasiz?” || “Meni sevasizmi?” || “Nega yig'laysiz?” || 2-bob nomi ham “Unutmaysizmi?..”.
+M: Otabekning ikkinchi xotini kim? || Zaynab || Xushro'y || Jannat || Saodat || O'zbek oyim uni Zaynabga uylantiradi.
+M: Qovoq devona kim? || beliga qovoqlar osib yuradigan mashhur devona || Homidning sherigi || qutidorning xizmatkori || Qo'qon amaldori || Toshkentning hammaga ma'lum devonasi.
+M: O'zbek oyim o'g'lini Kumushdan sovutish uchun nima qiladi? || juhud domlaga jodu qildiradi || Marg'ilonga xat yozadi || Kumushni chaqirtiradi || qutidorga pul yuboradi || Jodusi “hind sehrini yengdi”, deb o'ylaydi.
+M: Otabek olgan zaharli xatga qanday imzo qo'yilgan? || “Kumush emas, Tuproqbibi” || “Oftob oyim” || “Mirzakarim qutidor” || “Sizning Kumush” || “Kumush emas, Tuproqbibi yozdim.”
+M: Xat qaysi yil bilan sanalangan? || 1265 || 1264 || 1267 || 1277 || “17-javzo, 1265-inchi yil, Marg'ilon”.
+M: Bu xat aslida qanday xat edi? || xiyonat bilan almashtirilgan soxta xat || Kumushning chin xati || qutidorning xati || Hasanalining xati || “Xiyonat” bobida uning haqiqati ochiladi.
+M: Kumushning xatini kim olib ketadi? || puchuq xotin || Hasanali || Oftob oyim || To'ybeka || Puchuq xotin “yozib bering” deb xatni oladi.
+M: Homid Sodiqqa nima va'da qiladi? || avg'oni xanjar || ot || yer || qizini || “Avg'oni xanjaringizni beraman degan edingiz-a?”
+M: Homid sirni yana kimdan yashiradi? || Jannatdan || Sodiqdan || qo'rboshidan || qutidordan || “Jannat opani etka ovora qilishim uni bu sirdan tashqarida tutish uchun edi.”
+M: Kumushga qanday hujjat tegadi? || g'ayri mashru' (soxta) taloq xati || nikoh xati || hukmnoma || vasiyatnoma || G'ayri mashru' taloq xati.
+M: Marg'ilonda Otabekni o'z uyiga kim olib boradi? || usta Alim || Ziyo shohichi || Akram hoji || Rahmat || Bo'zchi usta Alim.
+M: Usta Alimning o'g'li kim? || Sayfi || Rahmat || Komilbek || Yodgorbek || O'n besh yoshlardagi Sayfi.
+M: Otabek Toshkentda sirini kimga ochadi? || Hasanaliga || otasiga || onasiga || Zaynabga || Bu kunlarda unga eng yaqin kishi Hasanali edi.
+M: Otabek Hasanali bilan savdo uchun qayerga ketadi? || Oqmasjidga || Buxoroga || Qashqarga || Orenburgga || Oqmasjid shahriga.
+M: Taloqdan so'ng Kumushga birinchi bo'lib kimning sovchisi keladi? || Homidning || Komilbekning || Rahmatning || Sodiqning || Homidning sovchisi “qaldirg'ochlarning yo'lboshchisi” edi.
+M: Kumush oxiri kimga unashtiriladi? || Komilbekka || Homidga || Rahmatga || Sayfiga || Salim sharbatdorning o'g'li Komilbekka.
+M: Otabek usta Alim uyida qanday nom bilan yuradi? || Shokirbek || Komilbek || Sayfi || Mutal || Usta: “Yo'l bo'lsin, Shokirbek?”
+M: 1267-yil kuzidagi qatnov nechanchi edi? || yettinchi || uchinchi || o'ninchi || birinchi || “Marg'ilong'a quruq qatnab yurishining yettinchi qaytasi”.
+M: Otabek tunni qaysi ziyoratxonada o'tkazadi? || Xo'ja Ma'oz || Shohizinda || Xo'ja Bahovaddin || Zangi ota || “Xo'ja Ma'oz” ziyoratxonasi.
+M: Otabek Homidga qarshi qanday yo'l tutadi? || yolg'iz o'zi olishishni tanlaydi || hukumatga xabar beradi || odam yollaydi || qutidorni ogohlantiradi || “Shirin o'lim” deb yolg'iz olishishga ahd qiladi.
+M: Homid bilan olishuv qayerda bo'ladi? || Malikboy maydonida || Xo'ja Ma'ozda || qutidor hovlisida || karvonsaroyda || Malikboyning maydonida.
+M: Homid o'lim oldida qanday so'z aytadi? || “Haqli edim!” || “Kechiring!” || “Men aybdorman” || “Qochinglar!” || “Haqlimi eding?” — “Haqli edim!”
+M: Otabek qaysi a'zosidan yaralanadi? || qo'lining bosh barmog'idan || ko'zidan || boshidan || yelkasidan || Xanjar bosh barmoq orasini suyakkacha kesadi.
+M: Qutidor oilasi Kumushni Toshkentga qachon olib borishga qaror qiladi? || qish o'tgach || darhol || bir yildan so'ng || hech qachon || “Oradag'i uch oy qishni o'tkazib jo'narmiz.”
+O: Otabekning onasi kim? (ikki so'z) || O'zbek oyim || O'zbek oyim.
+O: Otabekning ikkinchi xotinining ismi. || Zaynab || Zaynab.
+O: Kumush xayrlashuvda nima deb so'raydi? (ikki so'z) || Meni unutmaysizmi; unutmaysizmi || “Meni unutmaysizmi?”
+O: Beliga qovoq osib yuruvchi devona kim? (ikki so'z) || Qovoq devona || Qovoq devona.
+O: O'zbek oyim kimga jodu qildiradi? (ikki so'z) || juhud domla; domla || Juhud domla.
+O: Soxta xatdagi imzo — “Kumush emas, ...” || Tuproqbibi || Tuproqbibi.
+O: Soxta xat qaysi yil bilan sanalangan? (raqamda) || 1265 || 1265.
+O: Kumushning chin xatini olib ketgan kim? (ikki so'z) || puchuq xotin; puchuq || Puchuq xotin.
+O: Homidning fitnadagi yordamchisi kim? || Sodiq || Sodiq.
+O: Homid Sodiqqa qanday xanjar va'da qiladi? || avg'oni; avg'oni xanjar || Avg'oni xanjar.
+O: Kumushga tekkan soxta hujjat nomi. (ikki so'z) || taloq xati; taloq xat || Taloq xati.
+O: Otabekni uyiga olib ketgan bo'zchi kim? (ikki so'z) || usta Alim; Alim || Usta Alim.
+O: Usta Alimning o'g'li kim? || Sayfi || Sayfi.
+O: Otabek savdo uchun qaysi shaharga boradi? || Oqmasjid || Oqmasjid.
+O: Kumush unashtirilgan yigit kim? || Komilbek || Komilbek.
+O: Otabek usta Alim uyida qanday nom bilan yuradi? || Shokirbek || Shokirbek.
+O: Otabek tunagan ziyoratxona nomi. (ikki so'z) || Xo'ja Ma'oz || Xo'ja Ma'oz.
+O: Homid halok bo'lgan maydon kimning nomi bilan atalgan? || Malikboy; Malikboyning maydoni || Malikboy.
+O: Homid o'lim oldida nima deydi? (ikki so'z) || Haqli edim; Haqli edim! || “Haqli edim!”
+O: Homid bilan birga o'ldirilgan sheriklardan birining ismi. || Sodiq; Mutal || Sodiq (yoki Mutal).

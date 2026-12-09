@@ -1,0 +1,78 @@
+@id 46
+@goal Matn tushunchasi, uning belgilari (mavzu, asosiy fikr, yaxlitlik, bog'liqlik), tuzilishi (kirish, asosiy qism, xulosa), abzats, matn turlari (hikoya, tasvir, muhokama) va gaplararo bog'lovchi vositalarni bilish.
+## 1. Matn nima?
+**Matn** — mavzu va maqsad jihatidan birlashgan, o'zaro bog'langan gaplar yoki abzatslar majmui.
+Matnning belgilari: **mavzu** (nima haqida?), **asosiy g'oya** (nima demoqchi?), **yaxlitlik** (bir mavzuga bo'ysunadi), **bog'liqlik** (gaplar mantiqan va grammatik bog'lanadi), **tugallik**.
+**Sarlavha** matn mavzusi yoki asosiy fikrini aks ettiradi.
+## 2. Matn tuzilishi
+**Kirish** — mavzuga olib kiradi, muammoni qo'yadi. **Asosiy qism** — fikr dalillar, misollar bilan ochiladi. **Xulosa** — fikr yakunlanadi, umumlashtiriladi.
+**Abzats** — matnning nisbatan tugal mikromavzuni ifodalovchi qismi; **yangi satrdan**, chekinish bilan boshlanadi. Abzats boshidagi **tayanch gap** (asosiy gap) mikromavzuni bildiradi.
+## 3. Matn turlari (nutq turlari)
+**Hikoya (bayon)** — voqealar ketma-ketligi: **nima bo'ldi? keyin-chi?** — fe'llar ko'p, o'tgan zamon.
+**Tasvir** — predmet, joy, odam belgilari: **qanday?** — sifatlar, o'xshatishlar ko'p.
+**Muhokama (mulohaza)** — fikrni isbotlash: **nega? nima uchun?** — **tezis → dalillar → xulosa**. Milliy sertifikat **essesi** — muhokama turidagi matn.
+## 4. Gaplararo bog'lanish vositalari
+**Leksik takror**: **Kitob — bilim manbai. Kitob insonni tarbiyalaydi.** **Sinonim almashtirish**: **Navoiy... Ulug' shoir...**
+**Olmoshlar**: **Ali keldi. U kitob olib keldi.** **Bog'lovchi va kirish so'zlar**: **shuning uchun, demak, birinchidan, bundan tashqari, aksincha, xullas, natijada**.
+Bog'lanish turlari: **zanjirsimon** (har gap oldingisidagi so'zga tayanadi) va **parallel** (gaplar teng, bir xil qurilishda).
+## 5. Matn tahlili
+Matnni tahlil qilishda: mavzu → asosiy g'oya → tuzilish (kirish, asosiy qism, xulosa) → matn turi → uslub → bog'lovchi vositalar aniqlanadi.
+Matnga **sarlavha tanlash**, **asosiy fikrni topish**, **ortiqcha gapni aniqlash**, **gaplarni tartiblash** — sertifikatdagi o'qish savodxonligi topshiriqlari.
+## 6. Esse uchun
+Esse ham matn: kirish (tezis), asosiy qism (kamida 2 dalil + misol), xulosa. Abzatslarga bo'lish, mantiqiy bog'lovchilardan foydalanish **bog'liqlik va izchillik** mezonida baholanadi.
+E: Matnning asosiy belgilari? || Mavzu, asosiy g'oya, yaxlitlik, bog'liqlik, tugallik. || mavzu, g'oya, yaxlitlik, bog'liqlik
+E: "Nega?" savoliga javob beruvchi matn turi? || Muhokama (mulohaza). || muhokama
+E: Abzats qanday boshlanadi? || Yangi satrdan, chekinish bilan. || yangi satrdan
+E: "Ali keldi. U kitob olib keldi." gaplar qanday bog'langan? || Olmosh orqali. || olmosh
+E: Matn tuzilishi qanday qismlardan iborat? || Kirish, asosiy qism, xulosa. || kirish, asosiy qism, xulosa
+E: Esse qaysi matn turiga kiradi? || Muhokama. || muhokama
+M: Mavzu va maqsad jihatidan birlashgan bog'langan gaplar majmui? || matn || gap || abzats || so'z birikmasi || Matn.
+M: Matnning "nima haqida?" savoliga javobi? || mavzu || asosiy g'oya || sarlavha || xulosa || Mavzu.
+M: Matnning "muallif nima demoqchi?" savoliga javobi? || asosiy g'oya || mavzu || kirish || abzats || G'oya.
+M: Matndagi barcha gaplarning bir mavzuga bo'ysunishi? || yaxlitlik || tugallik || bog'liqlik || izchillik || Yaxlitlik.
+M: Matn tuzilishi qaysi qismlardan iborat? || kirish, asosiy qism, xulosa || tezis, antiteza || sarlavha, epigraf || boshlanma, avj || Uch qism.
+M: Nisbatan tugal mikromavzuni ifodalovchi matn qismi? || abzats || gap || sarlavha || xulosa || Yangi satrdan.
+M: Abzats boshidagi mikromavzuni bildiruvchi gap? || tayanch gap || ergash gap || kirish gap || ko'chirma gap || Asosiy gap.
+M: Voqealar ketma-ketligini bayon qiluvchi matn turi? || hikoya || tasvir || muhokama || ta'rif || Nima bo'ldi?
+M: Predmet belgilarini ko'rsatuvchi matn turi? || tasvir || hikoya || muhokama || bayonnoma || Qanday?
+M: Fikrni dalillar bilan isbotlovchi matn turi? || muhokama || hikoya || tasvir || e'lon || Nega?
+M: Tasvir matnida qaysi turkum so'zlar ko'p? || sifatlar || fe'llar || bog'lovchilar || sonlar || Belgi.
+M: Hikoya matnida qaysi turkum so'zlar ko'p? || fe'llar || sifatlar || undovlar || modal so'zlar || Harakat.
+M: Muhokama matnining tuzilishi? || tezis → dalillar → xulosa || boshlanma → avj → yechim || tasvir → hikoya || sarlavha → epigraf || Isbot.
+M: "Kitob — bilim manbai. Kitob insonni tarbiyalaydi." Qanday bog'lanish vositasi? || leksik takror || olmosh || sinonim || bog'lovchi || Kitob takrorlangan.
+M: "Navoiy buyuk shoir. Ulug' mutafakkir ko'p asar yozgan." Qanday vosita? || sinonim almashtirish || leksik takror || olmosh || bog'lovchi || Navoiy = ulug' mutafakkir.
+M: "Ali keldi. U kitob keltirdi." Qanday vosita? || olmosh || leksik takror || sinonim || kirish so'z || U = Ali.
+M: Qaysi so'z gaplararo mantiqiy bog'lovchi vosita emas? || qizil || shuning uchun || demak || bundan tashqari || Sifat.
+M: Har gap oldingisidagi so'zga tayanadigan bog'lanish? || zanjirsimon || parallel || teng || erkin || Zanjir.
+M: Gaplar teng va bir xil qurilgan bog'lanish? || parallel || zanjirsimon || tobe || ergash || Parallel.
+M: Sarlavha nimani aks ettiradi? || mavzu yoki asosiy fikrni || faqat muallifni || faqat sanani || abzatslar sonini || Mavzu/g'oya.
+M: Abzats qanday yoziladi? || yangi satrdan, chekinish bilan || qavs ichida || qo'shtirnoqda || tire bilan || Qizil satr.
+M: Xulosa qismida nima qilinadi? || fikr yakunlanadi, umumlashtiriladi || muammo qo'yiladi || birinchi dalil keltiriladi || sarlavha yoziladi || Yakun.
+M: Kirish qismida nima qilinadi? || mavzuga olib kiriladi, muammo qo'yiladi || xulosa chiqariladi || barcha dalillar beriladi || iqtiboslar sanaladi || Boshlanish.
+M: Milliy sertifikat essesi qaysi matn turiga kiradi? || muhokama || hikoya || tasvir || rasmiy hujjat || Fikr isboti.
+M: "Natijada" so'zi matnda qanday munosabat bildiradi? || natija || zidlik || qo'shimcha fikr || misol || Natija.
+M: "Aksincha" so'zi matnda qanday munosabat bildiradi? || zidlik || natija || misol || tartib || Qarama-qarshi.
+M: "Masalan" so'zi matnda nimani kiritadi? || misol || xulosa || zidlik || sabab || Dalil misoli.
+M: Matnda ortiqcha gapni aniqlash uchun nimaga qaraladi? || mavzu yaxlitligiga || gap uzunligiga || so'z soniga || tinish belgisiga || Mavzuga aloqasiz gap.
+M: Esseda bog'liqlik va izchillikka nima yordam beradi? || abzatslar va mantiqiy bog'lovchilar || uzun gaplar || ko'p iqtibos || so'zlashuv so'zlari || Mezon.
+M: Qaysi biri matnning belgisi emas? || qofiya || mavzu || yaxlitlik || bog'liqlik || Qofiya — she'rga xos.
+O: Mavzu va maqsad jihatidan birlashgan bog'langan gaplar majmui? || matn || Matn.
+O: Matn nima haqida ekanini bildiruvchi tushuncha? || mavzu || Mavzu.
+O: Muallif matn orqali aytmoqchi bo'lgan fikr? || asosiy g'oya; g'oya; asosiy fikr || Asosiy g'oya.
+O: Matnning yangi satrdan boshlanadigan tugal qismi? || abzats || Abzats.
+O: Matn tuzilishining birinchi qismi? || kirish || Kirish.
+O: Matn tuzilishining oxirgi qismi? || xulosa || Xulosa.
+O: Voqealar ketma-ketligini bayon qiluvchi matn turi? || hikoya; bayon || Hikoya.
+O: Predmet belgilarini ko'rsatuvchi matn turi? || tasvir || Tasvir.
+O: Fikrni dalillar bilan isbotlovchi matn turi? || muhokama; mulohaza || Muhokama.
+O: Esse qaysi matn turiga kiradi? || muhokama; mulohaza || Muhokama.
+O: Abzats boshidagi mikromavzuni bildiruvchi gap? || tayanch gap; asosiy gap; tayanch || Tayanch gap.
+O: "Ali keldi. U kitob keltirdi." Ikkinchi gap birinchisiga qaysi so'z orqali bog'langan? || u || U.
+O: Har gap oldingisiga tayanadigan bog'lanish turi? || zanjirsimon; zanjir || Zanjirsimon.
+O: Gaplar teng, bir xil qurilgan bog'lanish turi? || parallel || Parallel.
+O: Misol keltirishda ishlatiladigan kirish so'zni yozing. || masalan; jumladan || Masalan.
+O: Xulosa chiqarishda ishlatiladigan so'zlardan birini yozing. || demak; xullas; xulosa qilib aytganda; natijada; shunday qilib || Demak.
+O: Matndagi gaplarning bir mavzuga bo'ysunishi qanday ataladi? || yaxlitlik || Yaxlitlik.
+O: Muhokama matni qaysi qismdan boshlanadi (asosiy fikr)? || tezis || Tezis.
+O: Tasvir matnida qaysi turkum so'zlar ko'p qo'llanadi? || sifat; sifatlar || Sifat.
+O: Hikoya matnida qaysi turkum so'zlar ko'p qo'llanadi? || fe'l; fe'llar || Fe'l.

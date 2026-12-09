@@ -1,0 +1,85 @@
+@id 07
+@goal So'z asosi bilan qo'shimchalar qo'shilganda yuz beradigan imlo qoidalarini — -ga/-ka/-qa, -gan/-kan/-qan, egalik, k/q almashishi, tovush tushishi — to'g'ri qo'llash.
+## 1. Asos va qo'shimcha
+So'zning ma'noli qismi — **asos (o'zak)**, unga qo'shiladigan qism — **qo'shimcha**: **kitob+lar+im+iz+ga**.
+Qo'shimchalar asosga ko'pincha o'zgarmay qo'shiladi, lekin ayrimlari asos oxiridagi tovushga qarab shaklini o'zgartiradi. Testlarning katta qismi aynan shu qoidalarga oid.
+## 2. -ga, -gi, -gan, -guncha, -gach, -gina
+Asos **k** bilan tugasa, **g** o'rniga **k** yoziladi: **etak+ga → etakka**, **tik+gan → tikkan**, **chek+gach → chekkach**, **kichik+gina → kichikkina**.
+Asos **q** yoki **g'** bilan tugasa, **q** yoziladi: **qishloq+ga → qishloqqa, toq+gan → toqqan, tog'+ga → toqqa, bog'+ga → boqqa, sog'+gan → soqqan** (sog'moq), **ozroq+gina → ozroqqina**.
+Boshqa hollarda **g** saqlanadi: **uyga, maktabga, kelgan, borguncha**.
+## 3. k → g, q → g' almashishi
+Ko'p bo'g'inli **k, q** bilan tugagan so'zga **unli bilan boshlangan** qo'shimcha qo'shilsa: **k → g, q → g'**: **yurak+i → yuragi, tilak+im → tilagim, quloq+i → qulog'i, o'rtoq+imiz → o'rtog'imiz**.
+Bir bo'g'inli so'zlarda va ayrim o'zlashmalarda almashmaydi: **ko'k+i → ko'ki**, **yuk+i → yuki**, **huquq+i → huquqi**, **ishtiyoq+i → ishtiyoqi**, **idrok+i → idroki**.
+## 4. Egalik qo'shimchalari
+Unli bilan tugagan asosga: **-m, -ng, -si, -miz, -ngiz**: **bola+m, bola+ng, bola+si**.
+Undosh bilan tugagan asosga: **-im, -ing, -i, -imiz, -ingiz**: **kitob+im, kitob+ing, kitob+i**.
+Ikkinchi bo'g'indagi i, u tushadigan so'zlar: **o'g'il → o'g'lim, burun → burni, shahar → shahri, singil → singlim**.
+## 5. Boshqa qo'shimchalar
+Qaratqich **-ning**, tushum **-ni**, o'rin **-da**, chiqish **-dan** o'zgarmaydi: **kitobning, kitobni, kitobda, kitobdan**. Lekin **men, sen** da: **mening, sening** (bir n tushadi).
+**-lar, -li, -siz, -chi, -dosh, -cha, -lik** o'zgarmaydi: **kitoblar, bilimli, ishsiz, ishchi, sinfdosh, qushcha, yaxshilik**.
+**-dir** kesimlik qo'shimchasi va **-mi, -oq (-yoq), -gina (-kina, -qina)** yuklamalari qo'shib yoziladi: **kitobdir, kelasanmi, hoziroq, ozgina**.
+**-chi, -a (-ya), -ku, -u (-yu), -da, -e (-ey)** yuklamalari **chiziqcha** bilan yoziladi: **sen-chi, kelsa-da, bor-u, o'g'lim-ey**.
+## 6. Fe'l asosiga qo'shimchalar
+**-a / -y**: undoshdan keyin **-a**, unlidan keyin **-y**: **yoz+a+di → yozadi, o'qi+y+di → o'qiydi, ishla+y+di → ishlaydi**.
+**-v, -q** qo'shilganda **a → o, i → u**: **sayla+v → saylov, o'qi+v → o'quv, bo'ya+q → bo'yoq**.
+Ravishdosh **-ib / -b**: **yoz+ib → yozib, o'qi+b → o'qib**; **-guncha** asosiga ko'ra: **yozguncha, ekkuncha, chiqquncha**.
+## 7. Qo'shimcha qo'shilganda unli o'zgarishi
+**-a, -la** bilan tugagan fe'lga **-v** qo'shilsa a → o: **to'la → to'lov, sayla → saylov**.
+**i** bilan tugagan fe'lga **-v** qo'shilsa i → u: **qazi → qazuv, o'qi → o'quv**.
+Kelishik qo'shimchasi bilan **u, bu, shu**: **unga, bunga, shunga; unda, bunda; undan**.
+E: "Chek + gach" qanday yoziladi? || k dan keyin g → k: chekkach. || chekkach
+E: "Toq + gan" qanday yoziladi? || q dan keyin g → q: toqqan. || toqqan
+E: "Yurak + i" qanday yoziladi? || ko'p bo'g'inli, unli qo'shimcha: k → g: yuragi. || yuragi
+E: "Yuk + i" qanday yoziladi? || bir bo'g'inli — almashmaydi: yuki. || yuki
+E: "Bola" so'ziga 3-shaxs egalik qo'shing. || Unli bilan tugagan asos: -si. || bolasi
+E: "O'qi + y + di" qanday yoziladi? || unlidan keyin -y: o'qiydi. || o'qiydi
+M: "Etak + ga" qanday yoziladi? || etakka || etakga || etagga || etak-ka || k → -ka.
+M: "Tik + gan" qanday yoziladi? || tikkan || tikgan || tiggan || tiqqan || k → -kan.
+M: "Qishloq + ga" qanday yoziladi? || qishloqqa || qishloqga || qishlog'ga || qishlokka || q → -qa.
+M: "Tog' + ga" qanday yoziladi? || toqqa || tog'ga || toqga || tog'qa || g' → q, -qa.
+M: "Kichik + gina" qanday yoziladi? || kichikkina || kichikgina || kichiggina || kichikqina || k → -kina.
+M: "Ozroq + gina" qanday yoziladi? || ozroqqina || ozroqgina || ozrog'gina || ozrokkina || q → -qina.
+M: "Chiq + guncha" qanday yoziladi? || chiqquncha || chiqguncha || chiqkuncha || chig'guncha || q → -quncha.
+M: "Ek + guncha" qanday yoziladi? || ekkuncha || ekguncha || eqquncha || egguncha || k → -kuncha.
+M: Qaysi so'zda -ga o'zgarmay qo'shilgan? || maktabga || etakka || qishloqqa || toqqa || b dan keyin -ga saqlanadi.
+M: "Tilak + im" qanday yoziladi? || tilagim || tilakim || tilaggim || tilag'im || k → g.
+M: "O'rtoq + imiz" qanday yoziladi? || o'rtog'imiz || o'rtoqimiz || o'rtogimiz || o'rtoqqimiz || q → g'.
+M: "Ko'k + i" qanday yoziladi? || ko'ki || ko'gi || ko'kki || ko'g'i || bir bo'g'inli: almashmaydi.
+M: "Huquq + i" qanday yoziladi? || huquqi || huqug'i || huqugi || huquqqi || o'zlashma: almashmaydi.
+M: "Ishtiyoq + i" qanday yoziladi? || ishtiyoqi || ishtiyog'i || ishtiyogi || ishtiyoqqi || o'zlashma: almashmaydi.
+M: "Bola" so'ziga 1-shaxs birlik egalik qo'shilgan to'g'ri shakl? || bolam || bolaim || bolamim || bolaam || unlidan keyin -m.
+M: "Kitob" so'ziga 2-shaxs birlik egalik qo'shilgan to'g'ri shakl? || kitobing || kitobng || kitobingiz || kitobning || undoshdan keyin -ing.
+M: "Daryo" so'ziga 3-shaxs egalik qo'shilgan shakl? || daryosi || daryoi || daryoyi || daryoni || unlidan keyin -si.
+M: "Men + ning" qanday yoziladi? || mening || menning || meni || mennig || bir n tushadi.
+M: "O'qi + y + di" qanday yoziladi? || o'qiydi || o'qidi || o'qiyadi || o'qiyidi || unlidan keyin -y.
+M: "Yoz + a + di" qanday yoziladi? || yozadi || yozydi || yozdi || yozayadi || undoshdan keyin -a.
+M: "Ishla + y + di" qanday yoziladi? || ishlaydi || ishladi || ishlayadi || ishlyadi || ishlaydi.
+M: "Sayla + v" qanday yoziladi? || saylov || saylav || sayluv || sayliv || a → o.
+M: "Qazi + v" qanday yoziladi? || qazuv || qaziv || qazov || qazzuv || i → u.
+M: Qaysi qo'shimcha asosga o'zgarmay qo'shiladi? || -lar || -ga || -gan || -gina || -lar hech qachon o'zgarmaydi.
+M: Qaysi so'z xato yozilgan? || qishloqga || etakka || toqqa || chiqquncha || To'g'risi: qishloqqa.
+M: Qaysi so'z xato yozilgan? || tilakim || yuragi || bulog'i || o'rtog'im || To'g'risi: tilagim.
+O: "Etak + ga" ni yozing. || etakka || k → -ka.
+O: "Toq + gan" ni yozing. || toqqan || q → -qan.
+O: "Bog' + ga" ni yozing. || boqqa || g' → q, -qa.
+O: "Chek + gach" ni yozing. || chekkach || k → -kach.
+O: "Kichik + gina" ni yozing. || kichikkina || -kina.
+O: "Chiq + guncha" ni yozing. || chiqquncha || -quncha.
+O: "Yurak + i" ni yozing. || yuragi || k → g.
+O: "Quloq + im" ni yozing. || qulog'im || q → g'.
+O: "Yuk + i" ni yozing. || yuki || almashmaydi.
+O: "Idrok + i" ni yozing. || idroki || almashmaydi.
+O: "Bola" + 3-shaxs egalik. || bolasi || -si.
+O: "Kitob" + 1-shaxs ko'plik egalik. || kitobimiz || -imiz.
+O: "Sen + ning" ni yozing. || sening || bir n tushadi.
+M: Qaysi yuklama chiziqcha bilan yoziladi? || -chi || -mi || -gina || -oq || sen-chi; qolganlari qo'shib yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || kelsa-da || kelsada || kelsa da || kelsa'da || -da yuklamasi chiziqcha bilan.
+M: Qaysi so'z to'g'ri yozilgan? || kelasanmi || kelasan-mi || kelasan mi || kelasanmiy || -mi qo'shib yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || hoziroq || hozir-oq || hozir oq || hozirroq || -oq qo'shib yoziladi.
+O: "O'qi + y + di" ni yozing. || o'qiydi || -y.
+O: "Ishla + y + di" ni yozing. || ishlaydi || -y.
+O: "Bo'ya + q" ni yozing. || bo'yoq || a → o.
+O: "O'qi + v" ni yozing. || o'quv || i → u.
+O: "Bu + ga" ni yozing. || bunga || n orttiriladi.
+O: "Singil + im" ni yozing. || singlim || i tushadi.
+O: "Ek + guncha" ni yozing. || ekkuncha || -kuncha.

@@ -1,0 +1,74 @@
+@id 3-10
+@goal So'zni bo'g'inlarga ajratish, ochiq va yopiq bo'g'in hamda so'zni satrdan satrga ko'chirish qoidalarini o'rganish.
+## 1. Bo'g'in
+**Bo'g'in** — bir zarb bilan aytiladigan tovush yoki tovushlar birikmasi. Har bir bo'g'inda **bitta unli** bo'ladi. Shuning uchun so'zda **nechta unli bo'lsa, shuncha bo'g'in** bor: **ki-tob** (2), **o'-quv-chi** (3), **te-le-vi-zor** (4).
+**Ochiq bo'g'in** unli bilan tugaydi: **o-na, ki-**. **Yopiq bo'g'in** undosh bilan tugaydi: **mak-tab, -tob**.
+## 2. Ko'chirish qoidalari
+So'z bir qatorga sig'masa, uning bir qismi keyingi qatorga quyidagi qoidalar bilan ko'chiriladi:
+1) So'z **bo'g'inga ajraladigan joyidan** ko'chiriladi: **ta-sav-vur** (ta-savvur yoki tasav-vur).
+2) So'z **boshidagi yoki oxiridagi yolg'iz unli** yuqori satrda ham qoldirilmaydi, quyiga ham ko'chirilmaydi: **o-lima** emas, **oli-ma**; **mutola-a** emas, **muto-laa**.
+3) **Tutuq belgisi** ko'chirish chegarasida doim **yuqori satrda** qoladi: **ma'-lum, ta'-lim**.
+4) **sh, ch, ng** harflari **bo'linmaydi**: **ko-shona, pi-choq, de-ngiz, ko'-ngil**.
+5) **5-“A” sinf, 15-xonadon, 250 g, 12 cm, 18-yanvar** kabi birikmalar bir-biridan ajratilmaydi.
+6) **A. J. Jabborov** kabilarda ism va otasining ismi qisqartmasi familiyadan ajratib ko'chirilmaydi.
+## 3. Ko'chirib bo'lmaydigan so'zlar
+**Bir bo'g'inli** so'zlar ko'chirilmaydi: **dars, stol, shart, non**.
+Ajratilganda bir tomonda **yolg'iz unli** qoladigan so'zlar ham ko'chirilmaydi: **ota, anor, oyoq, og'ir** (o-ta, a-nor bo'lmaydi).
+## 4. Esda tuting
+Avval unlilarni sanang — bo'g'inlar soni chiqadi. Keyin qoidalarni tekshiring: yolg'iz unli, tutuq, sh/ch/ng, raqamli birikma.
+E: "O'quvchi" necha bo'g'in? || o'-quv-chi — 3. || 3
+E: "Tasavvur" qanday ko'chiriladi? || ta-savvur yoki tasav-vur. || ta-savvur
+E: "Olima" ni ko'chirish mumkin bo'lgan joy? || oli-ma. || oli-ma
+E: "Ma'lum" qanday ko'chiriladi? || ma'-lum. || ma'-lum
+E: "Dengiz" qanday ko'chiriladi? || de-ngiz. || de-ngiz
+E: "Dars" ko'chiriladimi? || Yo'q, bir bo'g'inli. || yo'q
+M: So'zdagi bo'g'inlar soni nimaga teng? || unlilar soniga || undoshlar soniga || harflar soniga || tovushlar soniga || Har bo'g'inda bitta unli.
+M: "Kitob" so'zi necha bo'g'in? || 2 || 1 || 3 || 4 || ki-tob.
+M: "O'quvchi" so'zi necha bo'g'in? || 3 || 2 || 4 || 5 || o'-quv-chi.
+M: "Televizor" so'zi necha bo'g'in? || 4 || 3 || 5 || 2 || te-le-vi-zor.
+M: "Mutolaa" so'zi necha bo'g'in? || 4 || 3 || 2 || 5 || mu-to-la-a.
+M: "Stol" so'zi necha bo'g'in? || 1 || 2 || 3 || 0 || Bitta unli.
+M: Qaysi bo'g'in ochiq? || ki- (kitob) || -tob (kitob) || mak- (maktab) || -tab (maktab) || Unli bilan tugaydi.
+M: Qaysi bo'g'in yopiq? || mak- (maktab) || o- (ona) || -na (ona) || ki- (kitob) || Undosh bilan tugaydi.
+M: "Maktab" so'zi qanday bo'g'inlarga bo'linadi? || mak-tab || ma-ktab || makt-ab || m-aktab || Bo'g'in chegarasi.
+M: "Daftar" so'zi qanday bo'g'inlarga bo'linadi? || daf-tar || da-ftar || daft-ar || d-aftar || Ikki bo'g'in.
+M: Qaysi ko'chirish to'g'ri? || ta-savvur || tas-avvur || tasa-vvur || t-asavvur || Bo'g'in chegarasi.
+M: Qaysi ko'chirish to'g'ri? || oli-ma || o-lima || olim-a || ol-ima || Yolg'iz unli qolmaydi.
+M: Qaysi ko'chirish to'g'ri? || muto-laa || mutola-a || m-utolaa || mutol-aa || Yolg'iz unli qolmaydi.
+M: Qaysi ko'chirish to'g'ri? || ma'-lum || ma-'lum || m-a'lum || ma'l-um || Tutuq yuqorida.
+M: Qaysi ko'chirish to'g'ri? || ta'-lim || ta-'lim || t-a'lim || ta'l-im || Tutuq yuqorida.
+M: Qaysi ko'chirish to'g'ri? || ko-shona || kos-hona || ko-sh-ona || k-oshona || sh bo'linmaydi.
+M: Qaysi ko'chirish to'g'ri? || pi-choq || pic-hoq || pich-oq || p-ichoq || ch bo'linmaydi.
+M: Qaysi ko'chirish to'g'ri? || de-ngiz || den-giz || deng-iz || d-engiz || ng bo'linmaydi.
+M: Qaysi ko'chirish to'g'ri? || ko'-ngil || ko'n-gil || ko'ng-il || k-o'ngil || ng bo'linmaydi.
+M: Qaysi so'z ko'chirilmaydi? || dars || ustoz || tanlov || maktab || Bir bo'g'inli.
+M: Qaysi so'z ko'chirilmaydi? || ota || ustoz || ishtirokchi || tanlov || o-ta bo'lmaydi.
+M: Qaysi so'z ko'chirilmaydi? || anor || daftar || kitob || maktab || a-nor bo'lmaydi.
+M: Qaysi so'zni ko'chirish mumkin? || ustoz || shart || stol || oyoq || us-toz.
+M: Qaysi so'zni ko'chirish mumkin? || tanlov || og'ir || non || ota || tan-lov.
+M: Qaysi birikma ajratib ko'chirilmaydi? || 18-yanvar || katta uy || yangi kitob || ikki bola || Raqamli birikma.
+M: Qaysi birikma ajratib ko'chirilmaydi? || 250 g || qizil olma || shirin non || yashil bog' || Son va o'lchov.
+M: "A. J. Jabborov" qanday ko'chiriladi? || ism qisqartmasi familiyadan ajratilmaydi || A. J. / Jabborov ajratiladi || A. / J. Jabborov || istalgan joydan || Qoida 6.
+M: Tutuq belgisi ko'chirishda qayerda qoladi? || yuqori satrda || quyi satrda || o'chiriladi || ikki satrda ham || ma'-lum.
+M: Qaysi so'zda yolg'iz unli bo'g'in bor? || aloqa || kitob || maktab || daftar || a-lo-qa.
+M: "Aloqa" so'zini qanday ko'chirish to'g'ri? || alo-qa || a-loqa || al-oqa || aloq-a || Yolg'iz unli qolmaydi.
+O: Har bir bo'g'inda nechta unli bo'ladi? (raqamda) || 1; bitta || Bitta.
+O: "Kitob" so'zida nechta bo'g'in bor? (raqamda) || 2; ikki || ki-tob.
+O: "O'quvchi" so'zida nechta bo'g'in bor? (raqamda) || 3; uch || o'-quv-chi.
+O: "Televizor" so'zida nechta bo'g'in bor? (raqamda) || 4; to'rt || te-le-vi-zor.
+O: "Stol" so'zida nechta bo'g'in bor? (raqamda) || 1; bir; bitta || Bir bo'g'in.
+O: Unli bilan tugagan bo'g'in qanday ataladi? || ochiq; ochiq bo'g'in || Ochiq.
+O: Undosh bilan tugagan bo'g'in qanday ataladi? || yopiq; yopiq bo'g'in || Yopiq.
+O: "Maktab" so'zini bo'g'inlarga ajrating (chiziqcha bilan). || mak-tab || mak-tab.
+O: "Daftar" so'zini bo'g'inlarga ajrating (chiziqcha bilan). || daf-tar || daf-tar.
+O: "Olima" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || oli-ma || oli-ma.
+O: "Ma'lum" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || ma'-lum || ma'-lum.
+O: "Dengiz" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || de-ngiz || de-ngiz.
+O: "Pichoq" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || pi-choq || pi-choq.
+O: "Ustoz" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || us-toz || us-toz.
+O: "Aloqa" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || alo-qa || alo-qa.
+O: "Dars" so'zi ko'chiriladimi? (ha/yo'q) || yo'q || Bir bo'g'inli.
+O: "Ota" so'zi ko'chiriladimi? (ha/yo'q) || yo'q || Yolg'iz unli qoladi.
+O: Tutuq belgisi ko'chirishda qaysi satrda qoladi: yuqori yoki quyi? || yuqori; yuqori satrda || Yuqori.
+O: "Tanlov" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || tan-lov || tan-lov.
+O: "Ta'lim" so'zini ko'chirish uchun to'g'ri bo'linishni yozing. || ta'-lim || ta'-lim.

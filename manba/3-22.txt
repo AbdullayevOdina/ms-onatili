@@ -1,0 +1,74 @@
+@id 3-22
+@goal Dialog, ko'chirma gap va muallif gapi tushunchalari, ko'chirma gapning muallif gapidan oldin, keyin va ichida kelganda tinish belgilarining qo'yilishini o'rganish.
+## 1. Ko'chirma gap va muallif gapi
+**Ko'chirma gap** — o'zgalarning **aynan** (o'zgartirilmasdan) keltirilgan gapi. U **muallif gapi** bilan birga qo'llanadi va **qo'shtirnoq** ichida yoziladi.
+**Muallif gapi** — ko'chirma gapni kim, qanday aytganini bildiradi: **dedi, so'radi, javob berdi**.
+## 2. Ko'chirma gap muallif gapidan oldin
+Ko'chirma gapdan keyin **vergul** va **tire** qo'yiladi, muallif gapi **kichik harf** bilan boshlanadi: **“Kitob — beminnat ustoz”, — deb yozgan edi Navoiy.**
+Ko'chirma gap **so'roq** yoki **undov** bo'lsa, vergul qo'yilmaydi, belgi saqlanadi: **“Qachon kelasan?” — so'radi onam. “Qanday go'zal!” — dedi u.**
+## 3. Ko'chirma gap muallif gapidan keyin
+Muallif gapidan keyin **ikki nuqta** qo'yiladi, ko'chirma gap qo'shtirnoqda **bosh harf** bilan boshlanadi: **Marhabo opa dedi: “Yaqinda kitobxonlik tanlovi o'tkaziladi”.**
+## 4. Muallif gapi ko'chirma gap ichida
+Ko'chirma gap ikki qismga bo'linadi, muallif gapi ikki tomondan **vergul va tire** bilan ajratiladi: **“Bolalar, — dedi o'qituvchi, — ertaga sayohatga boramiz”.**
+## 5. Dialog
+**Dialog** — ikki yoki undan ortiq kishining suhbati. Dialog shaklidagi ko'chirma gaplar **qo'shtirnoqqa olinmaydi**, har bir replika **yangi qatordan** va **tire** bilan boshlanadi:
+**— Sizga qanday kitob kerak edi?**
+**— Fantastik hikoya o'qimoqchi edim.**
+## 6. Esda tuting
+Ko'chirma oldin: **“K”, — m.** | So'roq/undov: **“K?” — m.** | Muallif oldin: **M: “K”.** | Ichida: **“K, — m, — k”.** | Dialog: **— K.**
+E: Ko'chirma gap qanday belgi ichida yoziladi? || Qo'shtirnoq. || qo'shtirnoq
+E: “Ertaga kelaman” ... dedi Anvar. Bo'sh o'ringa? || Vergul va tire: “Ertaga kelaman”, — dedi Anvar. || vergul va tire
+E: Muallif gapidan keyin ko'chirma kelsa, qaysi belgi? || Ikki nuqta. || ikki nuqta
+E: “Qachon kelasan?” — so'radi onam. Nega vergul yo'q? || So'roq belgisi bor. || so'roq belgisi
+E: Dialogda replika qanday boshlanadi? || Yangi qatordan, tire bilan. || tire
+E: Dialog replikasi qo'shtirnoqqa olinadimi? || Yo'q. || yo'q
+M: Ko'chirma gap nima? || o'zgalarning aynan keltirilgan gapi || muallifning o'z fikri || ibora || maqol || Aynan.
+M: Ko'chirma gap qanday belgi ichida yoziladi? || qo'shtirnoq || qavs || tire || vergul || “...”.
+M: Ko'chirma gapni kim aytganini bildiruvchi qism? || muallif gapi || ko'chirma gap || murojaat || kirish so'z || dedi.
+M: Ko'chirma gap oldin, muallif gapi keyin kelsa, ko'chirmadan keyin? || vergul va tire || ikki nuqta || nuqta || nuqtali vergul || “K”, — m.
+M: Muallif gapi oldin kelsa, undan keyin qaysi belgi qo'yiladi? || ikki nuqta || vergul || tire || nuqta || M: “K”.
+M: Ko'chirma gap so'roq gap bo'lsa, undan keyin? || so'roq belgisi va tire || vergul va tire || ikki nuqta || nuqta va tire || “K?” — m.
+M: Ko'chirma gap undov gap bo'lsa, undan keyin? || undov belgisi va tire || vergul va tire || nuqta || ikki nuqta || “K!” — m.
+M: Qaysi gap to'g'ri? || “Ertaga kelaman”, — dedi Anvar. || “Ertaga kelaman” dedi Anvar. || “Ertaga kelaman”: dedi Anvar. || Ertaga kelaman, — dedi Anvar. || Vergul va tire.
+M: Qaysi gap to'g'ri? || “Qachon kelasan?” — so'radi onam. || “Qachon kelasan?”, — so'radi onam. || “Qachon kelasan”, — so'radi onam. || “Qachon kelasan?” so'radi onam. || Vergul yo'q.
+M: Qaysi gap to'g'ri? || Anvar dedi: “Ertaga kelaman”. || Anvar dedi, “Ertaga kelaman”. || Anvar dedi — “Ertaga kelaman”. || Anvar dedi “ertaga kelaman”. || Ikki nuqta.
+M: Qaysi gap to'g'ri? || “Bolalar, — dedi o'qituvchi, — ertaga sayohatga boramiz”. || “Bolalar, dedi o'qituvchi, ertaga sayohatga boramiz”. || “Bolalar — dedi o'qituvchi — ertaga sayohatga boramiz”. || Bolalar: dedi o'qituvchi: ertaga sayohatga boramiz. || Ichida.
+M: Ko'chirma gapdan keyin muallif gapi qanday harf bilan boshlanadi? || kichik harf || bosh harf || ixtiyoriy || qo'shtirnoqda || — dedi.
+M: Muallif gapidan keyingi ko'chirma gap qanday harf bilan boshlanadi? || bosh harf || kichik harf || raqam || tire || M: “K...”.
+M: Dialogdagi replikalar qanday boshlanadi? || yangi qatordan, tire bilan || qo'shtirnoq bilan || ikki nuqta bilan || vergul bilan || — ...
+M: Dialog shaklidagi ko'chirma gaplar qo'shtirnoqqa olinadimi? || yo'q || ha || faqat birinchisi || faqat oxirgisi || Tire.
+M: Dialog nima? || ikki yoki undan ortiq kishi suhbati || bir kishi nutqi || ko'chirma gap || muallif gapi || Suhbat.
+M: “K, — m, — k” sxemasi nimani bildiradi? || muallif gapi ko'chirma ichida || ko'chirma oldin || muallif gapi oldin || dialog || Ikki qism.
+M: “K”, — m. sxemasi nimani bildiradi? || ko'chirma oldin, muallif keyin || muallif oldin || muallif ichida || dialog || Oldin.
+M: M: “K”. sxemasi nimani bildiradi? || muallif oldin, ko'chirma keyin || ko'chirma oldin || muallif ichida || dialog || Keyin.
+M: Qaysi gapda ko'chirma gap bor? || Onam: “Ehtiyot bo'l”, — dedi. || Onam ehtiyot bo'lishimni aytdi. || Onam ehtiyot bo'ldi. || Onam keldi. || Aynan.
+M: Qaysi gapda ko'chirma gap yo'q? || Ukam kelishini aytdi. || Ukam: “Kelaman”, — dedi. || “Kelaman”, — dedi ukam. || “Kelaman!” — dedi ukam. || O'zgartirilgan.
+M: “Qanday go'zal!” ... dedi u. Bo'sh o'ringa? || — || , — || : || , || Undovdan keyin tire.
+M: “Yaxshi” ... dedi u. Bo'sh o'ringa? || , — || — || : || ? || Vergul va tire.
+M: Marhabo opa dedi ... “Tanlov bo'ladi”. Bo'sh o'ringa? || : || , — || — || ; || Ikki nuqta.
+M: Ko'chirma gap qaysi so'zlar bilan bog'lanadi? || dedi, so'radi, javob berdi || va, lekin, ammo || bu, shu, u || juda, eng, g'oyat || Nutq fe'llari.
+M: Qaysi belgi ko'chirma gapni chegaralaydi? || qo'shtirnoq || qavs || nuqta || ikki nuqta || “...”.
+M: Dialogda har bir replika qayerdan yoziladi? || yangi qatordan || bir qatorda || qavs ichida || qo'shtirnoqda || Alohida.
+M: “Ketdik, — dedi Ali, — kech bo'ldi”. Muallif gapi qaysi? || dedi Ali || Ketdik || kech bo'ldi || Ketdik, kech bo'ldi || Ichida.
+M: Ko'chirma gap muallif gapidan oldin kelganda, muallif gapi nimadan boshlanadi? || tiredan || ikki nuqtadan || qo'shtirnoqdan || vergulsiz bosh harfdan || — dedi.
+M: Muallif gapi ichida kelsa, u ikki tomondan nima bilan ajratiladi? || vergul va tire || qavs || ikki nuqta || qo'shtirnoq || , — m, —.
+O: O'zgalarning aynan keltirilgan gapi qanday ataladi? || ko'chirma gap; ko'chirma || Ko'chirma gap.
+O: Ko'chirma gapni kim aytganini bildiruvchi gap qanday ataladi? || muallif gapi || Muallif gapi.
+O: Ko'chirma gap qanday belgi ichida yoziladi? || qo'shtirnoq || Qo'shtirnoq.
+O: Muallif gapi oldin kelsa, undan keyin qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: Ko'chirma gap oldin kelsa (darak gap), undan keyin qaysi ikki belgi qo'yiladi? || vergul va tire; vergul, tire || Vergul va tire.
+O: Ko'chirma gap so'roq bo'lsa, vergul qo'yiladimi? (ha/yo'q) || yo'q || Yo'q.
+O: Dialog replikasi qaysi belgi bilan boshlanadi? || tire || Tire.
+O: Dialog replikalari qo'shtirnoqqa olinadimi? (ha/yo'q) || yo'q || Yo'q.
+O: Ikki yoki undan ortiq kishi suhbati qanday ataladi? || dialog || Dialog.
+O: Ko'chirma gapdan keyingi muallif gapi qanday harf bilan boshlanadi: kichik yoki bosh? || kichik; kichik harf || Kichik.
+O: Muallif gapidan keyingi ko'chirma gap qanday harf bilan boshlanadi: kichik yoki bosh? || bosh; bosh harf || Bosh.
+O: “Kelaman”, — dedi ukam. Bu gapdagi ko'chirma gapni yozing (qo'shtirnoqsiz). || Kelaman; kelaman || Kelaman.
+O: “Kelaman”, — dedi ukam. Bu gapdagi muallif gapini yozing (tiresiz). || dedi ukam || dedi ukam.
+O: “Ketdik, — dedi Ali, — kech bo'ldi”. Muallif gapini yozing. || dedi Ali; dedi ali || dedi Ali.
+O: Ko'chirma gapni bog'lovchi bitta nutq fe'lini yozing. || dedi; so'radi; aytdi; javob berdi; qichqirdi || Masalan, dedi.
+O: Ko'chirma gap qanday keltiriladi: aynan yoki mazmunan? || aynan || Aynan.
+O: “Qanday go'zal!” — dedi u. Ko'chirma gap qanday gap: so'roq yoki undov? || undov || Undov.
+O: Ko'chirma gap undov bo'lsa, undan keyin qaysi belgi qoladi? || undov belgisi; undov || Undov belgisi.
+O: Muallif gapi ichida kelsa, u ikki tomondan vergul va qaysi belgi bilan ajratiladi? || tire || Tire.
+O: “Qachon kelasan?” — so'radi onam. Muallif gapidagi fe'lni yozing. || so'radi || so'radi.

@@ -1,0 +1,86 @@
+@id 06
+@goal Unli va undosh harflar imlosiga oid asosiy qoidalarni (a–o, i–u, o–o', e, x–h, j, b–p, d–t, z–s, v–f, q–k, g'–q, y) bilish va so'zlarni xatosiz yoza olish.
+## 1. Unlilar imlosi: a va o
+**a** harfi old qator keng unlini bildiradi: **aka, alanga, aloqa, og'a**; o'zlashmalarda: **sentabr, noyabr, akademik**.
+**o** harfi orqa qator keng unlini bildiradi: **ona, omon, quyosh, xola, mukofot**; o'zlashmalarda o ning turlicha aytilishiga qaramay **o** yoziladi: **boks, poyezd, tonna, agronom, mikrofon, direktor**.
+Fe'l negizidagi **a** ga **-q, -v** qo'shilganda **o** ga aylanadi: **bo'ya+q → bo'yoq, to'la+v → to'lov, sayla+v → saylov**.
+## 2. i va u
+**i** old qator tor unlini bildiradi: **ishla, bilim, ilm, til, kirpik**.
+**o'tin, o'rik, bo'lim** kabi oldingi bo'g'inida **o'** bo'lgan so'zlarda keyingi bo'g'inda **i** aytiladi va **i** yoziladi.
+**u** orqa qator tor unlini bildiradi: **uzum, yulduz, buzoq**; **qovun, sovun, tovush, yovuz, qirg'ovul, chirmovuq** kabi so'zlarda oldingi bo'g'inda **o** bo'lsa, keyingi bo'g'inda **u** yoziladi.
+Fe'lga **-v** qo'shilganda **i → u**: **o'qi+v → o'quv, to'qi+v → to'quv**.
+## 3. o' va e
+**o'** orqa qator o'rta keng unli: **o'q, o'rik, ko'z, so'z**. Shevada [[u]] ga o'xshab aytilsa ham **o'** yoziladi: **o'zbek, o'rtoq**.
+**e** so'z boshida va o'rtasida yoziladi: **el, ekin, kecha, ne'mat, she'r**. So'z boshida [[ye]] eshitilsa **ye** yoziladi: **yetti, yer, yemoq**.
+## 4. Yonma-yon kelgan unlilar
+Unlilar orasida [[y]] eshitilsa ham yozilmaydi: **oila, shoir, mudofaa, matbaa, mutolaa, saodat**.
+**ae, oe** birikmasida ikkinchi unli [[ye]] aytilsa ham **e** yoziladi: **aerostat, poema, poeziya**.
+## 5. Undoshlar imlosi: jarangli–jarangsiz
+So'z oxirida jarangli undosh jarangsizlashib aytiladi, lekin asliga muvofiq yoziladi: **kitob** ([[kitop]] emas), **ozod** ([[ozot]] emas), **obod, avlod, barg**.
+**b** — **p**: **kitob, javob, sabab**; **p**: **ko'p, top, yop**.
+**d** — **t**: **obod, ozod, Ahmad, avlod**; **t**: **ot, yurt, qat**.
+**v** — **f**: o'z so'zlarda **v**: **sov, ov, yovvoyi**; o'zlashmalarda **f**: **fan, fikr, fabrika, kofe, telefon**.
+## 6. x va h, q va k, g' va q
+**x** — chuqur til orqa: **xalq, xat, xabar, baxt, xursand, xola**. **h** — bo'g'iz undoshi: **hayot, hovli, hamma, ham, shahar, mehmon, gavhar, bahor, rahmat**.
+Ko'p xato qilinadigan juftliklar: **xol** (yuzdagi) — **hol** (ahvol); **xayol** — **hayot**; **xalq** — **halqa**; **xo'p** — **hozir**.
+**q** va **k**: **qishloq, quloq, qo'shiq** (chuqur); **kitob, ko'k, kecha** (til orqa).
+So'z oxiridagi **q** ga unli bilan boshlangan qo'shimcha qo'shilsa **g'**: **buloq → bulog'i**; **-ga** qo'shilsa **-qa**: **buloqqa**.
+## 7. j harfi va y
+**j** harfi ikki tovushni bildiradi: **jo'ja, jon, jahon** (qorishiq) va **jurnal, ajdar, mujda, garaj** (sirg'aluvchi). Ikkalasi ham **j** yoziladi.
+**y** harfi unlidan keyin va so'z boshida: **uy, toy, yo'l, yurak, yangi**; unlilar orasida aytilsa ham ayrim so'zlarda yozilmaydi (yuqoriga qarang).
+E: "Kitop" so'zini to'g'ri yozing. || So'z oxirida b jarangsizlashib [[p]] eshitiladi, lekin b yoziladi. || kitob
+E: "Shoyir" so'zini to'g'ri yozing. || Unlilar orasida [[y]] eshitilsa ham yozilmaydi. || shoir
+E: "Qovin" so'zini to'g'ri yozing. || Oldingi bo'g'inda o bo'lsa, keyingi bo'g'inda u yoziladi. || qovun
+E: "Hursand" so'zini to'g'ri yozing. || Bu so'zda chuqur til orqa x yoziladi. || xursand
+E: "Bo'ya+q" qanday yoziladi? || a → o: bo'yoq. || bo'yoq
+E: "Poyema" so'zini to'g'ri yozing. || oe birikmasida ye aytilsa ham e yoziladi. || poema
+M: Qaysi so'z to'g'ri yozilgan? || kitob || kitop || kittob || ketob || b yoziladi: kitob.
+M: Qaysi so'z to'g'ri yozilgan? || ozod || ozot || ozzod || o'zod || d yoziladi: ozod.
+M: Qaysi so'z to'g'ri yozilgan? || shoir || shoyir || shoer || sho'ir || Unlilar orasida y yozilmaydi.
+M: Qaysi so'z to'g'ri yozilgan? || oila || oyila || oyla || oiyla || o-i-la.
+M: Qaysi so'z to'g'ri yozilgan? || mudofaa || mudofa || mudofaya || mudofoa || Qo'sh a: mudofaa.
+M: Qaysi so'z to'g'ri yozilgan? || qovun || qovin || qavun || qo'vun || Oldingi bo'g'inda o — keyingi bo'g'inda u.
+M: Qaysi so'z to'g'ri yozilgan? || sovun || sovin || savun || so'vun || sovun.
+M: Qaysi so'z to'g'ri yozilgan? || xursand || hursand || xurrsand || xursant || x yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || hayot || xayot || hayyot || hayat || h yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || mehmon || mexmon || mehmonn || mexmo'n || h yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || rahmat || raxmat || rahmad || raxmad || rahmat.
+M: Qaysi so'z to'g'ri yozilgan? || baxt || baht || baxd || bahd || x yoziladi: baxt.
+M: Qaysi so'z to'g'ri yozilgan? || poyezd || poyezt || poezd || poyest || poyezd.
+M: Qaysi so'z to'g'ri yozilgan? || poema || poyema || poema' || poemma || oe — e yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || telefon || televon || telefo'n || tilefon || o'zlashmada f.
+M: Qaysi so'z to'g'ri yozilgan? || to'lov || to'lav || to'luv || tolov || a → o: to'lov.
+M: Qaysi so'z to'g'ri yozilgan? || o'quv || o'qiv || o'qov || uquv || i → u: o'quv.
+M: Qaysi so'z to'g'ri yozilgan? || yetti || etti || yeti || ettiy || Boshida ye eshitiladi.
+M: Qaysi so'z to'g'ri yozilgan? || matbaa || matba || matbaya || matboa || matbaa.
+M: Qaysi so'z to'g'ri yozilgan? || o'rtoq || urtoq || o'rtaq || ortoq || o' yoziladi.
+M: Qaysi qatorda barcha so'zlar to'g'ri yozilgan? || ozod, kitob, shoir || ozot, kitob, shoir || ozod, kitop, shoir || ozod, kitob, shoyir || Hammasi to'g'ri: ozod, kitob, shoir.
+M: Qaysi qatorda xato bor? || hursand, baxt, xalq || xursand, baxt, xalq || hayot, mehmon, bahor || xola, xat, xabar || To'g'risi: xursand.
+M: "Buloq+i" qanday yoziladi? || bulog'i || buloqi || bulogi || bulloqi || q → g'.
+M: "Buloq+ga" qanday yoziladi? || buloqqa || buloqga || bulog'ga || bulokka || -ga → -qa.
+M: Qaysi so'zda j sirg'aluvchi tovushni bildiradi? || jurnal || jo'ja || jon || jahon || jurnal — sirg'aluvchi.
+M: Qaysi so'zda y aytilsa ham yozilmaydi? || saodat || bayram || uy || toy || sa-o-dat: y yozilmaydi.
+M: Qaysi juftlikda ma'no farqi x va h bilan beriladi? || xol — hol || xalq — xat || hayot — havo || xola — xabar || xol (yuzdagi), hol (ahvol).
+M: Qaysi so'zda o'zlashma bo'lsa ham o yoziladi (o' aytilsa ham)? || tonna || to'p || o'rik || ko'z || tonna — o yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || avlod || avlot || avlodd || avlad || d yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || qirg'ovul || qirg'ovil || qirg'avul || qirovul || Oldingi bo'g'inda o — u yoziladi.
+O: "Kitop" so'zini to'g'ri yozing. || kitob || b yoziladi.
+O: "Ozot" so'zini to'g'ri yozing. || ozod || d yoziladi.
+O: "Shoyir" so'zini to'g'ri yozing. || shoir || y yozilmaydi.
+O: "Oyila" so'zini to'g'ri yozing. || oila || y yozilmaydi.
+O: "Mudofa" so'zini to'g'ri yozing. || mudofaa || qo'sh a.
+O: "Qovin" so'zini to'g'ri yozing. || qovun || u yoziladi.
+O: "Hursand" so'zini to'g'ri yozing. || xursand || x yoziladi.
+O: "Xayot" so'zini to'g'ri yozing. || hayot || h yoziladi.
+O: "Mexmon" so'zini to'g'ri yozing. || mehmon || h yoziladi.
+O: "Raxmat" so'zini to'g'ri yozing. || rahmat || h yoziladi.
+O: "Poyema" so'zini to'g'ri yozing. || poema || e yoziladi.
+O: "Etti" so'zini to'g'ri yozing. || yetti || ye yoziladi.
+O: "Sayla + v" ni yozing. || saylov || a → o.
+O: "To'qi + v" ni yozing. || to'quv || i → u.
+O: "Buloq + i" ni yozing. || bulog'i || q → g'.
+O: "Matba" (bosmaxona) so'zini to'g'ri yozing. || matbaa || qo'sh a.
+O: "Saodat" so'zidagi tushirib qoldirilgan harfni yozing: sa_dat. || o || Unlilar yonma-yon: sa-o-dat.
+O: "Baht" so'zini to'g'ri yozing. || baxt || x yoziladi.
+O: "Avlot" so'zini to'g'ri yozing. || avlod || d yoziladi.
+O: "Urtoq" so'zini to'g'ri yozing. || o'rtoq || o' yoziladi.

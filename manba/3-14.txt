@@ -1,0 +1,71 @@
+@id 3-14
+@goal O'lchov (hisob) so'zlarining vazifasi, aniq va noaniq o'lchov so'zlari, nafar, bosh, tup, juft kabi hisob so'zlarini to'g'ri qo'llash va qisqartmalarning yozilishini o'rganish.
+## 1. O'lchov so'zlari nima?
+**O'lchov so'zlari** vazn, hajm, uzunlik, vaqt kabi miqdorlarni o'lchashga xizmat qiladigan birliklar: **uch gramm tuz, to'rt litr sut, 3 metr masofa, 4 soat muhlat**. Ular **hisob so'zlari** ham deyiladi.
+Tuzilish: **son + o'lchov so'zi + ot**: **ikki kilogramm olma**.
+## 2. Aniq o'lchov birliklari
+**Vazn**: gramm, kilogramm, tonna. **Uzunlik**: millimetr, metr, kilometr. **Hajm**: litr. **Vaqt**: soniya, daqiqa, soat, kun, yil.
+Qisqartmalari **nuqtasiz** yoziladi: **5 kg, 250 g, 3 m, 12 km, 2 l**. Son va qisqartma bir-biridan ajratib yoziladi va satrdan satrga ajratib ko'chirilmaydi.
+## 3. Noaniq o'lchov so'zlari
+Asl vazifasi o'lchash bo'lmagan, lekin son bilan kelib shu vazifani bajaradigan so'zlar: **qoshiq, chelak, quti, og'iz, qop, kosa, qadam, uy**. Ular doim bir xil miqdorni bildirmaydi: **uch qoshiq tuz, o'n qadam masofa, bir uy odam**.
+Xalqona o'lchovlar: **qultum** (suv), **siqim** va **changal** (qo'l bilan), **qarich** (barmoqlar oralig'i), **quloch** (ikki qo'l oralig'i), **tomchi, burda** (non).
+## 4. Sanoq (hisob) so'zlari
+**nafar** — odamlar uchun: **besh nafar o'quvchi**. **bosh** — chorva uchun: **o'n bosh qo'y**. **tup** — daraxt, o'simlik: **uch tup olma**. **dona** — narsalar: **o'n dona quti**. **juft** — juft narsa: **bir juft poyabzal**. **nusxa** — kitob, hujjat: **ikki nusxa**. **varaq** — qog'oz.
+## 5. Esda tuting
+O'lchov so'zi bilan kelgan otga **-lar** qo'shilmaydi: **besh nafar o'quvchi** (o'quvchilar emas). Har bir hisob so'zini o'z oti bilan ishlating.
+E: "Uch gramm tuz" da o'lchov so'zi? || gramm || gramm
+E: "O'n bosh qo'y" da hisob so'zi? || bosh || bosh
+E: Odamlar soni uchun qaysi hisob so'zi? || nafar || nafar
+E: "Kilogramm" qisqartmasi? || kg (nuqtasiz). || kg
+E: "Bir ... suv" — mos xalqona o'lchov? || qultum || qultum
+E: "Besh nafar o'quvchilar" to'g'rimi? || Yo'q: besh nafar o'quvchi. || besh nafar o'quvchi
+M: O'lchov so'zlari yana qanday ataladi? || hisob so'zlari || ko'makchi so'zlar || yuklamalar || undovlar || Hisob so'zlari.
+M: "To'rt litr sut" da o'lchov so'zi? || litr || to'rt || sut || to'rt litr || Hajm.
+M: "4 soat muhlat" da o'lchov so'zi? || soat || muhlat || 4 || 4 soat muhlat || Vaqt.
+M: Qaysi so'z vazn birligi? || kilogramm || metr || litr || soat || Vazn.
+M: Qaysi so'z uzunlik birligi? || kilometr || gramm || litr || daqiqa || Uzunlik.
+M: Qaysi so'z hajm birligi? || litr || tonna || metr || soniya || Hajm.
+M: Qaysi so'z noaniq o'lchov so'zi? || qoshiq || gramm || metr || litr || Doim bir xil emas.
+M: Qaysi so'z noaniq o'lchov so'zi? || chelak || kilogramm || kilometr || tonna || Idish.
+M: Odamlar uchun qaysi hisob so'zi qo'llanadi? || nafar || bosh || tup || juft || besh nafar o'quvchi.
+M: Chorva uchun qaysi hisob so'zi qo'llanadi? || bosh || nafar || tup || varaq || o'n bosh qo'y.
+M: Daraxt uchun qaysi hisob so'zi qo'llanadi? || tup || bosh || nafar || nusxa || uch tup olma.
+M: Poyabzal uchun qaysi hisob so'zi qo'llanadi? || juft || tup || nafar || bosh || bir juft.
+M: Kitob, hujjat uchun qaysi hisob so'zi qo'llanadi? || nusxa || tup || bosh || qultum || ikki nusxa.
+M: Qaysi birikma to'g'ri? || besh nafar o'quvchi || besh nafar o'quvchilar || besh bosh o'quvchi || besh tup o'quvchi || -lar yo'q.
+M: Qaysi birikma to'g'ri? || o'n bosh qo'y || o'n nafar qo'y || o'n tup qo'y || o'n juft qo'y || Chorva.
+M: Qaysi birikma to'g'ri? || uch tup olma (daraxt) || uch nafar olma || uch bosh olma || uch juft olma || Daraxt.
+M: Qaysi birikma to'g'ri? || bir juft poyabzal || bir tup poyabzal || bir nafar poyabzal || bir bosh poyabzal || Juft narsa.
+M: "Bir ... suvga zor edik" — mos so'z? || qultum || qarich || quloch || nafar || Suv ichish.
+M: "Bir ... tuproq" — mos so'z? || siqim || qultum || nafar || tup || Qo'lda.
+M: "Bir ... yer" (barmoqlar oralig'icha) — mos so'z? || qarich || qultum || kosa || bosh || Qarich.
+M: Ikki qo'l keng yoyilganidagi oraliq qanday o'lchov? || quloch || qarich || siqim || qadam || Quloch.
+M: "Bir uy odam" da "uy" qanday vazifada? || noaniq o'lchov so'zi || joy nomi || sifat || fe'l || Ko'p odam.
+M: "Kilogramm" ning qisqartmasi? || kg || kg. || Kg || kgr || Nuqtasiz.
+M: "Gramm" ning qisqartmasi? || g || gr. || g. || G || Nuqtasiz.
+M: "Kilometr" ning qisqartmasi? || km || km. || Km || klm || Nuqtasiz.
+M: Qaysi yozuv to'g'ri? || 5 kg || 5kg || 5 kg. || 5-kg || Ajratib, nuqtasiz.
+M: Qaysi yozuv to'g'ri? || 250 g || 250g || 250 gr. || 250-g || Ajratib.
+M: O'lchov so'zli birikmaning tuzilishi? || son + o'lchov so'zi + ot || ot + son + o'lchov so'zi || o'lchov so'zi + ot + son || ot + o'lchov so'zi || ikki kilogramm olma.
+M: "Bir burda non" da o'lchov so'zi? || burda || non || bir || bir burda non || Bo'lak.
+M: Qaysi so'z vaqt o'lchovi? || daqiqa || gramm || litr || quloch || Vaqt.
+O: O'lchov so'zlari yana qanday ataladi? || hisob so'zlari; hisob so'zi || Hisob so'zlari.
+O: "Uch gramm tuz" birikmasidagi o'lchov so'zini yozing. || gramm || gramm.
+O: "To'rt litr sut" birikmasidagi o'lchov so'zini yozing. || litr || litr.
+O: "Uch qoshiq tuz" birikmasidagi o'lchov so'zini yozing. || qoshiq || qoshiq.
+O: Odamlar sonini bildirishda qaysi hisob so'zi qo'llanadi? || nafar || nafar.
+O: Chorva sonini bildirishda qaysi hisob so'zi qo'llanadi? || bosh || bosh.
+O: Daraxt sonini bildirishda qaysi hisob so'zi qo'llanadi? || tup || tup.
+O: Poyabzal uchun qaysi hisob so'zi qo'llanadi? || juft || juft.
+O: "Bir ... suv" — bo'sh o'ringa mos so'zni yozing. || qultum || qultum.
+O: "Bir ... tuproq" — bo'sh o'ringa mos so'zni yozing. || siqim; changal || siqim.
+O: "Kilogramm" qisqartmasini yozing. || kg || kg.
+O: "Kilometr" qisqartmasini yozing. || km || km.
+O: "Litr" qisqartmasini yozing. || l || l.
+O: O'lchov qisqartmalaridan keyin nuqta qo'yiladimi? (ha/yo'q) || yo'q || Nuqtasiz.
+O: "Besh nafar o'quvchilar" ni to'g'ri yozing. || besh nafar o'quvchi || besh nafar o'quvchi.
+O: "O'n bosh qo'ylar" ni to'g'ri yozing. || o'n bosh qo'y || o'n bosh qo'y.
+O: "5kg" ni to'g'ri yozing. || 5 kg || 5 kg.
+O: Bitta vazn birligini yozing. || gramm; kilogramm; tonna; g; kg || Masalan, kilogramm.
+O: Bitta uzunlik birligini yozing. || metr; kilometr; millimetr; santimetr; m; km; mm || Masalan, metr.
+O: "Bir ... non" — bo'sh o'ringa mos so'zni yozing. || burda; bo'lak; tishlam || burda.

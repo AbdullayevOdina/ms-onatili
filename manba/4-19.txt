@@ -1,0 +1,69 @@
+@id 4-19
+@goal “Zamonamiz qahramoni”ning 1-qismi (1–68 bet): “Bela”, “Maksim Maksimich”, “Pechorin jurnali”ga muqaddima va “Taman” qissalari orqali Pechorinni tashqaridan va kundaligi orqali tanishni o'rganish.
+@fakt Lermontov “Bela” qissasini avval alohida, 1839-yilda “**Otechestvenniye zapiski**” jurnalida “Kavkazdagi zobit qaydlaridan” degan sarlavha bilan bosgan.
+## 1. “Bela”: hikoya ichida hikoya
+Hikoyachi — **Tiflis**dan yo'lga chiqqan sayyoh **zobit**. Yo'lda u keksa shtabs-kapitan **Maksim Maksimich** bilan tanishadi. **Xoch tog'i** (Krestovaya gora) dovonidan o'tishda Maksim Maksimich unga **Pechorin** haqida so'zlaydi.
+**Terek** orti qal'asiga yosh praporshik **Pechorin** keladi. Mahalliy **knyaz** to'yida Pechorin knyazning qizi **Bela**ni ko'rib qoladi. Knyazning o'g'li **Azamat** **Kazbich**ning oti **Qorako'z**ga ishqiboz. Pechorin Azamatga: “**Opangni olib kelsang, ot seniki**”, deydi. Azamat Belani o'g'irlab keltiradi va Qorako'zni olib qochadi.
+## 2. Bela fojiasi
+Pechorin Belaga **sovg'alar** berib, mehrini qozonadi; ammo tez orada undan **zerikadi**. Kazbich qasos uchun Belaning otasini o'ldiradi, keyin qal'a yonidan **Bela**ni o'g'irlab qochadi va uni **xanjar bilan yaralaydi**. Bela **ikki kun** azob chekib vafot etadi. Pechorin o'zi haqida: “**Ruhim yorug' dunyo bilan buzilgan, yuragim to'ymas...**” deb iqror bo'ladi.
+## 3. “Maksim Maksimich”
+Hikoyachi **Vladikavkaz**da yana Maksim Maksimich bilan uchrashadi. Bu yerga **Fors**ga ketayotgan Pechorin ham keladi. Keksa shtabs-kapitan quvonib yuguradi, Pechorin esa unga **sovuq** salom beradi. Hikoyachi Pechorin portretini chizadi: “**U kulganda ko'zlari kulmasdi**”. Ranjigan Maksim Maksimich Pechorinning **qog'ozlari**ni hikoyachiga beradi.
+## 4. “Pechorin jurnali”ga muqaddima
+Hikoyachi **Pechorin Forsdan qaytishda vafot etgani**ni bilib, uning kundaligini e'lon qiladi. U yozadi: inson qalbining tarixi **butun bir xalq tarixidan** qiziqroq bo'lishi mumkin.
+## 5. “Taman”
+**Taman** — “**Rossiya dengiz bo'yidagi shaharlarning eng yomoni**”. Pechorin bir kulbada **ko'r bola** bilan tanishadi; tunda **kontrabandachi Yanko** qayiqda keladi. Pechorin **“Undina”** deb atagan qiz uni **qayiqqa** olib, **suvga uloqtirmoqchi** bo'ladi — Pechorin **suzishni bilmaydi**, lekin qizni o'zi dengizga tashlaydi. Yanko va qiz ketib qoladi; ko'r bola Pechorinning narsalarini o'g'irlaydi. Pechorin: “**Tinch kontrabandachilar davrasiga nega meni taqdir tashladi?**”
+E: Pechorin haqida birinchi bo'lib kim hikoya qiladi? || Maksim Maksimich. || Maksim Maksimich
+E: Kazbichning oti nomi? || Qorako'z. || Qorako'z
+E: Belani kim o'g'irlab keladi? || Uning ukasi Azamat. || Azamat
+E: Pechorin qayerda vafot etadi? || Forsdan qaytishda. || Forsdan qaytishda
+E: Taman qissasida Pechorinni cho'ktirmoqchi bo'lgan qizning laqabi? || Undina. || Undina
+M: “Bela” qissasida hikoyachi kim? || sayyoh zobit || Pechorin || Bela || Kazbich || Tiflisdan chiqqan zobit.
+M: Hikoyachi yo'lda kim bilan tanishadi? || Maksim Maksimich || Grushnitskiy || Verner || Vulich || Keksa shtabs-kapitan.
+M: Maksim Maksimichning unvoni? || shtabs-kapitan || general || polkovnik || praporshik || Keksa zobit.
+M: Yo'lchilar qaysi dovondan o'tadi? || Xoch tog'i || Ola Mo'ngu || Alp || Pomir || Krestovaya gora.
+M: Pechorin qal'aga qanday unvonda keladi? || praporshik || general || shtabs-kapitan || mayor || Yosh zobit.
+M: Bela kimning qizi? || mahalliy knyazning || Kazbichning || Maksim Maksimichning || Yankoning || Knyaz qizi.
+M: Azamat kimning otiga ishqiboz? || Kazbichning || Pechorinning || otasining || Maksim Maksimichning || Qorako'z.
+M: Pechorin Azamatga qanday shart qo'yadi? || opasini olib kelsa, ot uniki || pul to'lasa || qal'adan ketsa || Kazbichni o'ldirsa || Savdo.
+M: Bela Pechoringa qanday rozi bo'ladi? || sovg'alar va e'tibor bilan || majburan || pul evaziga || otasi buyrug'i bilan || Asta-sekin.
+M: Pechorin Bela bilan qanday munosabatga keladi? || tez orada zerikadi || umrbod sevadi || uylanadi || tashlab qochadi || Zerikish.
+M: Kazbich kimni o'ldiradi? || Belaning otasini || Azamatni || Maksim Maksimichni || Pechorinni || Qasos.
+M: Kazbich Belaga nima qiladi? || xanjar bilan yaralaydi || olib qochib uylanadi || qaytarib beradi || tog'ga tashlaydi || Bela halok bo'ladi.
+M: Bela necha kun azob chekib o'ladi? || ikki || bir hafta || bir oy || bir soat || Ikki kun.
+M: Pechorin qanday iqror qiladi? || “Yuragim to'ymas” || “Men baxtliman” || “Men aybsizman” || “Men qahramonman” || O'zini tahlil.
+M: Hikoyachi Maksim Maksimich bilan qaysi shaharda qayta uchrashadi? || Vladikavkaz || Tiflis || Pyatigorsk || Taman || Ikkinchi qissa.
+M: Pechorin qayerga yo'l oladi? || Forsga || Peterburgga || Moskvaga || Tamanga || Fors safari.
+M: Pechorin Maksim Maksimichni qanday kutib oladi? || sovuq, loqayd || quchoqlab yig'laydi || umuman tanimaydi || g'azab bilan || Chol ranjiydi.
+M: Pechorin portretidagi muhim belgi? || kulganda ko'zlari kulmasdi || ko'zlari ko'k || yuzida chandiq || soqoli uzun || Ichki sovuqlik.
+M: Maksim Maksimich hikoyachiga nima beradi? || Pechorinning qog'ozlarini || otini || xanjarini || pulini || Kundalik.
+M: Muqaddimada Pechorin haqida nima ma'lum qilinadi? || Forsdan qaytishda vafot etgan || uylangan || general bo'lgan || Rossiyaga qaytgan || O'lim xabari.
+M: Muqaddimaga ko'ra nima qiziqroq bo'lishi mumkin? || inson qalbining tarixi || urush tarixi || Kavkaz tabiati || ov hikoyalari || Xalq tarixidan ham.
+M: Taman qanday ta'riflanadi? || dengiz bo'yidagi eng yomon shaharcha || eng go'zal shahar || poytaxt || qal'a || Kinoya.
+M: Tamanda Pechorin qaysi bola bilan tanishadi? || ko'r bola || cho'loq bola || soqov bola || Azamat || Sirli bola.
+M: Kontrabandachining ismi? || Yanko || Kazbich || Vulich || Verner || Qayiqda keladi.
+M: Pechorin qizni qanday ataydi? || Undina || Bela || Meri || Vera || Suv parisi.
+M: Qiz Pechorinni qanday o'ldirmoqchi bo'ladi? || qayiqdan suvga uloqtirib || zaharlab || xanjar bilan || otdan yiqitib || Cho'ktirish.
+M: Pechorin nimani bilmaydi? || suzishni || ot minishni || o'q otishni || o'qishni || Shunga qaramay omon qoladi.
+M: Ko'r bola nima qiladi? || Pechorinning narsalarini o'g'irlaydi || unga yordam beradi || militsiyaga aytadi || qochib ketadi || O'g'irlik.
+M: “Taman” qaysi turkumning birinchi qismi? || Pechorin jurnali || Bela || Maksim Maksimich || Fatalist || Kundalik.
+M: Romanning dastlabki qissalarida Pechorin kimning ko'zi bilan ko'rsatiladi? || boshqalarning || o'zining || Belaning || Undinaning || Tashqaridan tanishtirish.
+O: Romanning muallifi? || Lermontov; Mixail Lermontov || Rus shoiri.
+O: Keksa shtabs-kapitan? || Maksim Maksimich || Hikoyachi.
+O: Bosh qahramon? || Pechorin || Grigoriy Aleksandrovich.
+O: Knyaz qizi? || Bela || Birinchi qissa.
+O: Belaning ukasi? || Azamat || Otga ishqiboz.
+O: Qorako'z otining egasi? || Kazbich || Tog'lik.
+O: Kazbichning oti? || Qorako'z; Karagyoz || Ot.
+O: Bela qanday qurol bilan yaralanadi? || xanjar || Kazbich.
+O: Qissa nomi, keksa zobit nomi bilan atalgan? || Maksim Maksimich || Ikkinchi qissa.
+O: Ikkinchi uchrashuv shahri? || Vladikavkaz || Pechorin bilan.
+O: Pechorin ketayotgan mamlakat? || Fors; Eron || Forsga.
+O: Pechorin qayerdan qaytishda vafot etadi? || Fors; Forsdan || Muqaddima.
+O: Pechorinning yozuvlari qanday ataladi? || jurnal; kundalik; Pechorin jurnali || Qog'ozlar.
+O: Dengiz bo'yidagi shaharcha? || Taman || Qissa nomi.
+O: Kontrabandachi? || Yanko || Qayiqchi.
+O: Pechorinni cho'ktirmoqchi bo'lgan qizning laqabi? || Undina || Suv parisi.
+O: Pechorin nimani bilmasdi? || suzishni; suzish || Qayiq sahnasi.
+O: Pechorinning narsalarini o'g'irlagan kim? || ko'r bola || Taman.
+O: Belaning otasini kim o'ldiradi? || Kazbich || Qasos.
+O: Pechorin portreti: kulganda nimasi kulmasdi? || ko'zlari; ko'zi || Ichki sovuqlik.

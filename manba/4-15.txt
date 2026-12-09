@@ -1,0 +1,67 @@
+@id 4-15
+@goal “Qiyomat”ning 3-qismi (127–188 bet): Bozorboy Noyg'utovning bo'ri bolalarini o'g'irlashi, Bo'ston O'rkunchiyev hayoti (Ernazar fojiasi, Qo'chqorboyev bilan ziddiyat), Akbaraning qasosi va romanning fojiali yakunini o'rganish.
+@fakt Bo'stonning oti **Do'nko'lik** — u romanning so'nggi sahnasida qahramonning yagona sirdoshiga aylanadi: “**Nima qilib qo'yganimni faqat sen tushunasan!**”
+## 1. Bozorboy va bo'ri bolalari
+Uchinchi qism “**Odamlar — taqdirni, taqdir — odamlarni izlab yuradi**” degan so'z bilan ochiladi. **Bozorboy Noyg'utov** **geologlar**ga yo'lboshlovchi bo'lib, pul (**yigirma besh** so'm) oladi, ichadi va qaytishda **Boshat** darasidagi Akbaraning inidan **to'rtta bo'rivachcha**ni o'g'irlab **xurjun**ga soladi — ularni **pullamoqchi**. Akbara va Toshchaynar uning izidan quvadi. Bozorboy jon saqlash uchun **Bo'ston O'rkunchiyev**ning qo'rasiga kiradi.
+## 2. Bo'ston O'rkunchiyev
+**Bo'ston** — sovxozning **ilg'or cho'poni**, mehnatkash, halol. Uning do'sti **Ernazar** **Ola Mo'ngu** dovonida **muz yorig'iga** qulab halok bo'lgan; jasadi o'sha yerda qolgan. Olti oydan keyin Bo'stonning birinchi xotini **Orzigul** vafot etadi. Bo'ston Ernazarning bevasi **Gulimxon**ga uylanadi; ularning o'g'li — **Kenjash** (hali 2 yoshga to'lmagan). Bozorboy bunga hasad qilib, Bo'stonni haqoratlaydi.
+**Qo'chqorboyev** — sovxoz **partorgi**; Bo'ston bilan doimiy ziddiyatda. Bo'ston: “**Partiya qayerdan olib seni boqyapti?**” deydi. Komissiya Bo'stonni **partiyadan chiqarish**ni muhokama qiladi.
+## 3. Akbaraning qasosi
+Tunlari bo'rilar Bo'ston qo'rasi atrofida **uvlaydi**. Bo'ston Bozorboydan bolalarni **sotib olmoqchi** bo'ladi, lekin u **rad etadi**. Bo'ston pistirma qo'yib **Toshchaynar**ni **otib o'ldiradi**. Yolg'iz qolgan **Akbara** o'ynab yurgan **Kenjash**ni olib qochadi.
+## 4. Final
+Bo'ston bo'rini otadi — o'q **Akbara**ga ham, **o'g'li Kenjash**ga ham tegadi; ikkisi halok bo'ladi. Bo'ston **Bozorboy**ni otib o'ldiradi va: “**O'zim kerak yerga boraman, o'zim hammasini aytaman!**” deydi. U otini qo'yib yuboradi va **Issiqko'l** tomon yolg'iz ketadi: “**Mana, dunyo ham oxir bo'ldi**”. G'oya: inson tabiatga qarshi qilgan **yovuzlik** qaytib o'ziga uradi — bu **qiyomat**.
+E: Bo'ri bolalarini kim o'g'irlaydi? || Bozorboy Noyg'utov. || Bozorboy
+E: Bozorboy nechta bo'rivachchani o'g'irlaydi? || To'rttasini. || to'rtta
+E: Bo'stonning o'g'li kim? || Kenjash. || Kenjash
+E: Ernazar qanday halok bo'lgan? || Ola Mo'ngu dovonida muz yorig'iga qulagan. || muz yorig'iga qulagan
+E: Toshchaynarni kim o'ldiradi? || Bo'ston. || Bo'ston
+M: Uchinchi qism qaysi fikr bilan ochiladi? || Odamlar taqdirni, taqdir odamlarni izlab yuradi || Hamma narsa o'tkinchi || Bo'ri bo'ri bo'lmaydi || Yer — ona || Taqdir haqida.
+M: Bozorboyning familiyasi? || Noyg'utov || O'rkunchiyev || Qo'chqorboyev || Kallistratov || Bozorboy Noyg'utov.
+M: Bozorboy kimlarga yo'lboshlovchi bo'ladi? || geologlarga || ovchilarga || turistlarga || chopanlarga || Geologlar uni o'zlari topib kelishadi.
+M: Bozorboy bo'rivachchalarni nima uchun oladi? || sotish uchun || boqish uchun || o'ldirish uchun || Bo'stonga sovg'a uchun || Pullamoqchi.
+M: Bozorboy bo'rivachchalarni nimaga soladi? || xurjunga || qopga || savatga || qo'yniga || Xurjunga joylaydi.
+M: Bo'rilar quvganda Bozorboy kimning qo'rasiga kiradi? || Bo'ston O'rkunchiyevning || Ernazarning || Qo'chqorboyevning || Qudurmatning || Chiroqlar ko'rinadi.
+M: Bo'ston kim? || sovxozning ilg'or cho'poni || partorg || militsioner || geolog || Halol mehnatkash.
+M: Bo'stonning oti? || Do'nko'lik || Jayson || Toshchaynar || Ober || Saman ot.
+M: Ernazar qayerda halok bo'lgan? || Ola Mo'ngu dovonida || Issiqko'lda || Mo'yinqumda || Aldashda || Muz yorig'iga qulagan.
+M: Bo'stonning birinchi xotini? || Orzigul || Gulimxon || Asilgul || Inga || Ernazardan olti oy keyin vafot etgan.
+M: Bo'stonning hozirgi xotini? || Gulimxon || Orzigul || Asilgul || Varvara || Ernazarning bevasi.
+M: Bo'stonning kichik o'g'li? || Kenjash || Ernazar || Igor || Lyonka || Hali 2 yoshga to'lmagan.
+M: Sovxoz partorgi kim? || Qo'chqorboyev || Bozorboy || Ernazar || Qudurmat || Partiya maktabini bitirgan.
+M: Bo'ston partorgga nima deydi? || “Partiya qayerdan olib seni boqyapti?” || “Rahmat!” || “Kechiring” || “Sen haqsan” || Keskin to'qnashuv.
+M: Komissiya Bo'ston haqida nimani muhokama qiladi? || partiyadan chiqarishni || mukofotlashni || ishdan bo'shatishni || uy berishni || Partorgni haqoratlagani uchun.
+M: Bozorboy Bo'stonga qanday munosabatda? || hasad va adovat || do'stlik || qarindoshlik || hurmat || Haqorat qiladi.
+M: Bo'ston bo'rivachchalar uchun nima taklif qiladi? || ularni sotib olishni || ozod qilishni || militsiyaga berishni || o'ldirishni || “Sen sotasan, men olaman.”
+M: Bozorboy taklifga qanday javob beradi? || rad etadi || rozi bo'ladi || bepul beradi || o'ylab ko'raman deydi || Bo'stonni mazax qiladi.
+M: Bozorboyning malla iti? || Jayson || Do'nko'lik || Toshchaynar || Bars || “Jayson! Mah!”
+M: Toshchaynarni kim o'ldiradi? || Bo'ston || Bozorboy || Ernazar || Qo'chqorboyev || Pistirmada.
+M: Toshchaynar nega halok bo'ladi? || Akbarani himoya qilib ovchiga tashlanadi || kasallikdan || qopqonga tushib || ochlikdan || Fidoyilik.
+M: Akbara kimni olib qochadi? || Kenjashni || Bozorboyni || Gulimxonni || qo'zichoqni || O'ynab yurgan bolani.
+M: Akbara bolaga qanday munosabatda? || uni yalaydi, mehr ko'rsatadi || tishlaydi || tashlab ketadi || yeydi || Mehr to'kadi.
+M: Bo'ston otgan o'q kimlarga tegadi? || Akbara va Kenjashga || faqat Akbaraga || faqat Bozorboyga || hech kimga || Fojiali yakun.
+M: Bo'ston oxirida kimni otib o'ldiradi? || Bozorboyni || Qo'chqorboyevni || o'zini || Gulimxonni || Qasos.
+M: Bo'ston oxirida nima deydi? || “O'zim kerak yerga boraman, o'zim hammasini aytaman” || “Meni kechiringlar” || “Men aybsizman” || “Qochaman” || Aybini bo'yniga oladi.
+M: Bo'ston yig'lab kimga dardini aytadi? || otiga — Do'nko'likka || Gulimxonga || partorgga || Asilgulga || “Faqat sen tushunasan!”
+M: Bo'rilar qasosining sababi? || bolalari o'g'irlangani || ochlik || Bo'stonning qo'ylari || qish sovug'i || Bozorboy aybi.
+M: Romanning yakuniy g'oyasi? || tabiatga qilingan yovuzlik insonga qaytadi || bo'rilar yomon || ov foydali || partiya adolatli || Qiyomat — o'z qilmishimiz.
+M: Gulimxonning Ernazardan qolgan farzandlari? || ikki qiz, internatda o'qiydi || bir o'g'il || uch o'g'il || farzandi yo'q || Ikki qiz.
+O: Bo'rivachchalarni o'g'irlagan kishi? || Bozorboy; Bozorboy Noyg'utov || Noyg'utov.
+O: Nechta bo'rivachcha o'g'irlanadi? || to'rtta; 4 || To'rt bola.
+O: Bozorboy yo'lboshlovchi bo'lgan guruh? || geologlar || Pul oladi.
+O: Bo'stonning familiyasi? || O'rkunchiyev || Ilg'or cho'pon.
+O: Bo'stonning oti? || Do'nko'lik || Saman ot.
+O: Dovonda halok bo'lgan cho'pon? || Ernazar || Muz yorig'ida.
+O: Ernazar halok bo'lgan dovon? || Ola Mo'ngu || Muz dovoni.
+O: Bo'stonning marhum birinchi xotini? || Orzigul || Vafot etgan.
+O: Bo'stonning ikkinchi xotini? || Gulimxon || Ernazarning bevasi.
+O: Bo'stonning o'g'li? || Kenjash || Kichkintoy.
+O: Sovxoz partorgi? || Qo'chqorboyev || Partiya kotibi.
+O: Bozorboyning iti? || Jayson || Malla it.
+O: Bo'ston pistirmada otib o'ldirgan bo'ri? || Toshchaynar || Erkak bo'ri.
+O: Kenjashni olib qochgan bo'ri? || Akbara || Ona bo'ri.
+O: Bo'ston oxirida o'ldirgan odam? || Bozorboy || Qasos.
+O: Bo'ston so'nggi sahnada qaysi ko'l tomon yo'l oladi? || Issiqko'l || “Mana, dunyo ham oxir bo'ldi.”
+O: Romanning o'zbekcha nomi? || Qiyomat || Ruscha “Plaxa”.
+O: Roman muallifi? || Chingiz Aytmatov; Aytmatov || Qirg'iz adibi.
+O: Bo'ston qaysi xo'jalikda ishlaydi? || sovxoz; sovxozda || Davlat xo'jaligi.
+O: Bozorboy bo'rivachchalarni solgan narsa? || xurjun || Egarga osilgan.

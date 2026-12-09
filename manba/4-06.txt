@@ -1,0 +1,73 @@
+@id 4-06
+@goal “Tushda kechgan umrlar”ning 1-qismi (1–65 bet): romanning “hujjat”li kompozitsiyasi, Rustamning o'limi va tergov, Shahnoza, Komissar (Soat G'aniyev), Vasilyev, Qurbonoy xola, Rustamning Afg'on kundaligini o'rganish.
+@fakt O'tkir Hoshimov kitobxonlar orasida “Dunyoning ishlari” qissasi bilan ham mashhur — uni yozuvchi o'z onasining xotirasiga bag'ishlagan.
+## 1. Asar va kompozitsiya
+**“Tushda kechgan umrlar”** — **O'tkir Hoshimov**ning romani. Bag'ishlov: “**Vatanim Istiqlolga erishmasa, bu asar dunyo yuzini ko'rmas edi...**” Roman **sovet tuzumi**ning so'nggi yillari va **Afg'on urushi** fojiasi haqida. Bu mavzu kitobning **1–65-betlari**ni qamraydi.
+Boblar turli **“hujjat”**lardan tuzilgan: **“Rustamning kundaligidan”**, **“Tergov hujjatidan”**, **“Qurbonoy xolaning har kungi tashvishlari”**, **“Hamkasblar suhbatidan”**. Roman **“Rustamning oxirgi kundaligidan”** boshlanadi: “**Kuz o'lim to'shagida yotgan bemorga o'xshaydi**”; “Men necha yoshga chiqdim o'zi? **Yigirma ikkiga?!** ...ahir men **yetmish ikkidaman**-ku!”
+## 2. Fojia va tergov
+**Qurbonoy xola** — eski dardi (**gastrit**) bilan qiynaladigan ayol — Rustamni yerda yotgan holda topadi. **Komissar** uning tomirini ushlab ko'rib, sovuqqonlik bilan: “**Doktorning keragi yo'q. Militsiyaga qo'ng'iroq qilish kerak**”, deydi.
+**Tergov hujjati**: **Shomatova Shahnoza** — **21** yosh, oliygohning **to'rtinchi kurs** talabasi, **Qatortol** mavzesida yashaydi. To'y **8 avgust**da bo'lgan; ungacha **Pskent**da qaynonasinikida turishgan. Rustam **kontuziya** bo'lgan, **beliga o'q** tekkan, ammo onasiga “**daydi o'q yalab o'tdi**” degan. Voqea — **7-noyabrdan 8-noyabrga** o'tar kechasi; Shahnoza ertalab **sutga** chiqib, qaytib kelganda uy odamga to'la edi.
+**“Hozir kechirim so'raysan!”** bobida qo'shni to'yda Rustam barzangi **Vasilyev** bilan to'qnashadi; Vasilyev: “**Baribir seni qamataman!**” deydi.
+## 3. Komissar
+**G'aniyev Soat G'aniyevich** — **75** yosh, “millati — **yo'q**”, so'qqabosh, **1941**-yildan partiya a'zosi, **Qizil Yulduz** va **Jangovar Qizil Bayroq** ordenlari sohibi. U tergovchidan o'zini “**o'rtoq Komissar**” deb atashni talab qiladi va “**ezish kerak bularni!**” deb maslahat beradi.
+**“Oqimga qarshi suzganim bo'lsin!”** — Komissar monologi: u **Stalin** davrini sog'inadi, **Xrushchev**ni so'kadi. Bolaligida tengdoshlariga: “**Men Komissar bo'laman! Hammangni otaman!**” deb qichqirgan.
+**“Hamkasblar suhbatidan”**: Komissar tergovchiga Shahnozani “**qattiqroq siquvga ol**” deydi: “**Xotin kishining makri qirq eshakka yuk bo'ladi!**” Qurbonoyni esa “**haqiqiy navodchitsa**” deb ataydi.
+## 4. Vasilyev, Qurbonoy va Rustamning kundaligi
+**Vasilyev Grigoriy Stepanovich** — **28** yosh, **makaron zavodi** ishchisi, **Smolensk**dan kelgan; voqea kechasi **hushyorxona**da bo'lgani uchun uning **alibisi** bor (“**Yovvoyilar**” bobi).
+**Rustamning birinchi kundaligi** — Afg'onistondagi xizmat: **tank** komandiri, kolonnani kuzatish, **Tajan** qum barxanlari, o'q o'tmas nimcha, **BMP**... Onasining xati: “**Sut — yorug'lik, jon bolam**.” Rustam iztirob bilan yozadi: “**Meni nega tug'dingiz, oyi?!**”
+**To'laganova Qurbonoy** — **55** yosh, uy-joy boshqarmasining **farroshi**, **dindor**, mehribon ayol. U tergovchiga “**yuzingda nur bor, palaging toza**” deydi.
+E: Roman qaysi bob bilan boshlanadi? || “Rustamning oxirgi kundaligidan”. || Rustamning oxirgi kundaligi
+E: Rustamni kim topadi? || Qurbonoy xola. || Qurbonoy xola
+E: Voqea qachon yuz bergan? || 7-noyabrdan 8-noyabrga o'tar kechasi. || 7–8 noyabr
+E: Komissarning asl ismi? || G'aniyev Soat G'aniyevich. || Soat G'aniyev
+E: Vasilyevning alibisi nima? || O'sha kechasi hushyorxonada bo'lgan. || Hushyorxona
+M: “Tushda kechgan umrlar” romanining muallifi kim? || O'tkir Hoshimov || Abdulla Qahhor || Tog'ay Murod || Erkin A'zam || Muallif — O'tkir Hoshimov.
+M: Muallif bag'ishlovida nima deyilgan? || “Vatanim Istiqlolga erishmasa, bu asar dunyo yuzini ko'rmas edi” || “Onamga bag'ishlayman” || “Afg'on askarlariga” || “Do'stlarimga” || Asar mustaqillik tufayli nashr etilgan.
+M: Roman qaysi urush haqida? || Afg'on urushi || Ikkinchi jahon urushi || Birinchi jahon urushi || Chechen urushi || Rustam Afg'onistonda xizmat qilgan.
+M: Romanning kompozitsiyasi qanday? || turli “hujjat”lar: kundalik, tergov, suhbatlardan tuzilgan || faqat muallif hikoyasi || she'riy || maktublardan iborat || Kundaliklar, tergov hujjatlari, suhbatlar.
+M: Roman qaysi bob bilan boshlanadi? || “Rustamning oxirgi kundaligidan” || “Tergov hujjatidan” || “BMP...” || “Yovvoyilar” || Birinchi sahifa — Rustamning so'nggi kundaligi.
+M: Oxirgi kundalikda Rustam o'zini necha yoshda his qiladi? || yetmish ikki || yigirma || o'ttiz || ellik || “Yigirma ikkiga?! Yo'g'-e, axir men yetmish ikkidaman-ku!”
+M: Oxirgi kundalik qaysi fasl tasviri bilan ochiladi? || kuz || bahor || yoz || qish || “Kuz o'lim to'shagida yotgan bemorga o'xshaydi.”
+M: Rustamni yerda yotgan holda kim topadi? || Qurbonoy xola || Shahnoza || Komissar || Vasilyev || Qurbonoy xola birinchi bo'lib ko'radi.
+M: “Doktorning keragi yo'q, militsiyaga qo'ng'iroq qilish kerak”, degan kim? || Komissar || Qurbonoy xola || Shahnoza || Diliya || Komissar tomirini tekshirib, sovuqqonlik bilan aytadi.
+M: Shahnoza necha yoshda? || 21 || 18 || 25 || 30 || “Shomatova Shahnoza. Yigirma bir yoshda.”
+M: Shahnoza nechanchi kurs talabasi? || to'rtinchi || birinchi || ikkinchi || beshinchi || Oliygohning to'rtinchi kurs talabasi.
+M: Rustam va Shahnozaning to'yi qachon bo'lgan? || 8 avgust || 7 noyabr || 1 sentabr || 16 may || “Sakkizinchi avgust kuni.”
+M: Rustam onasiga yarasi haqida nima degan? || “daydi o'q yalab o'tdi” || “hech narsa bo'lmadi” || “yiqilib tushdim” || “kasal bo'ldim” || Beliga o'q tekkanini yashirgan.
+M: Fojia qachon yuz bergan? || 7-noyabrdan 8-noyabrga o'tar kechasi || Yangi yil kechasi || 8-avgustda || mayda || Tergovchi aynan shu kechani so'raydi.
+M: Fojia kuni ertalab Shahnoza qayerga chiqqan? || sutga || ishga || darsga || onasinikiga || “Ertalab sutga chiqdim. Sut yetmadi.”
+M: Qo'shni to'yda Rustam kim bilan to'qnashadi? || Vasilyev bilan || Komissar bilan || Sanjar bilan || Temur aka bilan || Barzangi Vasilyev bilan.
+M: Komissarning ismi-sharifi qanday? || G'aniyev Soat G'aniyevich || Shomatov Rustam || Vasilyev Grigoriy || Olloberganov Sanjar || Soat G'aniyevich G'aniyev.
+M: Komissar necha yoshda? || 75 || 55 || 60 || 90 || “Yetmish besh yoshda.”
+M: Tergov hujjatida Komissarning millati haqida nima yozilgan? || “yo'q” || o'zbek || rus || tatar || “Millati — yo'q.”
+M: Komissar qaysi ordenlar sohibi? || Qizil Yulduz va Jangovar Qizil Bayroq || Lenin ordeni || Shon-sharaf || Mehnat Qizil Bayrog'i || Qizil Yulduz, Jangovar Qizil Bayroq, oltita medal.
+M: Komissar tergovchidan qanday murojaat talab qiladi? || “o'rtoq Komissar” yoki “o'rtoq polkovnik” || “grajdanin G'aniyev” || “aka” || “domla” || “Mening tanimaganlar 'o'rtoq Komissar' deydi.”
+M: Komissar monologida kimni so'kadi? || Xrushchevni || Stalinni || Leninni || Brejnevni || Xrushchev Stalinga “yopishgan”i uchun.
+M: Bolaligida Soat tengdoshlariga nima deb qichqirgan? || “Men Komissar bo'laman! Hammangni otaman!” || “Men olim bo'laman!” || “Men qochib ketaman!” || “Men boy bo'laman!” || Uning qalbida yoshlikdan qasos bor edi.
+M: Vasilyev qayerda ishlaydi? || makaron zavodida || tank qismida || militsiyada || maktabda || Makaron zavodida avtopogruzchik haydovchisi.
+M: Vasilyev qaysi shahardan kelgan? || Smolenskdan || Moskvadan || Kiyevdan || Minskdan || “Smolenskdan.”
+M: Voqea kechasi Vasilyev qayerda bo'lgan? || hushyorxonada || uyida || zavodda || to'yda || “Huddi o'sha kecha men jonajon militsiya panohida edim!”
+M: Komissar Qurbonoy xolani qanday ataydi? || “navodchitsa” || “farishta” || “qo'shni” || “ona” || “Haqiqiy navodchitsa!”
+M: Rustam Afg'onistonda qanday vazifada xizmat qilgan? || tank komandiri || oshpaz || shifokor || uchuvchi || Tank ekipaji komandiri.
+M: Rustamning kundaligida onasining xatidagi so'z: “Sut — ...” || yorug'lik || hayot || non || baxt || “Sut — yorug'lik, jon bolam.”
+M: Qurbonoy xola qayerda ishlaydi? || uy-joy boshqarmasida farrosh || maktabda || shifoxonada || bozorda || Turarjoylardan foydalanish boshqarmasining farroshi.
+O: Roman muallifi kim? (ism va familiya) || O'tkir Hoshimov; Hoshimov || O'tkir Hoshimov.
+O: Bosh qahramon yigitning ismi. || Rustam; Rustam Shomatov || Rustam.
+O: Rustamning familiyasi. || Shomatov || Shomatov.
+O: Rustamning xotini kim? || Shahnoza || Shahnoza.
+O: Shahnoza necha yoshda? (raqamda) || 21 || 21.
+O: Yosh oila yashagan mavze nomi. || Qatortol || Qatortol.
+O: To'ydan oldin ular qaysi shaharchada yashagan? || Pskent || Pskent.
+O: Fojia noyabrning qaysi kunlari orasida yuz bergan? (masalan: 7-8) || 7-8; 7–8; 7 va 8 || 7–8-noyabr.
+O: Rustamni topgan farrosh ayol kim? (ikki so'z) || Qurbonoy xola; Qurbonoy || Qurbonoy xola.
+O: Qurbonoy xolaning familiyasi. || To'laganova || To'laganova.
+O: Komissarning ismi. || Soat || Soat.
+O: Komissarning familiyasi. || G'aniyev || G'aniyev.
+O: Komissar necha yoshda? (raqamda) || 75 || 75.
+O: Komissar o'zini qanday atashni talab qiladi? (ikki so'z) || o'rtoq Komissar; Komissar; o'rtoq polkovnik || “O'rtoq Komissar”.
+O: Qo'shni to'yda Rustam bilan janjallashgan rus kim? || Vasilyev; Grisha || Vasilyev.
+O: Vasilyev qaysi shahardan kelgan? || Smolensk || Smolensk.
+O: Vasilyev voqea kechasi qayerda bo'lgan? || hushyorxona; hushyorxonada || Hushyorxonada.
+O: Rustam Afg'onistonda qaysi texnikada xizmat qilgan? || tank || Tank.
+O: Kundalikdagi onaning so'zi: “Sut — ...” || yorug'lik || Yorug'lik.
+O: Komissar Qurbonoy xolani kim deb ataydi? || navodchitsa || “Navodchitsa”.

@@ -1,0 +1,75 @@
+@id 2-12
+@goal E, i, u unlilarining talaffuzi va imlosini, so'z boshidagi e, i unlisining tushib qolishi va orttirilishini, u va o' ni farqlashni o'rganish.
+## 1. E unlisi
+**E** — o'rta keng, til oldi unli: **ertak, kecha, sevgi, kel**. So'z boshida va o'rtasida keladi.
+Rus tili orqali kirgan so'zlarda so'z boshida **e** yoziladi: **ekran, element, ekskursiya**. O'zbekcha so'zlarda ham so'z boshida **e** yoziladi: **erta, eshik, egar**.
+## 2. I unlisi
+**I** — tor, til oldi unli: **ish, til, kitob, bilim**. Ba'zan juda qisqa talaffuz qilinadi, lekin yozuvda tushirilmaydi: **bilan** (blan emas), **qishloq** (qshloq emas).
+Ba'zi so'zlarda qo'shimcha qo'shilganda **i** tushib qoladi: **burun → burni, og'iz → og'zi, o'g'il → o'g'li, singil → singlim**.
+## 3. U unlisi
+**U** — tor, lablangan unli: **uy, gul, uzum, tun, qum**.
+**U** va **o'** ma'noni farqlaydi: **tun** (kecha) — **to'n** (kiyim); **uch** (son) — **o'ch** (qasos).
+## 4. Unlilarning orttirilishi va tushishi
+Ba'zi o'zlashgan so'zlarda so'z boshida unli talaffuz qilinadi, lekin yozilmaydi yoki aksincha. To'g'ri yozuv: **stakan, stol, shkaf** (ustakan, ustol emas), **ilm** (ilim emas), **fikr** (fikir emas), **sabr** (sabir emas).
+**Fikr, ilm, aql, sabr, shukr, umr** — so'z oxirida ikki undosh, orada **i** yozilmaydi; qo'shimcha qo'shilganda ham: **fikrim, ilmi, umri**.
+## 5. Imlo qoidalari
+**-di, -ni, -im** qo'shimchalaridagi **i** doim yoziladi: **keldi, kitobni, kitobim**.
+**-uvchi** qo'shimchasida **u** yoziladi: **o'quvchi, yozuvchi, sotuvchi** (o'qivchi emas).
+## 6. Tekshirish usuli
+So'zni bo'g'inlarga bo'lib, aniq talaffuz qiling. Shubha bo'lsa — imlo lug'atiga qarang. **U/o'** ni ma'noga qarab farqlang.
+E: "Tun" va "to'n" so'zlari ma'nosi? || Tun — kecha; to'n — kiyim. || tun — kecha; to'n — kiyim
+E: "Burun" so'ziga -i qo'shing. || i tushadi: burni. || burni
+E: "Fikr" so'zi qanday yoziladi? || fikir emas — fikr. || fikr
+E: "O'quvchi" so'zidagi qo'shimcha? || -uvchi, u bilan. || -uvchi
+E: "Stakan" yoki "ustakan"? || stakan. || stakan
+E: "Uch" va "o'ch" farqi? || Uch — son; o'ch — qasos. || uch — son
+M: Qaysi so'zda e unlisi bor? || ertak || ish || uy || o'rik || E.
+M: Qaysi so'zda i unlisi bor? || til || tun || ko'z || ota || I.
+M: Qaysi so'zda u unlisi bor? || uzum || o'rik || ona || erta || U.
+M: Qaysi juftlikda u va o' ma'noni farqlaydi? || tun — to'n || tun — tan || tun — tin || tun — ton || Tun/to'n.
+M: Qaysi juftlikda u va o' ma'noni farqlaydi? || uch — o'ch || uch — ich || uch — och || uch — ech || Uch/o'ch.
+M: "Burun" so'ziga III shaxs egalik qo'shilgan shakl? || burni || buruni || burnni || burunni || I tushadi.
+M: "Og'iz" so'ziga III shaxs egalik qo'shilgan shakl? || og'zi || og'izi || og'iyzi || og'zii || I tushadi.
+M: "O'g'il" so'ziga III shaxs egalik qo'shilgan shakl? || o'g'li || o'g'ili || o'gli || o'g'ulli || I tushadi.
+M: Qaysi so'z to'g'ri yozilgan? || fikr || fikir || fiker || fikir' || Fikr.
+M: Qaysi so'z to'g'ri yozilgan? || ilm || ilim || ilm' || ilem || Ilm.
+M: Qaysi so'z to'g'ri yozilgan? || sabr || sabir || saber || sabur || Sabr.
+M: Qaysi so'z to'g'ri yozilgan? || umr || umir || umur || o'mr || Umr.
+M: Qaysi so'z to'g'ri yozilgan? || stakan || ustakan || istakan || estakan || Stakan.
+M: Qaysi so'z to'g'ri yozilgan? || stol || ustol || istol || estol || Stol.
+M: Qaysi so'z to'g'ri yozilgan? || o'quvchi || o'qivchi || o'qiuvchi || o'quchi || -uvchi.
+M: Qaysi so'z to'g'ri yozilgan? || yozuvchi || yozivchi || yozuchi || yozuvchu || -uvchi.
+M: Qaysi so'z to'g'ri yozilgan? || bilan || blan || bilen || bulan || I yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || qishloq || qshloq || qishlaq || qushloq || I yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || ekran || ikran || yekran || ekiran || E.
+M: "Fikr" so'ziga I shaxs egalik qo'shilgan shakl? || fikrim || fikirim || fikrimm || fikerim || Fikr + -im.
+M: "Umr" so'ziga III shaxs egalik qo'shilgan shakl? || umri || umiri || umuri || umrii || Umr + -i.
+M: "To'n" so'zining ma'nosi? || ustki kiyim (chopon) || kecha || son || olov || To'n.
+M: "Tun" so'zining ma'nosi? || kecha || kiyim || tong || kun || Tun.
+M: "O'ch" so'zining ma'nosi? || qasos || son || och qolish || ochiq || O'ch olmoq.
+M: "Sotuvchi" so'zidagi qo'shimcha? || -uvchi || -chi || -vchi || -uchi || Sot + -uvchi.
+M: "Kitobni" so'zidagi -ni qo'shimchasida qaysi unli? || i || e || u || a || -ni.
+M: Qaysi so'zda i unlisi tushib qolgan? || singlim || singilim || singil || singillar || Singil → singlim.
+M: Qaysi so'zda u unlisi yo'q? || tish || uy || gul || qum || Tish.
+M: Qaysi so'zda e unlisi yo'q? || ish || ertak || kecha || sevgi || Ish.
+M: Shubhali unli qaysi lug'atdan tekshiriladi? || imlo lug'ati || tarjima lug'ati || frazeologik lug'at || etimologik lug'at || Imlo.
+O: "Tun" so'zidagi u ni o' ga almashtirsak qanday so'z hosil bo'ladi? || to'n || To'n.
+O: "Uch" so'zidagi u ni o' ga almashtirsak qanday so'z hosil bo'ladi? || o'ch || O'ch.
+O: "Burun" so'ziga III shaxs egalik qo'shib yozing. || burni || Burni.
+O: "Og'iz" so'ziga III shaxs egalik qo'shib yozing. || og'zi || Og'zi.
+O: "O'g'il" so'ziga III shaxs egalik qo'shib yozing. || o'g'li || O'g'li.
+O: "Singil" so'ziga I shaxs egalik qo'shib yozing. || singlim || Singlim.
+O: "Fikr" so'ziga I shaxs egalik qo'shib yozing. || fikrim || Fikrim.
+O: "Umr" so'ziga III shaxs egalik qo'shib yozing. || umri || Umri.
+O: "Fikir" so'zini to'g'ri yozing. || fikr || Fikr.
+O: "Ilim" so'zini to'g'ri yozing. || ilm || Ilm.
+O: "Sabir" (bardosh) so'zini to'g'ri yozing. || sabr || Sabr.
+O: "Ustakan" so'zini to'g'ri yozing. || stakan || Stakan.
+O: "O'qivchi" so'zini to'g'ri yozing. || o'quvchi || O'quvchi.
+O: "Blan" so'zini to'g'ri yozing. || bilan || Bilan.
+O: "Yoz" fe'liga -uvchi qo'shib yozing. || yozuvchi || Yozuvchi.
+O: "Sot" fe'liga -uvchi qo'shib yozing. || sotuvchi || Sotuvchi.
+O: "Tun" so'zining ma'nosini yozing. || kecha; tun || Kecha.
+O: "To'n" so'zining ma'nosini yozing. || kiyim; chopon; ustki kiyim || Kiyim.
+O: E, i, u unlilaridan qaysi biri lablangan? || u || U.
+O: "Kitob" so'ziga tushum kelishigi qo'shib yozing. || kitobni || Kitobni.

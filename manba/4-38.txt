@@ -1,0 +1,70 @@
+@id 4-38
+@goal Abdulla Oripovning “Ranjkom” dramatik dostoni: majoziy usul, obrazlar tizimi, satira va istehzo, xiyonat, g'iybat va hasad illatlarining fosh etilishini o'rganish.
+@fakt Abdulla Oripov — **O'zbekiston Respublikasi Davlat madhiyasi** matnining muallifi.
+## 1. Asar haqida
+**“Ranjkom”** — O'zbekiston xalq shoiri, Davlat madhiyasi muallifi **Abdulla Oripov**ning (1941–2016) **dramatik dostoni**. Asar **“Sharq yulduzi”** jurnalining **1989-yil 1-soni**da e'lon qilingan; shoir “Tanlangan asarlar”ining **2-jildi**ga kirgan.
+Doston chop etilgan payt — Vatan **mustaqillik ostonasida** turgan, eski tuzumning illatlari ochiq tanqid qilina boshlagan davr.
+**Ranjkom** so'zi “**ranj**” (aziyat, dard) va “**kom**” (komitet, qo'mita) qismlaridan yasalgan — odamlarga **ranj yetkazuvchi qo'mita** ma'nosidagi kinoyali nom; sovet davridagi qisqartma nomlar (ispolkom, raykom)ga **parodiya**.
+## 2. Majoz va obrazlar
+Asar **majoziy (allegorik)** usulda yozilgan: “Ranjkom” tashkiloti a'zolari **hasharotlar nomi** bilan atalgan kimsalar sifatida beriladi — ular zamonga **moslashib olgan**, **aysh-ishrat**da yashaydigan, **munofiq** va **parazit** odamlar.
+Dostonda **oltita** obraz bor: **Rais**, **Birinchi a'zo**, **Ikkinchi a'zo**, **Farrosh ayol**, **Savdoyi olim** va **G'oz ko'targan chol**. Asosiy obraz — **Rais**: u o'z nutqi orqali **o'zini fosh etadi** (bu — **avtoxarakteristika** usuli).
+Tashkilot a'zolari kimni uchratsa, unga **ziyon yetkazish**ni o'z “ishi” deb biladi. Rais Ikkinchi a'zoga bir **bola**ga otasi haqida “**boshqa odam**” deyishning o'zi **oilani parokanda qilish**ga yetarli ekanini “o'rgatadi” — bu **g'iybat va bo'hton**ning qudrati haqidagi dahshatli kinoya.
+## 3. Satira va badiiyat
+Asar **sarkazm** (achchiq kesatiq) va **istehzo** bilan yozilgan; u **satirik** asar. Dramatik doston bo'lgani uchun **dialoglar** (personajlar nutqi) asosida qurilgan, ayni paytda **she'riy** (lirik-epik) shaklga ega — **dramatik tur** va **epik-lirik** xususiyatlar uyg'unlashgan.
+## 4. G'oya
+Asosiy g'oya: **bir-birini sotish, xiyonat, g'iybat va hasad** oilalarni, insonni **ma'naviy halokat**ga olib boradi. Shoir bunday illatlardan **voz kechish**ga, razil kimsalardan **uzoq yurish**ga chaqiradi. Asarning **tarbiyaviy** ahamiyati shunda.
+E: “Ranjkom” muallifi? || Abdulla Oripov. || Abdulla Oripov
+E: Asar janri? || Dramatik doston. || dramatik doston
+E: Qaysi jurnalda e'lon qilingan? || “Sharq yulduzi”da. || Sharq yulduzi
+E: Asosiy obraz? || Rais. || Rais
+E: Tasvir usuli? || Majoziy (allegorik). || majoziy
+M: “Ranjkom” asarining muallifi kim? || Abdulla Oripov || Erkin Vohidov || G'afur G'ulom || Muhammad Yusuf || O'zbekiston xalq shoiri Abdulla Oripov.
+M: “Ranjkom”ning janri qanday? || Dramatik doston || Roman || Hikoya || G'azal || Dramatik doston (drama deb ham ataladi).
+M: Asar qaysi jurnalda e'lon qilingan? || “Sharq yulduzi” || “Yoshlik” || “Guliston” || “Tafakkur” || “Sharq yulduzi”, 1989, 1-son.
+M: Asar qaysi yil e'lon qilingan? || 1989 || 1969 || 1999 || 2009 || 1989-yil.
+M: “Ranjkom” so'zidagi “ranj” nimani bildiradi? || Aziyat, dard || Rang || Quvonch || Boylik || Ranj — aziyat, dard.
+M: “Ranjkom” nomi nimaga parodiya? || Sovet davridagi qisqartma idora nomlariga || Xalq ertaklariga || G'azal nomlariga || Kitob nomlariga || Raykom, ispolkom kabi nomlarga.
+M: Asar qanday usulda yozilgan? || Majoziy (allegorik) || Hujjatli || Avtobiografik || Ilmiy || Majoz orqali illatlar fosh etiladi.
+M: Tashkilot a'zolari qanday nomlar bilan atalgan kimsalar sifatida beriladi? || Hasharotlar nomi bilan || Gullar nomi bilan || Yulduzlar nomi bilan || Daryolar nomi bilan || Parazit, munofiq kimsalar.
+M: Dostonda nechta obraz bor? || Oltita || Uchta || O'nta || Ikkita || Rais, 2 a'zo, Farrosh ayol, Savdoyi olim, G'oz ko'targan chol.
+M: Dostonning asosiy obrazi kim? || Rais || Farrosh ayol || Savdoyi olim || G'oz ko'targan chol || Rais o'z nutqi bilan o'zini fosh etadi.
+M: Qaysi obraz dostonda yo'q? || Shoir || Rais || Farrosh ayol || Savdoyi olim || Obrazlar: Rais, Birinchi va Ikkinchi a'zo, Farrosh ayol, Savdoyi olim, G'oz ko'targan chol.
+M: Rais o'zini qanday fosh etadi? || O'z nutqi orqali || Xati orqali || Qilmishi sud orqali || Boshqalar hikoyasi orqali || Avtoxarakteristika.
+M: Rais bolaga otasi haqida qanday gap aytishni “o'rgatadi”? || “Boshqa odam” || “Qahramon” || “Olim” || “Boy” || Bir og'iz bo'hton oilani buzishga yetadi.
+M: Bu epizod qaysi illatning qudratini ko'rsatadi? || G'iybat va bo'hton || Saxiylik || Mehnatsevarlik || Kamtarlik || So'z bilan oilani parokanda qilish.
+M: “Ranjkom” a'zolari o'z “ishi”ni nimada deb biladi? || Uchragan odamga ziyon yetkazishda || Odamlarga yordam berishda || Bog' yaratishda || Ilm o'rganishda || Ranj yetkazish.
+M: Asar qanday ohangda yozilgan? || Sarkazm va istehzo bilan || Madhiya ohangida || Ertak ohangida || Marsiya ohangida || Satirik asar.
+M: Sarkazm nima? || Achchiq, zaharxanda kesatiq || Maqtov || Yig'i || Xalq qo'shig'i || Satiraning o'tkir shakli.
+M: Dostonning asosiy g'oyasi qaysi? || Xiyonat, g'iybat va hasad insonni ma'naviy halokatga olib boradi || Mehnat insonni ulug'laydi || Tabiat go'zalligi || Ona mehri || Razil illatlardan voz kechishga chaqiriq.
+M: “Ranjkom” a'zolari qanday kimsalar? || Zamonga moslashgan, munofiq, parazit || Halol mehnatkashlar || Jasur jangchilar || Olimlar || Aysh-ishratda yashovchilar.
+M: Dramatik doston qaysi xususiyatlarni birlashtiradi? || Dramatik dialog va she'riy shakl || Faqat nasr || Faqat ilmiy matn || Faqat qo'shiq || Drama va epik-lirik she'r uyg'unligi.
+M: Doston e'lon qilingan davr qanday edi? || Mustaqillik arafasi || Urush yillari || Jadidlar davri || XIX asr || Vatan mustaqillik ostonasida edi.
+M: Abdulla Oripov qaysi rasmiy matn muallifi? || O'zbekiston Davlat madhiyasi || Konstitutsiya || Gerb || Bayroq || Davlat madhiyasi so'zlari muallifi.
+M: Abdulla Oripovning yillari? || 1941–2016 || 1903–1966 || 1936–2016 || 1950–2020 || 1941–2016.
+M: Abdulla Oripovning mashhur she'ri? || “O'zbekiston” (“Ona yurtim”) || “Mening o'g'rigina bolam” || “Kecha va kunduz” || “Anor” || “O'zbekiston” qasidasi.
+M: Asarning tarbiyaviy ahamiyati nimada? || Razil kimsalardan uzoq yurishga undashida || Tarixni o'rgatishida || Tabiatni tasvirlashida || Hazil-mutoyibada || Illatlardan voz kechishga chaqiradi.
+M: Rais Ikkinchi a'zoga nima haqida “dars” beradi? || Oilani qanday buzish haqida || Paxta ekish haqida || Kitob yozish haqida || Ov haqida || Bolaga otasi haqida yolg'on gap.
+M: “Ranjkom” shoirning qaysi to'plamiga kirgan? || Tanlangan asarlar 2-jildi || “Yulduzlar” || “Qiyomat” || “Muzqaymoq” || Tanlangan asarlar, ikkinchi jild.
+M: Asardagi “Savdoyi olim” obrazi nimani bildiradi? || Tuzum chetga surgan aqlli inson || Rais o'rinbosari || Hasharot || Farrosh || Majoziy obrazlardan biri.
+M: “Ranjkom” qaysi adabiy turga mansub? || Dramatik tur (she'riy drama) || Faqat lirika || Faqat epos || Folklor || Dramatik doston.
+M: Dostondagi “Farrosh ayol” obrazi qanday guruhga kiradi? || Dostondagi olti obrazdan biri || Hasharot nomi || Muallif || Jurnal muharriri || Oddiy xalq vakili.
+O: Asar muallifining ismi va familiyasini yozing. || Abdulla Oripov; Oripov || Abdulla Oripov.
+O: Asarning janri? (ikki so'z) || dramatik doston || Dramatik doston.
+O: Asar e'lon qilingan jurnal nomi? || Sharq yulduzi || “Sharq yulduzi”.
+O: Asar e'lon qilingan yil? || 1989 || 1989.
+O: Dostondagi asosiy obraz kim? || Rais || Rais.
+O: Dostonda nechta obraz bor? (raqamda) || 6; olti || 6.
+O: Tashkilot a'zolari kimlarning nomi bilan atalgan? || hasharotlar; hasharot || Hasharotlar.
+O: Asar qanday usulda yozilgan? (bir so'z) || majoziy; allegorik || Majoziy.
+O: “Ranj” so'zining ma'nosini yozing. || aziyat; dard; azob || Aziyat, dard.
+O: Rais o'zini nima orqali fosh etadi? || nutqi; o'z nutqi; nutq || O'z nutqi orqali.
+O: Bolaga otasi haqida “...” deyish oilani buzishga yetadi — qo'shtirnoq ichidagi so'zlarni yozing. || boshqa odam || “Boshqa odam”.
+O: Asarning ohangi: achchiq kesatiq qanday ataladi? || sarkazm || Sarkazm.
+O: Dostondagi chol obrazining to'liq nomi? || G'oz ko'targan chol || G'oz ko'targan chol.
+O: Dostondagi olim obrazi qanday ataladi? || Savdoyi olim || Savdoyi olim.
+O: Dostondagi ayol obrazi? || Farrosh ayol; farrosh || Farrosh ayol.
+O: Abdulla Oripov qaysi madhiya matni muallifi? || O'zbekiston Davlat madhiyasi; Davlat madhiyasi; madhiya || Davlat madhiyasi.
+O: Asar fosh etgan illatlardan birini yozing. || g'iybat; xiyonat; hasad; bo'hton || G'iybat, xiyonat, hasad.
+O: “Ranjkom” a'zolari qanday kimsalar? (bir so'z: boshqalar hisobiga yashovchi) || parazit; parazitlar || Parazit.
+O: Shoirning tug'ilgan yili? || 1941 || 1941.
+O: Asar qaysi jildga kirgan? (raqamda) || 2; ikkinchi || 2-jild.

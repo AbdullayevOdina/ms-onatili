@@ -1,0 +1,73 @@
+@id 3-04
+@goal Otning ma'nosi va so'roqlarini (kim? nima? qayer?), shaxs va narsa otlarini, atoqli va turdosh, aniq va mavhum otlarni farqlash hamda ot yasovchi qo'shimchalar bilan tanishish.
+## 1. Ot nima?
+**Ot** — shaxs, narsa, joy, hodisa, tushunchani bildiruvchi so'z turkumi.
+So'roqlari: **kim?** (shaxs: **o'quvchi, ona, Aziz**), **nima?** (narsa, hayvon, hodisa: **kitob, mushuk, yomg'ir**), **qayer?** (joy: **maktab, Samarqand**).
+Diqqat: hayvon nomlari **nima?** so'rog'iga javob beradi: **mushuk** — nima?
+## 2. Atoqli va turdosh otlar
+**Turdosh ot** — umumiy nom: **shahar, daryo, bola**. **Atoqli ot** — maxsus nom, **bosh harf** bilan: **Buxoro, Zarafshon, Lola**.
+## 3. Aniq va mavhum otlar
+**Aniq ot** — ko'rish, ushlash mumkin: **stol, olma, suv, daraxt**.
+**Mavhum ot** — ko'rib-ushlab bo'lmaydigan tushuncha, his: **do'stlik, mehr, quvonch, bilim, sabr, orzu**.
+## 4. Ot yasovchi qo'shimchalar
+**-chi** (ishchi, sportchi), **-lik** (do'stlik, yaxshilik), **-zor** (olmazor, gulzor), **-xona** (oshxona, kutubxona), **-dosh** (sinfdosh, vatandosh), **-kor** (paxtakor), **-shunos** (tilshunos), **-dor** (do'kondor).
+## 5. Otning gapdagi vazifasi
+Ot gapda ko'pincha **ega** (**Bola keldi**) yoki **to'ldiruvchi** (**Kitobni o'qidi**) bo'ladi. Kesim ham bo'lishi mumkin: **Otam — shifokor.**
+## 6. Ot qanday o'zgaradi
+Ot **ko'plik** (kitoblar), **egalik** (kitobim), **kelishik** (kitobni, kitobga) qo'shimchalarini oladi.
+E: "O'quvchi" qaysi so'roqqa javob beradi? || Shaxs — kim? || kim?
+E: "Mushuk" qaysi so'roqqa javob beradi? || Hayvon — nima? || nima?
+E: "Do'stlik" qanday ot? || Mavhum ot. || mavhum
+E: "Gulzor" qanday yasalgan? || gul + -zor. || -zor
+E: "Samarqand" qanday ot? || Atoqli ot. || atoqli
+E: "Kitobni o'qidi" gapida ot qaysi bo'lak? || To'ldiruvchi. || to'ldiruvchi
+M: Shaxs, narsa, joyni bildiruvchi so'z turkumi? || ot || sifat || fe'l || son || Ot.
+M: Shaxsni bildiruvchi ot qaysi so'roqqa javob beradi? || kim? || nima? || qanday? || nechta? || Kim?
+M: Hayvon nomi qaysi so'roqqa javob beradi? || nima? || kim? || qanday? || qachon? || Nima?
+M: Joy nomi qaysi so'roqqa javob beradi? || qayer? || kim? || qanday? || nechanchi? || Qayer?
+M: Qaysi so'z "kim?" so'rog'iga javob beradi? || shifokor || mushuk || daraxt || kitob || Shaxs.
+M: Qaysi so'z "nima?" so'rog'iga javob beradi? || it || ona || o'qituvchi || Aziz || Hayvon.
+M: Qaysi so'z atoqli ot? || Zarafshon || daryo || tog' || shahar || Maxsus nom.
+M: Qaysi so'z turdosh ot? || shahar || Buxoro || Lola || Olapar || Umumiy nom.
+M: Qaysi so'z aniq ot? || olma || quvonch || mehr || bilim || Ko'rinadi.
+M: Qaysi so'z mavhum ot? || orzu || stol || daraxt || suv || Tushuncha.
+M: Qaysi qatorda faqat mavhum otlar? || do'stlik, mehr, sabr || stol, olma, suv || it, mushuk, ot || Lola, Aziz, Karim || Tushunchalar.
+M: Qaysi qatorda faqat aniq otlar? || daftar, qalam, ruchka || baxt, quvonch, orzu || bilim, aql, sabr || mehr, sevgi, do'stlik || Ko'rinadi.
+M: "Ishchi" so'zidagi ot yasovchi? || -chi || -i || -shchi || -ishchi || Ish + -chi.
+M: "Yaxshilik" so'zidagi ot yasovchi? || -lik || -ik || -ilik || -k || Yaxshi + -lik.
+M: "Olmazor" so'zidagi ot yasovchi? || -zor || -or || -azor || -r || Olma + -zor.
+M: "Kutubxona" so'zidagi ot yasovchi? || -xona || -ona || -na || -bxona || Kutub + -xona.
+M: "Sinfdosh" so'zidagi ot yasovchi? || -dosh || -osh || -sh || -fdosh || Sinf + -dosh.
+M: "Tilshunos" so'zidagi ot yasovchi? || -shunos || -nos || -unos || -os || Til + -shunos.
+M: Ot gapda ko'pincha qanday bo'lak bo'ladi? || ega yoki to'ldiruvchi || faqat kesim || faqat hol || undalma || Ega.
+M: "Bola keldi" gapida ot qaysi bo'lak? || ega || kesim || to'ldiruvchi || hol || Kim keldi?
+M: "Otam — shifokor" gapida "shifokor" qaysi bo'lak? || kesim || ega || to'ldiruvchi || aniqlovchi || Otam kim?
+M: Qaysi so'z ot emas? || chiroyli || chiroq || chinor || chaqmoq || Sifat.
+M: Qaysi so'z ot emas? || yugurdi || yugurish yo'lagi || yuguruvchi || yo'lak || Fe'l.
+M: Qaysi so'z ot? || bilim || bilan || bilib || bildi || Nima?
+M: Ot qaysi qo'shimchalarni oladi? || ko'plik, egalik, kelishik || faqat zamon || faqat daraja || faqat nisbat || Ot shakllari.
+M: "Vatandosh" so'zining ma'nosi? || bir vatanlik kishi || vatan nomi || vatan bo'ylab || vatansiz || -dosh.
+M: "Oshxona" so'zi qanday ot? || yasama ot || tub ot || atoqli ot || mavhum ot || Osh + -xona.
+M: "Lola" so'zi qachon atoqli ot bo'ladi? || ism bo'lganda || gul bo'lganda || ko'plikda || hech qachon || Lola keldi.
+M: Qaysi so'z yasama ot? || paxtakor || paxta || daryo || kitob || -kor.
+M: Qaysi so'z tub ot? || non || nonvoy || nonushta || nonchi || Yasovchi yo'q.
+O: Shaxs, narsa, joyni bildiruvchi so'z turkumi? || ot || Ot.
+O: Shaxsni bildiruvchi ot qaysi so'roqqa javob beradi? || kim; kim? || Kim?
+O: Narsa va hayvon nomlari qaysi so'roqqa javob beradi? || nima; nima? || Nima?
+O: Joy nomlari qaysi so'roqqa javob beradi? || qayer; qayer?; qayerda; qayerda? || Qayer?
+O: Maxsus nom bo'lgan ot qanday ataladi? || atoqli; atoqli ot || Atoqli ot.
+O: Umumiy nom bo'lgan ot qanday ataladi? || turdosh; turdosh ot || Turdosh ot.
+O: Ko'rib-ushlab bo'lmaydigan tushuncha bildiruvchi ot? || mavhum; mavhum ot || Mavhum ot.
+O: Ko'rish mumkin bo'lgan narsani bildiruvchi ot? || aniq; aniq ot || Aniq ot.
+O: "Ish" so'zidan -chi bilan ot yasang. || ishchi || Ishchi.
+O: "Do'st" so'zidan -lik bilan ot yasang. || do'stlik || Do'stlik.
+O: "Gul" so'zidan -zor bilan ot yasang. || gulzor || Gulzor.
+O: "Osh" so'zidan -xona bilan ot yasang. || oshxona || Oshxona.
+O: "Vatan" so'zidan -dosh bilan ot yasang. || vatandosh || Vatandosh.
+O: "Til" so'zidan -shunos bilan ot yasang. || tilshunos || Tilshunos.
+O: "Sport" so'zidan -chi bilan ot yasang. || sportchi || Sportchi.
+O: "Mushuk" so'zi qaysi so'roqqa javob beradi? || nima; nima? || Nima?
+O: "Quvonch" so'zi aniq yoki mavhum ot? || mavhum || Mavhum.
+O: "Daraxt" so'zi aniq yoki mavhum ot? || aniq || Aniq.
+O: "Bola keldi" gapida ot qaysi bo'lak? || ega || Ega.
+O: "Paxta" so'zidan -kor bilan ot yasang. || paxtakor || Paxtakor.

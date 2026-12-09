@@ -1,0 +1,68 @@
+@id 4-26
+@goal “Graf Monte Kristo”ning 1-qismi (1–243 bet, Birinchi qism): Edmon Dantesning baxtli kuni, unga qarshi fitna, Vilforning xiyonati, If qal'asidagi o'n to'rt yil, abbat Fariya va qochish voqealarini o'rganish.
+@fakt If qal'asi — Marsel yaqinidagi orolda haqiqatda mavjud qal'a; bugun u yerda “**Dantes kamerasi**” va “**Fariya kamerasi**” turistlarga ko'rsatiladi.
+## 1. Marsel. Baxtli kun
+**1815-yil fevral**ida **“Fir'avn”** kemasi **Marsel**ga kirib keladi. Kapitan **Leklerk** yo'lda vafot etgan, kemani yosh **Edmon Dantes** boshqarib kelgan. Kema egasi **Morrel** uni **kapitan** qilmoqchi. Dantes qashshoq **otasi**ni ko'radi va qallig'i — **katalan** qizi **Mersedes** oldiga shoshiladi.
+## 2. Fitna
+Kapitan vasiyati bilan Dantes **Elba orolida** **Napoleon**dan **Parijga xat** olgan edi. Kema hisobchisi **Danglar** (kapitanlik hasadi) va Mersedesni sevgan **Fernan** (rashk) **“Rezerv”** qovoqxonasida **chaqimchi xat** tuzadi; Danglar uni **chap qo'li** bilan yozadi. Mast **Kadruss** jim turadi. Dantes **unashtiruv ziyofati**da hibsga olinadi.
+## 3. Vilfor
+Prokuror o'rinbosari **Vilfor** — o'sha kuni o'zi ham **Rene de Sen-Meran**ga unashtirilgan — Dantesning **aybsizligini** tushunadi. Ammo xat **o'z otasi — bonapartchi Nuartye**ga atalganini bilib, **xatni yoqadi** va Dantesni sudsiz **If qal'asi**ga yuboradi. Napoleonning “**Yuz kuni**”dan so'ng ham Dantes unutiladi; uning **otasi ochlikdan** vafot etadi.
+## 4. 34-raqam va 27-raqam
+Dantes **34-raqamli** kamerada umidsizlikdan **ochlik qilib o'lmoqchi** bo'ladi. Shunda devor ortidan qazish ovozi eshitiladi: **27-raqamli** mahbus — italyan olimi **abbat Fariya**, uni “**telba mahbus**” deyishadi (u inspektorlarga **millionlar** va'da qiladi). Fariya Dantesga **tillar, tarix, fanlar**ni o'rgatadi va **mantiq** bilan uning **dushmanlarini** aniqlab beradi.
+## 5. Xazina va qochish
+Fariya — **kardinal Spada**ning kotibi bo'lgan; u **Monte Kristo oroli**dagi **Spada xazinasi** sirini Dantesga aytadi. Uchinchi **tutqanoq** Fariyani o'ldiradi. Dantes uning jasadi o'rniga **qopga** kiradi. Qal'aning qabristoni — **dengiz**: qop oyog'iga **to'p o'qi** bog'lanib suvga tashlanadi. Dantes qopni pichoq bilan yorib, **Tibulen oroli**ga suzib chiqadi. U **o'n to'rt yil** qamoqda o'tirgan edi.
+E: Dantes boshqarib kelgan kema? || “Fir'avn”. || Fir'avn
+E: Dantesning qallig'i kim? || Mersedes. || Mersedes
+E: Chaqimchi xatni kim yozadi? || Danglar. || Danglar
+E: Dantes qamalgan qal'a? || If qal'asi. || If
+E: Dantes necha yil qamoqda o'tiradi? || O'n to'rt yil. || 14
+M: Roman qachon boshlanadi? || 1815-yil fevral || 1789-yil iyul || 1830-yil may || 1848-yil yanvar || “Yuz kun” arafasi.
+M: “Fir'avn” qaysi portga keladi? || Marsel || Parij || Liverpul || Genuya || Marsel porti.
+M: Yo'lda vafot etgan kapitan? || Leklerk || Morrel || Danglar || Fariya || Kapitan Leklerk.
+M: Kema egasi kim? || Morrel || Danglar || Vilfor || Kadruss || Dantesni kapitan qilmoqchi.
+M: Mersedes qaysi xalqdan? || katalan || italyan || ingliz || grek || Katalan qizi.
+M: Dantes Elba orolida kimdan xat oladi? || Napoleondan || Morreldan || Fariyadan || Vilfordan || Parijga xat.
+M: Danglar Dantesni nega yomon ko'radi? || kapitanlikka hasad qiladi || Mersedesni sevadi || qarzdor || qarindosh || Hasad.
+M: Fernanning sababi? || Mersedesni sevadi || boylik || kapitanlik || qasos || Rashk.
+M: Chaqimchi xat qayerda tuziladi? || “Rezerv” qovoqxonasida || kemada || cherkovda || sudda || Qovoqxona.
+M: Danglar xatni qanday yozadi? || chap qo'li bilan || bosma harflar bilan || Fernanga yozdirib || qon bilan || Xatini tanimasliklari uchun.
+M: Kadruss fitnada qanday rol o'ynaydi? || mast holda jim turadi || xatni yozadi || politsiyaga eltadi || Dantesni ogohlantiradi || Loqaydlik.
+M: Dantes qachon hibsga olinadi? || unashtiruv ziyofatida || kemada || tunda uyda || qochayotganda || Baxtli kun.
+M: Vilfor kim? || prokuror o'rinbosari || kema egasi || abbat || hisobchi || Qirollik prokurorining yordamchisi.
+M: Vilfor kimga unashtirilgan? || Rene de Sen-Meran || Mersedes || Valentina || Gayde || Zodagon qiz.
+M: Xat kimga atalgan edi? || Vilforning otasi Nuartyega || Morrelga || Danglarga || Fernanga || Bonapartchi ota.
+M: Vilfor xatni nima qiladi? || yoqib yuboradi || Dantesga qaytaradi || qirolga yuboradi || yashiradi || Mansabini saqlash uchun.
+M: Dantesning otasi qanday vafot etadi? || ochlikdan || urushda || qamoqda || dengizda || Qayg'u va ochlik.
+M: Dantes kamerasining raqami? || 34 || 27 || 17 || 1 || 34-raqam.
+M: Fariyaning kamerasi raqami? || 27 || 34 || 12 || 100 || 27-raqam.
+M: Fariyani nega “telba” deyishadi? || millionlar va'da qiladi || baqiradi || qochadi || yolg'iz gapiradi || Xazina haqida.
+M: Fariya kim? || italyan olimi, abbat || fransuz zobiti || kontrabandachi || Napoleon generali || Abbat Fariya.
+M: Fariya Dantesga nimalarni o'rgatadi? || tillar, tarix, fanlar || qilichbozlik || qimor || dengizchilik || Ma'rifat.
+M: Fariya mantiq bilan nimani aniqlaydi? || Dantesning dushmanlarini || xazina joyini || qochish yo'lini || Napoleon taqdirini || Haqiqat ochiladi.
+M: Fariya kimning kotibi bo'lgan? || kardinal Spadaning || Napoleonning || Papaning || qirolning || Spada xazinasi.
+M: Xazina qayerda? || Monte Kristo orolida || If qal'asida || Rimda || Marselda || Orol.
+M: Fariyani nima o'ldiradi? || uchinchi tutqanoq || zahar || qorovul || ochlik || Kasallik.
+M: Dantes qanday qochadi? || Fariyaning jasadi o'rniga qopga kirib || tunnel orqali || qorovulni aldab || darchadan || Jasur qaror.
+M: If qal'asining qabristoni nima? || dengiz || qal'a hovlisi || tog' || cherkov || Qopga to'p o'qi bog'lanadi.
+M: Dantes qaysi orolga suzib chiqadi? || Tibulen || Elba || Monte Kristo || Korsika || Tibulen oroli.
+M: Dantes qamoqda necha yil o'tiradi? || 14 || 5 || 20 || 2 || O'n to'rt yil.
+O: Bosh qahramon? || Edmon Dantes; Dantes || Dengizchi.
+O: Kema nomi? || Fir'avn; Faraon || Marselga keladi.
+O: Kema egasi? || Morrel || Dantesning homiysi.
+O: Dantesning qallig'i? || Mersedes || Katalan.
+O: Hasadgo'y hisobchi? || Danglar || Xat yozadi.
+O: Rashkchi raqib? || Fernan || Mersedesni sevadi.
+O: Mast qo'shni? || Kadruss || Jim turadi.
+O: Prokuror o'rinbosari? || Vilfor || Xatni yoqadi.
+O: Vilforning otasi? || Nuartye || Bonapartchi.
+O: Dantes xat olgan orol? || Elba || Napoleon.
+O: Dantes qamalgan qal'a? || If; If qal'asi || Orol qal'asi.
+O: Dantes kamerasi raqami? || 34 || Kamera.
+O: Abbat? || Fariya || 27-raqam.
+O: Fariya kotibi bo'lgan kardinal? || Spada || Xazina.
+O: Xazina oroli? || Monte Kristo || Orol.
+O: Dantes kirib olgan narsa? || qop || Jasad o'rniga.
+O: Qop oyog'iga bog'langan narsa? || to'p o'qi; o'q || Og'irlik.
+O: Dantes suzib chiqqan orol? || Tibulen || Qochish.
+O: Napoleon qaytishidan keyingi davr? || Yuz kun || 1815.
+O: Danglar xatni qaysi qo'li bilan yozadi? || chap || Yashirish.

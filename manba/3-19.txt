@@ -1,0 +1,75 @@
+@id 3-19
+@goal Antonimlar (zid ma'noli so'zlar) va omonimlar (shakli bir, ma'nosi boshqa so'zlar)ni farqlash, ularni ko'p ma'noli so'z va sinonimdan ajratish hamda nutqda qo'llashni o'rganish.
+## 1. Antonimlar
+**Antonimlar** — ma'nosi bir-biriga **zid (qarama-qarshi)** so'zlar: **katta — kichik, issiq — sovuq, kun — tun, kirmoq — chiqmoq, ko'p — oz**.
+Antonimlar bir turkumdan bo'ladi: **yaxshi — yomon** (sifat), **kelmoq — ketmoq** (fe'l), **do'st — dushman** (ot), **erta — kech** (ravish).
+Antonim juftlar maqol va she'rlarda zidlash uchun ko'p ishlatiladi: **Yaxshidan ot qoladi, yomondan dod qoladi.**
+## 2. -siz, be-, no- bilan hosil bo'lgan zidlik
+Ba'zan zid ma'no qo'shimcha bilan hosil bo'ladi: **aqlli — aqlsiz, tanish — notanish, odobli — beodob**. Lekin asl antonimlar alohida so'zlardir: **baland — past**.
+## 3. Omonimlar
+**Omonimlar** — **talaffuzi va yozilishi bir xil**, lekin **ma'nolari butunlay boshqa** so'zlar.
+**Ot** (hayvon) — **ot** (ism) — **ot** (otmoq, fe'l). **Yoz** (fasl) — **yoz** (yozmoq). **Kun** (sutka) — **kun** (quyosh). **Bog'** (meva bog'i) — **bog'** (bog'lamoq). **Tut** (daraxt) — **tut** (ushla). **Soz** (cholg'u) — **soz** (yaxshi, tuzuk). **Qirq** (son) — **qirq** (kesmoq).
+Omonimning ma'nosi faqat **gap ichida** aniq bo'ladi: **Ot chopdi. — Toshni ot!**
+## 4. Omonim va ko'p ma'noli so'z
+**Ko'p ma'noli so'z**ning ma'nolari o'zaro **bog'liq**: **ko'z** (odam ko'zi) — **ko'z** (uzuk ko'zi, buloq ko'zi).
+**Omonim**larning ma'nolari o'zaro **bog'liq emas**: **ot** (hayvon) — **ot** (ism).
+## 5. Antonim va sinonim
+**Sinonim** — ma'nosi yaqin so'zlar (**chiroyli — go'zal**). **Antonim** — ma'nosi zid so'zlar (**chiroyli — xunuk**).
+## 6. Esda tuting
+Zid ma'no — antonim; bir xil shakl, boshqa ma'no — omonim; yaqin ma'no — sinonim.
+E: "Issiq" ning antonimi? || sovuq || sovuq
+E: "Kirmoq" ning antonimi? || chiqmoq || chiqmoq
+E: "Ot chopdi" va "Toshni ot" — "ot" qanday so'zlar? || Omonimlar. || omonim
+E: "Yoz" (fasl) va "yoz" (yozmoq) qanday so'zlar? || Omonimlar. || omonim
+E: "Buloq ko'zi" va "odam ko'zi" — omonimmi? || Yo'q, ko'p ma'noli so'z. || ko'p ma'noli
+E: "Chiroyli — go'zal" qanday juftlik? || Sinonim. || sinonim
+M: Antonimlar qanday so'zlar? || ma'nosi zid so'zlar || ma'nosi yaqin so'zlar || shakli bir xil so'zlar || eskirgan so'zlar || Zid.
+M: Omonimlar qanday so'zlar? || shakli bir, ma'nosi boshqa so'zlar || ma'nosi zid so'zlar || ma'nosi yaqin so'zlar || yangi so'zlar || Shakldosh.
+M: "Katta" ning antonimi? || kichik || ulkan || baland || og'ir || Zid.
+M: "Kun" ning antonimi? || tun || oy || yil || hafta || Zid.
+M: "Ko'p" ning antonimi? || oz || ko'pchilik || bisyor || mo'l || Zid.
+M: "Do'st" ning antonimi? || dushman || o'rtoq || og'ayni || qo'shni || Zid.
+M: "Erta" ning antonimi? || kech || tong || ertalab || tez || Zid.
+M: "Kelmoq" ning antonimi? || ketmoq || yurmoq || kirmoq || turmoq || Zid.
+M: "Baland" ning antonimi? || past || uzun || katta || keng || Zid.
+M: "Yaxshi" ning antonimi? || yomon || durust || a'lo || soz || Zid.
+M: Qaysi juftlik antonim? || issiq — sovuq || chiroyli — go'zal || ot — ot || ko'z — ko'z || Zid.
+M: Qaysi juftlik sinonim? || chiroyli — go'zal || katta — kichik || kun — tun || kirmoq — chiqmoq || Yaqin.
+M: Qaysi juftlik antonim emas? || aqlli — dono || aqlli — aqlsiz || tanish — notanish || baland — past || Dono — sinonim.
+M: Antonim juftlar odatda qaysi turkumdan bo'ladi? || bir turkumdan || turli turkumdan || faqat otdan || faqat fe'ldan || Bir turkum.
+M: "Ot chopdi. Toshni ot!" gaplaridagi "ot" so'zlari? || omonim || antonim || sinonim || ko'p ma'noli || Ma'no bog'liq emas.
+M: "Tut pishdi. Qo'limni tut!" gaplaridagi "tut"? || omonim || antonim || sinonim || ko'p ma'noli || Daraxt va fe'l.
+M: "Bog'da gullar ochildi. Arqonni bog'!" — "bog'"? || omonim || antonim || sinonim || eskirgan || Turli ma'no.
+M: "Soz chaldi. Ishimiz soz." — "soz"? || omonim || sinonim || antonim || neologizm || Cholg'u va yaxshi.
+M: "Odamning ko'zi" va "uzukning ko'zi" — "ko'z"? || ko'p ma'noli so'z || omonim || antonim || sinonim || Ma'no bog'liq.
+M: "Yoz keldi. Xat yoz!" — "yoz"? || omonim || ko'p ma'noli || sinonim || antonim || Fasl va fe'l.
+M: Omonimni ko'p ma'noli so'zdan farqlash belgisi? || ma'nolar o'zaro bog'liq emas || ma'nolar zid || ma'nolar yaqin || yozilishi boshqa || Bog'lanish.
+M: Omonimning ma'nosi qayerda aniq bo'ladi? || gap ichida || alohida so'zda || lug'atsiz hech qachon || faqat yozuvda || Kontekst.
+M: Qaysi maqolda antonim bor? || Yaxshidan ot qoladi, yomondan dod qoladi. || Bilim — baxt kaliti. || Mehnat — rohat. || Til — dil kaliti. || yaxshi — yomon.
+M: Qaysi so'z omonim emas? || kitob || ot || yoz || tut || Bitta ma'no.
+M: "Qirq qo'y. Sochini qirq!" — "qirq"? || omonim || sinonim || antonim || ko'p ma'noli || Son va fe'l.
+M: Qaysi juftlik qo'shimcha bilan hosil bo'lgan zidlik? || odobli — beodob || baland — past || kun — tun || kirmoq — chiqmoq || be-.
+M: Qaysi juftlik asl antonim? || keng — tor || tanish — notanish || aqlli — aqlsiz || suvli — suvsiz || Alohida so'zlar.
+M: "Chiroyli" ning antonimi? || xunuk || go'zal || ko'rkam || suluv || Zid.
+M: "Ochmoq" ning antonimi? || yopmoq || olmoq || bermoq || kirmoq || Zid.
+M: "Tez" ning antonimi? || sekin || chaqqon || erta || kech || Zid.
+O: Ma'nosi zid so'zlar qanday ataladi? || antonim; antonimlar || Antonim.
+O: Shakli bir xil, ma'nosi boshqa so'zlar qanday ataladi? || omonim; omonimlar || Omonim.
+O: "Issiq" so'zining antonimini yozing. || sovuq || sovuq.
+O: "Katta" so'zining antonimini yozing. || kichik || kichik.
+O: "Kun" so'zining antonimini yozing. || tun || tun.
+O: "Kirmoq" so'zining antonimini yozing. || chiqmoq || chiqmoq.
+O: "Do'st" so'zining antonimini yozing. || dushman || dushman.
+O: "Baland" so'zining antonimini yozing. || past || past.
+O: "Erta" so'zining antonimini yozing. || kech || kech.
+O: "Ko'p" so'zining antonimini yozing. || oz || oz.
+O: "Yaxshi" so'zining antonimini yozing. || yomon || yomon.
+O: "Ochmoq" so'zining antonimini yozing. || yopmoq || yopmoq.
+O: "Tanish" so'ziga old qo'shimcha qo'shib zid ma'noli so'z yasang. || notanish || notanish.
+O: "Ot chopdi. Toshni ot!" — "ot" so'zlari qanday ataladi? || omonim; omonimlar || Omonim.
+O: "Odam ko'zi — buloq ko'zi" — "ko'z" qanday so'z? || ko'p ma'noli; ko'p ma'noli so'z || Ko'p ma'noli.
+O: Ma'nosi yaqin so'zlar qanday ataladi? || sinonim; sinonimlar || Sinonim.
+O: "Yoz" so'zining ikki ma'nosidan biri fasl, ikkinchisi qaysi turkum? || fe'l || Fe'l.
+O: "Tut" so'zining bir ma'nosi daraxt. Ikkinchisi qaysi turkum? || fe'l || Fe'l.
+O: "Yaxshidan ot qoladi, yomondan dod qoladi" maqolidagi antonimlardan birini yozing. || yaxshi; yomon; yaxshidan; yomondan || yaxshi — yomon.
+O: "Tez" so'zining antonimini yozing. || sekin || sekin.

@@ -1,0 +1,80 @@
+@id 42
+@goal Ergash gapli qo'shma gapni, bosh va ergash gapni, ergash gaplarning turlarini (ega, kesim, to'ldiruvchi, aniqlovchi, hol ergash gaplar) va bog'lovchi vositalarini, tinish belgilarini bilish.
+## 1. Ergash gapli qo'shma gap
+**Ergash gapli qo'shma gap** — biri ikkinchisiga **tobe** bo'lgan qismlardan tuziladi: **bosh gap** (hokim) va **ergash gap** (tobe).
+**Agar vaqt bo'lsa, kutubxonaga boraman.** — ergash gap: agar vaqt bo'lsa; bosh gap: kutubxonaga boraman.
+Ergash gap bosh gapdagi biror bo'lakni izohlaydi yoki butun bosh gapga bog'lanadi.
+## 2. Bog'lovchi vositalar
+**Ergashtiruvchi bog'lovchilar**: **chunki, shuning uchun, agar, garchi, go'yo, toki, -ki**: **Kelmadi, chunki kasal edi.**
+**Shart, ravishdosh, sifatdosh shakllari**: **-sa, -gach, -guncha, -gani uchun, -gandan keyin**: **Qor yog'gach, havo soviydi.**
+**Nisbiy so'zlar** (so'roq olmoshi — ko'rsatish olmoshi): **kim... u, qayerda... o'sha yerda, qancha... shuncha**: **Kim ko'p o'qisa, u ko'p biladi.**
+**-ki** yuklamasi va **deb** so'zi: **Bildimki, u kelmaydi. Kelar deb kutdim.**
+## 3. Ergash gap turlari (bo'laklar bo'yicha)
+**Ega ergash gap**: **Kim mehnat qilsa, u rohat ko'radi.** (kim?) **Kesim ergash gap**: **Mening orzuim shuki, shifokor bo'lsam.**
+**To'ldiruvchi ergash gap**: **Shuni bilginki, mehnat insonni ulug'laydi.** (nimani?) **Aniqlovchi ergash gap**: **Shunday odam borki, hamma uni hurmat qiladi.** (qanday?)
+## 4. Hol ergash gaplar
+**Payt**: **Quyosh botgach, salqin tushdi.** (qachon?) **O'rin**: **Qayerda suv bo'lsa, o'sha yerda hayot bor.** (qayerda?)
+**Sabab**: **Yo'l yopiq bo'lgani uchun avtobus kechikdi.** / **Ali kelmadi, chunki u kasal edi.** (nega?) **Maqsad**: **Toki xato qilmasin, yaxshi o'qisin.** / **Imtihondan o'tish uchun ko'p o'qidi** (sodda!).
+**Shart**: **Agar yomg'ir yog'sa, uyda qolamiz.** (qanday shartda?) **To'siqsiz**: **Garchi charchagan bo'lsa ham, ishni tugatdi.** (nimaga qaramay?)
+**O'xshatish**: **U shunday gapirdiki, go'yo hamma narsani bilardi.** **Natija**: **Shunday kuldiki, ko'zidan yosh chiqdi.** **Miqdor-daraja**: **Qancha ko'p o'qisang, shuncha ko'p bilasan.**
+## 5. Tinish belgilari
+Ergash gap bosh gapdan **vergul** bilan ajratiladi: **Agar kelsang, boramiz.** **Kelmadi, chunki kasal edi.**
+**-ki** dan keyin vergul: **Bildimki, u to'g'ri.** **deb** bilan bog'langanda vergul qo'yilmaydi: **Keladi deb o'yladim.**
+## 6. Bog'langan va ergash gapli farqi
+Bog'langanda qismlar **teng** (va, ammo, yoki). Ergash gaplida biri **tobe** va bosh gapga so'roq berish mumkin: **Nega kelmadi? — chunki kasal edi.**
+E: "Agar vaqt bo'lsa, boraman" gapida ergash gap? || Agar vaqt bo'lsa — shart ergash gap. || shart
+E: "Kim mehnat qilsa, u rohat ko'radi" qanday ergash gap? || Kim? — ega ergash gap. || ega ergash gap
+E: "Kelmadi, chunki kasal edi" qanday ergash gap? || Nega? — sabab ergash gap. || sabab
+E: "Garchi charchagan bo'lsa ham, ishni tugatdi" qanday ergash gap? || To'siqsiz ergash gap. || to'siqsiz
+E: "Qancha ko'p o'qisang, shuncha ko'p bilasan" qanday ergash gap? || Miqdor-daraja ergash gap. || miqdor-daraja
+E: "Keladi deb o'yladim" gapida vergul kerakmi? || deb bilan — vergul qo'yilmaydi. || yo'q
+M: Biri ikkinchisiga tobe qismlardan tuzilgan qo'shma gap? || ergash gapli qo'shma gap || bog'langan qo'shma gap || bog'lovchisiz qo'shma gap || sodda gap || Bosh va ergash gap.
+M: Ergash gapli qo'shma gapda hokim qism? || bosh gap || ergash gap || kirish gap || ko'chirma gap || Hokim.
+M: Qaysi gap ergash gapli qo'shma gap? || Agar kelsang, birga boramiz. || Sen kelding va biz bordik. || Sen kelding, biz ketdik. || Sen keldingmi? || Shart.
+M: Qaysi bog'lovchi ergashtiruvchi? || chunki || va || ammo || yoki || Sabab.
+M: "Kim ko'p o'qisa, u ko'p biladi" gapida qanday vosita bog'lagan? || nisbiy so'zlar (kim... u) || teng bog'lovchi || ohang || ko'makchi || Kim... u.
+M: "Quyosh botgach, salqin tushdi" qanday ergash gap? || payt || sabab || shart || o'rin || Qachon?
+M: "Qayerda suv bo'lsa, o'sha yerda hayot bor" qanday ergash gap? || o'rin || payt || sabab || shart || Qayerda?
+M: "Yo'l yopiq bo'lgani uchun avtobus kechikdi" qanday ergash gap? || sabab || maqsad || shart || payt || Nega?
+M: "Agar yomg'ir yog'sa, uyda qolamiz" qanday ergash gap? || shart || sabab || payt || to'siqsiz || Agar ... -sa.
+M: "Garchi qiyin bo'lsa ham, chidadi" qanday ergash gap? || to'siqsiz || shart || sabab || payt || Garchi... ham.
+M: "Shunday kuldiki, ko'zidan yosh chiqdi" qanday ergash gap? || natija || sabab || shart || payt || Oqibat.
+M: "Toki xato qilmasin, yaxshi o'qisin" qanday ergash gap? || maqsad || sabab || natija || shart || Toki.
+M: "U shunday gapirdiki, go'yo hamma narsani bilardi" qanday ergash gap? || o'xshatish || sabab || natija || shart || Go'yo.
+M: "Shuni bilginki, mehnat ulug'laydi" qanday ergash gap? || to'ldiruvchi || ega || aniqlovchi || payt || Nimani?
+M: "Shunday odam borki, hamma uni hurmat qiladi" qanday ergash gap? || aniqlovchi || to'ldiruvchi || ega || o'rin || Qanday odam?
+M: "Mening orzuim shuki, shifokor bo'lsam" qanday ergash gap? || kesim || ega || to'ldiruvchi || aniqlovchi || Orzuim nima?
+M: Ergash gap bosh gapdan qaysi belgi bilan ajratiladi? || vergul || nuqta || ikki nuqta || tire || Vergul.
+M: Qaysi gapda tinish belgisi to'g'ri? || Bildimki, u to'g'ri. || Bildimki u to'g'ri. || Bildim, ki u to'g'ri. || Bildimki: u to'g'ri. || -ki dan keyin vergul.
+M: Qaysi gapda tinish belgisi to'g'ri? || Keladi deb o'yladim. || Keladi, deb o'yladim. || Keladi deb, o'yladim. || Keladi: deb o'yladim. || Deb — vergulsiz.
+M: Qaysi gapda tinish belgisi to'g'ri? || Kelmadi, chunki kasal edi. || Kelmadi chunki kasal edi. || Kelmadi chunki, kasal edi. || Kelmadi: chunki kasal edi. || Chunki oldidan vergul.
+M: "Qor yog'gach, havo sovidi" gapida bog'lovchi vosita? || -gach (ravishdosh) || va || chunki || agar || Ravishdosh shakli.
+M: "Imtihondan o'tish uchun ko'p o'qidi" gapi qanday? || sodda gap (maqsad holi) || maqsad ergash gap || bog'langan qo'shma gap || bog'lovchisiz || Bitta kesim.
+M: Qaysi gap bog'langan qo'shma gap (ergash gapli emas)? || Kun isidi va qor eridi. || Kun isigani uchun qor eridi. || Kun isisa, qor eriydi. || Kun isigach, qor eridi. || Teng.
+M: "Qancha... shuncha" qanday vosita? || nisbiy so'zlar || teng bog'lovchi || yuklama || ko'makchi || Juft nisbiy so'z.
+M: Qaysi gapda sabab ergash gap bor? || Ukam charchagani uchun onam uni erta yotqizdi. || Ukam charchasa, onam uni erta yotqizadi. || Ukam charchagach, onam uni yotqizdi. || Garchi ukam charchagan bo'lsa ham, onam uni yotqizmadi. || Nega?
+M: Qaysi gapda shart ergash gap bor? || Mehnat qilsang, natija bo'ladi. || Mehnat qilgani uchun natija bo'ldi. || Mehnat qildi va natija bo'ldi. || Mehnat qildi, natija bo'ldi. || -sa.
+M: Qaysi gapda payt ergash gap bor? || Dars tugagach, uyga ketdik. || Dars tugamagani uchun kutdik. || Agar dars tugasa, ketamiz. || Garchi dars tugagan bo'lsa ham, qoldik. || Qachon?
+M: Ergash gapli qo'shma gapda ergash gapga qayerdan so'roq beriladi? || bosh gapdan || ergash gapdan || egadan || kesimdan || Hokimdan.
+M: Qaysi ergashtiruvchi bog'lovchi to'siqsiz ma'noda? || garchi || chunki || agar || toki || Garchi... ham.
+M: "Bola shunday tez yugurdiki, hamma hayron qoldi" qanday ergash gap? || natija || sabab || payt || shart || Oqibat.
+O: Bosh va ergash gapdan tuzilgan qo'shma gap? || ergash gapli qo'shma gap; ergash gapli || Ergash gapli qo'shma gap.
+O: Ergash gapli qo'shma gapdagi hokim qism? || bosh gap || Bosh gap.
+O: Ergash gapli qo'shma gapdagi tobe qism? || ergash gap || Ergash gap.
+O: Sabab ergash gapni bog'lovchi bog'lovchini yozing. || chunki; negaki; sababki || Chunki.
+O: Shart ergash gapni bog'lovchi bog'lovchini yozing. || agar; basharti; mabodo || Agar.
+O: To'siqsiz ergash gapni bog'lovchi bog'lovchini yozing. || garchi || Garchi.
+O: O'xshatish ergash gapni bog'lovchi bog'lovchini yozing. || go'yo; go'yoki; xuddi || Go'yo.
+O: "Quyosh botgach, salqin tushdi" qanday ergash gap? || payt; payt ergash gap || Payt.
+O: "Agar yomg'ir yog'sa, qolamiz" qanday ergash gap? || shart; shart ergash gap || Shart.
+O: "Kelmadi, chunki kasal edi" qanday ergash gap? || sabab; sabab ergash gap || Sabab.
+O: "Garchi charchagan bo'lsa ham, ishladi" qanday ergash gap? || to'siqsiz; to'siqsiz ergash gap || To'siqsiz.
+O: "Kim mehnat qilsa, u rohat ko'radi" qanday ergash gap? || ega; ega ergash gap || Ega ergash gap.
+O: "Qayerda suv bo'lsa, o'sha yerda hayot bor" qanday ergash gap? || o'rin; o'rin ergash gap || O'rin.
+O: "Qancha o'qisang, shuncha bilasan" qanday ergash gap? || miqdor-daraja; miqdor; daraja || Miqdor-daraja.
+O: Ergash gap bosh gapdan qaysi belgi bilan ajratiladi? || vergul || Vergul.
+O: "Keladi deb o'yladim" gapida vergul qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "-ki" yuklamasidan keyin qaysi belgi qo'yiladi? || vergul || Vergul.
+O: "Kim... u" kabi juft so'zlar qanday ataladi? || nisbiy so'zlar; nisbiy so'z || Nisbiy so'zlar.
+O: "Shunday kuldiki, yosh chiqdi" qanday ergash gap? || natija; natija ergash gap || Natija.
+O: "Toki xato qilmasin, yaxshi o'qisin" qanday ergash gap? || maqsad; maqsad ergash gap || Maqsad.

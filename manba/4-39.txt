@@ -1,0 +1,72 @@
+@id 4-39
+@goal Abdulla Qahhorning “Anor” hikoyasi: Turobjon va xotini obrazlari, qashshoqlik fojiasi, badiiy detal va psixologik tasvir, hikoya g'oyasini o'rganish.
+@fakt Abdulla Qahhor Chexov hikoyalarini o'zbek tiliga tarjima qilgan — “Semiz va ozg'in” ham uning tarjimasida o'qiladi.
+## 1. Asar haqida
+**“Anor”** — **Abdulla Qahhor**ning (1907–1968) **hikoyasi** (**1936**). Sarlavha ostida “**(O'tmishdan)**” izohi bor — voqea **inqilobdan oldingi** davr hayotidan.
+Hikoya **epigraf** bilan boshlanadi: “**Uylar to'la non, och-nahorim, bolam, / Ariqlar to'la suv, tashnai zorim, bolam.**” — mo'l-ko'lchilik ichida **muhtoj** qolgan odam dardi.
+Abdulla Qahhor — o'zbek **hikoyachiligining ustasi**; uning uslubi — **ixcham**, har bir **detal** ma'noli, gap ostida **chuqur ma'no** (**qisqalik — iste'dodning singlisi** tamoyili).
+## 2. Syujet
+**Turobjon** — kambag'al **mardikor**, xo'jayinga **suv tashib, o'tin yorib, o't yoqib** oyiga **o'n sakkiz tanga** topadi. Xotini **homilador** (**boshqorong'i**), **anor**ga **bo'yi qo'ygan**.
+Turobjon hovliqib kirib kelayotib **yangi yaktagi**ning yengini **eshik zulfiniga** ilib yirtadi. Xotini tugunchaga yugurib, **jo'xori tuyayotgan kelisopni** tashlaydi — jo'xori to'kiladi. Tugunchada anor emas — **asalari uyasi** (xo'jayinga sovg'a qilingan asaldan so'rab olgan). Xotin yig'laydi: “**Odamlarday gulutaga, tuzga, kesakka boshqorong'i bo'lsam-chi!**”
+Janjal avjiga chiqadi: Turobjon “**Jigarlaring ezilib ketsin!**” deydi; keyin xotinning “**O'ynashim olib kelgan edi!**” degan alamli gapidan so'ng uni **tepib** yuboradi va uydan chiqib ketadi.
+## 3. Yakun
+Kechasi **Mullajon qozi**ning bog'ida **beshik to'yi**, **mushak** otilmoqda. Turobjon bitta mushak narxini hisoblaydi: “**Bitta mushak uch miri...**” — boylar havoga sovurgan pul kambag'alning bir oylik mehnatidan ko'p.
+Xo'roz qichqirganda Turobjon **bir choyshab anor** orqalab kirib keladi, tugunni tashlaydi — anorlar **yumalab ketadi**. Uning rangi **oppoq**, vujudi **titraydi**. Xotin: “**Qayoqqa bordingiz? Nima qildingiz?**” — Turobjon **javob bermaydi**. Hikoya shu **ochiq yakun** bilan tugaydi: halol odamni **qashshoqlik o'g'rilikka** majbur qilgan.
+## 4. Badiiyat va g'oya
+**Detallar**: **yirtilgan yaktak** (qashshoqlik), **oqsoq mushuk** (Turobjon jahli), **zang bosgan qozondagi go'ja**, **pixillab yonayotgan chiroq va parvona**. **Psixologik tasvir**: er-xotin bir-birini sevadi, ammo **muhtojlik** ularni bir-biriga achchiq gapirishga majbur qiladi.
+G'oya: **ijtimoiy tengsizlik** — boylar mushakka pul sovurgan bir paytda kambag'al bir dona anorga zor; **qashshoqlik insonni xo'rlaydi** va jinoyatga itaradi.
+E: Hikoya muallifi? || Abdulla Qahhor. || Abdulla Qahhor
+E: Bosh qahramon? || Turobjon. || Turobjon
+E: Xotini nimaga bo'yi qo'ygan? || Anorga. || anor
+E: Turobjon tugunchada nima keltiradi? || Asalari uyasi (asal). || asal
+E: Hikoya yili? || 1936. || 1936
+M: “Anor” hikoyasining muallifi kim? || Abdulla Qahhor || G'afur G'ulom || Oybek || Cho'lpon || Abdulla Qahhor, 1936.
+M: Hikoya qachon yozilgan? || 1936-yilda || 1926-yilda || 1946-yilda || 1956-yilda || 1936.
+M: Sarlavha ostidagi izoh qanday? || “O'tmishdan” || “Voqeiy hikoya” || “Ertak” || “Hajviya” || Inqilobdan oldingi hayot.
+M: Hikoya epigrafi qaysi? || “Uylar to'la non, och-nahorim, bolam” || “Otning o'limi itning bayrami” || “Bechora chora istar” || “Rost bilan yolg'onning o'rtasi to'rt enlik” || Mo'l-ko'lchilikdagi muhtojlik.
+M: Bosh qahramon kim? || Turobjon || Mullajon qozi || Erkaboy || Shokirxo'ja || Kambag'al mardikor.
+M: Turobjon oyiga qancha pul topadi? || O'n sakkiz tanga || Yuz tanga || Bir so'm || Uch miri || Suv tashib, o'tin yorib.
+M: Turobjonning xotini qanday holatda? || Homilador (boshqorong'i) || Kasal || Keksa || Yosh qiz || Anorga bo'yi qo'ygan.
+M: Turobjon hovliqib kirayotganda nima bo'ladi? || Yangi yaktagining yengi zulfinga ilinib yirtiladi || Yiqiladi || Tugunchasi tushib ketadi || Mushuk tirnaydi || Uning shashti qaytadi.
+M: Xotin tugunchaga yugurganda qo'lidagi nimani tashlaydi? || Kelisopni || Supurgini || Choynakni || Ignani || Jo'xori to'kiladi.
+M: Tugunchada nima bor edi? || Asalari uyasi (asal) || Anor || Non || Qand || Xo'jayindan so'rab olgan asal.
+M: Xotin “odamlarday” nimaga boshqorong'i bo'lishni istaydi? || Gulutaga, tuzga, kesakka || Oltinga || Kiyimga || Shirinlikka || Arzon narsalarga.
+M: Turobjon jahl ustida xotiniga qaysi og'ir gapni aytadi? || “Jigarlaring ezilib ketsin!” || “Ketaver!” || “Seni sevmayman” || “Onangnikiga bor” || Bu gap xotinga qattiq botadi.
+M: Turobjonning jahli chiqqanda ko'ziga nima ko'rinadi? || Oqsoq mushuk || Anor || Chiroq || Parvona || Mushuk yirtiq yengni eslatadi.
+M: Xotin Turobjonni eng qattiq ranjitgan gap? || “O'ynashim olib kelgan edi!” || “Siz yalqovsiz” || “Pulingiz yo'q” || “Asal kerak emas” || Alam ustidagi gap.
+M: Shu gapdan keyin Turobjon nima qiladi? || Xotinini tepib, uydan chiqib ketadi || Kechirim so'raydi || Uxlab qoladi || Yig'laydi || Ko'cha eshigi ochilib yopiladi.
+M: Kechasi kimning bog'ida mushak otiladi? || Mullajon qozining || Shokirxo'janing || Erkaboyning || Xo'jayinning || Beshik to'yi.
+M: Mullajon qozi qanday to'y qilgan? || Beshik to'yi || Nikoh to'yi || Sunnat to'yi || Kumush to'y || Shahardan to'ralar ham kelgan.
+M: “Bitta mushak uch miri” — Turobjon bu hisob bilan nimani anglaydi? || Boylar havoga sovurgan pul kambag'al mehnatidan ko'p || Mushak arzon || Mushak sotish foydali || To'y kambag'al uchun || Ijtimoiy tengsizlik.
+M: Turobjon qachon qaytib keladi? || Xo'roz qichqirganda || Ertalab tushda || Uch kundan keyin || Kechqurun || Tong oldi.
+M: Turobjon nimani olib keladi? || Bir choyshab anor || Bitta anor || Asal || Pul || Anorlar yumalab ketadi.
+M: Qaytgan Turobjon qanday ahvolda? || Rangi oppoq, vujudi titraydi || Xursand, kulib || Mast || Yarador, qonga belangan || U javob bermaydi.
+M: Hikoyaning yakuni qanday? || Ochiq yakun: Turobjon javob bermaydi || Turobjon qamaladi || Xotin uni haydaydi || Anor qaytariladi || O'quvchi o'zi tushunadi.
+M: Hikoyaning asosiy g'oyasi qaysi? || Qashshoqlik insonni xo'rlaydi, ijtimoiy tengsizlik || Er-xotin janjali yaxshi || Asal anordan foydali || Boylik mehnat bilan topiladi || Halol odam o'g'rilikka majbur bo'ladi.
+M: Yirtilgan yaktak detali nimani ifodalaydi? || Qashshoqlikni || Bayramni || Boylikni || Ilmni || Yangi kiyim ham Turobjon uchun qimmat.
+M: Abdulla Qahhor uslubiga xos xususiyat? || Ixchamlik, ma'noli detal || Uzun ta'riflar || She'riy til || Fantastika || Qisqalik — iste'dodning singlisi.
+M: Turobjon umrida asalni necha marta yegan? || Bir marta || Hech qachon || Har kuni || Ko'p marta || Qandolatchining qozonidagi jo'jani yalagan.
+M: Er-xotin bir-birini sevadimi? || Ha, lekin muhtojlik ularni achchiq gapirishga majbur qiladi || Yo'q, ular dushman || Faqat xotin sevadi || Faqat er sevadi || Psixologik tasvir.
+M: Chiroq atrofida aylanayotgan parvona detali qanday vazifada? || Ruhiy holatni, sukunatni kuchaytiradi || Hazil uchun || Tarixiy ma'lumot || Bo'sh detal || Kayfiyat yaratadi.
+M: “Boshqorong'i” so'zining ma'nosi? || Homiladorlikdagi ko'ngil tusashi || Bosh og'rig'i || Qorong'ilik || Uyqu || Ma'lum narsaga bo'yi qo'yish.
+M: Abdulla Qahhorning yana bir hikoyasi? || “O'g'ri” || “Mening o'g'rigina bolam” || “Muzqaymoq” || “Puankare” || “O'g'ri”, “Bemor”, “Dahshat”.
+O: Hikoya muallifining ismi va familiyasini yozing. || Abdulla Qahhor; Qahhor || Abdulla Qahhor.
+O: Hikoya yozilgan yil? || 1936 || 1936.
+O: Bosh qahramon ismi? || Turobjon || Turobjon.
+O: Xotini nimaga bo'yi qo'ygan? || anor; anorga || Anorga.
+O: Turobjon tugunchada nima keltiradi? || asal; asalari uyasi || Asal (asalari uyasi).
+O: Turobjonning oylik daromadi: necha tanga? (raqamda) || 18; o'n sakkiz || 18.
+O: Sarlavha ostidagi izoh: “(O'...)” || O'tmishdan || “O'tmishdan”.
+O: Turobjonning yirtilgan kiyimi? || yaktak || Yaktak.
+O: Xotin jo'xori tuyayotgan asbob? || kelisop; keli || Kelisop.
+O: Jahl ustida ko'ziga ko'rinadigan hayvon? (ikki so'z) || oqsoq mushuk; mushuk || Oqsoq mushuk.
+O: Kechasi bog'ida to'y bo'layotgan kishi? || Mullajon qozi; Mullajon || Mullajon qozi.
+O: Mullajon qozi qanday to'y qilgan? (ikki so'z) || beshik to'yi || Beshik to'yi.
+O: To'yda osmonga nima otiladi? || mushak || Mushak.
+O: Bitta mushak narxi: “uch ...” || miri || Uch miri.
+O: Turobjon olib kelgan anor nimaga o'ralgan edi? || choyshab; choyshabga || Choyshab.
+O: Turobjon qachon qaytadi? (qaysi qush qichqirganda) || xo'roz || Xo'roz qichqirganda.
+O: Xotinning so'nggi savoli: “Qayoqqa bordingiz? Nima ...?” || qildingiz || “Nima qildingiz?”
+O: Turobjon bu savolga nima qiladi? (ikki so'z) || javob bermaydi; indamaydi || Javob bermaydi.
+O: Hikoya qaysi muammoni ko'taradi? (ikki so'z) || ijtimoiy tengsizlik; qashshoqlik; kambag'allik || Ijtimoiy tengsizlik.
+O: Homiladorlikdagi ko'ngil tusashi qanday ataladi? || boshqorong'i; boshqorong'ilik || Boshqorong'i.

@@ -1,0 +1,68 @@
+@id 4-12
+@goal “Otamdan qolgan dalalar”ning 2-qismi (75–168 bet, 6–10-boblar): paxta rejasi, “Ideologiya” va kino suratga olish, Dehqonqulning qamalishi, tergovchi Ivan Ivanovich, sayyor sud va romanning g'oyaviy yakunini o'rganish.
+@fakt Roman finalida muallifning o'zi chavandozlar bilan **ko'pkari**ga yo'l oladi — yozuvchi Tog'ay Murod Surxondaryoning **Denov** tumanida tug'ilgan.
+## 1. Paxta rejasi va mukofotlar
+6-bobda ilg'orlarga **mototsikl** mukofot qilinadi. Egat boshidagi paxtani **mashina** kesib ketadi; dalada **hovuz** qaziladi. Dehqonqul yer bilan tirik inson kabi gaplashadi.
+## 2. “Ideologiya” va oqtuproq
+**Oqtuproq** yer — **o'yinchi qizlar**ga qiyoslanadi: “**qut-barakot bo'lmaydi**”. **Ideologiya** **Oktyabr inqilobi** haqida nutq so'zlaydi. Dalada **olov** buzoqni quvadi. Ona tom ustidagi **beshik** haqida so'raydi: “**Endi beshik nima kerak**”.
+## 3. Subtropik bog' va kino
+**10-farzand** uchun **12 so'm 50 tiyin** nafaqa. **Subtropik bog'** (**xurmo**) paxta dalalariga qiyoslanadi. **Masqovchi** mehmonlarga qo'y so'yiladi. Kino guruhi va rejissyor **“Jingalasoch”**: “**Vot, sovetskiy dehqon!**” **Xursandoy** va **Norg'uloy** “**Paxta ishqi**” qo'shig'ini kuylaydi. Rais birinchi terimda **qo'y** va'da qiladi.
+## 4. Qamoq va tergov
+Kechasi **qo'y** bahonasida Dehqonqul **hibsga** olinadi. Tergovchi — **Ivan Ivanovich**; Dehqonqul (**Jamoliddinov**) urib, “**yotqizib tepdilar**”. Tergovchi: “**bu yerda Xudo ham men, payg'ambar ham men**”. Gektaridan **50 sentner** reja. Qamoqdagi **Qahramon Onalar**: **Saidova** (12 farzand), **Doliyeva** (11), **Matg'omova** (11), **Alimova** (9).
+## 5. Sayyor sud va final
+**Sayyor sud** — **Denov paxta zavodi** madaniyat saroyida. Sudlanuvchi — **Jamoliddinov Dehqonqul Aqrabovich**; unga **oxirgi so'z** beriladi: “**Men... dalalarimni deya qaytib kelaman!**” U **sho'rtuproq**, **qumloq**, **oqtuproq** yerlarga nima ekishni sanaydi. **Oltinsoy tumani**, rais **Toshboyev**, **Aliqulov brigadasi**. G'oya: paxta yakkahokimligi va mustabid tuzum dehqonni o'z yeridan, qadr-qimmatidan mahrum qiladi, lekin uning **yerga muhabbati** so'nmaydi.
+E: Ilg'orlarga qanday mukofot beriladi? || Mototsikl. || mototsikl
+E: Tergovchining ismi kim? || Ivan Ivanovich. || Ivan Ivanovich
+E: Dehqonqul qanday bahona bilan qamaladi? || Qo'y bahonasida. || qo'y
+E: Sud qayerda bo'ladi? || Denov paxta zavodi madaniyat saroyida. || Denov
+E: Oxirgi so'zda Dehqonqul nima deydi? || “Dalalarimni deya qaytib kelaman!” || qaytib kelaman
+M: 6-bobda ilg'orlarga qanday mukofot beriladi? || mototsikl || avtomobil || qo'y || orden || Mototsikl.
+M: Egat boshidagi paxtani nima kesib ketadi? || mashina || chorva || suv || dehqonlar || Texnika va reja.
+M: 6-bobda dalada nima qaziladi? || hovuz || quduq || ariq || zovur || Hovuz qazish.
+M: Oqtuproq yer nimaga qiyoslanadi? || o'yinchi qizlarga || onaga || cho'lga || tog'ga || “Qut-barakot bo'lmaydi.”
+M: Ideologiya qaysi voqea haqida nutq so'zlaydi? || Oktyabr inqilobi || Ikkinchi jahon urushi || paxta bayrami || Lenin tavalludi || Oktyabr inqilobi.
+M: Dalada olov kimni quvadi? || buzoqni || Dehqonqulni || raisni || itni || Yong'in sahnasi.
+M: Ona tomdagi qaysi buyum haqida so'raydi? || beshik || sandiq || ketmon || so'ri || “Endi beshik nima kerak.”
+M: 10-farzand uchun qancha nafaqa beriladi? || 12 so'm 50 tiyin || 100 so'm || 5 so'm || 50 so'm || Kinoya: arzimas pul.
+M: Subtropik bog'da nima o'stiriladi? || xurmo || paxta || olma || uzum || Xurmo bog'i.
+M: Masqovchi mehmonlarga nima qilinadi? || qo'y so'yiladi || ziyofat bekor qilinadi || paxta sovg'a qilinadi || dala ko'rsatilmaydi || Mehmonnavozlik va laganbardorlik.
+M: Kino rejissyorining laqabi? || Jingalasoch || Ideologiya || Sokol || Sadist || “Jingalasoch.”
+M: Rejissyorning hayqirig'i? || “Vot, sovetskiy dehqon!” || “Molodets!” || “Davay!” || “Stop!” || Soxta obraz.
+M: “Paxta ishqi”ni kimlar kuylaydi? || Xursandoy va Norg'uloy || Ibodin va Ziyod || Saidova va Alimova || Toshboyev va Aliqulov || Qo'shiqchilar.
+M: Rais birinchi terimda nima va'da qiladi? || qo'y || mototsikl || pul || uy || Va'da keyin tuzoqqa aylanadi.
+M: Dehqonqul qanday bahonada hibsga olinadi? || qo'y bahonasida || paxta o'g'irlikda || bosmachilikda || urushda || Kechasi olib ketiladi.
+M: Tergovchi kim? || Ivan Ivanovich || Chanishev || Kayshovskiy || Skobelev || Tergovchi Ivan Ivanovich.
+M: Dehqonqulning familiyasi? || Jamoliddinov || Aqrabov || Toshboyev || Aliqulov || Bobosi Jamoliddin nomidan.
+M: Tergovchi o'zini kim deb ataydi? || Xudo ham, payg'ambar ham || sudya || rais || ota || “Bu yerda Xudo ham men, payg'ambar ham men.”
+M: Tergovda Dehqonqulga nima qilinadi? || yotqizib tepiladi || mukofotlanadi || ozod qilinadi || qo'y beriladi || Zo'ravonlik.
+M: Gektaridan necha sentner reja? || 50 || 10 || 100 || 25 || 50 sentner.
+M: Qamalgan Qahramon Ona Saidovaning nechta farzandi bor? || 12 || 9 || 11 || 5 || 12 farzand.
+M: 9 farzandli qamalgan Qahramon Ona? || Alimova || Saidova || Doliyeva || Matg'omova || Alimova.
+M: Sud turi qanday? || sayyor sud || harbiy tribunal || oliy sud || xalq kengashi || Sayyor sud.
+M: Sud qayerda o'tadi? || Denov paxta zavodi madaniyat saroyida || Toshkentda || maktabda || dalada || Ko'rgazmali sud.
+M: Sudlanuvchining otasining ismi? || Aqrab || Jamoliddin || Ibodin || Ivan || Dehqonqul Aqrabovich.
+M: Oxirgi so'zda Dehqonqul nimani aytadi? || dalalarimni deya qaytib kelaman || meni kechiring || men aybsizman || meni oting || Yerga sadoqat.
+M: Dehqonqul oxirgi so'zda qaysi yerlarni sanaydi? || sho'rtuproq, qumloq, oqtuproq || tog', cho'l, dengiz || bog', tok, poliz || Toshkent, Denov, Termiz || Har yerga mos ekin.
+M: Finalda muallif qayerga boradi? || ko'pkariga || sudga || Moskvaga || maktabga || Chavandozlar bilan.
+M: Romanda tilga olingan tuman? || Oltinsoy || Qumqo'rg'on || Sherobod || Boysun || Oltinsoy tumani.
+M: Romanning asosiy g'oyasi? || paxta yakkahokimligi dehqonni yerdan begonalashtiradi || urush qahramonligi || shahar hayoti || sevgi uchburchagi || Dehqon fojiasi.
+O: Ilg'orlarga beriladigan mukofot? || mototsikl || 6-bob.
+O: Ideologiya qaysi inqilob haqida gapiradi? || Oktyabr; Oktyabr inqilobi || Nutq.
+O: Oqtuproq qanday yerga o'xshatiladi? || o'yinchi qizlar; o'yinchi qizlarga || Qut-barakot yo'q.
+O: Ona tomdagi qaysi buyumni so'raydi? || beshik || “Endi beshik nima kerak.”
+O: 10-farzand uchun nafaqa necha so'm? || 12 so'm 50 tiyin; 12,5 || Kinoya.
+O: Subtropik bog'da o'sadigan meva? || xurmo || Subtropik.
+O: Rejissyor laqabi? || Jingalasoch || Kino guruhi.
+O: Kinodagi qo'shiq nomi? || Paxta ishqi || Xursandoy va Norg'uloy.
+O: Dehqonqul qaysi hayvon bahonasida qamaladi? || qo'y || Kechasi.
+O: Tergovchi ismi? || Ivan Ivanovich || Tergov.
+O: Dehqonqulning familiyasi? || Jamoliddinov || Bobosi nomidan.
+O: Tergovchi “bu yerda Xudo ham men, ... ham men” deydi. || payg'ambar || Zo'ravonlik ramzi.
+O: Gektaridan necha sentner reja? || 50 || 50 sentner.
+O: 12 farzandli qamalgan Qahramon Ona? || Saidova || 12 farzand.
+O: Sud turi? || sayyor sud; sayyor || Ko'rgazmali.
+O: Sud qaysi shahar zavodida o'tadi? || Denov || Denov paxta zavodi.
+O: Dehqonqulning otasining ismi? || Aqrab; Aqrabovich || Aqrabovich.
+O: Oxirgi so'zdagi asosiy so'z: “...dalalarimni deya qaytib ...!” || kelaman || Yerga sadoqat.
+O: Finalda muallif chavandozlar bilan qayerga boradi? || ko'pkari; kopkari; ko'pkariga || Milliy o'yin.
+O: Romandagi tuman raisi? || Toshboyev || Oltinsoy.

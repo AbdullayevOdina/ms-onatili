@@ -1,0 +1,76 @@
+@id 5-13
+@goal Qofiya, raviy va radif tushunchalari, qofiyalanish tartiblari (juft, kesishgan, halqa, aaba) va to'liq hamda to'liqsiz qofiyani aniqlashni o'rganish.
+@fakt “Radif” arabcha so'z bo'lib, **“orqadan ergashuvchi”** degan ma'noni beradi.
+## 1. Qofiya
+**Qofiya** — misralar oxirida keladigan **ohangdosh so'zlar**: **bahor — diyor, yurak — kerak, gul — bulbul**. Qofiya she'rga **musiqiylik** beradi va misralarni bir-biriga bog'laydi.
+## 2. Raviy
+**Raviy** — qofiyadosh so'zlardagi **asosiy, tayanch tovush** (odatda oxirgi takrorlanuvchi tovush). Masalan: **bahor — diyor** qofiyasida raviy — **r**; **yurak — kerak**da — **k**.
+## 3. Radif
+**Radif** — qofiyadan **keyin** har misra (yoki bayt) oxirida **aynan takrorlanadigan** so'z yoki so'zlar. Masalan:
+**Yuragimda bahor bordur,**
+**Ko'zlarimda diyor bordur.**
+Bu yerda **bahor — diyor** — qofiya, **bordur** — radif, **r** — raviy.
+Radif ko'proq **g'azal**da uchraydi.
+## 4. Qofiyalanish tartiblari
+**Juft (yonma-yon)**: **a-a-b-b**. **Kesishgan (aralash)**: **a-b-a-b**. **Halqa (o'rama)**: **a-b-b-a**. **Ruboiy/tuyuq tartibi**: **a-a-b-a**. **G'azal tartibi**: **a-a, b-a, v-a...** **Masnaviy**: **a-a, b-b, v-v**.
+## 5. To'liq va to'liqsiz qofiya
+**To'liq qofiya** — ohangdosh qismdagi tovushlar ko'p mos keladi: **kerak — yurak**.
+**To'liqsiz qofiya** — faqat ayrim tovushlar mos keladi: **ko'k — yo'q** (unlilar mos, undoshlar farqli).
+## 6. Esda tuting
+Qofiya — ohangdosh so'z; raviy — tayanch tovush; radif — qofiyadan keyin takrorlanadigan so'z. Radif **qofiyadan keyin** keladi.
+E: Misra oxiridagi ohangdosh so'zlar? || Qofiya. || qofiya
+E: Qofiyadan keyin takrorlanadigan so'z? || Radif. || radif
+E: Qofiyadagi tayanch tovush? || Raviy. || raviy
+E: “bahor — diyor” qofiyasida raviy? || r || r
+E: a-b-a-b qofiyalanish? || Kesishgan. || kesishgan
+E: a-a-b-b qofiyalanish? || Juft. || juft
+M: Misralar oxiridagi ohangdosh so'zlar? || qofiya || radif || raviy || turoq || Qofiya.
+M: Qofiyadan keyin aynan takrorlanadigan so'z? || radif || raviy || qofiya || rukn || Radif.
+M: Qofiyadagi asosiy, tayanch tovush? || raviy || radif || hijo || turoq || Raviy.
+M: Radif qofiyaga nisbatan qayerda keladi? || qofiyadan keyin || qofiyadan oldin || misra boshida || bayt o'rtasida || Keyin.
+M: “bahor — diyor” qofiyasining raviysi? || r || o || h || d || Oxirgi tayanch.
+M: “yurak — kerak” qofiyasining raviysi? || k || r || a || y || K.
+M: “Yuragimda bahor bordur, Ko'zlarimda diyor bordur” — radif? || bordur || bahor || diyor || yuragimda || Takror.
+M: “Yuragimda bahor bordur, Ko'zlarimda diyor bordur” — qofiya? || bahor — diyor || bordur — bordur || yuragimda — ko'zlarimda || r — r || Ohangdosh.
+M: Radif ko'proq qaysi janrda uchraydi? || g'azal || roman || masal || komediya || G'azal.
+M: Juft qofiyalanish? || a-a-b-b || a-b-a-b || a-b-b-a || a-a-b-a || Yonma-yon.
+M: Kesishgan qofiyalanish? || a-b-a-b || a-a-b-b || a-b-b-a || a-a-a-a || Aralash.
+M: Halqa (o'rama) qofiyalanish? || a-b-b-a || a-b-a-b || a-a-b-b || a-a-b-a || O'rama.
+M: Ruboiy va tuyuqning qofiyalanishi? || a-a-b-a || a-b-a-b || a-b-b-a || a-a-b-b || To'rtlik.
+M: G'azalning qofiyalanishi? || a-a, b-a, v-a || a-a, b-b, v-v || a-b, a-b || a-b-b-a || G'azal.
+M: Masnaviyning qofiyalanishi? || a-a, b-b, v-v || a-a, b-a, v-a || a-b-a-b || a-b-b-a || Doston.
+M: Qofiya she'rga nima beradi? || musiqiylik, ohangdorlik || hajm || nasriylik || ilmiylik || Ohang.
+M: Qaysi juftlik qofiyadosh? || kerak — yurak || kitob — daftar || tog' — dengiz || olma — nok || Ohangdosh.
+M: Qaysi juftlik qofiyadosh? || bola — lola || ota — ona || uy — tom || yo'l — ko'prik || -ola.
+M: Qaysi juftlik qofiyadosh emas? || kitob — qalam || gul — bulbul || yurak — kerak || bahor — diyor || Ohangdosh emas.
+M: Radif qanday bo'ladi? || aynan takrorlanadi || har safar o'zgaradi || faqat bir marta keladi || misra boshida keladi || Aynan.
+M: To'liq qofiya? || ohangdosh qismdagi tovushlar ko'p mos keladi || faqat bitta tovush mos || hech tovush mos emas || radif bilan bir xil || To'liq.
+M: Qaysi tushuncha qofiyaga bog'liq emas? || turoq || raviy || radif || qofiyalanish || Turoq — barmoq.
+M: Misra oxirida “-dir, -dir, -dir” aynan takrorlansa, bu? || radif || qofiya || raviy || rukn || Takror.
+M: “gul — bulbul” qofiyasining raviysi? || l || g || b || u || L.
+M: Har ikki misrasi qofiyalanadigan g'azal bayti? || matla' || maqta' || radif || fard || Matla'.
+M: a-b-a-b tartibidagi to'rtlikda 1- va 3-misralar? || qofiyadosh || radifli || qofiyasiz || bir xil || a — a.
+M: a-a-b-b tartibida qaysi misralar qofiyadosh? || 1–2 va 3–4 || 1–3 va 2–4 || 1–4 va 2–3 || faqat 1–2 || Juft.
+M: a-b-b-a tartibida qaysi misralar qofiyadosh? || 1–4 va 2–3 || 1–2 va 3–4 || 1–3 va 2–4 || faqat 2–3 || Halqa.
+M: Qofiyalanmaydigan misra harfi bilan qanday belgilanadi (a-a-b-a da)? || b || a || v || g || 3-misra.
+M: Radifli g'azalda qofiya qayerda turadi? || radifdan oldin || radifdan keyin || misra boshida || sarlavhada || Oldin.
+O: Misra oxiridagi ohangdosh so'zlar qanday ataladi? || qofiya || Qofiya.
+O: Qofiyadan keyin takrorlanadigan so'z qanday ataladi? || radif || Radif.
+O: Qofiyadagi tayanch tovush qanday ataladi? || raviy || Raviy.
+O: “bahor — diyor” qofiyasining raviysini yozing. || r || r.
+O: “yurak — kerak” qofiyasining raviysini yozing. || k || k.
+O: “gul — bulbul” qofiyasining raviysini yozing. || l || l.
+O: “Yuragimda bahor bordur, Ko'zlarimda diyor bordur” — radifni yozing. || bordur || bordur.
+O: Shu misralardagi qofiyadosh so'zlardan birini yozing. || bahor; diyor || bahor — diyor.
+O: a-a-b-b qofiyalanish qanday ataladi? || juft; yonma-yon || Juft.
+O: a-b-a-b qofiyalanish qanday ataladi? || kesishgan; aralash || Kesishgan.
+O: a-b-b-a qofiyalanish qanday ataladi? || halqa; o'rama || Halqa.
+O: Ruboiyning qofiyalanish tartibini yozing. || a-a-b-a; aaba || a-a-b-a.
+O: Masnaviyning qofiyalanish tartibini yozing (ikki bayt). || a-a, b-b; aa, bb; aabb; a-a-b-b || a-a, b-b.
+O: Radif qofiyadan oldin keladimi yoki keyin? || keyin || Keyin.
+O: Radif ko'proq qaysi janrda uchraydi? || g'azal || G'azal.
+O: “Bola” so'ziga qofiyadosh so'z yozing. || lola; xola; dola; jola; tola; ola || Masalan, lola.
+O: “Kerak” so'ziga qofiyadosh so'z yozing. || yurak; terak; tilak; kurak; bilak; elak || Masalan, yurak.
+O: Qofiya she'rga nima beradi? (bir so'z) || musiqiylik; ohangdorlik; ohang; ritm || Musiqiylik.
+O: To'rtlikning a-a-b-a tartibida nechanchi misra qofiyalanmaydi? (raqamda) || 3; uchinchi || 3.
+O: Qofiya qaysi tushuncha bilan birga g'azal oxirida takrorlanadi? || radif || Radif.

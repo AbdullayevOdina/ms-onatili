@@ -1,0 +1,75 @@
+@id 2-07
+@goal Fe'lni so'z turkumi sifatida tanish: uning so'roqlari, harakat va holat fe'llari, gapdagi vazifasi hamda fe'llarning lug'atdagi shakli bilan tanishish.
+## 1. Fe'l nima?
+**Fe'l** — shaxs yoki narsaning **harakati** yoki **holatini** bildiradigan so'zlar: **yugurmoq, yozmoq, uxlamoq, o'ylamoq**.
+Fe'l **nima qildi? nima qilyapti? nima qiladi? nima qil?** so'roqlariga javob beradi.
+## 2. Harakat fe'llari
+**Harakat fe'llari** — ko'z bilan ko'rinadigan, bajariladigan ish-harakat: **yugurmoq, sakramoq, yozmoq, qurmoq, ekmoq, o'ynamoq**.
+## 3. Holat fe'llari
+**Holat fe'llari** — kishi yoki narsaning holatini bildiradi: **uxlamoq, o'tirmoq, turmoq, qizarmoq, sarg'aymoq, charchamoq, quvonmoq**.
+Fikr va sezgi fe'llari ham bor: **o'ylamoq, bilmoq, eslamoq** (fikr), **ko'rmoq, eshitmoq, sezmoq** (sezgi).
+## 4. Fe'lning lug'at shakli
+Lug'atda fe'llar **-moq** qo'shimchasi bilan beriladi: **o'qimoq, yozmoq, kelmoq**. Bu **harakat nomi** shakli.
+Fe'lning **o'zagi** buyruq shaklidagi qismdir: **yoz, o'qi, kel**.
+## 5. Fe'lning gapdagi vazifasi
+Gapda fe'l asosan **kesim** bo'ladi va ega haqida xabar beradi: **Bolalar o'ynayapti. Quyosh chiqdi.**
+Fe'l ko'pincha gapning **oxirida** keladi.
+## 6. Fe'llarni to'g'ri qo'llash
+Matnda bir fe'lni takrorlamaslik uchun ma'nodosh fe'llardan foydalaning: **dedi → aytdi, so'zladi, gapirdi; bordi → jo'nadi, yo'l oldi**.
+Fe'llar matnni **jonli** qiladi: hikoya yozganda harakatni aniq bildiruvchi fe'llarni tanlang.
+E: "Yugurmoq" qanday fe'l? || Harakat fe'li. || harakat fe'li
+E: "Uxlamoq" qanday fe'l? || Holat fe'li. || holat fe'li
+E: Fe'l qaysi so'roqlarga javob beradi? || Nima qildi? nima qilyapti? nima qiladi? || nima qildi?
+E: Lug'atda "yozdi" fe'li qanday beriladi? || -moq bilan: yozmoq. || yozmoq
+E: "Bolalar o'ynayapti" gapida fe'l qaysi bo'lak? || Kesim. || kesim
+E: "Dedi" fe'lining ma'nodoshlari? || Aytdi, gapirdi, so'zladi. || aytdi
+M: Harakat yoki holatni bildiruvchi so'z turkumi? || fe'l || ot || sifat || son || Fe'l.
+M: Fe'l qaysi so'roqqa javob beradi? || nima qildi? || kim? || qanday? || nechta? || Harakat.
+M: Qaysi so'z fe'l? || o'qiyapti || o'quvchi || o'qish xonasi || kitob || Nima qilyapti?
+M: Qaysi so'z harakat fe'li? || sakramoq || uxlamoq || o'tirmoq || charchamoq || Harakat.
+M: Qaysi so'z holat fe'li? || charchamoq || qurmoq || ekmoq || yozmoq || Holat.
+M: Qaysi qatorda faqat harakat fe'llari? || yugurmoq, yozmoq, qurmoq || uxlamoq, o'tirmoq, turmoq || qizarmoq, sarg'aymoq || quvonmoq, charchamoq || Harakat.
+M: Qaysi qatorda faqat holat fe'llari? || uxlamoq, o'tirmoq, charchamoq || yugurmoq, sakramoq || qurmoq, ekmoq || yozmoq, chizmoq || Holat.
+M: Qaysi so'z fikr fe'li? || o'ylamoq || yugurmoq || ko'rmoq || ekmoq || Fikr.
+M: Qaysi so'z sezgi fe'li? || eshitmoq || bilmoq || qurmoq || o'tirmoq || Sezgi.
+M: Lug'atda fe'llar qaysi qo'shimcha bilan beriladi? || -moq || -di || -lar || -chi || Yozmoq.
+M: Fe'lning o'zagi qaysi shakl? || buyruq shakli (yoz) || -moq shakli || -di shakli || -lar shakli || Yoz.
+M: Gapda fe'l asosan qaysi bo'lak bo'ladi? || kesim || ega || aniqlovchi || to'ldiruvchi || Kesim.
+M: Fe'l ko'pincha gapning qayerida keladi? || oxirida || boshida || o'rtasida || kelmaydi || Oxirida.
+M: "Quyosh chiqdi" gapida fe'l qaysi so'z? || chiqdi || quyosh || ikkalasi || hech biri || Nima qildi?
+M: "Opam xat yozyapti" gapida fe'l qaysi so'z? || yozyapti || opam || xat || hech biri || Nima qilyapti?
+M: Qaysi so'z fe'l emas? || yozuvchi || yozdi || yozyapti || yozadi || Ot (kim?).
+M: Qaysi so'z fe'l emas? || chiroyli || o'ynadi || keldi || kuldi || Sifat.
+M: "Dedi" fe'lining ma'nodoshi? || aytdi || ketdi || yedi || uxladi || Nutq.
+M: "Bordi" fe'lining ma'nodoshi? || jo'nadi || keldi || o'tirdi || uxladi || Yo'l oldi.
+M: "Kel" fe'lining lug'at shakli? || kelmoq || keldi || kelyapti || kelish || -moq.
+M: "O'qiydi" fe'lining lug'at shakli? || o'qimoq || o'qidi || o'qish || o'quvchi || -moq.
+M: Qaysi gapda holat fe'li bor? || Chaqaloq uxlayapti. || Ukam to'p tepdi. || Otam uy qurdi. || Biz daraxt ekdik. || Holat.
+M: Qaysi gapda harakat fe'li bor? || Bolalar yugurishdi. || Bolalar charchadi. || Bobom o'tiribdi. || Olma qizardi. || Harakat.
+M: "Qizarmoq" fe'li qanday fe'l? || holat || harakat || nutq || fikr || Rang o'zgarishi.
+M: "Eslamoq" fe'li qanday fe'l? || fikr || harakat || sezgi || holat || Xotira.
+M: Hikoyani jonli qilish uchun nimadan foydalanish kerak? || aniq harakat fe'llaridan || faqat sifatlardan || faqat sonlardan || takrorlardan || Fe'llar.
+M: "Nima qil?" so'rog'iga qaysi fe'l javob beradi? || yoz || yozdi || yozyapti || yozadi || Buyruq.
+M: "Nima qilyapti?" so'rog'iga qaysi fe'l javob beradi? || o'qiyapti || o'qidi || o'qiydi || o'qi || Hozir.
+M: "Nima qildi?" so'rog'iga qaysi fe'l javob beradi? || keldi || kelyapti || keladi || kel || O'tgan.
+M: Qaysi qatorda faqat fe'llar berilgan? || keldi, yozdi, o'ynadi || kitob, daftar, ruchka || yaxshi, katta, qizil || besh, o'n, yuz || Fe'llar.
+O: Harakat yoki holatni bildiruvchi turkum? || fe'l || Fe'l.
+O: "Yugurmoq" harakat yoki holat fe'li? || harakat; harakat fe'li || Harakat.
+O: "Uxlamoq" harakat yoki holat fe'li? || holat; holat fe'li || Holat.
+O: Lug'atda fe'llar qaysi qo'shimcha bilan beriladi? || moq; -moq || -moq.
+O: "Yozdi" fe'lini lug'at shaklida yozing. || yozmoq || Yozmoq.
+O: "Keldi" fe'lini lug'at shaklida yozing. || kelmoq || Kelmoq.
+O: "O'qidi" fe'lining o'zagini yozing. || o'qi || O'qi.
+O: Gapda fe'l asosan qaysi bo'lak bo'ladi? || kesim || Kesim.
+O: "Bolalar o'ynayapti" gapidagi fe'lni yozing. || o'ynayapti || O'ynayapti.
+O: "Dedi" fe'liga ma'nodosh fe'l yozing. || aytdi; gapirdi; so'zladi || Aytdi.
+O: "Bordi" fe'liga ma'nodosh fe'l yozing. || jo'nadi; ketdi; yo'l oldi || Jo'nadi.
+O: Fikr fe'liga misol yozing. || o'ylamoq; bilmoq; eslamoq; o'yladi; bildi; esladi || O'ylamoq.
+O: Sezgi fe'liga misol yozing. || ko'rmoq; eshitmoq; sezmoq; ko'rdi; eshitdi; sezdi || Eshitmoq.
+O: Fe'l qaysi so'roqlarga javob beradi? (birini yozing) || nima qildi; nima qildi?; nima qilyapti; nima qilyapti?; nima qiladi; nima qiladi?; nima qil; nima qil? || Nima qildi?
+O: "Charchamoq" harakat yoki holat fe'li? || holat || Holat.
+O: "Qurmoq" harakat yoki holat fe'li? || harakat || Harakat.
+O: "Quyosh chiqdi" gapidagi fe'lni yozing. || chiqdi || Chiqdi.
+O: Fe'l ko'pincha gapning qayerida keladi? || oxirida; oxiri; gap oxirida || Oxirida.
+O: "O'qiydi" fe'lini lug'at shaklida yozing. || o'qimoq || O'qimoq.
+O: "Yozyapti" fe'lining o'zagini yozing. || yoz || Yoz.

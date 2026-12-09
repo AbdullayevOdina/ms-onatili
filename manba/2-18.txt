@@ -1,0 +1,71 @@
+@id 2-18
+@goal Ko'p bo'g'inli so'zlar oxiridagi k va q undoshlarining unli bilan boshlanuvchi qo'shimcha oldidan g va g' ga almashinishini, bir bo'g'inli va o'zlashma so'zlardagi istisnolarni o'rganish.
+## 1. Almashinuv qoidasi
+**K** yoki **q** bilan tugagan **ko'p bo'g'inli** so'zlarga **unli bilan boshlanadigan qo'shimcha** qo'shilsa, **k → g**, **q → g'** bo'ladi va shunday yoziladi.
+**Yurak → yuragi, bilak → bilagim, tilak → tilagi, kerak → keragi**. **Qishloq → qishlog'i, o'rtoq → o'rtog'im, tuproq → tuprog'i, quloq → qulog'i**.
+## 2. Bir bo'g'inli so'zlar
+Bir bo'g'inli so'zlarda odatda almashinuv **bo'lmaydi**: **ko'k → ko'ki, yo'q → yo'qi, tok → toki, ok → oki**.
+## 3. O'zlashma so'zlar
+Arab, fors, rus tillaridan kirgan so'zlarda **k, q** o'zgarmaydi: **huquq → huquqi, ishtirok → ishtiroki, tabrik → tabriki, axloq → axloqi, mantiq → mantiqi**.
+## 4. Undosh bilan boshlanuvchi qo'shimchalar
+Qo'shimcha **undosh** bilan boshlansa, almashinuv **bo'lmaydi**: **yurakda, qishloqlar, o'rtoqdan, tilakni**.
+## 5. -ga qo'shimchasi bilan
+**K** bilan tugagan so'zga **-ka**, **q** bilan tugaganga **-qa** qo'shiladi: **yurakka, qishloqqa, o'rtoqqa**. **G'** bilan tugagan so'zga **-qa**: **tog' → toqqa, bog' → boqqa**.
+## 6. Tekshirish
+So'zning bo'g'in sonini sanang va qo'shimchaning birinchi tovushiga qarang: unli bo'lsa — almashinuv (ko'p bo'g'inlida), undosh bo'lsa — almashinuv yo'q.
+E: "Yurak" so'ziga -i qo'shing. || Ko'p bo'g'inli, unli qo'shimcha: yuragi. || yuragi
+E: "Qishloq" so'ziga -i qo'shing. || q → g': qishlog'i. || qishlog'i
+E: "Ko'k" so'ziga -i qo'shing. || Bir bo'g'inli — o'zgarmaydi: ko'ki. || ko'ki
+E: "Huquq" so'ziga -i qo'shing. || O'zlashma — o'zgarmaydi: huquqi. || huquqi
+E: "Yurak" so'ziga -da qo'shing. || Undosh qo'shimcha — o'zgarmaydi: yurakda. || yurakda
+E: "Qishloq" so'ziga jo'nalish kelishigi qo'shing. || -qa: qishloqqa. || qishloqqa
+M: "Yurak" so'ziga III shaxs egalik qo'shilgan shakl? || yuragi || yuraki || yurakki || yuraggi || k → g.
+M: "Tilak" so'ziga III shaxs egalik qo'shilgan shakl? || tilagi || tilaki || tilakki || tilaggi || k → g.
+M: "Kerak" so'ziga III shaxs egalik qo'shilgan shakl? || keragi || keraki || kerakki || kerag'i || k → g.
+M: "Bilak" so'ziga I shaxs egalik qo'shilgan shakl? || bilagim || bilakim || bilaggim || bilag'im || k → g.
+M: "Qishloq" so'ziga III shaxs egalik qo'shilgan shakl? || qishlog'i || qishloqi || qishlogi || qishloqqi || q → g'.
+M: "O'rtoq" so'ziga I shaxs egalik qo'shilgan shakl? || o'rtog'im || o'rtoqim || o'rtogim || o'rtoqqim || q → g'.
+M: "Tuproq" so'ziga III shaxs egalik qo'shilgan shakl? || tuprog'i || tuproqi || tuprogi || tuproqqi || q → g'.
+M: "Quloq" so'ziga III shaxs egalik qo'shilgan shakl? || qulog'i || quloqi || qulogi || quloqqi || q → g'.
+M: "Ko'k" so'ziga III shaxs egalik qo'shilgan shakl? || ko'ki || ko'gi || ko'kki || ko'g'i || Bir bo'g'inli.
+M: "Huquq" so'ziga III shaxs egalik qo'shilgan shakl? || huquqi || huqug'i || huqugi || huquqqi || O'zlashma.
+M: "Tabrik" so'ziga III shaxs egalik qo'shilgan shakl? || tabriki || tabrigi || tabrikki || tabrig'i || O'zlashma.
+M: "Axloq" so'ziga III shaxs egalik qo'shilgan shakl? || axloqi || axlog'i || axlogi || axloqqi || O'zlashma.
+M: "Yurak" so'ziga o'rin kelishigi qo'shilgan shakl? || yurakda || yuragda || yurakta || yurag'da || Undosh qo'shimcha.
+M: "Qishloq" so'ziga ko'plik qo'shilgan shakl? || qishloqlar || qishlog'lar || qishloglar || qishlokkar || Undosh qo'shimcha.
+M: "Yurak" so'ziga jo'nalish kelishigi qo'shilgan shakl? || yurakka || yurakga || yuragga || yurakqa || -ka.
+M: "Qishloq" so'ziga jo'nalish kelishigi qo'shilgan shakl? || qishloqqa || qishloqga || qishlog'ga || qishloqka || -qa.
+M: "Bog'" so'ziga jo'nalish kelishigi qo'shilgan shakl? || boqqa || bog'ga || bog'qa || bokka || g' → q.
+M: Qaysi holatda k → g almashinuvi bo'ladi? || ko'p bo'g'inli so'zga unli qo'shimcha qo'shilganda || har doim || undosh qo'shimcha qo'shilganda || bir bo'g'inli so'zda || Qoida.
+M: Qaysi so'zda almashinuv bo'lmaydi? || ko'ki || yuragi || tilagi || bilagi || Bir bo'g'inli.
+M: Qaysi so'zda almashinuv bo'lmaydi? || ishtiroki || qishlog'i || o'rtog'i || tuprog'i || O'zlashma.
+M: Qaysi so'z to'g'ri yozilgan? || tilagim || tilakim || tilaggim || tilakkim || k → g.
+M: Qaysi so'z to'g'ri yozilgan? || o'rtog'imiz || o'rtoqimiz || o'rtogimiz || o'rtoqqimiz || q → g'.
+M: Qaysi so'z to'g'ri yozilgan? || mantiqi || mantig'i || mantigi || mantiqqi || O'zlashma.
+M: Qaysi so'z to'g'ri yozilgan? || yurakdan || yuragdan || yuraktan || yurag'dan || Undosh qo'shimcha.
+M: Qaysi so'z to'g'ri yozilgan? || o'rtoqqa || o'rtoqga || o'rtog'ga || o'rtoqka || -qa.
+M: Qaysi so'z to'g'ri yozilgan? || toqqa || tog'ga || tog'qa || tokka || g' → q.
+M: "Qoshiq" so'ziga I shaxs egalik qo'shilgan shakl? || qoshig'im || qoshiqim || qoshigim || qoshiqqim || q → g'.
+M: "Etak" so'ziga III shaxs egalik qo'shilgan shakl? || etagi || etaki || etakki || etag'i || k → g.
+M: "Terak" so'ziga ko'plik qo'shilgan shakl? || teraklar || teraglar || terakklar || terag'lar || Undosh qo'shimcha.
+M: "Tok" (uzum) so'ziga III shaxs egalik qo'shilgan shakl? || toki || togi || tokki || tog'i || Bir bo'g'inli.
+O: "Yurak" so'ziga III shaxs egalik qo'shib yozing. || yuragi || Yuragi.
+O: "Tilak" so'ziga I shaxs egalik qo'shib yozing. || tilagim || Tilagim.
+O: "Kerak" so'ziga III shaxs egalik qo'shib yozing. || keragi || Keragi.
+O: "Qishloq" so'ziga III shaxs egalik qo'shib yozing. || qishlog'i || Qishlog'i.
+O: "O'rtoq" so'ziga I shaxs egalik qo'shib yozing. || o'rtog'im || O'rtog'im.
+O: "Quloq" so'ziga III shaxs egalik qo'shib yozing. || qulog'i || Qulog'i.
+O: "Tuproq" so'ziga III shaxs egalik qo'shib yozing. || tuprog'i || Tuprog'i.
+O: "Ko'k" so'ziga III shaxs egalik qo'shib yozing. || ko'ki || Ko'ki.
+O: "Huquq" so'ziga III shaxs egalik qo'shib yozing. || huquqi || Huquqi.
+O: "Tabrik" so'ziga III shaxs egalik qo'shib yozing. || tabriki || Tabriki.
+O: "Yurak" so'ziga o'rin kelishigi qo'shib yozing. || yurakda || Yurakda.
+O: "Qishloq" so'ziga ko'plik qo'shimchasini qo'shib yozing. || qishloqlar || Qishloqlar.
+O: "Yurak" so'ziga jo'nalish kelishigi qo'shib yozing. || yurakka || Yurakka.
+O: "Qishloq" so'ziga jo'nalish kelishigi qo'shib yozing. || qishloqqa || Qishloqqa.
+O: "Bog'" so'ziga jo'nalish kelishigi qo'shib yozing. || boqqa || Boqqa.
+O: "Qoshiq" so'ziga I shaxs egalik qo'shib yozing. || qoshig'im || Qoshig'im.
+O: "Bilak" so'ziga I shaxs egalik qo'shib yozing. || bilagim || Bilagim.
+O: Ko'p bo'g'inli so'zdagi k unli qo'shimcha oldida qaysi tovushga almashadi? || g || G.
+O: Ko'p bo'g'inli so'zdagi q unli qo'shimcha oldida qaysi tovushga almashadi? || g' || G'.
+O: Undosh bilan boshlanuvchi qo'shimcha qo'shilganda almashinuv bo'ladimi (ha yoki yo'q)? || yo'q || Yo'q.

@@ -1,0 +1,72 @@
+@id 4-41
+@goal Odil Yoqubovning “Muzqaymoq” hikoyasi: 1937-yil qatag'oni bola xotirasida, ota va o'g'il munosabati, “hushyor pioner” fojiasi, muzqaymoq ramzi va g'oyani o'rganish.
+@fakt Odil Yoqubov tarixiy **“Ulug'bek xazinasi”** romani bilan ham keng tanilgan.
+## 1. Asar haqida
+**“Muzqaymoq”** — O'zbekiston xalq yozuvchisi **Odil Yoqubov**ning (1926–2009) **avtobiografik hikoyasi**. Hikoya **birinchi shaxs**da, **o'n yoshli bola** (keyinchalik katta yoshli hikoyachi) xotirasi sifatida beriladi.
+Voqealar **Stalin qatag'oni** yillarida (**1937**) **Turkiston** shahrida, **Lager ko'chasi**dagi hovlida kechadi.
+## 2. Ota va hibs kuni
+Bolaning otasi — **SAKU**ni bitirgan, bir paytlar Qozog'istonda **xalq komissari**, **Sayram** tumanida birinchi kotib bo'lgan; keyin “**Otang so'fi bo'lgan**” degan ayb bilan pastga surilib, **tuman moliya bo'limi mudiri** bo'lib qolgan. Bobosi **Yoqub shayx** — **Qarnoq** qishlog'i masjidida **so'fi** (azonchi) bo'lgan. Otasi **qahri qattiq, kamgap** odam; bir kuni **qimiz** topolmay **grafinni sindirgan** o'g'liga grafin bilan **otgan** edi.
+O'sha kuni uyga **SAKUda birga o'qigan mehmonlar** keladi. Ota umrida birinchi marta o'g'lining **boshini silab**: “**Yur, bolam! Senga bitta muzqaymoq oberay!**” deydi — lekin do'konlar **yopiq** edi. Kechqurun **ikki harbiy** kirib **tintuv** boshlaydi. Bola shkaf tortmasini **mix bilan ochib berganida** malla sochli kapitan “**Malades! Kelgusida zo'r odam chiqadi sendan!**” deb maqtaydi — bola bu maqtovdan **g'ururlangani**ni keyin umr bo'yi **ijirg'anib** eslaydi.
+Ota **yarim chelak quduq suvi**ni ichib-ichib: “**Hukumat oldida begunohman! O'rtoq Stalin barhayot ekan, bizni xor qilib qo'ymaydi!**” deb takrorlaydi. Xayrlashganda: “**Umrimda bir marta senga muzqaymoq olib bermoqchi bo'luvdim. Shuniyam evlayolmadim-ov, bolam!**”
+## 3. “Hushyor pioner”
+Har shanba oila qamoqxona oldida ovqat ko'tarib turadi (qamoqxona **Yassaviy maqbarasi** yonida, general **Chernyayev** qurdirgan binolarda). Qo'shni — **shahar yoshlar qo'mitasi kotibi** — bolani “**qashqirdan tug'ilgan qashqircha!**” deb haqoratlaydi; bir **mo'ysafid**: “**Bola otasi uchun javob bermaydi**” deb uni qutqaradi.
+**Pushkin vafotining 100 yilligi**ga chiqqan daftarlar muqovasidan “**aksilinqilobiy so'z**” izlash boshlanadi. Bola shoir sochlari gajaklaridan “**Doloy SSSR**” (“Yo'qolsin SSSR”) degan “harflar”ni **topib**, “**Hushyor pioner!**” degan maqtov oladi. Onasi esa yig'laydi: “**Iloyo dadangga o'xshab qahri qattiq bo'lma.**”
+## 4. So'nggi uchrashuv va yakun
+Chorak soatlik **vidolashuv**da ota endi Stalinni tilga olmaydi; o'g'liga **besh so'm** berib: “**Sen endi bu uydagi eng katta erkaksan... Bu pulga daftar-kitob ol! Qolganiga muzqaymoq olib ye.**” Bola “**Dadajon!**” deb otasining **tizzasini quchoqlaydi**.
+Yillar o'tib (Xrushchev nutqidan keyin) ikki javob keladi: otasi **1918-yildan partiya a'zosi** sifatida **oqlangan**; u **Uzoq Sharq**dagi o'rmonda **daraxt kesayotib 1943-yil qishida** vafot etgan; onasiga **nafaqa, uy** va'da qilinadi. Uzoq Sharqda **olti yil** askar bo'lgan hikoyachi **ikkala xatni yirtib tashlaydi** — u onasini “ularning sadaqasi”siz boqishga ahd qiladi.
+**Muzqaymoq** — **amalga oshmagan ota mehri**, yo'qotilgan bolalik ramzi. G'oya: qatag'on **begunoh oilalarni** parchaladi; mafkura **bola qalbini ham zaharladi**; kechikkan “adolat” yo'qotilgan **hayotni qaytarmaydi**.
+E: Hikoya muallifi? || Odil Yoqubov. || Odil Yoqubov
+E: Voqea qaysi shaharda? || Turkistonda. || Turkiston
+E: Ota nimani va'da qiladi? || Muzqaymoq. || muzqaymoq
+E: Hikoya qaysi fojia haqida? || 1937-yil qatag'oni. || qatag'on
+E: Bobosi kim edi? || Yoqub shayx, so'fi. || Yoqub shayx
+M: “Muzqaymoq” hikoyasining muallifi kim? || Odil Yoqubov || Abdulla Qahhor || O'tkir Hoshimov || Shukur Xolmirzayev || Odil Yoqubov.
+M: Hikoya qanday xarakterga ega? || Avtobiografik || Fantastik || Ertak || Detektiv || Muallif bolaligi xotirasi.
+M: Voqealar qaysi shaharda kechadi? || Turkiston || Toshkent || Chimkent || Olmaota || Lager ko'chasi, Turkiston.
+M: Hikoya qaysi tarixiy fojia haqida? || Stalin qatag'oni (1937) || Ikkinchi jahon urushi || Ocharchilik || Zilzila || “Xalq dushmani” deb qamalish.
+M: Bola o'sha kuni necha yoshda edi? || O'n yosh atrofida || Besh || O'n olti || Yigirma || “O'n yashar bola”.
+M: Otasi qaysi o'quv yurtini bitirgan? || SAKU || Moskva universiteti || Madrasa || Harbiy akademiya || Mehmonlar ham SAKUdan.
+M: Otasi oxirida qanday lavozimga tushib qolgan? || Tuman moliya bo'limi mudiri || Xalq komissari || Birinchi kotib || Temir yo'l boshlig'i || Pastga surila-surila.
+M: Otaga qanday ayb qo'yilgan edi? || Otasi so'fi bo'lganini yashirgan || Pora olgan || Ishga kelmagan || Chet elga qochgan || “Otang so'fi bo'lgan”.
+M: Bolaning bobosi kim edi? || Qarnoq masjidida so'fi Yoqub shayx || Boy savdogar || Mirshab || O'qituvchi || Azoni o'ttiz chaqirimga eshitilgan.
+M: Ota bir paytlar qanday sabab bilan o'g'liga grafin otgan? || Qimiz olib kelolmay grafinni sindirgani uchun || Darsga bormagani uchun || Yolg'on gapirgani uchun || Kitob yirtgani uchun || Grafin devorga tegib sinadi.
+M: Ota umrida birinchi marta nima qiladi? || O'g'lining boshini silaydi || Kitob sovg'a qiladi || Uni maqtaydi || O'padi || Muzqaymoq va'da qiladi.
+M: Ota nega o'g'liga muzqaymoq ololmaydi? || Do'konlar yopilgan edi || Pul yo'q edi || Unutdi || O'g'li xohlamadi || Bog' oldidagi do'konchalar yopiq.
+M: Uyga kim tintuvga keladi? || Ikki harbiy || Mehmonlar || Qo'shnilar || Mulla || NKVD xodimlari.
+M: Kapitan bolani nima uchun maqtaydi? || Shkaf tortmasini ochib bergani uchun || Kitob topib bergani uchun || Suv olib kelgani uchun || Yig'lamagani uchun || “Malades!”
+M: Hikoyachi kapitanning maqtovini keyinchalik qanday eslaydi? || Ijirg'anib, uyalib || Faxr bilan || Kulib || Befarq || “Mudhish haqiqat!”
+M: Tintuv paytida ota nima ichadi? || Yarim chelak quduq suvini || Qimiz || Choy || Sharob || Ichi yonib ketayotgan odam.
+M: Ota qaysi gapni qayta-qayta takrorlaydi? || “O'rtoq Stalin barhayot ekan, bizni xor qilmaydi” || “Men aybdorman” || “Meni kechiring” || “Qochinglar” || Soddadil ishonch.
+M: Qamoqxona qayerda joylashgan edi? || Yassaviy maqbarasi yonida || Bozor oldida || Daryo bo'yida || Temir yo'l yonida || Chernyayev qurdirgan binolarda.
+M: Yoshlar qo'mitasi kotibi bolani nima deb haqoratlaydi? || “Qashqirdan tug'ilgan qashqircha” || “Bo'ri bolasi” || “Xoin” || “Dangasa” || Avval otasining do'sti edi.
+M: Bolani kotib changalidan kim qutqaradi? || Jikkak mo'ysafid || Onasi || O'qituvchi || Kapitan || “Bola otasi uchun javob bermaydi.”
+M: Qaysi shoir yubileyiga daftarlar chiqarilgan? || Pushkin || Lermontov || Navoiy || Tolstoy || Vafotining 100 yilligi.
+M: Bola daftar muqovasidan qanday “so'z” topadi? || “Doloy SSSR” || “Yashasin Stalin” || “Ozodlik” || “Vatan” || Pushkin sochlari gajaklaridan.
+M: O'qituvchi bolani qanday maqtaydi? || “Hushyor pioner” || “A'lochi” || “Qahramon” || “Olim” || “Malades!”
+M: Onasi bu voqeani eshitib nima deydi? || “Iloyo dadangga o'xshab qahri qattiq bo'lma” || “Barakalla” || “Endi mukofot olasan” || “Daftarni yoq” || Ko'zlariga yosh oladi.
+M: So'nggi uchrashuvda ota o'g'liga nima beradi? || Besh so'm || Muzqaymoq || Soat || Kitob || “Qolganiga muzqaymoq olib ye.”
+M: Ota o'g'liga qanday vasiyat qiladi? || “Sen endi uydagi eng katta erkaksan” || “Mendan o'ch ol” || “Shaharni tark et” || “Hech kimga ishonma” || Onangga yordamlash.
+M: Ota qayerda, qanday vafot etgan? || Uzoq Sharqda daraxt kesayotganda || Qamoqda || Urushda || Uyida || 1943-yil qishida.
+M: Ota qaysi yildan partiya a'zosi sifatida oqlanadi? || 1918 || 1937 || 1941 || 1955 || 1918-yildan.
+M: Hikoyachi kelgan javob xatlarini nima qiladi? || Yirtib tashlaydi || Ramkaga soladi || Gazetaga beradi || Onasiga o'qib beradi || “Sadaqa”ni rad etadi.
+M: Muzqaymoq ramzi nimani bildiradi? || Amalga oshmagan ota mehrini, yo'qotilgan bolalikni || Boylikni || Yozni || Bayramni || Otaning armoni.
+O: Hikoya muallifining ismi va familiyasini yozing. || Odil Yoqubov; Yoqubov || Odil Yoqubov.
+O: Voqea kechgan shahar? || Turkiston || Turkiston.
+O: Oila yashagan ko'cha nomi? || Lager; Lager ko'chasi || Lager ko'chasi.
+O: Ota o'g'liga nima olib bermoqchi edi? || muzqaymoq || Muzqaymoq.
+O: Bobosining ismi va laqabi? || Yoqub shayx; Yoqub || Yoqub shayx.
+O: Bobosi qaysi qishloq masjidida so'fi bo'lgan? || Qarnoq || Qarnoq.
+O: Otasi va mehmonlar o'qigan o'quv yurti qisqartmasi? || SAKU || SAKU.
+O: Onasining ismi? || Gulshan || Gulshan.
+O: Bola qimiz olib kelayotib nimani sindirgan? || grafin || Grafin.
+O: Kapitan bolani maqtagan so'z? || Malades || “Malades!”
+O: Ota tintuvda nima ichadi? (ikki so'z) || quduq suvi; suv || Quduq suvi.
+O: Daftarlar qaysi shoir yubileyiga chiqarilgan? || Pushkin || Pushkin.
+O: Bola topgan “aksilinqilobiy” so'zlar? (ikki so'z) || Doloy SSSR || “Doloy SSSR”.
+O: O'qituvchi bolani nima deb maqtaydi? (ikki so'z) || hushyor pioner || “Hushyor pioner”.
+O: Ota so'nggi uchrashuvda o'g'liga qancha pul beradi? (so'z yoki raqam) || besh so'm; 5 so'm; 5 || Besh so'm.
+O: Ota vafot etgan hudud? (ikki so'z) || Uzoq Sharq || Uzoq Sharq.
+O: Ota vafot etgan yil? || 1943 || 1943.
+O: Kotib bolani qanday haqoratlaydi: “qashqirdan tug'ilgan ...” || qashqircha || Qashqircha.
+O: Hikoyachi kelgan xatlarni nima qiladi? (bir so'z) || yirtadi; yirtib tashlaydi || Yirtib tashlaydi.
+O: Qamoqxona qaysi allomaning maqbarasi yonida edi? || Yassaviy; Ahmad Yassaviy; Xo'ja Ahmad Yassaviy || Ahmad Yassaviy.

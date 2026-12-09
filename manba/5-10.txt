@@ -1,0 +1,79 @@
+@id 5-10
+@goal Mumtoz adabiyotdagi badiiy san'atlar: tashbeh, istiora, tazod, tajnis, iyhom, talmeh, tajohuli orifona, tanosub, husni ta'lil va irsoli masalni aniqlash.
+@fakt Tajohuli orifona so'zma-so'z **“bila turib bilmaslikka olish”** degan ma'noni beradi.
+## 1. Badiiy san'at
+Mumtoz (klassik) she'riyatda tasvir vositalari **badiiy san'at** deb ataladi. Ular haqidagi fan — **ilmi bade'**.
+## 2. Tashbeh va istiora
+**Tashbeh** — **o'xshatish** san'ati: yor yuzini **oyga**, qaddini **sarvga**, labini **la'lga** o'xshatish. Tashbehda o'xshatilgan narsa ham, o'xshatish vositasi ham bo'ladi.
+**Istiora** — **yashirin o'xshatish** (metafora): yorni bevosita **“oy”, “gul”, “sarv”** deb atash.
+## 3. Tazod
+**Tazod** — ma'nosi **zid** so'zlarni qo'llash (zidlash): **kecha — kunduz, shod — g'amgin, vasl — hijron, yaqin — yiroq**.
+## 4. Tajnis va iyhom
+**Tajnis** — **shakli bir xil, ma'nosi boshqa** so'zlarni (omonimlarni) qo'llash. **Tuyuq** janri asosan tajnisga quriladi: **ot** (hayvon) — **ot** (ism) — **ot** (otmoq).
+**Iyhom** — **ikki ma'noli** so'zni qo'llab, o'quvchini **yaqin ma'no**ga chalg'itib, aslida **uzoq (ko'chma) ma'no**ni nazarda tutish.
+## 5. Talmeh
+**Talmeh** — she'rda mashhur **tarixiy, afsonaviy shaxs** yoki voqeaga **ishora** qilish: **Farhod, Shirin, Majnun, Layli, Yusuf, Iskandar, Rustam**. Masalan, oshiq o'zini **Farhod**ga, sabrini **Majnun**ga qiyoslaydi.
+## 6. Tajohuli orifona
+**Tajohuli orifona** — shoir **biladigan narsani bilmaslikka olib**, savol berishi (“bilib bilmaslik”): **Bu yuzmi yo oymi? Bu qaddmi yo sarvmi?**
+## 7. Tanosub, husni ta'lil, irsoli masal
+**Tanosub** — ma'nosi **o'zaro bog'liq** so'zlarni bir baytda keltirish: **gul, bulbul, chaman, bahor**.
+**Husni ta'lil** — biror hodisaga **chiroyli, xayoliy sabab** ko'rsatish: **Yomg'ir yog'yapti, chunki osmon ham mening hijronimga yig'layapti.**
+**Irsoli masal** — she'rda **maqol yoki hikmatli so'z** keltirish.
+## 8. Esda tuting
+Tashbeh — o'xshatish; istiora — metafora; tazod — zidlash; tajnis — shakldosh so'z; iyhom — ikki ma'no; talmeh — mashhur shaxsga ishora; tajohuli orifona — bilib bilmaslik; tanosub — bog'liq so'zlar.
+E: O'xshatish san'ati? || Tashbeh. || tashbeh
+E: Zid so'zlarni qo'llash san'ati? || Tazod. || tazod
+E: Farhod, Majnunga ishora? || Talmeh. || talmeh
+E: Bilib bilmaslikka olish? || Tajohuli orifona. || tajohuli orifona
+E: Shakldosh so'zlarni qo'llash? || Tajnis. || tajnis
+E: Gul, bulbul, chaman — bir baytda? || Tanosub. || tanosub
+M: Mumtoz she'riyatda o'xshatish san'ati? || tashbeh || tazod || talmeh || tajnis || O'xshatish.
+M: Yashirin o'xshatish (metafora) san'ati? || istiora || tashbeh || tanosub || iyhom || Metafora.
+M: Zid ma'noli so'zlarni qo'llash san'ati? || tazod || tajnis || talmeh || tanosub || Zidlash.
+M: Shakli bir, ma'nosi boshqa so'zlarni qo'llash? || tajnis || tazod || tashbeh || iyhom || Omonim.
+M: Ikki ma'noli so'z bilan uzoq ma'noni nazarda tutish? || iyhom || tajnis || tashbeh || tazod || Ikki ma'no.
+M: Mashhur tarixiy yoki afsonaviy shaxsga ishora? || talmeh || tashbeh || tanosub || husni ta'lil || Ishora.
+M: Bilib turib bilmaslikka olish? || tajohuli orifona || iyhom || tazod || irsoli masal || Bilib bilmaslik.
+M: Ma'nosi o'zaro bog'liq so'zlarni keltirish? || tanosub || tazod || tajnis || talmeh || Bog'liqlik.
+M: Hodisaga chiroyli, xayoliy sabab ko'rsatish? || husni ta'lil || tashbeh || iyhom || tazod || Chiroyli sabab.
+M: She'rda maqol yoki hikmat keltirish? || irsoli masal || talmeh || tanosub || tajnis || Masal.
+M: Badiiy san'atlar haqidagi fan? || ilmi bade' || ilmi aruz || ilmi qofiya || ilmi nahv || Bade'.
+M: Tuyuq janri asosan qaysi san'atga quriladi? || tajnis || tazod || talmeh || tashbeh || Shakldosh qofiya.
+M: Yor qaddini sarvga o'xshatish qaysi san'at? || tashbeh || tazod || talmeh || irsoli masal || O'xshatish.
+M: “Vasl — hijron” juftligi qaysi san'at? || tazod || tashbeh || tanosub || tajnis || Zid.
+M: “Kecha — kunduz” juftligi qaysi san'at? || tazod || iyhom || talmeh || husni ta'lil || Zid.
+M: Oshiqning o'zini Farhodga qiyoslashi qaysi san'at? || talmeh || tazod || tajnis || tanosub || Farhod.
+M: “Bu yuzmi yo oymi?” deb so'rash qaysi san'at? || tajohuli orifona || tazod || tanosub || irsoli masal || Bilib bilmaslik.
+M: “Gul, bulbul, chaman, bahor” bir baytda kelsa? || tanosub || tazod || tajnis || talmeh || Bog'liq so'zlar.
+M: “Osmon hijronimga yig'layapti” (yomg'ir sababi)? || husni ta'lil || tashbeh || tazod || tajnis || Xayoliy sabab.
+M: Yorni bevosita “oy” deb atash? || istiora || tashbeh || tazod || talmeh || Yashirin.
+M: “Ot” (hayvon) va “ot” (ism) qofiyada kelsa? || tajnis || tazod || tanosub || talmeh || Omonim.
+M: Talmehda ko'p uchraydigan nomlar? || Farhod, Majnun, Yusuf || ot, it, mushuk || bahor, kuz, qish || kecha, kunduz, tong || Mashhurlar.
+M: Tashbeh va istioraning farqi? || istiorada o'xshatilgan narsa nomi yo'q, bevosita ko'chiriladi || farqi yo'q || tashbeh — zidlash || istiora — omonim || Yashirin.
+M: Tazod zamonaviy terminda qanday ataladi? || zidlash (antiteza) || o'xshatish || jonlantirish || metonimiya || Zidlash.
+M: Tashbeh zamonaviy terminda qanday ataladi? || o'xshatish || zidlash || kichraytirish || kinoya || O'xshatish.
+M: Istiora zamonaviy terminda qanday ataladi? || metafora || metonimiya || epitet || giperbola || Metafora.
+M: Qaysi biri mumtoz badiiy san'at emas? || remarka || tazod || talmeh || tajnis || Remarka — drama.
+M: Layli va Majnun nomlari keltirilsa qaysi san'at? || talmeh || tajnis || tazod || tanosub || Afsonaviy oshiqlar.
+M: Iyhomda shoir qaysi ma'noni nazarda tutadi? || uzoq (ko'chma) ma'noni || faqat yaqin ma'noni || hech qaysini || zid ma'noni || Uzoq ma'no.
+M: “Shod — g'amgin” juftligi qaysi san'at? || tazod || tanosub || tajnis || iyhom || Zid.
+O: O'xshatish san'ati mumtoz adabiyotda qanday ataladi? || tashbeh || Tashbeh.
+O: Zidlash san'ati qanday ataladi? || tazod || Tazod.
+O: Shakldosh so'zlarni qo'llash san'ati qanday ataladi? || tajnis || Tajnis.
+O: Ikki ma'noli so'z san'ati qanday ataladi? || iyhom || Iyhom.
+O: Mashhur shaxsga ishora san'ati qanday ataladi? || talmeh || Talmeh.
+O: Bilib bilmaslikka olish san'ati qanday ataladi? (ikki so'z) || tajohuli orifona || Tajohuli orifona.
+O: O'zaro bog'liq so'zlarni keltirish san'ati qanday ataladi? || tanosub || Tanosub.
+O: Chiroyli sabab ko'rsatish san'ati qanday ataladi? (ikki so'z) || husni ta'lil; husni ta'lil || Husni ta'lil.
+O: Maqol keltirish san'ati qanday ataladi? (ikki so'z) || irsoli masal || Irsoli masal.
+O: Yashirin o'xshatish san'ati qanday ataladi? || istiora || Istiora.
+O: Badiiy san'atlar haqidagi fan qanday ataladi? (ikki so'z) || ilmi bade'; ilmi bade || Ilmi bade'.
+O: Tuyuq qaysi san'at asosida quriladi? || tajnis || Tajnis.
+O: Talmehda tilga olinadigan bitta afsonaviy oshiq ismini yozing. || Farhod; Majnun; Shirin; Layli; Yusuf; Zulayho; farhod; majnun; shirin; layli; yusuf || Masalan, Farhod.
+O: “Vasl — hijron” qaysi san'at? || tazod || Tazod.
+O: “Gul, bulbul, chaman” qaysi san'at? || tanosub || Tanosub.
+O: Yor qaddini sarvga o'xshatish qaysi san'at? || tashbeh || Tashbeh.
+O: “Bu yuzmi yo oymi?” qaysi san'at? || tajohuli orifona || Tajohuli orifona.
+O: Iyhomda shoir qaysi ma'noni nazarda tutadi: yaqin yoki uzoq? || uzoq; uzoq ma'no || Uzoq.
+O: Tazodning zamonaviy nomi? || zidlash; antiteza || Zidlash.
+O: Istioraning zamonaviy nomi? || metafora || Metafora.

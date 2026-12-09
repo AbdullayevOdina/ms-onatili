@@ -1,0 +1,80 @@
+@id 40
+@goal Uyushiq bo'laklar va umumlashtiruvchi so'z, ajratilgan bo'laklar, undalma va kirish so'z/kirish gaplarni aniqlash va ulardagi tinish belgilarini to'g'ri qo'yish.
+## 1. Uyushiq bo'laklar
+**Uyushiq bo'laklar** — bir xil so'roqqa javob berib, bir xil bo'lakka bog'langan, teng aloqadagi bo'laklar: **Bog'da olma, nok, o'rik pishdi.**
+Har qanday bo'lak uyushishi mumkin: uyushiq ega, kesim, to'ldiruvchi, aniqlovchi, hol.
+Uyushiq bo'laklar **ohang** yoki **bog'lovchilar** bilan bog'lanadi: **va, hamda, ammo, lekin, yoki, goh... goh, na... na, -u (-yu)**.
+## 2. Uyushiq bo'laklarda tinish belgilari
+Bog'lovchisiz bog'lansa — **vergul**: **olma, nok, o'rik**. **Va, hamda, yoki** (yakka) oldidan vergul qo'yilmaydi: **olma va nok**.
+**Ammo, lekin, biroq** oldidan **vergul**: **Kichik, lekin chaqqon.** Takrorlanuvchi bog'lovchilar (**goh... goh, na... na, yo... yo**) da ikkinchisidan oldin vergul: **Na u keldi, na bu.**
+## 3. Umumlashtiruvchi so'z
+**Umumlashtiruvchi so'z** — uyushiq bo'laklarni jamlovchi so'z: **hamma, barcha, hammasi, har yerda, hech kim**.
+Uyushiq bo'laklardan **oldin** kelsa — undan keyin **ikki nuqta**: **Bozorda hamma narsa bor: olma, nok, uzum.**
+Uyushiq bo'laklardan **keyin** kelsa — undan oldin **tire**: **Olma, nok, uzum — hammasi bor.**
+## 4. Ajratilgan bo'laklar
+**Ajratilgan bo'lak** — ma'nosi va ohangi bilan ta'kidlanib, **vergul** yoki **tire** bilan ajratiladigan ikkinchi darajali bo'lak.
+**Ajratilgan izohlovchi**: **Akam, tajribali shifokor, bemorni ko'rdi.** **Ajratilgan hol**: **Ertaga, soat beshda, uchrashamiz.**
+**Ajratilgan to'ldiruvchi**: **-dan tashqari, -dan boshqa** bilan: **Mendan tashqari, hamma keldi.** (vergul ixtiyoriy, ta'kidda qo'yiladi).
+## 5. Undalma
+**Undalma** — nutq qaratilgan shaxs yoki narsa nomi. Gap bo'lagi emas, **vergul** bilan ajratiladi: **Ali, bu yoqqa kel. Do'stim, rahmat. Kel, ukam, o'tir.**
+Kuchli his bilan aytilsa — **undov belgisi**: **Vatanim! Seni sevaman.** Undalma oldidan **ey, hoy** undovlari kelishi mumkin: **Ey do'st, ...**
+## 6. Kirish so'z va kirish gaplar
+**Kirish so'z** — so'zlovchining munosabati, fikr tartibi, manbai: **albatta, ehtimol, birinchidan, menimcha, aytishlaricha, afsuski**. **Vergul** bilan ajratiladi.
+**Kirish gap**: **Ota-onam aytganidek, ...**; **Siz bilasiz, ...** **Kiritma** (qo'shimcha izoh) — **qavs** yoki **tire** bilan: **U (men aytgan edim) kelmadi.**
+Kirish so'z gap bo'lagi emas; uni olib tashlasa, gap mazmuni saqlanadi.
+E: "Bog'da olma, nok, o'rik pishdi" gapida qanday uyushiq bo'lak? || Kim/nima pishdi? — uyushiq ega. || uyushiq ega
+E: "Bozorda hamma narsa bor: olma, nok" — nima uchun ikki nuqta? || Umumlashtiruvchi so'z uyushiq bo'laklardan oldin. || ikki nuqta
+E: "Olma, nok — hammasi bor" — nima uchun tire? || Umumlashtiruvchi so'z uyushiq bo'laklardan keyin. || tire
+E: "Ali, bu yoqqa kel" gapida "Ali" qanday so'z? || Nutq qaratilgan shaxs — undalma. || undalma
+E: "Menimcha, u to'g'ri" gapida "menimcha" qanday so'z? || Kirish so'z. || kirish so'z
+E: "Kichik, lekin chaqqon" — nima uchun vergul? || "Lekin" zidlov bog'lovchisi oldidan vergul. || vergul
+M: Bir xil so'roqqa javob beruvchi teng aloqadagi bo'laklar? || uyushiq bo'laklar || ajratilgan bo'laklar || undalma || kirish so'z || Olma, nok, o'rik.
+M: Uyushiq bo'laklar qanday bog'lanadi? || ohang va teng bog'lovchilar bilan || faqat kelishik bilan || faqat egalik bilan || ergashtiruvchi bog'lovchilar bilan || Teng aloqa.
+M: "Olma va nok" birikmasida "va" dan oldin vergul qo'yiladimi? || yo'q || ha || ixtiyoriy || faqat she'rda || Yakka va.
+M: Qaysi gapda tinish belgisi to'g'ri? || Kichik, lekin chaqqon bola. || Kichik lekin chaqqon bola. || Kichik, lekin, chaqqon bola. || Kichik: lekin chaqqon bola. || Lekin oldidan vergul.
+M: Umumlashtiruvchi so'z uyushiq bo'laklardan oldin kelsa, undan keyin qaysi belgi? || ikki nuqta || tire || vergul || nuqtali vergul || Hamma narsa bor: ...
+M: Umumlashtiruvchi so'z uyushiq bo'laklardan keyin kelsa, undan oldin qaysi belgi? || tire || ikki nuqta || vergul || qavs || ... — hammasi.
+M: Qaysi gapda tinish belgisi to'g'ri? || Hamma keldi: Ali, Vali, Sobir. || Hamma keldi, Ali, Vali, Sobir. || Hamma keldi — Ali: Vali, Sobir. || Hamma keldi; Ali, Vali, Sobir. || Ikki nuqta.
+M: Qaysi gapda tinish belgisi to'g'ri? || Olma, nok, uzum — hammasi pishdi. || Olma, nok, uzum: hammasi pishdi. || Olma nok uzum hammasi pishdi. || Olma, nok, uzum, hammasi pishdi. || Tire.
+M: Qaysi so'z umumlashtiruvchi so'z bo'la oladi? || hammasi || lekin || albatta || ey || Jamlaydi.
+M: Nutq qaratilgan shaxs nomi? || undalma || ega || kirish so'z || izohlovchi || Ali, kel.
+M: Undalma gap bo'lagi bo'ladimi? || yo'q || ha, ega || ha, to'ldiruvchi || ha, hol || Bo'lak emas.
+M: Qaysi gapda undalma bor? || Ukam, darsingni qil. || Ukam darsini qildi. || Ukamga ayt. || Ukamning darsi ko'p. || Murojaat.
+M: Qaysi gapda undalma to'g'ri ajratilgan? || Kel, ukam, o'tir. || Kel ukam, o'tir. || Kel, ukam o'tir. || Kel ukam o'tir. || Ikki tomondan.
+M: Qaysi gapda "ukam" ega? || Ukam darsini qildi. || Ukam, darsingni qil. || Kel, ukam. || Ukam! Kel. || Kim qildi?
+M: So'zlovchining munosabatini bildiruvchi, gap bo'lagi bo'lmagan so'z? || kirish so'z || undalma || uyushiq bo'lak || ega || Albatta.
+M: Qaysi gapda kirish so'z bor? || Aytishlaricha, u ketibdi. || Aytdi, u ketibdi. || U aytdi. || Aytgani to'g'ri. || Manba.
+M: Kiritma qanday belgilar bilan ajratiladi? || qavs yoki tire || faqat vergul || ikki nuqta || qo'shtirnoq || Qo'shimcha izoh.
+M: "Akam, tajribali shifokor, bemorni ko'rdi" gapida ajratilgan bo'lak? || tajribali shifokor (izohlovchi) || akam || bemorni || ko'rdi || Ajratilgan izohlovchi.
+M: "Ertaga, soat beshda, uchrashamiz" gapida ajratilgan bo'lak? || soat beshda (hol) || ertaga || uchrashamiz || ajratilgan bo'lak yo'q || Aniqlashtiruvchi hol.
+M: "Na u keldi, na bu" gapida vergul qayerda? || ikkinchi "na" dan oldin || birinchi "na" dan keyin || ikki "na" dan keyin || vergul kerak emas || Takroriy bog'lovchi.
+M: Qaysi gapda uyushiq kesim bor? || U keldi, o'tirdi, gapirdi. || U va men keldik. || Olma va nok pishdi. || U kitob va daftar oldi. || Uyushiq kesim.
+M: Qaysi gapda uyushiq to'ldiruvchi bor? || U kitob va daftar oldi. || U keldi va o'tirdi. || Olma, nok pishdi. || Qizil, sariq gullar ochildi. || Nimani?
+M: Qaysi gapda uyushiq aniqlovchi bor? || Qizil, sariq, oq gullar ochildi. || Gullar ochildi va so'ldi. || Ali va Vali keldi. || Kecha va bugun keldi. || Qanday gullar?
+M: Qaysi gapda kirish so'z noto'g'ri ajratilgan? || Albatta men kelaman. || Albatta, men kelaman. || Men, albatta, kelaman. || Men kelaman, albatta. || Vergul tushib qolgan.
+M: Kuchli his bilan aytilgan undalmadan keyin qaysi belgi? || undov belgisi || vergul || nuqta || ikki nuqta || Vatanim!
+M: Kirish so'zni olib tashlasa, gap mazmuni? || saqlanadi || buziladi || so'roqqa aylanadi || tugamaydi || Bo'lak emas.
+M: Qaysi so'z kirish so'z bo'la oladi? || birinchidan || birinchi || birga || birov || Fikr tartibi.
+M: "Ey do'st, bilib qo'y" gapida undalma? || do'st || ey || bilib qo'y || undalma yo'q || Ey — undov.
+M: Uyushiq bo'laklar orasida "yoki" yakka kelsa vergul qo'yiladimi? || yo'q || ha || doim || ikki tomondan || Choy yoki sut.
+M: "Mendan tashqari hamma keldi" gapida qanday bo'lak bor? || ajratilishi mumkin bo'lgan to'ldiruvchi || undalma || kirish so'z || uyushiq bo'lak || -dan tashqari.
+O: Bir xil so'roqqa javob beruvchi teng aloqadagi bo'laklar? || uyushiq; uyushiq bo'laklar || Uyushiq bo'laklar.
+O: Uyushiq bo'laklarni jamlovchi so'z? || umumlashtiruvchi; umumlashtiruvchi so'z || Umumlashtiruvchi so'z.
+O: Umumlashtiruvchi so'z oldin kelsa, undan keyin qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: Umumlashtiruvchi so'z keyin kelsa, undan oldin qaysi belgi qo'yiladi? || tire || Tire.
+O: Nutq qaratilgan shaxs nomi qanday ataladi? || undalma || Undalma.
+O: Undalma qanday tinish belgisi bilan ajratiladi? || vergul || Vergul.
+O: So'zlovchi munosabatini bildiruvchi, gap bo'lagi bo'lmagan so'z? || kirish so'z; kirish || Kirish so'z.
+O: Kiritma qaysi belgilar bilan ajratiladi? || qavs; qavs yoki tire; tire; qavs, tire || Qavs yoki tire.
+O: "Lekin" bog'lovchisidan oldin qaysi belgi qo'yiladi? || vergul || Vergul.
+O: Yakka "va" bog'lovchisidan oldin vergul qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "Ali, bu yoqqa kel" gapidagi undalmani yozing. || Ali || Ali.
+O: "Menimcha, u to'g'ri" gapidagi kirish so'zni yozing. || menimcha || Menimcha.
+O: "Bozorda hamma narsa bor: olma, nok" gapidagi umumlashtiruvchi so'zni yozing. || hamma narsa; hamma || Hamma narsa.
+O: "Bog'da olma, nok, o'rik pishdi" gapida qaysi bo'lak uyushgan? || ega; uyushiq ega || Ega.
+O: "U keldi, o'tirdi, gapirdi" gapida qaysi bo'lak uyushgan? || kesim; uyushiq kesim || Kesim.
+O: Undalma gap bo'lagi bo'ladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Ma'nosi ta'kidlanib, vergul bilan ajratilgan ikkinchi darajali bo'lak? || ajratilgan bo'lak; ajratilgan || Ajratilgan bo'lak.
+O: "Akam, tajribali shifokor, bemorni ko'rdi" gapidagi ajratilgan izohlovchini yozing. || tajribali shifokor || Tajribali shifokor.
+O: "Na u keldi, na bu" gapidagi bog'lovchi qanday? || inkor; inkor bog'lovchisi; na... na || Inkor.
+O: Kuchli his bilan aytilgan undalmadan keyin qaysi belgi qo'yiladi? || undov belgisi; undov || Undov belgisi.

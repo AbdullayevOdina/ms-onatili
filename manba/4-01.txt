@@ -1,0 +1,73 @@
+@id 4-01
+@goal “O'tkan kunlar”ning 1-qismi (1–23-boblar, 1–71 bet): Marg'ilondagi tanishuv, Otabek va Kumushning nikohi, Homidning chaqimchiligi, qamoq va hukm, Toshkent qamali va Azizbekning ag'darilishini o'rganish.
+@fakt “O'tkan kunlar” o'zbek adabiyotidagi **birinchi roman** hisoblanadi: u dastlab 1922 yildan “Inqilob” jurnalida boblab bosilgan, alohida kitob bo'lib esa 1925–1926 yillarda chiqqan.
+## 1. Asar va 1-qism haqida
+**“O'tkan kunlar”** — **Abdulla Qodiriy** (taxallusi **Julqunboy**)ning romani, **birinchi o'zbek romani**. Roman **uch qism**dan iborat; bu mavzu **1-qism**ni (**23 bob**, kitobning **1–71-betlari**) qamraydi.
+Roman **“1264-inchi hijriy, dalv oyining o'n yettinchisi”** degan jumla bilan boshlanadi. **Marg'ilon**dagi karvonsaroyni **Toshkand, Samarqand va Buxoro** savdogarlari egallagan; toshkentlik yosh savdogar **Otabek** ham shu yerda.
+## 2. Tanishuv va nikoh (1–11-boblar)
+**Ziyo shohichi** Otabekni otasining do'stlari — marg'ilonlik **Mirzakarim qutidor** va andijonlik savdogar **Akram hoji** bilan tanishtiradi. Qutidor uyida Otabek uning qizi **Kumushbibi**ni ko'rib, “**Bek oshiq**” bo'lib qoladi; “**Marg'ilon havosi yoqmadi**” deb xomushlanadi.
+Sadoqatli xizmatkor **Hasanali** buni sezib, Ziyo shohichi bilan birga qutidor uyiga **sovchi** bo'lib boradi (“**Qutlug' bo'lsin!**”). **To'y** bo'ladi; nikohda Kumush vakolatni amakisi **Muhammadrahim**ga topshiradi. Kumush uchun bu “**kutilmagan baxt**” edi.
+Shu kunlarda Toshkent hokimi **Azizbek** Qo'qonga qarshi **bosh ko'taradi**; **Musulmonqul** **Normuhammad qushbegi**ni **besh ming** sipoh bilan Toshkent ustiga yuboradi (“**Toshkand ustida qonliq bulutlar**”).
+## 3. Chaqimchilik, qamoq va hukm (12–19-boblar)
+Kumushga ko'z olaytirib yurgan, **ikki xotinli** boy **Homid** to'ydan **yetti kun** o'tib Otabekning uylanganini eshitadi va **qo'rboshi**ga **chaqimchilik** qiladi: Otabek, qutidor, Hasanali va Akram hojini **Azizbekning josuslari**, “muttahamlar” deb ko'rsatadi.
+Otabek bilan qutidor **zindon**ga tashlanadi. **Hasanali** qutidorning **saman yo'rg'a**sini minib, **najot istab Toshkent**ga yo'l oladi. Toshkent esa **qamalda** — Hasanali **Qashqar darbozasi**dan kirib, **Azizbek** va **Yusufbek hoji** bilan uchrashadi.
+**“Hukmnoma”** bobida Marg'ilon hokimi **O'tabboy qushbegi** Otabek, qutidor, **Ziyo shohichi** va uning o'g'li **Rahmat**ni hukm qilmoqchi bo'ladi. Ammo **Kumushbibining zakovati va jasorati** tufayli haqiqat ochiladi: qushbegi ularni **ozod qiladi**, qutidor butun mol-mulki bilan Otabekka **kafil** bo'ladi, **Homid**ni esa qo'lga olish buyuriladi.
+## 4. Toshkent qamali va Azizbekning qulashi (20–23-boblar)
+**Yetmish kunlik** qamaldan so'ng Normuhammad qushbegi **uch ming** sipohdan **bir yarim mingi**ni yo'qotib, **quruq qaytadi**. Qamaldan holdan toygan xalqqa Azizbek **o'ttiz ikki tanga** soliq soladi va uni yig'ishni **Yusufbek hoji**ga buyuradi.
+Yusufbek hoji: “**Men qonxo'rliq uchun... hajni ado qilmadim**”, deb rad etadi va **Shayxontohur**ning **Zanjirlig'i**da xalqni Azizbekka qarshi ko'taradi (“**Inqilob**”). Azizbek qo'lga olinib, oyog'idan otga bog'lab **sudratiladi**; Hasanali Qo'qonga **chopar** bo'lib ketadi.
+Qo'qonda **Xudoyorxon** taxtda, ammo haqiqiy hukmdor — **Musulmonqul**. U Azizbekni “yoshligidan o'stirdim”, deydi. Toshkentga **Normuhammad qushbegi** hokim bo'ladi; xalq “**Zamon-zamon dorilamon, Normat to'ram bo'lsin eson!**” deb kuylaydi. Yusufbek hojining obro'si yanada oshadi.
+E: Roman qaysi sana bilan boshlanadi? || “1264-inchi hijriy, dalv oyining o'n yettinchisi”. || 1264-hijriy, dalv oyining 17-si
+E: Otabekni qutidor bilan kim tanishtiradi? || Ziyo shohichi. || Ziyo shohichi
+E: Homid kimlarni “muttaham” deb ko'rsatadi? || Otabek, qutidor, Hasanali va Akram hojini. || Otabek, qutidor, Hasanali, Akram hoji
+E: Otabek va qutidorni o'limdan nima qutqaradi? || Kumushbibining zakovati va jasorati. || Kumushning jasorati
+E: Azizbek qancha soliq soladi? || O'ttiz ikki tanga. || 32 tanga
+M: “O'tkan kunlar” romanining muallifi kim? || Abdulla Qodiriy || Cho'lpon || Oybek || G'afur G'ulom || Muallif — Abdulla Qodiriy (Julqunboy).
+M: Roman nechta qismdan iborat? || uch || ikki || to'rt || besh || Roman uch qismdan iborat; bu mavzu 1-qismni qamraydi.
+M: Roman qaysi hijriy yil bilan boshlanadi? || 1264 || 1277 || 1267 || 1300 || “1264-inchi hijriy, dalv oyining o'n yettinchisi...”
+M: Roman boshida Otabek qayerda bo'ladi? || Marg'ilondagi karvonsaroyda || Toshkentdagi uyida || Qo'qon o'rdasida || Andijon bozorida || Marg'ilon karvonsaroyida.
+M: Karvonsaroyni qaysi shaharlar savdogarlari egallagan? || Toshkand, Samarqand va Buxoro || Xiva, Urganch va Qo'qon || Andijon, Namangan va O'sh || Qashqar, Yorkent va Xo'tan || Toshkand, Samarqand va Buxoro savdogarlari.
+M: Otabekni qutidor va Akram hoji bilan kim tanishtiradi? || Ziyo shohichi || Hasanali || Homid || Yusufbek hoji || Ziyo shohichi tanishtiradi.
+M: Akram hoji qayerlik savdogar? || andijonlik || toshkentlik || marg'ilonlik || buxorolik || Andijon savdogarlaridan Akram hoji.
+M: Otabekning sevib qolganini birinchi bo'lib kim sezadi? || Hasanali || O'zbek oyim || Ziyo shohichi || Akram hoji || “Bek oshiq” bobida Hasanali sezadi.
+M: Otabek xomushligini nima bilan izohlaydi? || Marg'ilon havosi mizojiga to'g'ri kelmaganini || pul yo'qotganini || otasi kasalligini || savdosi kasod bo'lganini || “Marg'ilon havosi yoqmadi”.
+M: Qutidor uyiga kimlar sovchi bo'lib boradi? || Ziyo shohichi va Hasanali || O'zbek oyim va Oftob oyim || Homid va Sodiq || Akram hoji va Rahmat || Ziyo shohichi bilan Hasanali.
+M: Nikohda Kumush vakolatni kimga topshiradi? || amakisi Muhammadrahimga || otasi qutidorga || Hasanaliga || Ziyo shohichiga || Amakisi Muhammadrahim Yo'ldosh o'g'liga.
+M: Toshkent hokimi kim edi? || Azizbek || Normuhammad qushbegi || O'tabboy qushbegi || Musulmonqul || Toshkent hokimi Azizbek Qo'qonga qarshi bosh ko'taradi.
+M: Musulmonqul Toshkent ustiga kimni yuboradi? || Normuhammad qushbegini || O'tabboy qushbegini || Azizbekni || Yusufbek hojini || Normuhammad qushbegi besh ming sipoh bilan jo'natiladi.
+M: Homid Otabekning uylanganini to'ydan necha kun o'tib eshitadi? || yetti || uch || o'n || qirq || “Bu kun yetti kun... Otabek qutidorning qizig'a uylandi.”
+M: Homidning oilaviy ahvoli qanday? || ikki xotini bor || bo'ydoq || bitta xotini bor || beva || Ikki kundosh xotini undan qo'rqadi.
+M: Homid chaqimchilikni kimga qiladi? || qo'rboshiga || xonga || Yusufbek hojiga || qutidorga || Qo'rboshiga “muttahamlar”ni sanab beradi.
+M: Homid Otabek va qutidorni kimning odamlari deb ko'rsatadi? || Azizbekning || Musulmonqulning || Xudoyorxonning || Normuhammad qushbegining || Ularni Toshkent isyonchisi Azizbek bilan bog'laydi.
+M: Hasanali najot istab qayerga boradi? || Toshkentga || Qo'qonga || Andijonga || Buxoroga || “Najot istab Toshkandga”.
+M: Hasanali Toshkentga nimani minib ketadi? || qutidorning saman yo'rg'asini || Otabekning qora otini || eshakni || aravani || Qutidorning saman yo'rg'asini.
+M: Hasanali Toshkentga qaysi darboza orqali kiradi? || Qashqar darbozasi || Kamolon darbozasi || Samarqand darbozasi || Qo'qon darbozasi || Qashqar darbozasini taqillatadi.
+M: Hukmnomani kim o'qiydi? || O'tabboy qushbegi || Musulmonqul || Azizbek || qo'rboshi || Marg'ilon hokimi O'tabboy qushbegi.
+M: Hukm majlisida qaysi to'rt kishi ayblanuvchi edi? || Otabek, qutidor, Ziyo shohichi, Rahmat || Otabek, Hasanali, Homid, Sodiq || qutidor, Akram hoji, Azizbek, Homid || Otabek, Yusufbek hoji, Hasanali, Rahmat || Otabek, qutidor, Ziyo shohichi va uning o'g'li Rahmat.
+M: Qutidor Otabekka qanday kafil bo'ladi? || butun mol-mulki bilan || so'zi bilan || o'g'lini garovga berib || qasam ichib || Hamma mol va mulki bilan kafil bo'ladi.
+M: Toshkent qamali necha kun davom etadi? || yetmish || o'ttiz || yuz || qirq || Yetmish kunlik muhosara.
+M: Azizbek xalqqa qancha soliq soladi? || o'ttiz ikki tanga || o'n tanga || yuz tanga || qirq tanga || O'ttiz ikki tanga.
+M: Yusufbek hoji soliq yig'ishdan nega bosh tortadi? || vijdoni va diyonati yo'l qo'ymaydi || kasal bo'lib qoladi || Qo'qonga ketgan bo'ladi || pul yetmaydi || “Menda... vijdon bor, din bor, diyonat bor.”
+M: Yusufbek hoji xalqni qayerda isyonga chaqiradi? || Shayxontohurning Zanjirlig'ida || Chorsuda || Qo'qon o'rdasida || Marg'ilon bozorida || Shayxontohur, Zanjirliq guzari.
+M: Azizbekning oxiri qanday bo'ladi? || otga bog'lab sudratiladi || qochib ketadi || xon bo'ladi || Marg'ilonga hokim qilinadi || Ikki oyog'idan arqon bilan bog'lab sudratma qilinadi.
+M: Qo'qonda haqiqiy hukmdor kim edi? || Musulmonqul || Xudoyorxon || O'tabboy || Azizbek || Xudoyor taxtda, ammo kuch Musulmonqulda.
+M: Toshkent xalqi kimning hokimligini olqishlab kuylaydi? || Normuhammad qushbegi (Normat) || Azizbek || Homid || O'tabboy || “Zamon-zamon dorilamon, Normat to'ram bo'lsin eson!”
+O: Roman muallifining taxallusini yozing. || Julqunboy || Julqunboy.
+O: Roman qaysi hijriy yil bilan boshlanadi? (raqamda) || 1264 || 1264.
+O: Otabek qaysi shahardagi karvonsaroyda bo'ladi? || Marg'ilon || Marg'ilon.
+O: Otabekni qutidor bilan tanishtirgan kishi kim? (ikki so'z) || Ziyo shohichi; Ziyo aka || Ziyo shohichi.
+O: Andijonlik savdogarning ismini yozing. || Akram hoji; Akram || Akram hoji.
+O: Kumushning otasi kim? || Mirzakarim qutidor; qutidor; Mirzakarim || Mirzakarim qutidor.
+O: Otabekning sadoqatli xizmatkori kim? || Hasanali || Hasanali.
+O: Toshkent hokimi kim edi? || Azizbek || Azizbek.
+O: Toshkent ustiga sipoh bilan yuborilgan qushbegining ismi. || Normuhammad; Normuhammad qushbegi || Normuhammad qushbegi.
+O: Otabek va qutidorga tuhmat qilgan kishi kim? || Homid || Homid.
+O: Homid chaqimchilikni qaysi mansabdorga qiladi? || qo'rboshi; qo'rboshiga || Qo'rboshi.
+O: Hasanali Toshkentga qanday ot minib ketadi? (ikki so'z) || saman yo'rg'a; saman || Saman yo'rg'a.
+O: Marg'ilon hokimining ismini yozing. || O'tabboy; O'tabboy qushbegi || O'tabboy qushbegi.
+O: Ziyo shohichining o'g'li kim? || Rahmat || Rahmat.
+O: Ayblanuvchilarni kimning jasorati qutqaradi? || Kumush; Kumushbibi || Kumushbibi.
+O: Toshkent qamali necha kun davom etadi? (raqamda) || 70; yetmish || 70.
+O: Azizbek necha tanga soliq soladi? (raqamda) || 32; o'ttiz ikki || 32.
+O: Yusufbek hoji xalqni qaysi dahada isyonga chaqiradi? || Shayxontohur; Shayxantahur; Zanjirliq || Shayxontohur (Zanjirliq).
+O: Qo'qon taxtidagi xonning ismi. || Xudoyorxon; Xudoyor || Xudoyorxon.
+O: Xondan ham kuchli bo'lgan qipchoq amaldori kim? || Musulmonqul || Musulmonqul.

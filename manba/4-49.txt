@@ -1,0 +1,74 @@
+@id 4-49
+@goal Anton Chexovning “Xameleon” hikoyasi: voqealar, obrazlar (Ochumelov, Xryukin, Yeldirin, Proxor), sarlavha ramzi, satira va “gapiradigan” ismlarni o'rganish.
+@fakt “Xameleon” (1884) Chexov hali **“Antosha Chexonte”** taxallusi bilan yozgan davrda bosilgan.
+## 1. Asar haqida
+**“Xameleon”** — rus yozuvchisi **Anton Pavlovich Chexov**ning **1884-yil**da yozilgan **satirik hikoyasi**. Hikoya juda qisqa, asosan **dialog**lardan iborat; voqea bozor maydonida bir necha daqiqada bo'lib o'tadi.
+**Xameleon** — rangini muhitga qarab o'zgartiradigan kaltakesak. Sarlavha **ramziy**: fikrini vaziyatga, kimning foydasiga ekaniga qarab o'zgartiradigan, **mansabparast, laganbardor** odam shunday ataladi.
+## 2. Qahramonlar
+**Ochumelov** — **politsiya nazoratchisi**; **yangi shinel** kiygan, qo'lida tuguncha. Familiyasi ruscha “ochumet” — “esini yo'qotmoq” so'zidan: **gapiradigan ism**.
+**Yeldirin** — **malla gorodovoy** (shahar politsiyachisi); musodara qilingan **krijovnik** to'la g'alvirni ko'tarib keladi.
+**Xryukin** — **zargar**; barmog'ini it tishlagan, tovon talab qiladi. Familiyasi “xryu” — cho'chqa xurrak tovushidan.
+**Proxor** — **general Jigalovning oshpazi**. **Oq tozi kuchuk** — mojaroning “sababchisi”.
+## 3. Voqealar
+Savdogar **Pichugin**ning **o'tin ombori** oldida it Xryukinning barmog'ini tishlaydi, xaloyiq to'planadi. Ochumelov avval itni **yo'qotish**ni, egasini **jarimaga tortish**ni buyuradi.
+Kimdir “**general Jigalovning iti**” deyishi bilan Ochumelov fikrini o'zgartirib, Xryukinni ayblaydi: barmog'ini mix bilan yirtgansan. Gorodovoy “generalniki emas” desa — it yana “**daydi, jin urgan**”; “generalniki bo'lsa kerak” desa — “**qimmatbaho, nozik maxluq**”.
+Oshpaz Proxor: it generalniki emas, generalning **kecha kelgan akasi — Vladimir Ivanovich**niki, deydi. Ochumelov iyib ketib, kuchukni “**ziyrakkina**” deb maqtaydi. Xaloyiq **Xryukin**dan kuladi; Ochumelov unga po'pisa qilib, yo'lida davom etadi.
+## 4. Badiiy xususiyatlar
+**Shinel detali**: fikr o'zgarganda Ochumelov goh “**paltomni yechib ol**, isib ketdi”, goh “**kiydirib qo'y**, shamol turdi” deydi — ichki sarosimaning tashqi belgisi.
+Hikoyada muallif bahosi ochiq aytilmaydi: **satira** va **yumor** dialog orqali yaratiladi. G'oyasi: **qo'rquv, laganbardorlik va ikkiyuzlamachilik**ni fosh etish; qonun ham amaldorning manfaatiga qarab “o'zgaradi”.
+Xryukin ham oqlanmaydi: u itning tumshug'iga **tamaki (sigaret)** bosib, uni o'zi qitiqlagan; tovon undirish ilinjida.
+E: Hikoya muallifi? || Anton Chexov. || Anton Chexov
+E: Ochumelovning lavozimi? || Politsiya nazoratchisi. || Politsiya nazoratchisi
+E: Itni kim deb o'ylashganda Ochumelov uni maqtaydi? || Generalning iti deb o'ylashganda. || General Jigalovniki
+E: Oxirida it kimniki bo'lib chiqadi? || Generalning akasi Vladimir Ivanovichniki. || Vladimir Ivanovich
+E: Sarlavha nimani anglatadi? || Rangini o'zgartiradigan kaltakesak kabi fikrini o'zgartiruvchi odamni. || Ramziy sarlavha
+M: “Xameleon” hikoyasining muallifi kim? || Anton Chexov || Lev Tolstoy || Ivan Turgenev || Maksim Gorkiy || Rus adibi A. P. Chexov.
+M: Hikoya qaysi yilda yozilgan? || 1884 || 1868 || 1904 || 1917 || Hikoya oxirida 1884-yil ko'rsatilgan.
+M: Ochumelov kim? || politsiya nazoratchisi || zargar || general || oshpaz || U politsiya nazoratchisi.
+M: Ochumelov ustida qanday kiyim bor? || yangi shinel || eski palto || harbiy mundir || chakmon || Bozor maydonidan yangi shinel kiygan Ochumelov o'tib borardi.
+M: Gorodovoyning ismi nima? || Yeldirin || Proxor || Pichugin || Mitriy || Malla gorodovoy — Yeldirin.
+M: Gorodovoy nimani ko'tarib kelmoqda? || krijovnik to'la g'alvirni || itni || tugunchani || shinelni || Musodara qilingan krijovnik to'la g'alvirni.
+M: Itning barmog'ini tishlagan odam kim? || zargar Xryukin || savdogar Pichugin || oshpaz Proxor || gorodovoy Yeldirin || Jabrlanuvchi — zargar Xryukin.
+M: Voqea qayerda yuz beradi? || Pichuginning o'tin ombori oldida || generalning hovlisida || politsiya mahkamasida || qovoqxona ichida || Savdogar Pichuginning o'tin ombori oldida.
+M: Mojaroga sababchi it qanday edi? || oq tozi kuchuk || katta iskovich it || qora bo'ri it || zotdor ov iti || Kiftida sarg'ish qashqasi bor oppoq tozi kuchuk.
+M: Ochumelov ilk bor qanday buyruq beradi? || itni yo'qotish va protokol tuzishni || itni generalga eltishni || Xryukinni qamashni || itni boqib olishni || Avval itni yo'qotish va egasini jarimaga tortishni buyuradi.
+M: Itni birinchi bo'lib kimning iti deyishadi? || general Jigalovning || savdogar Pichuginning || Xryukinning akasining || gorodovoyning || Xaloyiqdan kimdir: “General Jigalovning iti shekilli!”
+M: It generalniki deb eshitgach, Ochumelov Xryukinni nimada ayblaydi? || barmog'ini mix bilan yirtganlikda || itni o'g'irlaganlikda || mast bo'lganlikda || yolg'on guvohlikda || “Barmog'ingni mix bilan cho'qilab kavlagansan-da...”
+M: Ochumelovning “paltomni yechib ol”, “kiydirib qo'y” deyishi nimani bildiradi? || ichki sarosima va qo'rquvni || havoning o'zgarishini || ozodalikni || charchoqni || Shinel detali — ichki holatning tashqi belgisi.
+M: Generalning oshpazi kim? || Proxor || Yeldirin || Mitriy Mitrich || Vladimir Ivanovich || Oshpaz — Proxor.
+M: Oxirida it kimniki bo'lib chiqadi? || generalning akasiniki || generalning o'ziniki || daydi it || Xryukinniki || Generalning kecha kelgan akasiniki.
+M: Generalning akasining ismi nima? || Vladimir Ivanovich || Mitriy Mitrich || Proxor || Pichugin || Vladimir Ivanovich.
+M: Hikoya oxirida xaloyiq kimdan kuladi? || Xryukindan || Ochumelovdan || Proxordan || itdan || Xaloyiq Xryukindan xoxolab kuldi.
+M: “Xameleon” so'zining lug'aviy ma'nosi nima? || rangini o'zgartiruvchi kaltakesak || tulki || to'tiqush || ilon || Xameleon — rang o'zgartiruvchi kaltakesak.
+M: Asar sarlavhasi qanday xususiyatga ega? || ramziy || tarixiy || geografik || ilmiy || Sarlavha fikrini o'zgartiruvchi odamni ramziy ifodalaydi.
+M: Ochumelovda fosh etilgan asosiy illat qaysi? || laganbardorlik va ikkiyuzlamachilik || saxiylik || qo'rqmaslik || halollik || Kuchliga yaltoqlanib, kuchsizga po'pisa qiladi.
+M: Hikoyaning janri qaysi? || satirik hikoya || tragediya || doston || qissa || Qisqa, kulgili-fosh etuvchi satirik hikoya.
+M: Hikoya asosan nimadan tuzilgan? || dialoglardan || maktublardan || ichki monologdan || tavsiflardan || Asosan qahramonlar gapi — dialog.
+M: “Ochumelov” familiyasi qanday ism hisoblanadi? || gapiradigan ism || taxallus || tarixiy ism || laqab emas, oddiy ism || Ruscha “ochumet” — esini yo'qotmoq: gapiradigan ism.
+M: Gorodovoy itni “generalniki emas” deganda, Ochumelov itni qanday ta'riflaydi? || jin urgan, daydi it || qimmatbaho it || nozik maxluq || ziyrakkina kuchuk || “Na juni boru na vajohati... qabohatning o'zi”.
+M: Xryukin itni qanday qitiqlagan? || tumshug'iga tamaki bosgan || dumini bosgan || tosh otgan || tayoq bilan urgan || Ermak uchun itning tumshug'iga tamakisini bosgan.
+M: Xryukin o'zini kim deb tanishtiradi? || zahmatkash odam || general qarindoshi || politsiyachi || savdogar || “Men bir zahmatkash odam bo'lsam...”
+M: Xryukin kimining jandarmda xizmat qilishini aytadi? || akasining || otasining || o'g'lining || tog'asining || “Mening akam ham jandarmda xizmat qiladi”.
+M: Ochumelov oxirida Xryukinga nima deydi? || “Shoshmay tur, hali senga ko'rsatib qo'yaman!” || “Kechiring” || “Tovon olasan” || “Itni ol” || U Xryukinga po'pisa qiladi.
+M: Hikoyada muallif o'z bahosini qanday ifodalaydi? || qahramonlar xatti-harakati va dialog orqali || ochiq xulosa bilan || epigraf orqali || she'r orqali || Muallif fikri bevosita aytilmaydi.
+M: Hikoyaning asosiy g'oyasi qaysi? || qo'rquv va mansabparastlik insonni tubanlashtiradi || itlar xavfli || qonun hamma uchun teng ishlaydi || savdo foydali || Laganbardorlik va ikkiyuzlamachilik fosh etiladi.
+O: Hikoya muallifining familiyasini yozing. || Chexov || Chexov.
+O: Politsiya nazoratchisining familiyasini yozing. || Ochumelov || Ochumelov.
+O: Gorodovoyning ismini yozing. || Yeldirin || Yeldirin.
+O: Barmog'ini it tishlagan zargarning familiyasini yozing. || Xryukin || Xryukin.
+O: Voqea kimning o'tin ombori oldida bo'ladi? (familiya) || Pichugin; Pichuginning || Pichugin.
+O: Itni birinchi bo'lib qaysi generalniki deyishadi? (familiya) || Jigalov; general Jigalov || Jigalov.
+O: Generalning oshpazi kim? || Proxor || Proxor.
+O: Itning asl egasi — generalning akasining ismi va otasining ismini yozing. || Vladimir Ivanovich || Vladimir Ivanovich.
+O: Hikoya yozilgan yilni yozing. || 1884 || 1884.
+O: Ochumelov fikri o'zgarganda qaysi kiyimini yechtirib-kiydiradi? || shinel; palto; shinelini; paltosini || Shinel (palto).
+O: Gorodovoy qanday meva solingan g'alvirni ko'tarib keladi? || krijovnik || Krijovnik.
+O: Hikoya qaysi joyda boshlanadi? (ikki so'z) || bozor maydoni; bozor maydonida || Bozor maydoni.
+O: Xryukinning kasbini yozing. || zargar || Zargar.
+O: Xryukin itning tumshug'iga nima bosgan? || tamaki; sigaret; papiros || Tamaki.
+O: Ochumelov oxirida itni qanday maqtaydi? (bitta so'z) || ziyrakkina; ziyrak; binoyidekkina || Ziyrakkina.
+O: Oxirida xaloyiq kimdan kuladi? || Xryukin; Xryukindan || Xryukindan.
+O: Sarlavhadagi “xameleon” qanday jonivor? || kaltakesak || Kaltakesak.
+O: Hikoyaning janrini yozing (ikki so'z). || satirik hikoya; hajviy hikoya || Satirik hikoya.
+O: Ochumelovda fosh etilgan asosiy illatni yozing (bitta so'z). || laganbardorlik; ikkiyuzlamachilik; xushomadgo'ylik; yaltoqlik; mansabparastlik || Laganbardorlik.
+O: Fikrni vaziyatga qarab o'zgartiruvchi odamga hikoya nomidan qanday nom berilgan? || xameleon || Xameleon.

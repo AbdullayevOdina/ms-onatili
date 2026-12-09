@@ -1,0 +1,75 @@
+@id 2-11
+@goal A, o, o' unlilarining talaffuzi va imlosini, ayniqsa a–o almashinuvi, o va o' ni farqlash, so'z oxiridagi va qo'shimcha oldidagi a/o imlosini o'rganish.
+## 1. A unlisi
+**A** — keng, til oldi unli: **ana, aka, bahor, xat, paxta**. Imloni shubhali bo'lsa lug'atdan tekshiring.
+Fe'l o'zagi **a** bilan tugasa, qo'shimchada **a** saqlanadi: **o'yna → o'ynadi, o'ynayapti; sana → sanadi**.
+## 2. O unlisi
+**O** — keng, lablangan unli: **ona, olma, tog', bog'**. Ko'p so'zlarda yozuvdagi **o** talaffuzda **a** ga yaqin eshitiladi.
+Qo'shimchalarda: **-dor** (bog'dor), **-zor** (gulzor), **-xona** (kutubxona), **-kor** (paxtakor) — **o** bilan yoziladi.
+## 3. O' unlisi
+**O'** — o'rta keng, lablangan unli: **o'rik, o'quvchi, ko'z, so'z, to'p**. Yangi alifboda **Ö** harfi bilan yoziladi.
+**O** va **o'** ma'noni farqlaydi: **tor** (ensiz) — **to'r** (setka); **qol** — **qo'l**; **bor** — **bo'r**; **ot** — **o't**.
+## 4. Talaffuz va yozuv
+O'zbek tilida **a** va **o** ba'zan almashib eshitiladi: **paxta, bahor** so'zlaridagi **a** ba'zan **o** ga o'xshab eshitiladi. Shuning uchun imloni **qoidaga** va **lug'atga** qarab yozish kerak.
+Rus tili orqali kirgan so'zlarda **o** urg'usiz bo'lsa ham **o** yoziladi: **kompyuter, poyezd, doktor**.
+## 5. Qo'shimchalar imlosi
+**-lar, -dan, -da, -ga** kabi qo'shimchalarda doim **a** yoziladi: **bolalar, uyda, maktabga**.
+**-chi, -lik, -li** kabi qo'shimchalar ham o'zgarmaydi; **-gan/-kan/-qan** da doim **a**: **o'qigan, ko'kka**.
+## 6. Tekshirish usuli
+Shubhali so'zni o'zakdosh so'z bilan solishtiring yoki imlo lug'atiga qarang. **O** va **o'** ni ma'noga ko'ra farqlang.
+E: "Tor" va "to'r" so'zlarini nima farqlaydi? || O va o' unlisi — ma'no o'zgaradi. || o va o'
+E: "O'yna" fe'liga -di qo'shing. || a saqlanadi: o'ynadi. || o'ynadi
+E: "Gulzor" so'zidagi qo'shimcha qaysi unli bilan? || -zor — o bilan. || o
+E: "Ko'z" so'zidagi unli qaysi? || o'. || o'
+E: "Maktabga" so'zidagi qo'shimchada qaysi unli? || -ga — a. || a
+E: "Ot" va "o't" so'zlari ma'nosi? || Ot — hayvon/ism; o't — olov yoki giyoh. || ot — hayvon; o't — olov
+M: Qaysi so'zda o' unlisi bor? || ko'z || kitob || ona || bahor || O'.
+M: Qaysi so'zda o unlisi bor? || olma || o'rik || ko'z || so'z || O.
+M: Qaysi juftlikda o va o' ma'noni farqlaydi? || tor — to'r || ona — ana || bola — bala || kitob — kitab || Tor/to'r.
+M: Qaysi juftlikda o va o' ma'noni farqlaydi? || qol — qo'l || olma — alma || dala — dalo || ota — ata || Qol/qo'l.
+M: "O'yna" fe'liga -di qo'shilgan to'g'ri shakl? || o'ynadi || o'ynodi || o'yinadi || o'ynedi || a saqlanadi.
+M: "Sana" fe'liga -yapti qo'shilgan to'g'ri shakl? || sanayapti || sanoyapti || saniyapti || sanaypti || a saqlanadi.
+M: Qaysi qo'shimcha o bilan yoziladi? || -zor || -lar || -ga || -da || Gulzor.
+M: Qaysi qo'shimcha o bilan yoziladi? || -dor || -dan || -gan || -lar || Bog'dor.
+M: Qaysi qo'shimcha a bilan yoziladi? || -lar || -zor || -dor || -kor || Bolalar.
+M: Qaysi so'z to'g'ri yozilgan? || kutubxona || kutubxana || kutibxona || kutubxono || -xona.
+M: Qaysi so'z to'g'ri yozilgan? || paxtakor || paxtakar || paxtokor || paxtakur || -kor.
+M: Qaysi so'z to'g'ri yozilgan? || kompyuter || kampyuter || kompyutar || kampyutar || O bilan.
+M: Qaysi so'z to'g'ri yozilgan? || poyezd || payezd || poyizd || payizd || O bilan.
+M: Qaysi so'z to'g'ri yozilgan? || o'quvchi || oquvchi || o'qivchi || uquvchi || O'.
+M: Qaysi so'z to'g'ri yozilgan? || bolalar || bololar || bolalor || balalar || -lar.
+M: Qaysi so'z to'g'ri yozilgan? || o'rik || orik || o'riq || urik || O'rik.
+M: "To'r" so'zining ma'nosi? || setka, ilmoq || ensiz || tog' || olov || To'r.
+M: "Tor" so'zining ma'nosi? || ensiz || setka || baliq ovi || olov || Tor yo'l.
+M: "O't" so'zining ma'nosi? || olov yoki giyoh || hayvon || ism || tog' || O't.
+M: "Bo'r" so'zining ma'nosi? || yozish uchun oq tosh || bor (mavjud) || bo'ri || bo'yoq || Doskaga yoziladi.
+M: Yangi alifboda o' qaysi harf bilan yoziladi? || Ö || Ğ || Ş || Ç || Ö.
+M: Qaysi so'zda o' yo'q? || ona || to'p || so'z || ko'z || Ona — o.
+M: Shubhali unlini qanday tekshirish kerak? || imlo lug'atidan || taxmin qilib || tovushiga qarab || tekshirmaslik || Lug'at.
+M: "Maktabga" so'zidagi -ga qo'shimchasi qanday yoziladi? || doim a bilan || o bilan || o' bilan || e bilan || -ga.
+M: "O'qigan" so'zidagi -gan qo'shimchasida qaysi unli? || a || o || o' || u || -gan.
+M: Qaysi so'z o unlisi bilan boshlanadi? || olma || o'rik || o'quvchi || o'rmon || O.
+M: Qaysi so'z o' unlisi bilan boshlanadi? || o'rmon || ona || ot || ombor || O'.
+M: Qaysi so'zda ham o, ham o' bor? || o'roq || olma || ko'z || ona || O'-roq.
+M: "Qo'l" so'zidagi unli? || o' || o || a || u || Qo'l.
+M: "Tog'" so'zidagi unli? || o || o' || a || u || Tog'.
+O: "Tor" so'zidagi o ni o' ga almashtirsak qanday so'z hosil bo'ladi? || to'r || To'r.
+O: "Qol" so'zidagi o ni o' ga almashtirsak qanday so'z hosil bo'ladi? || qo'l || Qo'l.
+O: "Ot" so'zidagi o ni o' ga almashtirsak qanday so'z hosil bo'ladi? || o't || O't.
+O: "Bor" so'zidagi o ni o' ga almashtirsak qanday so'z hosil bo'ladi? || bo'r || Bo'r.
+O: "O'yna" fe'liga -di qo'shib yozing. || o'ynadi || O'ynadi.
+O: "Sana" fe'liga -di qo'shib yozing. || sanadi || Sanadi.
+O: "Gul" so'ziga -zor qo'shib yozing. || gulzor || Gulzor.
+O: "Kutub" so'ziga -xona qo'shib yozing. || kutubxona || Kutubxona.
+O: "Paxta" so'ziga -kor qo'shib yozing. || paxtakor || Paxtakor.
+O: "Bola" so'ziga -lar qo'shib yozing. || bolalar || Bolalar.
+O: "Maktab" so'ziga -ga qo'shib yozing. || maktabga || Maktabga.
+O: Yangi alifboda o' qaysi harf bilan yoziladi? || ö || Ö.
+O: Shubhali unli qaysi lug'atdan tekshiriladi? || imlo lug'ati; imlo || Imlo lug'ati.
+O: "Ko'z" so'zidagi unlini yozing. || o' || O'.
+O: "Olma" so'zidagi birinchi unlini yozing. || o || O.
+O: -lar, -ga, -da qo'shimchalarida qaysi unli yoziladi? || a || A.
+O: -zor, -dor, -xona qo'shimchalarida qaysi unli yoziladi? || o || O.
+O: "To'r" so'zining ma'nosini yozing. || setka; ilmoq; to'r || Setka.
+O: "Tor" so'zining ma'nosini yozing. || ensiz; kam kenglikdagi; tor || Ensiz.
+O: "O'qi" fe'liga -gan qo'shib yozing. || o'qigan || O'qigan.

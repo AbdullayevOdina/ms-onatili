@@ -1,0 +1,77 @@
+@id 43
+@goal Bog'lovchisiz qo'shma gapni, uning qismlari orasidagi ma'no munosabatlarini (paytdoshlik, zidlik, sabab, natija, izoh, shart) va tinish belgilarini (vergul, nuqtali vergul, ikki nuqta, tire) bilish.
+## 1. Bog'lovchisiz qo'shma gap
+**Bog'lovchisiz qo'shma gap** — qismlari bog'lovchisiz, faqat **ohang** va **ma'no** orqali bog'lanadi: **Qo'ng'iroq chalindi, dars boshlandi.**
+Qismlar orasidagi munosabatga qarab **vergul, nuqtali vergul, ikki nuqta, tire** qo'yiladi.
+## 2. Vergul va nuqtali vergul
+**Vergul** — sanash, bir paytda yoki ketma-ket bo'layotgan voqealar: **Shamol esdi, daraxtlar chayqaldi, barglar to'kildi.**
+**Nuqtali vergul** — qismlar uzun, ichida vergullar bo'lsa yoki mazmunan uzoqroq bo'lsa: **Kuz keldi, bog'lar sarg'aydi; qushlar janubga uchib ketdi.**
+## 3. Ikki nuqta
+Ikkinchi qism birinchisini **izohlasa**, **sababini** ko'rsatsa yoki **to'ldirsa** — **ikki nuqta**:
+**Izoh**: **Men bir narsani angladim: mehnat qilmasang, yutuq bo'lmaydi.** **Sabab**: **Hamma xursand edi: imtihonlar tugadi.**
+**To'ldirish** (birinchi qismda **ko'rdi, eshitdi, bildi, sezdi** kabi fe'l bo'lsa): **Qaradim: daryo toshib ketibdi.**
+## 4. Tire
+Ikkinchi qism **natija, xulosa** bildirsa, qismlar **zidlansa**, **shart-payt** ma'nosi bo'lsa yoki **tez almashinuv** bo'lsa — **tire**:
+**Natija**: **Yomg'ir yog'di — yo'llar loy bo'ldi.** **Zidlik**: **Men chaqirdim — u kelmadi.**
+**Shart/payt**: **Bahor kelsa — dalalar yashnaydi.** (ko'pincha vergul ham qo'yiladi) **Qiyos/o'xshatish**: **So'z aytdi — gul sochdi.**
+## 5. Belgi tanlash algoritmi
+1) Qismlar teng, sanash/ketma-ketlik → **vergul**. 2) Ikkinchi qism birinchini izohlaydi yoki sababini aytadi (**ya'ni, chunki** qo'yib ko'ring) → **ikki nuqta**.
+3) Ikkinchi qism natija/xulosa (**shuning uchun, natijada** qo'yib ko'ring) yoki zidlik (**ammo** qo'yib ko'ring) → **tire**.
+## 6. Esse uchun
+Bog'lovchisiz qo'shma gaplar matnni **ixcham** va **ta'sirli** qiladi. Lekin tinish belgisini noto'g'ri qo'yish punktuatsion xato sanaladi — algoritmdan foydalaning.
+E: "Qo'ng'iroq chalindi, dars boshlandi" qanday qo'shma gap? || Bog'lovchisiz, ketma-ketlik — vergul. || bog'lovchisiz
+E: "Hamma xursand edi: imtihonlar tugadi" — nega ikki nuqta? || Ikkinchi qism sababni bildiradi. || sabab
+E: "Yomg'ir yog'di — yo'llar loy bo'ldi" — nega tire? || Ikkinchi qism natija. || natija
+E: "Men chaqirdim — u kelmadi" — nega tire? || Zidlik. || zidlik
+E: "Qaradim: daryo toshibdi" — nega ikki nuqta? || To'ldirish (qaradim — nimani ko'rdim?). || to'ldirish
+E: "Kuz keldi, bog'lar sarg'aydi; qushlar uchib ketdi" — nega nuqtali vergul? || Qismlar ichida vergul bor, mazmunan uzoqroq. || nuqtali vergul
+M: Qismlari faqat ohang va ma'no bilan bog'langan qo'shma gap? || bog'lovchisiz qo'shma gap || bog'langan qo'shma gap || ergash gapli qo'shma gap || sodda gap || Bog'lovchi yo'q.
+M: Qaysi gap bog'lovchisiz qo'shma gap? || Kun isidi, qor eridi. || Kun isidi va qor eridi. || Kun isigani uchun qor eridi. || Kun isisa, qor eriydi. || Bog'lovchisiz.
+M: Ketma-ket voqealarni bildiruvchi qismlar orasiga qaysi belgi? || vergul || ikki nuqta || tire || nuqta || Sanash.
+M: Ikkinchi qism birinchi qismning sababini bildirsa qaysi belgi? || ikki nuqta || tire || vergul || nuqtali vergul || Chunki.
+M: Ikkinchi qism natija bildirsa qaysi belgi? || tire || ikki nuqta || vergul || nuqtali vergul || Shuning uchun.
+M: Qismlar zidlansa qaysi belgi? || tire || ikki nuqta || nuqtali vergul || qo'shtirnoq || Ammo.
+M: Ikkinchi qism birinchisini izohlasa qaysi belgi? || ikki nuqta || tire || vergul || qavs || Ya'ni.
+M: Qaysi gapda tinish belgisi to'g'ri? || Men bir narsani bildim: do'st kulfatda bilinadi. || Men bir narsani bildim — do'st kulfatda bilinadi. || Men bir narsani bildim; do'st kulfatda bilinadi. || Men bir narsani bildim do'st kulfatda bilinadi. || Izoh — ikki nuqta.
+M: Qaysi gapda tinish belgisi to'g'ri? || Qor yog'di — yo'llar yopildi. || Qor yog'di: yo'llar yopildi. || Qor yog'di; yo'llar yopildi. || Qor yog'di yo'llar yopildi. || Natija — tire.
+M: Qaysi gapda tinish belgisi to'g'ri? || Bola yig'lardi: uning o'yinchog'i sinib qolgan edi. || Bola yig'lardi — uning o'yinchog'i sinib qolgan edi. || Bola yig'lardi, uning o'yinchog'i sinib qolgan edi, || Bola yig'lardi uning o'yinchog'i sinib qolgan edi. || Sabab — ikki nuqta.
+M: Qaysi gapda tinish belgisi to'g'ri? || Men chaqirdim — u kelmadi. || Men chaqirdim: u kelmadi. || Men chaqirdim; u kelmadi. || Men chaqirdim u kelmadi. || Zidlik — tire.
+M: Qaysi gapda tinish belgisi to'g'ri? || Shamol esdi, daraxtlar chayqaldi. || Shamol esdi: daraxtlar chayqaldi. || Shamol esdi — daraxtlar, chayqaldi. || Shamol esdi daraxtlar chayqaldi. || Paytdoshlik — vergul.
+M: Birinchi qismda "ko'rdim, eshitdim" kabi fe'l bo'lib, ikkinchi qism uni to'ldirsa qaysi belgi? || ikki nuqta || tire || vergul || nuqtali vergul || Qaradim: ...
+M: Nuqtali vergul qachon qo'yiladi? || qismlar uzun va ichida vergul bo'lsa || doim || faqat ikki qismda || zidlikda || Murakkab qismlar.
+M: "Bahor kelsa — dalalar yashnaydi" gapida tire qanday ma'noda? || shart-payt || sabab || izoh || sanash || Kelsa...
+M: Tire o'rniga qaysi so'zni qo'yib tekshirish mumkin (natijada)? || shuning uchun || chunki || ya'ni || va || Natija.
+M: Ikki nuqta o'rniga qaysi so'zni qo'yib tekshirish mumkin (sabab)? || chunki || shuning uchun || ammo || va || Sabab.
+M: "So'z aytdi — gul sochdi" gapida tire qanday ma'noda? || o'xshatish || sabab || izoh || sanash || Qiyos.
+M: Qaysi gapda ikki nuqta qo'yilishi kerak? || Eshitdim ... u ertaga keladi. || Yomg'ir yog'di ... ekinlar ko'kardi. || Men chaqirdim ... u kelmadi. || Kun isidi ... qor eridi. || To'ldirish.
+M: Qaysi gapda tire qo'yilishi kerak? || Yaxshi o'qidi ... imtihondan a'lo baho oldi. || Bilib qo'y ... vaqt oltin. || Qaradim ... hech kim yo'q. || Sababi oddiy ... u charchagan. || Natija.
+M: Qaysi gapda vergul qo'yilishi kerak? || Tong otdi ... qushlar sayradi. || Bilasanmi ... u keldi. || Kech qoldi ... avtobus buzildi. || Ko'p ishladi ... charchadi. || Paytdoshlik.
+M: "Hamma xursand: bayram keldi" gapida qismlar orasidagi munosabat? || sabab || natija || zidlik || sanash || Chunki bayram keldi.
+M: Bog'lovchisiz qo'shma gapda qaysi belgi qo'llanmaydi? || so'roq belgisi (qismlar orasida) || vergul || tire || ikki nuqta || Qismlar orasida.
+M: "Yaxshi ishladi — mukofot oldi" gapida munosabat? || natija || sabab || izoh || zidlik || Shuning uchun.
+M: "Mukofot oldi: yaxshi ishlagan edi" gapida munosabat? || sabab || natija || zidlik || o'xshatish || Chunki.
+M: Bog'lovchisiz qo'shma gap matnga qanday xususiyat beradi? || ixchamlik va ta'sirchanlik || cho'ziqlik || rasmiylik || noaniqlik || Esse uslubi.
+M: "Eshik ochildi, ichkariga mehmonlar kirdi" gapida munosabat? || ketma-ketlik || zidlik || izoh || sabab || Vergul.
+M: "U kuldi — men yig'ladim" gapida munosabat? || zidlik || sabab || izoh || sanash || Qarama-qarshi.
+M: Qaysi gapda belgi noto'g'ri qo'yilgan? || Yomg'ir yog'di: yerlar namlandi. || Yomg'ir yog'di — yerlar namlandi. || Bildim: u to'g'ri aytgan. || Men chaqirdim — u kelmadi. || Natija — tire bo'lishi kerak.
+M: Qaysi gapda belgi noto'g'ri qo'yilgan? || Qaradim — hech kim yo'q. || Qaradim: hech kim yo'q. || Ko'p ishladi — charchadi. || Tong otdi, qushlar sayradi. || To'ldirish — ikki nuqta.
+O: Qismlari bog'lovchisiz bog'langan qo'shma gap? || bog'lovchisiz qo'shma gap; bog'lovchisiz || Bog'lovchisiz qo'shma gap.
+O: Ketma-ketlikni bildiruvchi qismlar orasiga qaysi belgi qo'yiladi? || vergul || Vergul.
+O: Ikkinchi qism sababni bildirsa qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: Ikkinchi qism natijani bildirsa qaysi belgi qo'yiladi? || tire || Tire.
+O: Qismlar zidlansa qaysi belgi qo'yiladi? || tire || Tire.
+O: Ikkinchi qism birinchisini izohlasa qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: Qismlar uzun va ichida vergul bo'lsa qaysi belgi qo'yiladi? || nuqtali vergul || Nuqtali vergul.
+O: "Yomg'ir yog'di ... yo'llar loy bo'ldi" gapida nuqtalar o'rniga qaysi belgi? || tire || Tire.
+O: "Hamma xursand edi ... imtihonlar tugadi" gapida nuqtalar o'rniga qaysi belgi? || ikki nuqta || Ikki nuqta.
+O: "Men chaqirdim ... u kelmadi" gapida nuqtalar o'rniga qaysi belgi? || tire || Tire.
+O: "Qaradim ... daryo toshibdi" gapida nuqtalar o'rniga qaysi belgi? || ikki nuqta || Ikki nuqta.
+O: "Tong otdi ... qushlar sayradi" gapida nuqtalar o'rniga qaysi belgi? || vergul || Vergul.
+O: Ikki nuqtani tekshirish uchun qaysi bog'lovchini qo'yib ko'rish mumkin (sabab)? || chunki || Chunki.
+O: Tireni tekshirish uchun qaysi birikmani qo'yib ko'rish mumkin (natija)? || shuning uchun; natijada || Shuning uchun.
+O: Izohni tekshirish uchun qaysi so'zni qo'yib ko'rish mumkin? || ya'ni || Ya'ni.
+O: "Yaxshi ishladi — mukofot oldi" gapida qismlar munosabati? || natija || Natija.
+O: "U kuldi — men yig'ladim" gapida qismlar munosabati? || zidlik || Zidlik.
+O: "Bilib qo'y ... vaqt oltin" gapida nuqtalar o'rniga qaysi belgi? || ikki nuqta || Ikki nuqta.
+O: Bog'lovchisiz qo'shma gap qismlari nima orqali bog'lanadi? || ohang; ohang va ma'no; ma'no || Ohang va ma'no.
+O: "Bahor kelsa — dalalar yashnaydi" gapida tire qanday ma'no bildiradi? || shart; payt; shart-payt || Shart-payt.

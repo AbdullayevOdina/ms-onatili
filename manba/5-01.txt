@@ -1,0 +1,76 @@
+@id 5-01
+@goal Adabiyotning uch turi — epos, lirika va drama, ularning belgilari, tasvir usuli va har bir turga mansub janrlarni farqlashni o'rganish.
+@fakt Adabiyotni turlarga ajratish an'anasi qadimgi yunon faylasufi **Arastu (Aristotel)**ning “Poetika” asaridan boshlanadi.
+## 1. Adabiy tur nima?
+Badiiy asarlar hayotni tasvirlash usuliga ko'ra **uch adabiy tur**ga bo'linadi: **epos (epik tur), lirika (lirik tur), drama (dramatik tur)**. Bu bo'linish qadimgi yunon faylasufi **Arastu (Aristotel)**ning “Poetika” asaridan boshlangan.
+## 2. Epos
+**Epos**da voqea **hikoya qilinadi**: voqealar, qahramonlar, ularning hayoti **muallif yoki hikoyachi** tilidan bayon etiladi. Asosan **nasr**da (ba'zan nazmda — doston).
+Janrlari: **roman, qissa, hikoya, novella, ertak, doston, masal, latifa, ocherk**. Masalan: **“O'tkan kunlar”** (roman), **“Oq kema”** (qissa), **“Anor”** (hikoya).
+## 3. Lirika
+**Lirika**da shoirning **his-tuyg'ulari, kechinmalari** bevosita ifodalanadi. Voqea emas, **ruhiy holat** asosiy. Asosan **nazm** (she'r) shaklida.
+Lirik qahramon — she'rda his-tuyg'usi ifodalangan shaxs (ko'pincha shoirning o'zi).
+Janrlari: **g'azal, ruboiy, tuyuq, fard, muxammas, qasida, qo'shiq, sonet, lirik she'r**.
+## 4. Drama
+**Drama** sahnada **ijro etish** uchun yoziladi. Voqea muallif hikoyasi orqali emas, qahramonlarning **dialog va monologlari**, **harakati** orqali ochiladi. Muallif izohlari **remarka** deyiladi.
+Janrlari: **tragediya, komediya, drama (tor ma'noda)**. Masalan: **“Temir xotin”** (komediya), **“Mirzo Ulug'bek”** (tragediya), **“Boy ila xizmatchi”** (drama).
+Drama qismlari: **parda (akt), ko'rinish (sahna)**.
+## 5. Oraliq shakllar
+Ba'zi asarlar ikki tur belgilarini birlashtiradi: **lirik doston** (lirika + epos), **she'riy drama** (lirika + drama).
+## 6. Esda tuting
+**Hikoya qilinadi** — epos; **his-tuyg'u ifodalanadi** — lirika; **sahnada ko'rsatiladi** — drama.
+E: Adabiyot necha turga bo'linadi? || Uchta: epos, lirika, drama. || 3
+E: Roman qaysi turga kiradi? || Epos. || epos
+E: G'azal qaysi turga kiradi? || Lirika. || lirika
+E: Komediya qaysi turga kiradi? || Drama. || drama
+E: Dramada muallif izohi qanday ataladi? || Remarka. || remarka
+E: Adabiy turlarni birinchi kim ajratgan? || Arastu (Aristotel). || Arastu
+M: Adabiyot nechta turga bo'linadi? || 3 || 2 || 4 || 5 || Epos, lirika, drama.
+M: Qaysi qatorda adabiy turlar to'g'ri? || epos, lirika, drama || roman, qissa, hikoya || g'azal, ruboiy, tuyuq || tragediya, komediya, drama || Uch tur.
+M: Voqea hikoya qilinadigan adabiy tur? || epos || lirika || drama || folklor || Hikoya.
+M: Shoirning his-tuyg'ulari ifodalanadigan tur? || lirika || epos || drama || publitsistika || Kechinma.
+M: Sahnada ijro etish uchun yoziladigan tur? || drama || epos || lirika || ocherk || Sahna.
+M: Qaysi janr eposga kiradi? || roman || g'azal || komediya || ruboiy || Epos.
+M: Qaysi janr eposga kiradi? || qissa || tuyuq || tragediya || qasida || Epos.
+M: Qaysi janr lirikaga kiradi? || ruboiy || hikoya || drama || ertak || Lirika.
+M: Qaysi janr lirikaga kiradi? || g'azal || roman || komediya || masal || Lirika.
+M: Qaysi janr dramaga kiradi? || tragediya || doston || fard || qissa || Drama.
+M: Qaysi janr dramaga kiradi? || komediya || novella || muxammas || ocherk || Drama.
+M: Qaysi qatorda faqat epik janrlar bor? || roman, qissa, hikoya || roman, g'azal, hikoya || qissa, komediya, hikoya || ruboiy, tuyuq, fard || Epos.
+M: Qaysi qatorda faqat lirik janrlar bor? || g'azal, ruboiy, tuyuq || g'azal, roman, tuyuq || tragediya, ruboiy, tuyuq || hikoya, qissa, roman || Lirika.
+M: Qaysi qatorda faqat dramatik janrlar bor? || tragediya, komediya, drama || tragediya, qissa, drama || roman, komediya, drama || g'azal, qasida, fard || Drama.
+M: “O'tkan kunlar” qaysi turga kiradi? || epos || lirika || drama || folklor || Roman.
+M: “Temir xotin” qaysi turga kiradi? || drama || epos || lirika || publitsistika || Komediya.
+M: Dramada muallif izohi qanday ataladi? || remarka || epigraf || prolog || annotatsiya || Remarka.
+M: Dramada voqea asosan nima orqali ochiladi? || dialog, monolog va harakat || muallif hikoyasi || lirik chekinish || izohlar || Sahna.
+M: Lirikada asosiy narsa? || ruhiy holat, kechinma || voqealar zanjiri || sahna harakati || dialog || His.
+M: Lirik qahramon kim? || she'rda his-tuyg'usi ifodalangan shaxs || roman qahramoni || drama aktyori || hikoyachi || She'r.
+M: Adabiy turlar haqidagi ta'limot qaysi asardan boshlangan? || Arastuning “Poetika”si || Navoiyning “Muhokamat ul-lug'atayn”i || Boburning “Boburnoma”si || Firdavsiyning “Shohnoma”si || Arastu.
+M: Doston qaysi turga kiradi? || epos || drama || faqat lirika || publitsistika || Hikoya, nazmda.
+M: Lirika asosan qaysi shaklda yoziladi? || nazm || nasr || dialog || remarka || She'r.
+M: Epos asosan qaysi shaklda yoziladi? || nasr || faqat nazm || faqat dialog || faqat remarka || Bayon.
+M: Dramaning yirik qismi qanday ataladi? || parda (akt) || bob || band || misra || Akt.
+M: Ikki tur belgisini birlashtirgan shakl? || lirik doston || roman || g'azal || komediya || Oraliq.
+M: “Oq kema” qaysi janrga kiradi? || qissa || g'azal || tragediya || ruboiy || Epos.
+M: “Anor” qaysi janrga kiradi? || hikoya || roman || komediya || qasida || Epos.
+M: Ertak qaysi turga kiradi? || epos || lirika || drama || publitsistika || Hikoya qilinadi.
+M: Qaysi tur uchun “hikoyachi” xos? || epos || lirika || drama || barchasi || Bayon.
+O: Adabiyot necha turga bo'linadi? (raqamda) || 3; uch || 3.
+O: Voqea hikoya qilinadigan adabiy tur qanday ataladi? || epos; epik tur || Epos.
+O: His-tuyg'u ifodalanadigan adabiy tur qanday ataladi? || lirika; lirik tur || Lirika.
+O: Sahna uchun yoziladigan adabiy tur qanday ataladi? || drama; dramatik tur || Drama.
+O: Bitta epik janr nomini yozing. || roman; qissa; hikoya; novella; ertak; doston; masal; latifa; ocherk || Masalan, roman.
+O: Bitta lirik janr nomini yozing. || g'azal; ruboiy; tuyuq; fard; muxammas; qasida; qo'shiq; sonet || Masalan, g'azal.
+O: Bitta dramatik janr nomini yozing. || tragediya; komediya; drama || Masalan, komediya.
+O: Dramada muallif izohi qanday ataladi? || remarka || Remarka.
+O: Adabiy turlarni birinchi bo'lib ajratgan yunon faylasufi kim? || Arastu; Aristotel; arastu; aristotel || Arastu.
+O: Arastuning adabiyot haqidagi asari qanday nomlanadi? || Poetika; poetika || “Poetika”.
+O: “O'tkan kunlar” qaysi adabiy turga kiradi? || epos; epik || Epos.
+O: G'azal qaysi adabiy turga kiradi? || lirika; lirik || Lirika.
+O: Tragediya qaysi adabiy turga kiradi? || drama; dramatik || Drama.
+O: She'rda his-tuyg'usi ifodalangan shaxs qanday ataladi? (ikki so'z) || lirik qahramon || Lirik qahramon.
+O: Dramaning yirik qismi qanday ataladi? || parda; akt || Parda (akt).
+O: Lirika asosan qaysi shaklda yoziladi: nasr yoki nazm? || nazm || Nazm.
+O: Epos asosan qaysi shaklda yoziladi: nasr yoki nazm? || nasr || Nasr.
+O: Dramada qahramonlarning o'zaro suhbati qanday ataladi? || dialog || Dialog.
+O: Dramada qahramonning yolg'iz o'zi gapirishi qanday ataladi? || monolog || Monolog.
+O: Lirika va epos belgilari qo'shilgan janr? (ikki so'z) || lirik doston || Lirik doston.

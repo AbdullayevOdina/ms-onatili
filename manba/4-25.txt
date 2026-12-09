@@ -1,0 +1,68 @@
+@id 4-25
+@goal “Sag'ri teri tilsimi”ning 3-qismi — “Jon talvasasi” va epilog: Rafaelning istaklardan qochishi, Polina bilan uchrashuv, terini cho'zish urinishlari, kurortdagi duel, Rafaelning o'limi va roman falsafasini o'rganish.
+@fakt Balzak romanga **Lorens Sternning** “Tristram Shendi” asaridan olingan **to'lqinsimon chiziq** — “ilon izi”ni epigraf qilib qo'ygan.
+## 1. Istaksiz hayot
+Boy bo'lgan Rafael **dabdabali uy**da yolg'iz yashaydi. Keksa xizmatkori **Jonatan**ga qat'iy tartib o'rnatilgan: Rafael **hech narsa istamasligi** uchun hamma ishni oldindan tayyorlaydi. Teri devordagi **chizilgan chegara** bilan o'lchab boriladi. Rafael **so'zlardan** ham qo'rqadi — “istayman” degan so'z umrini qisqartiradi.
+## 2. Polina bilan uchrashuv
+Teatrda Rafael **Polina**ni uchratadi: uning otasi boyib qaytgan, endi u ham **badavlat**. Ular bir-birini **sevadi**. Rafael baxtli bo'lishni istaydi — teri yanada **kichrayadi**. U terini **quduqqa** tashlaydi, ammo bog'bon uni topib keltiradi.
+## 3. Olimlar va teri
+Rafael terini **cho'zish** uchun olimlarga murojaat qiladi: zoolog **Lavril**, mexanik **Planshet**, kimyogar **Jafe**. **Gidravlik press** sinadi, kimyoviy moddalar ta'sir qilmaydi — teri **o'zgarmaydi**. Ilm tilsim oldida **ojiz**. Shifokorlar (**Bianshon** va boshqalar) ham Rafaelning so'nib borayotganini tushuntira olmaydi.
+## 4. Kurort va duel
+Rafael sog'ayish uchun **Eks** kurortiga boradi; jamiyat uni yoqtirmaydi. Bir yosh zodagon bilan **duel** bo'ladi; Rafael raqibining **o'limini istaydi** va uni o'ldiradi — teri yana kichrayadi. Keyin u **Overn** tog'larida tabiat qo'ynida dehqonlar orasida yashaydi.
+## 5. O'lim va epilog
+Parijga qaytgan Rafael terining **kaftdek** qolganini ko'radi. **Polina** uning yoniga keladi; Rafael ehtirosni bosa olmay uni **istaydi** va uning quchog'ida **jon beradi**. Polina terining sirini bilib, uni sevgilisidan qutqarish uchun **o'zini o'ldirmoqchi** bo'lgan edi. Epilogda Polina — **pokiza tush** kabi, Fedora — **jamiyat** ramzi sifatida tilga olinadi. G'oya: inson **istaklari** uning umrini yeydi; **istamoq** va **qila olmoq** orasidagi muvozanat.
+E: Rafaelning xizmatkori kim? || Jonatan. || Jonatan
+E: Rafael terini qayerga tashlaydi? || Quduqqa. || quduq
+E: Terini cho'zish uchun qanday asbob ishlatiladi? || Gidravlik press. || press
+E: Rafael kimning quchog'ida jon beradi? || Polinaning. || Polina
+E: 3-qismning nomi? || Jon talvasasi. || Jon talvasasi
+M: 3-qismning nomi? || Jon talvasasi || Tilsim || Yuraksiz ayol || Meros || Agoniya.
+M: Boy bo'lgan Rafael qanday yashaydi? || yolg'iz, hech narsa istamaslikka urinib || dabdabali ziyofatlar bilan || sayohatda || qimorda || Tartibli hayot.
+M: Rafaelning keksa xizmatkori? || Jonatan || Kardo || Emil || Lavril || Sodiq xizmatkor.
+M: Jonatanning vazifasi? || hamma narsani oldindan tayyorlash || pul yig'ish || terini yashirish || Fedorani kuzatish || Istakka o'rin qoldirmaslik.
+M: Rafael qaysi so'zdan qo'rqadi? || “istayman” || “sevaman” || “ketaman” || “bilaman” || Istak — umr.
+M: Rafael Polinani qayerda uchratadi? || teatrda || qimorxonada || cherkovda || kurortda || Qayta uchrashuv.
+M: Polina endi qanday ahvolda? || badavlat || qashshoq || turmushli || kasal || Otasi boyib qaytgan.
+M: Rafael va Polina? || bir-birini sevadi || dushmanlashadi || ajrashadi || unutishadi || Muhabbat.
+M: Baxt istagidan keyin teri? || yanada kichrayadi || kattalashadi || yo'qoladi || yonadi || Dahshat.
+M: Rafael terini qayerga tashlaydi? || quduqqa || daryoga || olovga || dengizga || Bog'bon topib keladi.
+M: Terini qaytarib keltirgan kim? || bog'bon || Jonatan || Polina || Emil || Quduqdan.
+M: Rafael kimlarga murojaat qiladi? || olimlarga || ruhoniylarga || sehrgarlarga || bankirlarga || Ilmiy urinishlar.
+M: Zoolog olimning ismi? || Lavril || Planshet || Jafe || Bianshon || Zoolog.
+M: Mexanik olim? || Planshet || Lavril || Jafe || Kardo || Mexanik.
+M: Kimyogar? || Jafe || Planshet || Lavril || Emil || Kimyogar.
+M: Gidravlik pressda nima bo'ladi? || press sinadi, teri o'zgarmaydi || teri cho'ziladi || teri yonadi || teri yirtiladi || Ilm ojiz.
+M: Olimlar tajribasi nimani ko'rsatadi? || ilm tilsim oldida ojiz || ilm qudratli || teri soxta || Rafael kasal emas || Falsafiy xulosa.
+M: Rafael qaysi kurortga boradi? || Eks || Nitsa || Baden || Vena || Sog'ayish uchun.
+M: Kurortda Rafael kim bilan duelga chiqadi? || yosh zodagon bilan || Rastinyak bilan || Emil bilan || chol bilan || Jamiyat adovati.
+M: Duelda Rafael nima qiladi? || raqibining o'limini istaydi || o'q uzmaydi || qochadi || yaralanadi || Teri kichrayadi.
+M: Duel natijasi? || raqib halok bo'ladi || Rafael o'ladi || ikkisi yaralanadi || yarashadi || Istak kuchi.
+M: Duel so'ng Rafael qayerda yashaydi? || Overn tog'larida || Londonda || Hindistonda || qamoqda || Tabiat qo'ynida.
+M: Parijga qaytganda teri qanday? || kaftdek qolgan || hali katta || yo'qolgan || ikki baravar || Umr oxiri.
+M: Rafael qanday vafot etadi? || Polinaning quchog'ida, ehtiros bilan || duelda || o'z joniga qasd qilib || qamoqda || So'nggi istak.
+M: Polina Rafaelni qutqarish uchun nima qilmoqchi bo'ladi? || o'zini o'ldirmoqchi || terini yoqmoqchi || cholni topmoqchi || pul bermoqchi || Fidoyilik.
+M: Epilogda Polina nima sifatida? || pokiza tush || jamiyat || tilsim || boylik || Ideal obraz.
+M: Epilogda Fedora nima sifatida? || jamiyat ramzi || pokiza sevgi || o'lim || ilm || Sovuqlik.
+M: Romanning asosiy g'oyasi? || istaklar umrni yeydi || boylik baxt keltiradi || ilm hamma narsaga qodir || qimor foydali || Istak — umr.
+M: Tilsim va ilm munosabati? || ilm tilsimni yenga olmaydi || ilm tilsimni yo'q qiladi || tilsim ilmdan kuchsiz || ular bog'liq emas || Falsafiy savol.
+M: Rafaelning fojiasi nimada? || yashash uchun istashdan voz kechishi kerak || u kambag'al || u sevgisiz || u ilmsiz || Paradoks.
+O: Rafaelning xizmatkori? || Jonatan || Sodiq.
+O: Rafael Polinani uchratgan joy? || teatr || Qayta uchrashuv.
+O: Teri tashlangan joy? || quduq || Bog'bon.
+O: Zoolog? || Lavril || Olim.
+O: Mexanik? || Planshet || Olim.
+O: Kimyogar? || Jafe || Olim.
+O: Terini cho'zish uchun asbob? || gidravlik press; press || Sinadi.
+O: Rafael borgan kurort? || Eks || Sog'ayish.
+O: Rafael duelda raqibiga nima istaydi? || o'lim; o'limini || Istak.
+O: Duel so'ng Rafael yashagan tog'lar? || Overn || Tabiat.
+O: Parijga qaytganda teri hajmi? || kaftdek; kaft || Oxir.
+O: Rafael kimning quchog'ida o'ladi? || Polina || Sevgi.
+O: Epilogda jamiyat ramzi? || Fedora || Sovuq.
+O: Epilogda pokiza tush? || Polina || Ideal.
+O: Shifokorlardan biri? || Bianshon || Doktor.
+O: Rafael qo'rqqan so'z? || istayman || Istak.
+O: 3-qism nomi? || Jon talvasasi; agoniya || Yakun.
+O: Polinaning otasi qanday qaytgan? || boyib; boy || Badavlat.
+O: Romanning asosiy ramzi? || sag'ri teri; teri || Umr.
+O: Rafael nima uchun so'nib boradi? || istaklari; istak || Tilsim.

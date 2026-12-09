@@ -1,0 +1,75 @@
+@id 2-02
+@goal Darak gapni tanish, uning maqsadi va ohangini, gap oxiridagi tinish belgisini hamda darak gapning bo'lishli va bo'lishsiz shakllarini bilish.
+## 1. Gap nima?
+**Gap** — tugal fikr bildiruvchi so'z yoki so'zlar birikmasi: **Bahor keldi. Bolalar bog'da o'ynayapti.**
+Gap **bosh harf** bilan boshlanadi va oxirida **tinish belgisi** (nuqta, so'roq yoki undov belgisi) qo'yiladi.
+## 2. Darak gap
+**Darak gap** — biror voqea, hodisa haqida **xabar beradigan** gap: **Quyosh chiqdi. Ukam maktabga bordi.**
+Darak gap **sokin, tinch ohang** bilan aytiladi, oxirida ohang pasayadi.
+Darak gap oxiriga **nuqta (.)** qo'yiladi.
+## 3. Bo'lishli va bo'lishsiz darak gaplar
+**Bo'lishli darak gap** — ish-harakat bo'lganini tasdiqlaydi: **Men kitob o'qidim.**
+**Bo'lishsiz darak gap** — ish-harakat bo'lmaganini bildiradi: **Men kitob o'qimadim. Bu kitob qiziq emas. Uyda hech kim yo'q.**
+Bo'lishsizlik **-ma** qo'shimchasi, **emas**, **yo'q** so'zlari bilan ifodalanadi.
+## 4. Darak gap ham his bilan aytilishi mumkin
+Agar darak gap kuchli his-hayajon bilan aytilsa, oxiriga **undov belgisi** qo'yiladi va u **undov gap**ga aylanadi: **Bugun bayram!**
+## 5. Matnda darak gaplar
+Hikoya va bayonlar asosan darak gaplardan tuziladi. Ular voqeani **ketma-ket** xabar qiladi: **Tong otdi. Qushlar sayradi. Bobom bog'ga chiqdi.**
+## 6. Yozishda e'tibor bering
+Har bir gap **bosh harf** bilan boshlanadi. Gap oxiridagi nuqtani unutmang. Bir gapda bitta tugal fikr bo'lsin.
+E: "Quyosh chiqdi" qanday gap? || Xabar beradi — darak gap. || darak gap
+E: Darak gap oxiriga qanday belgi qo'yiladi? || Nuqta. || nuqta
+E: "Men kitob o'qimadim" gapi bo'lishli yoki bo'lishsiz? || -ma qo'shimchasi — bo'lishsiz. || bo'lishsiz
+E: "Bu kitob qiziq emas" gapida bo'lishsizlik nima bilan ifodalangan? || emas so'zi bilan. || emas
+E: Darak gap qanday ohangda aytiladi? || Sokin, oxirida ohang pasayadi. || sokin
+E: "Bugun bayram!" qanday gap? || His bilan aytilgan — undov gap. || undov gap
+M: Tugal fikr bildiruvchi so'z yoki so'zlar birikmasi? || gap || so'z || bo'g'in || harf || Gap.
+M: Xabar beradigan gap qanday ataladi? || darak gap || so'roq gap || buyruq gap || istak gap || Xabar.
+M: Darak gap oxiriga qaysi belgi qo'yiladi? || nuqta || so'roq belgisi || vergul || tire || Nuqta.
+M: Qaysi gap darak gap? || Kecha yomg'ir yog'di. || Kecha yomg'ir yog'dimi? || Yomg'ir yog'sin! || Qani, tezroq yur! || Xabar.
+M: Qaysi gap darak gap emas? || Sen qachon kelasan? || Men keldim. || U uyda. || Bahor keldi. || So'roq gap.
+M: Gap qanday harf bilan boshlanadi? || bosh harf || kichik harf || unli harf || raqam || Bosh harf.
+M: Darak gap qanday ohangda aytiladi? || sokin, tinch || so'roq ohangida || buyruq ohangida || baqirib || Ohang pasayadi.
+M: Qaysi gap bo'lishsiz darak gap? || Men bugun maktabga bormadim. || Men bugun maktabga bordim. || Men bugun maktabga boraman. || Men bugun maktabga bordimmi? || -ma.
+M: Qaysi gap bo'lishli darak gap? || Opam kitob o'qidi. || Opam kitob o'qimadi. || Opam kitob o'qimaydi. || Opam kitob o'qigani yo'q. || Tasdiq.
+M: Bo'lishsizlik qaysi qo'shimcha bilan ifodalanadi? || -ma || -la || -lar || -ga || O'qimadi.
+M: Qaysi so'z bo'lishsizlik bildiradi? || emas || ham || va || juda || Qiziq emas.
+M: "Uyda hech kim yo'q" gapida bo'lishsizlik nima bilan ifodalangan? || yo'q || hech || uyda || kim || Yo'q so'zi.
+M: Darak gap his bilan aytilsa qanday gapga aylanadi? || undov gap || so'roq gap || buyruq gap || istak gap || Undov belgisi.
+M: Hikoyalar asosan qanday gaplardan tuziladi? || darak gaplardan || so'roq gaplardan || buyruq gaplardan || undovlardan || Xabar.
+M: Qaysi gapda tinish belgisi to'g'ri? || Bobom bog'ga chiqdi. || Bobom bog'ga chiqdi? || Bobom bog'ga chiqdi, || bobom bog'ga chiqdi. || Darak — nuqta, bosh harf.
+M: Qaysi gap to'g'ri yozilgan? || Qushlar sayradi. || qushlar sayradi. || Qushlar sayradi || qushlar sayradi || Bosh harf va nuqta.
+M: "Bu kitob qiziq" gapining bo'lishsiz shakli? || Bu kitob qiziq emas. || Bu kitob qiziqmi? || Bu kitob qiziq! || Bu kitob qiziqmidi. || Emas.
+M: "Men keldim" gapining bo'lishsiz shakli? || Men kelmadim. || Men kelaman. || Men keldimmi? || Men kelsam. || -ma.
+M: Qaysi gap darak gap? || Daraxtlar gulladi. || Daraxtlar gulladimi? || Daraxtlar gullasin! || Daraxtlarni sug'or! || Xabar.
+M: Bir gapda nechta tugal fikr bo'lishi kerak? || bitta || ikkita || uchta || cheksiz || Bitta tugal fikr.
+M: "Tong otdi. Qushlar sayradi." Bu yerda nechta gap bor? || 2 || 1 || 3 || 4 || Ikki nuqta — ikki gap.
+M: Darak gapning asosiy maqsadi? || xabar berish || savol berish || buyurish || istak bildirish || Xabar.
+M: Qaysi gap bo'lishsiz? || Bu yerda suv yo'q. || Bu yerda suv bor. || Bu yerda suv ko'p. || Bu yerda suv toza. || Yo'q.
+M: Qaysi gapda xato bor? || ukam maktabga bordi. || Ukam maktabga bordi. || Singlim uxladi. || Otam keldi. || Kichik harf bilan boshlangan.
+M: Qaysi gapning oxirida nuqta bo'lishi kerak? || Biz sayrga chiqdik || Sen qayerga borasan || Qanday go'zal || Tezroq kel || Darak gap.
+M: Darak gap oxirida ohang qanday bo'ladi? || pasayadi || ko'tariladi || o'zgarmaydi || keskin baland bo'ladi || Pasayadi.
+M: "Bugun havo issiq emas" gapi qanday? || bo'lishsiz darak gap || bo'lishli darak gap || so'roq gap || buyruq gap || Emas.
+M: "Kitobni stolga qo'ydim" gapi qanday? || bo'lishli darak gap || bo'lishsiz darak gap || so'roq gap || buyruq gap || Tasdiq.
+M: Qaysi gap undov gap? || Qanday ajoyib kun! || Kun ajoyib. || Kun ajoyibmi? || Kun ajoyib emas. || Undov belgisi.
+M: Darak gapning bo'lishsiz shakli qaysi vositalar bilan yasaladi? || -ma, emas, yo'q || -mi, -chi || -sin, -ing || -lar, -ga || Bo'lishsizlik.
+O: Xabar beruvchi gap qanday ataladi? || darak gap; darak || Darak gap.
+O: Darak gap oxiriga qaysi belgi qo'yiladi? || nuqta || Nuqta.
+O: Gap qanday harf bilan boshlanadi: bosh yoki kichik? || bosh; bosh harf || Bosh.
+O: Bo'lishsizlik qo'shimchasini yozing. || ma; -ma || -ma.
+O: "Men keldim" gapini bo'lishsiz qilib yozing. || Men kelmadim.; Men kelmadim; men kelmadim || Men kelmadim.
+O: "Bu kitob qiziq" gapini "emas" bilan bo'lishsiz qilib yozing. || Bu kitob qiziq emas.; Bu kitob qiziq emas; bu kitob qiziq emas || Bu kitob qiziq emas.
+O: "Uyda kimdir bor" gapini "yo'q" bilan bo'lishsiz qilib yozing. || Uyda hech kim yo'q.; Uyda hech kim yo'q; uyda hech kim yo'q || Uyda hech kim yo'q.
+O: Darak gap qanday ohangda aytiladi? || sokin; tinch; sokin ohangda || Sokin.
+O: His bilan aytilgan darak gap oxiriga qaysi belgi qo'yiladi? || undov belgisi; undov || Undov belgisi.
+O: "Opam kitob o'qidi" gapi bo'lishli yoki bo'lishsiz? || bo'lishli || Bo'lishli.
+O: "Opam kitob o'qimadi" gapi bo'lishli yoki bo'lishsiz? || bo'lishsiz || Bo'lishsiz.
+O: "Tong otdi. Qushlar sayradi." matnida nechta gap bor? || 2; ikki; ikkita || Ikkita.
+O: Hikoya asosan qanday gaplardan tuziladi? || darak; darak gaplardan; darak gap || Darak gaplardan.
+O: "Men bordim" gapining bo'lishsiz shaklini yozing. || Men bormadim.; Men bormadim; men bormadim || Men bormadim.
+O: Darak gapning maqsadi nima? || xabar berish; xabar || Xabar berish.
+O: "ukam keldi" gapini to'g'ri yozing. || Ukam keldi.; Ukam keldi || Ukam keldi.
+O: Bo'lishsizlikni bildiruvchi ikki so'zdan birini yozing (-ma dan tashqari). || emas; yo'q || Emas, yo'q.
+O: Tugal fikr bildiruvchi nutq birligi? || gap || Gap.
+O: "Havo issiq" gapini bo'lishsiz qilib yozing. || Havo issiq emas.; Havo issiq emas; havo issiq emas || Havo issiq emas.
+O: Darak gap oxirida ohang ko'tariladimi yoki pasayadimi? || pasayadi || Pasayadi.

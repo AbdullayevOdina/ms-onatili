@@ -1,0 +1,74 @@
+@id 2-19
+@goal So'z oxiridagi va qo'shimcha oldidagi jarangli-jarangsiz undoshlar (b–p, d–t, g–k, z–s) imlosini, ularni tekshirish usulini va ma'noni farqlovchi juftliklarni o'rganish.
+## 1. Jarangli va jarangsiz undoshlar
+Undoshlar **jarangli** (ovoz ishtirokida: **b, d, g, z, j, v**) va **jarangsiz** (shovqindan: **p, t, k, s, sh, f**) bo'ladi.
+Juftliklar: **b–p, d–t, g–k, z–s, j–sh, v–f**.
+## 2. So'z oxirida jaranglining jarangsizlanishi
+So'z oxirida **b, d** ko'pincha **p, t** kabi eshitiladi, lekin **b, d** yoziladi: **kitob** [kitop], **maktab** [maktap], **obod** [obot], **avlod** [avlot], **javob** [javop], **Farhod** [Farhot].
+Tekshirish: **kitobi, maktabimiz, obodon, avlodlar** — bu yerda **b, d** aniq eshitiladi.
+## 3. P va t bilan tugaydigan so'zlar
+Ba'zi so'zlar haqiqatan **p, t** bilan tugaydi: **top, tup, ot, tut, qop, xat, vaqt, sport**. Tekshirish: **topdi, tupi, otim, tuti, qopi, xati**.
+## 4. Ma'noni farqlovchi juftliklar
+**Tub** (asos, ost) — **tup** (bir tup daraxt); **bob** (kitob bo'limi); **zid** (qarama-qarshi).
+Yozuvda xato qilsangiz, so'z ma'nosi o'zgaradi: **tub** (tub ma'no) va **tup** (bir tup olma).
+## 5. Qo'shimchalar oldida
+Jarangli undosh bilan tugagan so'zga jarangsiz bilan boshlanuvchi qo'shimcha qo'shilganda ham asl harf yoziladi: **kitobda** [kitopta] emas — **kitobda**; **ozodlik**, **obodlik**.
+**-dan, -da, -di** qo'shimchalari doim **d** bilan yoziladi: **otdan, ishda, kesdi**.
+## 6. Tekshirish usuli
+So'zga **unli bilan boshlanadigan qo'shimcha** qo'shing yoki o'zakdosh so'z toping. Shubha qolsa — **imlo lug'ati**.
+E: [javop] qanday yoziladi? || javobi — javob. || javob
+E: [avlot] qanday yoziladi? || avlodlar — avlod. || avlod
+E: "Xat" so'zi t bilan tugaydimi? || xati — t eshitiladi, t yoziladi. || xat
+E: "Tub" va "tup" farqi? || Tub — asos; tup — daraxt soni. || tub — asos; tup — soni
+E: [kitopta] qanday yoziladi? || kitobda. || kitobda
+E: Jarangli-jarangsiz juftliklardan birini ayting. || b–p, d–t, g–k, z–s. || b–p
+M: Qaysi undosh jarangli? || b || p || t || s || Ovozli.
+M: Qaysi undosh jarangsiz? || t || d || b || z || Shovqinli.
+M: Qaysi juftlik jarangli–jarangsiz juftlik? || d — t || b — m || n — l || r — y || D/t.
+M: [kitop] qanday yoziladi? || kitob || kitop || kitab || kitp || Kitobi.
+M: [javop] qanday yoziladi? || javob || javop || javab || javp || Javobi.
+M: [avlot] qanday yoziladi? || avlod || avlot || avlat || avlodd || Avlodlar.
+M: [Farhot] qanday yoziladi? || Farhod || Farhot || Farxod || Farhodd || Farhodi.
+M: [obot] qanday yoziladi? || obod || obot || abod || obodt || Obodon.
+M: Qaysi so'z to'g'ri yozilgan? || maktab || maktap || mektab || maktb || B.
+M: Qaysi so'z to'g'ri yozilgan? || xat || xad || hat || xatt || T — xati.
+M: Qaysi so'z to'g'ri yozilgan? || qanot || qanod || qanott || qanat || Qanoti — t.
+M: Qaysi so'z to'g'ri yozilgan? || kitobda || kitopta || kitobta || kitopda || Asl harf.
+M: Qaysi so'z to'g'ri yozilgan? || ozodlik || ozotlik || ozodlek || azodlik || D.
+M: Qaysi so'z to'g'ri yozilgan? || otdan || ottan || oddan || otdon || -dan.
+M: Qaysi so'z to'g'ri yozilgan? || kesdi || kesti || kezdi || kesdii || -di.
+M: Qaysi so'z to'g'ri yozilgan? || vaqt || vaqd || vaxt || vakt || T.
+M: "Tub" so'zining ma'nosi? || asos, ost || daraxt soni || to'p || tuz || Tub ma'no.
+M: "Tup" so'zining ma'nosi? || o'simlik (daraxt) soni || asos || to'p || tub || Bir tup olma.
+M: "Bob" so'zining ma'nosi? || kitob bo'limi || o'yinchoq || ota || bobo || 1-bob.
+M: Undoshni tekshirish usuli? || unli bilan boshlanuvchi qo'shimcha qo'shish || so'zni teskari o'qish || baland ovozda aytish || unlini tushirish || Kitobi.
+M: "Avlod" so'zini tekshirish uchun qaysi shakl qulay? || avlodi || avlodga || avlodda || avloddan || Unli.
+M: "Javob" so'zini tekshirish uchun qaysi shakl qulay? || javobi || javobsiz || javobga || javoblar || Unli.
+M: Qaysi so'z p bilan tugaydi? || qop || kitob || javob || maktab || Qopi.
+M: Qaysi so'z t bilan tugaydi? || tut || obod || avlod || Farhod || Tuti.
+M: -dan, -da, -di qo'shimchalari qaysi harf bilan yoziladi? || d || t || b || p || Doim d.
+M: Qaysi qatorda xato yo'q? || kitob, javob, avlod || kitop, javob, avlod || kitob, javop, avlod || kitob, javob, avlot || Hammasi to'g'ri.
+M: Qaysi qatorda xato bor? || maktap, obod, xat || maktab, obod, xat || kitob, tut, qop || javob, vaqt, sport || Maktab.
+M: Jarangli undoshlar qanday hosil bo'ladi? || ovoz ishtirokida || faqat shovqindan || lablar yumilmasdan || hech qanday || Ovoz.
+M: [sabap] qanday yoziladi? || sabab || sabap || sabob || sebab || Sababi.
+M: [bob] (kitob bo'limi) qanday yoziladi? || bob || bop || bab || bobb || Bobi.
+O: [kitop] deb aytiladigan so'zni to'g'ri yozing. || kitob || Kitob.
+O: [javop] deb aytiladigan so'zni to'g'ri yozing. || javob || Javob.
+O: [avlot] deb aytiladigan so'zni to'g'ri yozing. || avlod || Avlod.
+O: [obot] deb aytiladigan so'zni to'g'ri yozing. || obod || Obod.
+O: [maktap] deb aytiladigan so'zni to'g'ri yozing. || maktab || Maktab.
+O: [sabap] deb aytiladigan so'zni to'g'ri yozing. || sabab || Sabab.
+O: [kitopta] deb aytiladigan so'zni to'g'ri yozing. || kitobda || Kitobda.
+O: [ottan] deb aytiladigan so'zni to'g'ri yozing. || otdan || Otdan.
+O: "Javob" so'zini tekshirish uchun unli qo'shimcha qo'shib yozing. || javobi; javobim; javobing || Javobi.
+O: "Avlod" so'ziga -lar qo'shib yozing. || avlodlar || Avlodlar.
+O: "Ozod" so'ziga -lik qo'shib yozing. || ozodlik || Ozodlik.
+O: "Xat" so'ziga III shaxs egalik qo'shib yozing. || xati || Xati.
+O: "Kes" fe'liga -di qo'shib yozing. || kesdi || Kesdi.
+O: Jarangli–jarangsiz juftlikni yozing (b bilan). || b-p; b–p; b p; p || b–p.
+O: Jarangli–jarangsiz juftlikni yozing (d bilan). || d-t; d–t; d t; t || d–t.
+O: "Bir ... olma daraxti" — bo'sh joyga "tub" yoki "tup"? || tup || Tup.
+O: "So'zning ... ma'nosi" — bo'sh joyga "tub" yoki "tup"? || tub || Tub.
+O: Undoshni tekshirish uchun qanday qo'shimcha qo'shiladi? || unli bilan boshlanuvchi; unli || Unli bilan boshlanuvchi.
+O: -dan qo'shimchasi qaysi harf bilan boshlanadi? || d || D.
+O: [Farhot] ismini to'g'ri yozing. || Farhod || Farhod.

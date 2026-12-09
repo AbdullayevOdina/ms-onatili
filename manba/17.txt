@@ -1,0 +1,81 @@
+@id 17
+@goal Qo'shimchalarning vazifasiga ko'ra uch turini — so'z yasovchi, shakl yasovchi (lug'aviy shakl) va so'z o'zgartuvchi (sintaktik shakl) — farqlash va har biriga misol keltirish.
+## 1. Qo'shimchalarning uch turi
+Vazifasiga ko'ra qo'shimchalar uch xil: **so'z yasovchi**, **shakl yasovchi** va **so'z o'zgartuvchi**.
+Ular so'zga odatda shu tartibda qo'shiladi: **paxta-kor-lar-imiz-ga** → -kor (yasovchi), -lar (shakl yasovchi), -imiz, -ga (so'z o'zgartuvchi).
+## 2. So'z yasovchi qo'shimchalar
+Yangi **leksik ma'noli** so'z hosil qiladi: **ish → ishchi**, **bil → bilim**, **gul → gulzor**, **tuz → tuzla**.
+Ot yasovchilar: **-chi, -kor, -dor, -zor, -lik, -shunos, -xon, -gar, -soz, -dosh, -im, -in, -q, -ma**.
+Sifat yasovchilar: **-li, -siz, -dor, -iy, -chan, -kor, -ma, -ki, -gi**, prefikslar **be-, no-, ser-, ba-, bo-**. Fe'l yasovchilar: **-la, -lan, -a, -ay, -ar, -sira**. Ravish yasovchilar: **-larcha, -cha, -an, -ona**.
+## 3. Shakl yasovchi qo'shimchalar
+So'zning lug'aviy ma'nosini o'zgartirmaydi, unga qo'shimcha ma'no qo'shadi, ammo gapdagi boshqa so'zlar bilan bog'lamaydi.
+Ularga: **-lar** (ko'plik), kichraytish-erkalash (**-cha, -choq, -jon, -xon**: **qizcha, bolajon**), daraja (**-roq**: **kattaroq**), fe'l nisbatlari (**-dir, -t, -n, -sh, -il**), bo'lishsizlik **-ma**, sifatdosh, ravishdosh, harakat nomi qo'shimchalari kiradi.
+Misol: **yoz → yozdir → yozma → yozgan → yozib → yozish**.
+## 4. So'z o'zgartuvchi qo'shimchalar
+So'zni gapdagi boshqa so'zlar bilan **bog'laydi**: **kelishik**, **egalik** va **shaxs-son** qo'shimchalari.
+Kelishiklar: bosh (–), qaratqich **-ning**, tushum **-ni**, jo'nalish **-ga**, o'rin **-da**, chiqish **-dan**.
+Egalik: **-im, -ing, -i, -imiz, -ingiz, -i** (**kitobim, kitobing**). Shaxs-son: **-man, -san, -di, -miz, -siz, -dilar** (**o'qiyman, o'qidik**).
+## 5. Farqlash usuli
+Yangi so'z hosil bo'lib, lug'atda alohida beriladimi? → **so'z yasovchi** (**ishchi** lug'atda bor).
+So'z lug'aviy ma'nosini saqlab, qo'shimcha ma'no oldimi (ko'plik, daraja, nisbat)? → **shakl yasovchi**.
+Gapdagi so'zlar bilan aloqa hosil qildimi (kimning? kimga?)? → **so'z o'zgartuvchi**.
+## 6. Diqqat: bir xil ko'rinishli qo'shimchalar
+**-lik**: **do'stlik** (yasovchi, ot), **qishlik** (yasovchi, sifat). **-li**: **aqlli** (sifat yasovchi).
+**-cha**: **qizcha** (kichraytish — shakl yasovchi), **o'zbekcha** (ravish yasovchi).
+**-ma**: **yozma** ish (sifat yasovchi), **yozma!** (bo'lishsizlik — shakl yasovchi).
+E: "Paxtakorlarimizga" so'zidagi qo'shimchalarni turlang. || -kor (yasovchi), -lar (shakl yasovchi), -imiz, -ga (so'z o'zgartuvchi). || -kor; -lar; -imiz, -ga
+E: "Gulzor" so'zidagi -zor qanday qo'shimcha? || Yangi so'z hosil qildi — so'z yasovchi. || so'z yasovchi
+E: "Kattaroq" so'zidagi -roq qanday qo'shimcha? || Daraja — shakl yasovchi. || shakl yasovchi
+E: "Ukamning" so'zidagi -ning qanday qo'shimcha? || Qaratqich kelishigi — so'z o'zgartuvchi. || so'z o'zgartuvchi
+E: "Yozdir" so'zidagi -dir qanday qo'shimcha? || Orttirma nisbat — shakl yasovchi. || shakl yasovchi
+E: "Qizcha" va "o'zbekcha" so'zlaridagi -cha farqi? || Qizcha — kichraytish (shakl yasovchi); o'zbekcha — ravish yasovchi. || shakl yasovchi; so'z yasovchi
+M: Yangi leksik ma'noli so'z hosil qiluvchi qo'shimcha? || so'z yasovchi || shakl yasovchi || so'z o'zgartuvchi || yuklama || Ishchi, gulzor.
+M: So'zni gapdagi boshqa so'zlar bilan bog'lovchi qo'shimcha? || so'z o'zgartuvchi || so'z yasovchi || shakl yasovchi || prefiks || Kelishik, egalik, shaxs-son.
+M: Qaysi qo'shimcha so'z yasovchi? || -chi (ishchi) || -lar (kitoblar) || -ga (uyga) || -roq (kattaroq) || Yangi so'z.
+M: Qaysi qo'shimcha shakl yasovchi? || -lar || -kor || -dan || -im || Ko'plik — shakl yasovchi.
+M: Qaysi qo'shimcha so'z o'zgartuvchi? || -ni (kitobni) || -zor (gulzor) || -roq (oqroq) || -dir (yozdir) || Tushum kelishigi.
+M: "Bilim" so'zidagi -im qanday qo'shimcha? || so'z yasovchi || egalik || shakl yasovchi || shaxs-son || bil → bilim (ot).
+M: "Kitobim" so'zidagi -im qanday qo'shimcha? || so'z o'zgartuvchi (egalik) || so'z yasovchi || shakl yasovchi || prefiks || Egalik qo'shimchasi.
+M: Qaysi qatorda faqat kelishik qo'shimchalari bor? || -ning, -ni, -ga, -da, -dan || -lar, -roq, -cha || -chi, -kor, -dor || -im, -ing, -i || Kelishiklar.
+M: Qaysi qatorda faqat ot yasovchilar bor? || -chi, -kor, -zor, -lik || -li, -siz, -chan || -la, -lan, -ay || -roq, -mtir, -gina || Ot yasaydi.
+M: Qaysi qatorda faqat sifat yasovchilar bor? || -li, -siz, -chan, -iy || -chi, -kor, -zor || -la, -lan, -sira || -ning, -ni, -ga || Sifat yasaydi.
+M: Qaysi qatorda faqat fe'l yasovchilar bor? || -la, -lan, -ay, -sira || -li, -siz, -chan || -chi, -dosh, -lik || -roq, -cha, -jon || Fe'l yasaydi.
+M: "Tuzla" so'zidagi -la qanday qo'shimcha? || fe'l yasovchi || ot yasovchi || sifat yasovchi || shakl yasovchi || tuz → tuzla.
+M: "Oqroq" so'zidagi -roq qanday qo'shimcha? || shakl yasovchi (daraja) || so'z yasovchi || so'z o'zgartuvchi || yuklama || Sifat darajasi.
+M: "Yozma!" (bo'lishsiz buyruq) so'zidagi -ma qanday qo'shimcha? || shakl yasovchi || so'z yasovchi || so'z o'zgartuvchi || prefiks || Bo'lishsizlik.
+M: "Yozma ish" birikmasidagi -ma qanday qo'shimcha? || sifat yasovchi || bo'lishsizlik qo'shimchasi || kelishik || egalik || Yozma — belgi.
+M: "O'qiyman" so'zidagi -man qanday qo'shimcha? || shaxs-son (so'z o'zgartuvchi) || so'z yasovchi || shakl yasovchi || egalik || I shaxs birlik.
+M: Qo'shimchalarning to'g'ri tartibi qaysi so'zda ko'rinadi? || ishchilarimizga || ishgachilar || ishlarchiga || ishimizchilar || Yasovchi → shakl → o'zgartuvchi.
+M: Qaysi so'zda kichraytish-erkalash qo'shimchasi bor? || bolajon || bolalik || bolalar || bolaga || -jon erkalash.
+M: Qaysi so'zda so'z yasovchi qo'shimcha yo'q? || kitoblarimizga || kitobxon || kitobchi || kitobiy || Faqat shakl va o'zgartuvchi.
+M: "Do'stlik" so'zidagi -lik qanday qo'shimcha? || ot yasovchi || sifat yasovchi || shakl yasovchi || egalik || Mavhum ot.
+M: "Aqlli" so'zidagi -li qanday qo'shimcha? || sifat yasovchi || ot yasovchi || fe'l yasovchi || kelishik || Belgi bildiradi.
+M: "Kuldir" so'zidagi -dir qo'shimchasi nimani bildiradi? || orttirma nisbat || ko'plik || kelishik || daraja || Fe'l nisbati.
+M: "Do'stona" so'zidagi -ona qanday qo'shimcha? || ravish yasovchi || ot yasovchi || kelishik || egalik || Ravish yasaydi.
+M: Qaysi so'zda o'rin kelishigi bor? || maktabda || maktabdan || maktabga || maktabni || -da — o'rin.
+M: Qaysi so'zda chiqish kelishigi bor? || shahardan || shaharda || shaharga || shaharning || -dan — chiqish.
+M: "Paxtakor" so'zidagi -kor qanday qo'shimcha? || ot yasovchi || sifat yasovchi || shakl yasovchi || kelishik || Kasb egasi.
+M: Lug'atda alohida so'z sifatida beriladigan so'z? || gulzor || gullar || gulga || gulim || Yasama so'z.
+M: Qaysi qo'shimcha so'zning lug'aviy ma'nosini o'zgartirmay, qo'shimcha ma'no beradi? || shakl yasovchi || so'z yasovchi || prefiks || o'zak || Ko'plik, daraja, nisbat.
+M: "Kulimsira" so'zidagi -imsira qanday qo'shimcha? || fe'l yasovchi || ot yasovchi || kelishik || shaxs-son || kul → kulimsira.
+M: "Bahoriy" so'zidagi -iy qanday qo'shimcha? || sifat yasovchi || ot yasovchi || egalik || kelishik || bahor → bahoriy.
+O: Yangi so'z hosil qiluvchi qo'shimcha qanday ataladi? || so'z yasovchi; so'z yasovchi qo'shimcha || So'z yasovchi.
+O: Kelishik, egalik va shaxs-son qo'shimchalari qaysi turga kiradi? || so'z o'zgartuvchi; so'z o'zgartuvchi qo'shimchalar || So'z o'zgartuvchi.
+O: Ko'plik qo'shimchasi -lar qaysi turga kiradi? || shakl yasovchi || Shakl yasovchi.
+O: "Gulzor" so'zidagi so'z yasovchi qo'shimchani yozing. || zor; -zor || -zor.
+O: Qaratqich kelishigi qo'shimchasini yozing. || ning; -ning || -ning.
+O: Tushum kelishigi qo'shimchasini yozing. || ni; -ni || -ni.
+O: Jo'nalish kelishigi qo'shimchasini yozing. || ga; -ga || -ga.
+O: O'rin kelishigi qo'shimchasini yozing. || da; -da || -da.
+O: Chiqish kelishigi qo'shimchasini yozing. || dan; -dan || -dan.
+O: "Kattaroq" so'zidagi qo'shimchani yozing. || roq; -roq || -roq.
+O: "Ishla" so'zidagi fe'l yasovchi qo'shimchani yozing. || la; -la || -la.
+O: "Aqlli" so'zidagi qo'shimcha qaysi turkum yasaydi? || sifat || Sifat.
+O: "Paxtakorlarimizga" so'zidagi so'z yasovchi qo'shimchani yozing. || kor; -kor || -kor.
+O: "Kitobim" so'zidagi -im qanday qo'shimcha (egalik yoki so'z yasovchi)? || egalik; egalik qo'shimchasi || Egalik.
+O: "Bilim" so'zidagi -im qanday qo'shimcha (egalik yoki so'z yasovchi)? || so'z yasovchi || So'z yasovchi.
+O: "Bolajon" so'zidagi erkalash qo'shimchasini yozing. || jon; -jon || -jon.
+O: "Yozdir" so'zidagi -dir qo'shimchasi qaysi nisbatni bildiradi? || orttirma; orttirma nisbat || Orttirma nisbat.
+O: "O'qiyman" so'zidagi shaxs-son qo'shimchasini yozing. || man; -man || -man.
+O: "Do'stona" so'zi qaysi turkumga kiradi? || ravish || Ravish.
+O: Qo'shimchalar qo'shilish tartibida birinchi qaysi qo'shimcha keladi? || so'z yasovchi; yasovchi || So'z yasovchi.

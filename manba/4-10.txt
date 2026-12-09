@@ -1,0 +1,70 @@
+@id 4-10
+@goal Murod Muhammad Do'stning “Lolazor” romani: turg'unlik davri siyosiy muhiti, Nazar Yaxshiboyev va Oshno obrazlari, yolg'on va mansabparastlik tanqidi, ong oqimi usulini o'rganish.
+@fakt “Lolazor” 1988 yilda, “qayta qurish” davrida yozilgan va rahbarlar orasidagi soxtakorlik va qo'rquv muhitini ochiq ko'rsatgan dadil romanlardan biri bo'lgan.
+## 1. Asar haqida
+**“Lolazor”** — **Murod Muhammad Do'st**ning (1949-y. tug'ilgan) **romani**; birinchi nashri **1988-yil**da chiqqan. Asar **ijtimoiy-psixologik roman**, unda **siyosiy elita** — rahbarlar, mansabdorlar hayoti tadqiq etiladi.
+Voqealar asosan **turg'unlik davri** (1970–80-yillar) muhitini aks ettiradi, ammo xotiralar orqali **1946-yil**dagi dasht kolxozi hayoti ham beriladi. Roman **paxta yakkahokimligi**, **qo'shib yozish**, **xushomadgo'ylik** va **soxta targ'ibot** kabi illatlarni fosh etadi.
+## 2. Qahramonlar
+**Nazar Yaxshiboyev** (yoshligida **Nazarboy**) — romanning markaziy qahramoni, cho'pon **Yaxshiboy**ning o'g'li; yoshligida kolxozda **brigadir** qilib tayinlanadi, keyinchalik **yuqori lavozimlar**da ishlaydi. Umrining oxirida o'z qishlog'i **Bulduruq**da bog' yaratishni orzu qiladi (“Bulduruqda bog' qilolmadim”). U — **davr ziyolisi**, vijdoni bilan murosa orasida ikkilanayotgan shaxs.
+**Oshno** — Nazarning do'sti, mansab pillapoyalarida ko'tarilib, **yolg'on va targ'ibotga** o'zi ham ishonib qolgan **katta rahbar**. U televizorda ko'rsatiladi, nutqlar so'zlaydi; nutq oldidan yerga “ekilgan” lolalar aslida **tuvakdagi gullar** bo'lib chiqadi — bu **soxtalik ramzi**.
+**Shoymardonov (Aleksandr aka)** — **g'o'zashunos** olim, Oshno bilan birga yurtni **paxtazorga aylantirish**ni niyat qiladi; natijada **ekologik** zarar yuz beradi. **Hotam Sho'ro** — 1946-yildagi **kolxoz raisi**, Nazar uni **halol** inson sifatida eslaydi. **Kunsuluv** — Nazar yoshligida ko'ngil qo'ygan **beva** juvon.
+## 3. “Lolazor” ramzi va kompozitsiya
+**Lolazor** — **yo'qotilgan poklik, yoshlik va ma'naviy makon** ramzi: qahramon umr bo'yi o'sha lolazorni izlaydi. Soxta lolalar esa butun tuzumning **ko'zbo'yamachiligi**ni ifodalaydi.
+Roman **ong oqimi** usulida yozilgan: **o'tmish, hozir va kelajak** qorishib keladi; voqealar qahramon **xotirasi va ichki monologi** orqali beriladi. Nazarning mashhur gapi: “**Hali ot o'g'rilari ham Oshnodan jabr chekkan bo'lib chiqajak. Lekin men indamay turaman.**” — u Oshno yiqilgach, hamma unga ag'darilishini oldindan biladi.
+## 4. G'oya
+Asar g'oyasi: **yolg'onga asoslangan tuzum**da inson o'zligini yo'qotadi; mansab va unvon vaqt o'tib **qadrini yo'qotadi**, **vijdon va halollik** esa qoladi. Odamni bir katta jinoyatdan ko'ra **mayda murosalar va sukut** buzadi. Ziyolining burchi — **yolg'onga sherik bo'lmaslik**.
+E: Roman muallifi? || Murod Muhammad Do'st. || Murod Muhammad Do'st
+E: Markaziy qahramon? || Nazar Yaxshiboyev. || Nazar Yaxshiboyev
+E: Birinchi nashr yili? || 1988-yil. || 1988
+E: Roman qaysi davrni tanqid qiladi? || Turg'unlik davrini. || turg'unlik davri
+E: Lolazor nimaning ramzi? || Yo'qotilgan poklik va yoshlik. || poklik
+M: “Lolazor” romanining muallifi kim? || Murod Muhammad Do'st || O'tkir Hoshimov || Tog'ay Murod || Erkin A'zam || M. M. Do'st — Murod Muhammad Do'st.
+M: Romanning birinchi nashri qachon chiqqan? || 1988-yilda || 1968-yilda || 1998-yilda || 2008-yilda || 1988-yil.
+M: Romanning markaziy qahramoni kim? || Nazar Yaxshiboyev || Oshno || Hotam Sho'ro || Shoymardonov || Nazar Yaxshiboyev (Nazarboy).
+M: Nazar Yaxshiboyevning otasi kim edi? || Cho'pon Yaxshiboy || Kolxoz raisi || G'o'zashunos olim || Savdogar || Yaxshiboy cho'pon.
+M: Yoshligida Nazar kolxozda qanday vazifaga tayinlanadi? || Brigadir || Rais || Hisobchi || Agronom || Rais unga ot va brigadirlik topshiradi.
+M: Nazarning qishlog'i qanday nomlanadi? || Bulduruq || Lolazor || Terak || Qarnoq || “Bulduruqda bog' qilolmadim.”
+M: Oshno kim? || Mansabda ko'tarilgan katta rahbar, Nazarning do'sti || Kolxoz raisi || Cho'pon || G'o'zashunos olim || Siyosiy elita vakili.
+M: Oshnoning nutqi oldidan yerga “ekilgan” lolalar aslida nima edi? || Tuvakdagi gullar || Yovvoyi lolalar || Qog'oz gullar || Bodom gullari || Soxtalik ramzi.
+M: Shoymardonov kim? || G'o'zashunos olim || Kolxoz raisi || Shoir || Shifokor || Aleksandr aka — paxta mutaxassisi.
+M: Shoymardonov va Oshnoning niyati nima edi? || Yurtni paxtazorga aylantirish || Bog' yaratish || Zavod qurish || Chorvani ko'paytirish || Natijada ekologik zarar.
+M: Hotam Sho'ro kim? || 1946-yildagi kolxoz raisi || Oshnoning o'g'li || G'o'zashunos || Jurnalist || Nazar uni halol odam sifatida eslaydi.
+M: Kunsuluv kim? || Nazar ko'ngil qo'ygan yosh beva || Nazarning onasi || Oshnoning xotini || Kolxoz raisi || 1944-yilda turmushga chiqqan beva juvon.
+M: Romanda qaysi davr muhiti asosiy o'rin tutadi? || Turg'unlik davri (1970–80-yillar) || Jadidlar davri || Mustaqillik davri || Amirlik davri || Turg'unlik davri.
+M: Romanda qaysi illat fosh etiladi? || Qo'shib yozish va xushomadgo'ylik || Ilmga muhabbat || Mehnatsevarlik || Mehmondo'stlik || Paxta yakkahokimligi, soxta targ'ibot.
+M: Roman qanday usulda yozilgan? || Ong oqimi || Xatlar shaklida || She'riy shaklda || Drama shaklida || O'tmish, hozir va kelajak qorishadi.
+M: “Lolazor” ramzi nimani bildiradi? || Yo'qotilgan poklik va yoshlikni || Boylikni || Urushni || Mansabni || Qahramon izlagan ma'naviy makon.
+M: “Hali ot o'g'rilari ham Oshnodan jabr chekkan bo'lib chiqajak” — kimning gapi? || Nazar Yaxshiboyevning || Oshnoning || Hotam Sho'roning || Shoymardonovning || Nazar Oshno qulagach bo'ladigan ahvolni bashorat qiladi.
+M: Bu gapning davomi qanday? || “Lekin men indamay turaman” || “Men uni himoya qilaman” || “Men ham shikoyat qilaman” || “Men ketaman” || Sukut — murosaning belgisi.
+M: Romanning janri? || Ijtimoiy-psixologik roman || Tarixiy roman || Detektiv || Qissa || Siyosiy elita tadqiq etilgan roman.
+M: Asar g'oyasiga ko'ra, odamni ko'proq nima buzadi? || Mayda murosalar va sukut || Bitta katta jinoyat || Kambag'allik || Ilm || Kichik kelishuvlar asta-sekin vijdonni yemiradi.
+M: Romanga ko'ra vaqt o'tib nima qoladi? || Vijdon va halollik || Mansab || Unvon || Mukofot || Mansab qadrini yo'qotadi.
+M: Oshno qaysi vosita orqali ko'rsatiladi (romanda)? || Davlat televideniyesi || Radio || Kino || Gazeta karikaturasi || Toshkentga safari televizorda beriladi.
+M: Romandagi 1946-yil voqealari qayerda kechadi? || Dashtdagi kolxozda || Toshkentda || Moskvada || Frontda || Nazarning yoshligi.
+M: Nazar Yaxshiboyev qanday obraz? || Vijdoni bilan murosa orasida ikkilangan ziyoli || Mutlaq salbiy obraz || Komik obraz || Afsonaviy qahramon || Davr ziyolisi.
+M: Soxta lolalar epizodi nimani ko'rsatadi? || Tuzumning ko'zbo'yamachiligini || Tabiat go'zalligini || Bahor kelishini || Dehqon mehnatini || Yolg'onning ramzi.
+M: Paxta yakkahokimligining oqibati romanda qanday? || Ekologik va sog'liq uchun zarar || Farovonlik || Bog'lar ko'payishi || Suv mo'lligi || Shoymardonov loyihasi oqibati.
+M: Ziyolining burchi (asar ruhiga ko'ra) nima? || Yolg'onga sherik bo'lmaslik || Har qanday buyruqni bajarish || Mansabga intilish || Jim turish || Havel va Solzhenitsin fikriga hamohang.
+M: Murod Muhammad Do'stning yana bir asari? || “Galatepaga qaytish” || “Qiyomat” || “Ikki eshik orasi” || “Sarob” || Qissa “Galatepaga qaytish”.
+M: Romandagi vaqt tasviri qanday? || O'tmish, hozir va kelajak aralashadi || Qat'iy xronologik || Faqat kelajak || Faqat bir kun || Ong oqimiga xos.
+M: Nazar umrining oxirida nimani orzu qilgan? || Qishlog'ida bog' yaratishni || Moskvaga ketishni || Yangi mansabni || Kitob yozishni || “Bulduruqda bog' qilolmadim.”
+O: Roman muallifining ismi va familiyasini yozing. || Murod Muhammad Do'st; Muhammad Do'st || Murod Muhammad Do'st.
+O: Romanning birinchi nashr yilini yozing. || 1988 || 1988-yil.
+O: Markaziy qahramonning familiyasi? || Yaxshiboyev || Yaxshiboyev.
+O: Markaziy qahramonning ismi? || Nazar; Nazarboy || Nazar.
+O: Nazarning otasi kasbi? || cho'pon || Cho'pon.
+O: Nazarning rahbar do'sti qanday laqab bilan ataladi? || Oshno || Oshno.
+O: Nazar qishlog'ining nomi? || Bulduruq || Bulduruq.
+O: G'o'zashunos olimning familiyasi? || Shoymardonov || Shoymardonov.
+O: 1946-yildagi halol kolxoz raisi kim? || Hotam Sho'ro; Hotam || Hotam Sho'ro.
+O: Nazar yoshligida ko'ngil qo'ygan beva juvon ismi? || Kunsuluv || Kunsuluv.
+O: Oshno nutqi oldidan ekilgan lolalar aslida qanday gullar edi? || tuvak gullar; tuvakdagi gullar; tuvak || Tuvakdagi gullar.
+O: Roman tanqid qilgan davr nomi? || turg'unlik; turg'unlik davri || Turg'unlik davri.
+O: Romanda qo'llangan ichki monolog, xotiralar qorishgan usul nomi? || ong oqimi || Ong oqimi.
+O: Yoshligida Nazar qanday vazifaga tayinlangan? || brigadir || Brigadir.
+O: Paxta yakkahokimligi qaysi zararga olib keladi? (bir so'z) || ekologik; ekologiya || Ekologik zarar.
+O: “Lekin men ... turaman” — gapni to'ldiring. || indamay || Indamay.
+O: Romanning janrini yozing (ikki so'z). || ijtimoiy-psixologik roman; psixologik roman; ijtimoiy roman || Ijtimoiy-psixologik roman.
+O: Lolazor nimaning ramzi? (bir so'z) || poklik; yoshlik || Poklik, yoshlik.
+O: Asarda fosh etilgan illatlardan biri — hisobotga ortiqcha yozish qanday ataladi? || qo'shib yozish; qo'shib yozishlar || Qo'shib yozish.
+O: Murod Muhammad Do'stning “Galatepaga ...” asari nomini to'ldiring. || qaytish || “Galatepaga qaytish”.

@@ -1,0 +1,75 @@
+@id 4-33
+@goal Erkin A'zamning “Chapaklar yoki chalpaklar mamlakati” qissasi: voqealar, obrazlar (hikoyachi, Baxtiyor, Yak, Xon Man Men), totalitar tuzum satirasi, ramziy detallar va asar g'oyasini o'rganish.
+@fakt Erkin A'zam uzoq yillar **“Tafakkur”** jurnalining bosh muharriri bo'lgan.
+## 1. Asar haqida
+**“Chapaklar yoki chalpaklar mamlakati”** — **Erkin A'zam**ning **satirik qissasi** (1993–1998). Ostki sarlavhasi — **“Kommunizmdan reportaj”**. Hikoya **birinchi shaxs**da — mustaqil **O'zbekiston**dan borgan jurnalist-yozuvchi (**“tovarish Erkin aka”**) tilidan beriladi.
+Qissa boblari: “Jahongashta zanjining sabog'i”, “Chapaklar egasi”, “Yo'talmay turib “tarixga kirganim” naqli”, “Shaxsan o'zlariga shon-sharaflar bo'lsin!”, “Munofiqlik tantanasi”, “O'n kun — o'n yil”, “Xo'jako'rsin qabriston”, “Diqqinafas elchi”.
+## 2. Voqea joyi va qahramonlar
+Voqealar **Sharqiy Buriyo xalq demokratik respublikasi**da, poytaxti **Xoniya** shahrida bo'ladi. Bu — bir kishi boshqaradigan **totalitar** mamlakat ramzi. Unga dushman qo'shni — **G'arbiy Buriyo**.
+**Ulug' dohiy tovarish Xon Man Men** — mamlakat yo'lboshchisi; hamma narsa uning nomi bilan atalgan.
+**Tovarish Baxtiyor** — hikoyachining hamrohi. **Tovarish Yak** — mehmonlarni bir qadam ham tashlamaydigan kuzatuvchi-tarjimon (“rohbon”). **Tovarish Mayda Xon** — partiya targ'ibot bo'limi mudiri.
+## 3. Asosiy voqealar
+Ikki o'zbek “uchinchi dunyo” mamlakatlari **axborot anjumani**ga boradi. Anjumanda dohiy sharafiga **tinimsiz chapak** chalinadi. Hikoyachi dohiy bilan uchrashuvda **yo'talmasligi** sharti bilan “tarixga kiradi”.
+Moskvadan samolyot **haftada bir marta** uchgani uchun ular yana **besh kun** qolib ketadi; cho'ntaklarida **yigirma dollar**dan bor. Sayohat dasturi faqat dohiy nomidagi joylardan iborat. **Kashshoflar saroyi**da bolalar soatlab chapak chaladi. **Inqilobchilar qabristoni** — jasadsiz, ramziy, **“xo'jako'rsin”** qabriston. Mehmonxona telefonlari ham “xo'jako'rsin”: **Rossiya elchixonasi**ga qo'ng'iroq qilib bo'lmaydi.
+## 4. Yakun va ramzlar
+Hikoyachining **qulog'ida g'uvillash** bor; shifokorlar **o'n kunlik** davolash taklif qiladi, u rad etadi: bu yurtda yana o'n kun qolgandan **umrbod kar bo'lgan afzal**. Ketish kuni tongda **halinchak uchayotgan qizaloq**ni ko'rib, “tilla baliqcha shu ko'lmak hovuzni dunyo deb biladi” misralarini eslaydi. Samolyotda qulog'idagi g'uvillash **to'xtaydi**: “Dunyoda chorasiz narsa yo'q. Gap — nimani tanlab, nimadan voz kechishda.” Keyin radiodan Sharqiy Buriyodan **G'arbiy Buriyoga qochganlar** haqida eshitadi va Yakni eslaydi.
+## 5. G'oya
+Asar **shaxsga sig'inish**, majburiy **chapakbozlik**, **munofiqlik** va erksizlikni fosh etadi; **ozodlik** va **erkin tanlov** qadrini ulug'laydi. **Chapak** — majburiy olqish ramzi; **“chalpak”** so'zi bilan o'yin satirik ohang beradi.
+## 6. Esda tuting
+Muallif — Erkin A'zam; janr — satirik qissa; mamlakat — Sharqiy Buriyo (Xoniya); dohiy — Xon Man Men; kuzatuvchi — Yak; hamroh — Baxtiyor.
+E: Qissa muallifi? || Erkin A'zam. || Erkin A'zam
+E: Qissaning ostki sarlavhasi? || “Kommunizmdan reportaj”. || Kommunizmdan reportaj
+E: Mamlakat dohiysi? || Xon Man Men. || Xon Man Men
+E: Mamlakat poytaxti? || Xoniya. || Xoniya
+E: Hikoyachining hamrohi? || Baxtiyor. || Baxtiyor
+E: Mehmonlarni kuzatib yuruvchi? || Tovarish Yak. || Yak
+M: “Chapaklar yoki chalpaklar mamlakati” muallifi? || Erkin A'zam || Erkin Vohidov || Abdulla Qahhor || Tog'ay Murod || A'zam.
+M: Asarning janri? || satirik qissa || tarixiy roman || doston || komediya || Qissa.
+M: Qissaning ostki sarlavhasi? || “Kommunizmdan reportaj” || “Sotsializm haqida doston” || “Sayohat kundaligi” || “Uzoq yurt xotiralari” || Reportaj.
+M: Qissa qaysi yillarda yozilgan? || 1993–1998 || 1960–1965 || 1937–1938 || 2010–2015 || Mustaqillik yillari.
+M: Hikoya kim tilidan beriladi? || o'zbek jurnalist-yozuvchi (tovarish Erkin aka) || tovarish Yak || Xon Man Men || afrikalik zanji || Birinchi shaxs.
+M: Voqealar qaysi mamlakatda bo'ladi? || Sharqiy Buriyo || G'arbiy Buriyo || Ozodlik oroli || Mojariston || Totalitar yurt.
+M: Mamlakat poytaxti? || Xoniya || Buriyo || Budapesht || Moskva || Xoniya.
+M: Mamlakat dohiysi? || Xon Man Men || Mayda Xon || Yak || Baxtiyor || Ulug' dohiy.
+M: Hikoyachining hamrohi? || tovarish Baxtiyor || tovarish Yak || tovarish Mayda Xon || zanji || O'zbek.
+M: Mehmonlarni kuzatuvchi, tarjimon? || tovarish Yak || tovarish Baxtiyor || Xon Man Men || Mayda Xon || Rohbon.
+M: Tovarish Mayda Xon kim? || partiya targ'ibot bo'limi mudiri || dohiyning o'g'li || shifokor || elchi || Yo'riqchi.
+M: Mehmonlar qanday tadbirga borgan? || axborot anjumaniga || sport musobaqasiga || to'yga || kinofestivalga || Anjuman.
+M: Dohiy bilan uchrashuv sharti? || yo'talmaslik || gapirmaslik || kulmaslik || chapak chalmaslik || Yo'tal.
+M: Mehmonlar nega yana besh kun qolib ketadi? || Moskvadan samolyot haftada bir marta uchadi || pasportlari yo'qoldi || kasal bo'lishdi || anjuman uzaydi || Samolyot.
+M: Mehmonlarning cho'ntagida qanchadan pul bor edi? || yigirma dollar || yuz dollar || ming rubl || pul yo'q edi || 20.
+M: Kashshoflar saroyida bolalar nima qiladi? || soatlab chapak chaladi || qo'shiq aytadi || o'ynaydi || dars tayyorlaydi || Majburiy olqish.
+M: “Xo'jako'rsin qabriston” nima? || jasadsiz, ramziy inqilobchilar qabristoni || haqiqiy eski mozor || dohiy maqbarasi || shoirlar qabri || Ramziy.
+M: Mehmonxona telefonlari qanday edi? || ishlamaydigan, “xo'jako'rsin” || juda yaxshi ishlardi || telefon yo'q edi || faqat Moskvaga ulangan || Ko'z bo'yamachilik.
+M: Mehmonlar qaysi elchixonaga bormoqchi bo'ladi? || Rossiya elchixonasi || Amerika elchixonasi || Xitoy elchixonasi || O'zbekiston elchixonasi || Rossiya.
+M: Hikoyachining sog'lig'idagi muammo? || qulog'idagi g'uvillash || ko'z og'rig'i || tish og'rig'i || oyog'i sinishi || Quloq.
+M: Shifokorlar necha kunlik davolash taklif qiladi? || o'n kun || besh kun || bir oy || bir kun || O'n kun.
+M: Hikoyachi davolanishni nega rad etadi? || bu yurtda yana qolishni istamaydi || dori qimmat edi || shifokorga ishonmadi || vaqti yo'q edi || Erksizlik.
+M: Ketish kuni tongda hikoyachi nimani ko'radi? || halinchak uchayotgan qizaloqni || dohiy haykalini || paradni || zanjini || Ramziy detal.
+M: “Tilla baliqcha shu ko'lmak hovuz deb bilar dunyoni” misralari nimani anglatadi? || yopiq yurtda o'sgan bola boshqa dunyoni bilmasligini || baliq ovini || bahor go'zalligini || dengiz sayohatini || Ramz.
+M: Samolyotda hikoyachining qulog'ida nima bo'ladi? || g'uvillash to'xtaydi || battar og'riydi || eshitmay qoladi || qon keladi || Erkinlik.
+M: Qissa yakunidagi xulosa? || “Gap — nimani tanlab, nimadan voz kechishda” || “Pul hamma narsani hal qiladi” || “Dohiy doim haq” || “Safar — eng yaxshi davo” || Tanlov.
+M: Sharqiy Buriyoning dushman qo'shnisi? || G'arbiy Buriyo || Xoniya || Ozodlik oroli || Rossiya || Qo'shni.
+M: Radiodan hikoyachi nimani eshitadi? || Sharqiy Buriyodan odamlar G'arbiy Buriyoga qochgani || Xon Man Men vafot etgani || anjuman qayta o'tkazilishi || Yak elchi bo'lgani || Qochqinlar.
+M: Asarda qaysi illat fosh etiladi? || shaxsga sig'inish va munofiqlik || saxiylik || mehnatsevarlik || ilmga intilish || Satira.
+M: Asar sarlavhasidagi “chapak” nimaning ramzi? || majburiy olqish, xushomad || bayram taomi || qo'shiq || o'yin || Ramz.
+O: Qissa muallifini yozing. || Erkin A'zam; erkin a'zam; A'zam; a'zam || Erkin A'zam.
+O: Qissaning ostki sarlavhasini yozing (qo'shtirnoqsiz). || Kommunizmdan reportaj; kommunizmdan reportaj || “Kommunizmdan reportaj”.
+O: Voqealar bo'ladigan mamlakat nomini yozing (ikki so'z). || Sharqiy Buriyo; sharqiy buriyo || Sharqiy Buriyo.
+O: Mamlakat poytaxtini yozing. || Xoniya; xoniya || Xoniya.
+O: Mamlakat dohiysining ismini yozing. || Xon Man Men; xon man men || Xon Man Men.
+O: Hikoyachining hamrohi ismini yozing. || Baxtiyor; baxtiyor; Bahtiyor; bahtiyor || Baxtiyor.
+O: Mehmonlarni kuzatib yuruvchi tarjimonning ismini yozing. || Yak; yak || Yak.
+O: Dohiy bilan uchrashuvda hikoyachi nima qilmasligi kerak edi? || yo'talmaslik; yo'talmaslik kerak edi; yo'talmasligi || Yo'talmaslik.
+O: Moskvadan samolyot haftada necha marta uchardi? (raqamda) || 1; bir; bir marta || 1.
+O: Mehmonlar yana necha kun qolib ketadi? (raqamda) || 5; besh || 5.
+O: Har birining cho'ntagida necha dollar bor edi? (raqamda) || 20; yigirma || 20.
+O: Ramziy, jasadsiz qabriston qanday ataladi? (bir so'z) || xo'jako'rsin; xo'jako'rsin qabriston || Xo'jako'rsin.
+O: Hikoyachi qaysi davlat elchixonasiga bormoqchi bo'ladi? || Rossiya; rossiya || Rossiya.
+O: Hikoyachining qaysi a'zosi bezovta qiladi? || quloq; qulog'i || Quloq.
+O: Shifokorlar necha kunlik davolash taklif qiladi? (raqamda) || 10; o'n || 10.
+O: Ketish kuni tongda hikoyachi kimni ko'radi? || qizaloq; qizaloqni; qiz || Qizaloq.
+O: Qochqinlar qaysi mamlakatga o'tadi? (ikki so'z) || G'arbiy Buriyo; g'arbiy buriyo || G'arbiy Buriyo.
+O: Asar qaysi yillarda yozilgan? (yillarni tire bilan) || 1993–1998; 1993-1998; 1993–98; 1993-98 || 1993–1998.
+O: Asarda fosh etilgan asosiy illatni yozing (ikki so'z). || shaxsga sig'inish; munofiqlik; xushomadgo'ylik; chapakbozlik || Shaxsga sig'inish.
+O: Qissa yakunida nima to'xtaydi? || g'uvillash; quloqdagi g'uvillash || G'uvillash.

@@ -1,0 +1,75 @@
+@id 3-21
+@goal So'zlashuv uslubining qo'llanish doirasi, adabiy va oddiy so'zlashuv turlari, uning til xususiyatlari va boshqa uslublardan farqini o'rganish.
+## 1. Nutq uslublari
+Nutq maqsad va vaziyatga qarab turli **uslub**larda tuziladi: **so'zlashuv, rasmiy, ilmiy, publitsistik, badiiy**.
+## 2. So'zlashuv uslubi
+**So'zlashuv uslubi**dan oilada, ko'cha-ko'yda, do'stlar orasida **erkin fikr almashish** jarayonida foydalaniladi. U asosan **og'zaki** shaklda, ko'pincha **dialog**da qo'llanadi.
+## 3. Ikki turi
+**Adabiy so'zlashuv**: adabiy til me'yorlariga **qat'iy amal qilinadi**. Masalan, o'qituvchi va o'quvchi suhbati: **— Ustoz, ruxsat bering, savol bersam.**
+**Oddiy so'zlashuv**: bunday talab yo'q; sheva so'zlari, qisqargan shakllar uchraydi: **— Qayoqqa ketvossan? — Uyga-da.**
+## 4. Til xususiyatlari
+**Qisqa, to'liqsiz gaplar**: **— Kim keldi? — Akam.**
+**Undov, murojaat, kirish so'zlar**: **Voy, Dilnoza, qarasang-chi!**
+**Qisqargan shakllar**: **kelyapti → kevotti, ketyapsan → ketvossan** (oddiy so'zlashuvda).
+**Hissiy so'zlar, erkalash**: **jonim, oyijon, qizaloq**.
+**Imo-ishora va ohang** fikrni to'ldiradi.
+## 5. Boshqa uslublardan farqi
+**Rasmiy uslub**da qolip iboralar, aniqlik (**Sizdan so'rayman...**); **ilmiy uslub**da atamalar; **so'zlashuv uslubi**da esa erkinlik va hissiylik bor.
+## 6. Esda tuting
+Kattalar, notanish kishilar va o'qituvchi bilan **adabiy so'zlashuv** me'yorlariga amal qiling. Oddiy so'zlashuv shakllari rasmiy yozuvda ishlatilmaydi.
+E: Oilada, do'stlar orasida qaysi uslub ishlatiladi? || So'zlashuv uslubi. || so'zlashuv
+E: So'zlashuv uslubi necha turga bo'linadi? || 2: adabiy va oddiy. || 2
+E: "Ketvossan" qaysi turga xos? || Oddiy so'zlashuv. || oddiy
+E: "— Kim keldi? — Akam." da qanday gap bor? || To'liqsiz gap. || to'liqsiz
+E: O'qituvchi bilan qaysi tur ishlatiladi? || Adabiy so'zlashuv. || adabiy
+E: So'zlashuv uslubi ko'pincha qaysi shaklda? || Og'zaki, dialogda. || og'zaki
+M: So'zlashuv uslubi qayerda qo'llanadi? || oilada, ko'cha-ko'yda || ilmiy maqolada || davlat hujjatida || qonunda || Erkin muloqot.
+M: So'zlashuv uslubi necha turga bo'linadi? || 2 || 3 || 4 || 5 || Adabiy va oddiy.
+M: So'zlashuv uslubining turlari? || adabiy va oddiy || rasmiy va ilmiy || badiiy va ilmiy || og'zaki va publitsistik || Ikki tur.
+M: Qaysi turda adabiy til me'yorlariga qat'iy amal qilinadi? || adabiy so'zlashuvda || oddiy so'zlashuvda || ikkalasida ham emas || shevada || Me'yor.
+M: Qaysi turda sheva so'zlari, qisqargan shakllar uchraydi? || oddiy so'zlashuvda || adabiy so'zlashuvda || rasmiy uslubda || ilmiy uslubda || Erkin.
+M: So'zlashuv uslubi asosan qaysi shaklda bo'ladi? || og'zaki || yozma || jadval || chizma || Og'zaki.
+M: So'zlashuv uslubi ko'pincha qayerda qo'llanadi? || dialoglarda || qonunlarda || darsliklarda || arizalarda || Suhbat.
+M: Qaysi gap oddiy so'zlashuvga xos? || Qayoqqa ketvossan? || Qayerga ketyapsiz? || Siz qayerga borasiz? || Iltimos, yo'lni ko'rsating. || Qisqargan.
+M: Qaysi gap adabiy so'zlashuvga xos? || Ustoz, ruxsat bering, savol bersam. || Ey, bu yoqqa kel! || Nima gap, oshna? || Ketvottim-da. || Me'yoriy.
+M: "— Kim keldi? — Akam." Ikkinchi gap qanday? || to'liqsiz gap || to'liq gap || qo'shma gap || ko'chirma gap || Qisqa javob.
+M: So'zlashuv uslubiga xos bo'lmagan belgi? || atamalarning ko'pligi || qisqa gaplar || murojaatlar || hissiy so'zlar || Atama — ilmiy.
+M: So'zlashuv uslubida nima ko'p uchraydi? || undov va murojaatlar || qonun moddalari || formulalar || rasmiy qoliplar || Hissiyot.
+M: Qaysi so'z erkalashni bildiradi? || oyijon || ariza || tushuntirish || qaror || -jon.
+M: Nutq uslublaridan biri emas? || imloviy uslub || so'zlashuv uslubi || rasmiy uslub || ilmiy uslub || Bunday uslub yo'q.
+M: Notanish kattalar bilan qaysi tur ishlatilishi kerak? || adabiy so'zlashuv || oddiy so'zlashuv || sheva || jargon || Hurmat.
+M: "Kevotti" so'zining adabiy shakli? || kelyapti || keldi || keladi || kelgan || Qisqargan.
+M: Qaysi vaziyatda so'zlashuv uslubi o'rinli? || do'st bilan telefonda gaplashish || ariza yozish || ilmiy ma'ruza || qonun matni || Erkin.
+M: Qaysi vaziyatda so'zlashuv uslubi o'rinsiz? || direktorga ariza yozish || ukam bilan suhbat || do'stga maslahat || oilada gurung || Rasmiy.
+M: So'zlashuv uslubida fikrni nima to'ldiradi? || imo-ishora va ohang || formula || jadval || izoh || Og'zaki nutq.
+M: Qaysi gapda murojaat bor? || Dilnoza, bu yoqqa qara. || Bu yoqqa qara. || Qara. || Bu yoq. || Murojaat.
+M: Qaysi gap so'zlashuv uslubiga xos emas? || Ushbu hujjat bilan tasdiqlanadi. || Voy, qanday chiroyli! || Kel, o'ynaymiz. || Nima bo'ldi senga? || Rasmiy.
+M: Qaysi gapda undov so'z bor? || Voy, qarasang-chi! || Qarasang bo'ladi. || U qaradi. || Biz qaradik. || Voy.
+M: Rasmiy uslubga xos ibora? || Sizdan so'rayman || Qalaysan, oshna? || Jonim, kel || Voy-bo'y || Qolip.
+M: Ilmiy uslubning asosiy belgisi? || atamalar || erkalash || undovlar || sheva so'zlari || Atama.
+M: So'zlashuv uslubida gaplar odatda qanday bo'ladi? || qisqa, sodda || juda uzun, murakkab || faqat qo'shma gap || faqat darak gap || Qisqa.
+M: Qaysi juftlikda adabiy va oddiy shakl to'g'ri berilgan? || kelyapti (adabiy) — kevotti (oddiy) || kevotti (adabiy) — kelyapti (oddiy) || ikkalasi ham oddiy || ikkalasi ham adabiy || Me'yor.
+M: Oddiy so'zlashuv shakllari qayerda ishlatilmaydi? || rasmiy yozuvda || oilada || do'stlar orasida || ko'chada || Yozma rasmiy.
+M: Qaysi so'z oddiy so'zlashuvga xos qisqargan shakl? || qilvotti || qilyapti || qildi || qiladi || Qisqargan.
+M: Dialog nima? || ikki yoki undan ortiq kishi suhbati || bir kishi nutqi || hujjat || maqola || Suhbat.
+M: Bir kishining nutqi qanday ataladi? || monolog || dialog || polilog || murojaat || Mono — bir.
+O: Oilada, do'stlar orasida qo'llanadigan uslub qanday ataladi? (bir so'z) || so'zlashuv || So'zlashuv uslubi.
+O: So'zlashuv uslubi necha turga bo'linadi? (raqamda) || 2; ikki || 2.
+O: Me'yorga qat'iy amal qilinadigan so'zlashuv turi? (bir so'z) || adabiy || Adabiy.
+O: Sheva so'zlari uchraydigan so'zlashuv turi? (bir so'z) || oddiy || Oddiy.
+O: So'zlashuv uslubi asosan qaysi shaklda: og'zaki yoki yozma? || og'zaki || Og'zaki.
+O: Ikki kishi suhbati qanday ataladi? || dialog || Dialog.
+O: Bir kishi nutqi qanday ataladi? || monolog || Monolog.
+O: "Kevotti" ning adabiy shaklini yozing. || kelyapti || kelyapti.
+O: "Ketvossan" ning adabiy shaklini yozing. || ketyapsan || ketyapsan.
+O: "Qilvotti" ning adabiy shaklini yozing. || qilyapti || qilyapti.
+O: Ilmiy uslubga xos so'zlar qanday ataladi? || atama; atamalar; termin || Atama.
+O: Bitta nutq uslubini yozing. || so'zlashuv; rasmiy; ilmiy; publitsistik; badiiy || Masalan, rasmiy.
+O: "Voy, qarasang-chi!" gapidagi undov so'zni yozing. || voy; Voy || Voy.
+O: "Dilnoza, bu yoqqa qara" gapidagi murojaatni yozing. || Dilnoza; dilnoza || Dilnoza.
+O: "Oyijon" so'zidagi erkalash qo'shimchasini yozing. || -jon; jon || -jon.
+O: O'qituvchi bilan suhbatda qaysi so'zlashuv turi ishlatiladi? || adabiy; adabiy so'zlashuv || Adabiy.
+O: So'zlashuv uslubida fikrni to'ldiruvchi vositalardan birini yozing. || imo-ishora; ohang; imo; ishora || Imo-ishora, ohang.
+O: "— Kim keldi? — Akam." Javobdagi so'zni yozing. || Akam; akam || Akam.
+O: Oddiy so'zlashuv shakllari rasmiy yozuvda ishlatiladimi? (ha/yo'q) || yo'q || Yo'q.
+O: "Ustoz, ruxsat bering" gapidagi murojaatni yozing. || Ustoz; ustoz || Ustoz.

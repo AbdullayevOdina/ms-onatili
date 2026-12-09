@@ -1,0 +1,74 @@
+@id 3-17
+@goal Yangi so'zlar (neologizmlar)ning paydo bo'lish sabablari, yo'llari, ularni eskirgan so'zlardan farqlash va o'rinli qo'llashni o'rganish.
+## 1. Neologizm nima?
+**Neologizm** (yangi so'z) — yangi narsa, tushuncha paydo bo'lishi bilan tilga kirgan so'z: **smartfon, planshet, bloger, dron, onlayn**.
+Yangi so'z hamma uchun tanish bo'lib, keng ishlatila boshlagach, **neologizmlikdan chiqadi** va oddiy so'zga aylanadi. Masalan, bir paytlar **televizor, kompyuter** ham yangi so'z edi.
+## 2. Paydo bo'lish sabablari
+Fan, texnika, iqtisod, madaniyatdagi **yangiliklar**: **internet, sayt, elektron pochta, plastik karta, tadbirkor**.
+## 3. Yangi so'z hosil bo'lish yo'llari
+**Boshqa tildan o'zlashish**: **smartfon, bloger, brifing, onlayn**.
+**O'z so'zdan qo'shimcha bilan yasash**: **tadbir + kor = tadbirkor, bandlik, homiylik**.
+**So'z qo'shish**: **elektron pochta, plastik karta, masofaviy ta'lim**.
+**Eski so'zga yangi ma'no berish**: **sichqoncha** (kompyuter qurilmasi), **saqlash** (fayl saqlash).
+## 4. Neologizm va eskirgan so'z
+**Eskirgan so'z** — iste'moldan chiqayotgan so'z (**sovut, cherik**). **Neologizm** — iste'molga endi kirgan so'z (**dron, bloger**). Ikkalasi ham **faol bo'lmagan** qatlamga kiradi.
+## 5. Imlo va qo'llash
+O'zlashgan yangi so'zlar o'zbek yozuviga moslab yoziladi: **onlayn** (online emas), **bloger, smartfon**. Agar o'zbekcha muqobili bo'lsa, rasmiy nutqda shuni afzal ko'ring: **masofaviy** (onlayn), **taqdimot** (prezentatsiya).
+## 6. Esda tuting
+Neologizm — **yangi tushuncha nomi**; vaqt o'tib u oddiy faol so'zga aylanadi.
+E: "Dron" qanday so'z? || Neologizm (yangi so'z). || neologizm
+E: "Tadbirkor" qanday hosil bo'lgan? || tadbir + kor (qo'shimcha bilan). || qo'shimcha
+E: "Sichqoncha" kompyuter qurilmasi ma'nosida qanday yangi so'z? || Eski so'zga yangi ma'no. || yangi ma'no
+E: "Elektron pochta" qanday hosil bo'lgan? || So'z qo'shish orqali. || so'z qo'shish
+E: "Online" ni o'zbek yozuvida yozing. || onlayn || onlayn
+E: "Televizor" hozir neologizmmi? || Yo'q, keng tarqalgan oddiy so'z. || yo'q
+M: Neologizm nima? || yangi paydo bo'lgan so'z || eskirgan so'z || sheva so'zi || ibora || Yangi.
+M: Qaysi so'z neologizm? || dron || sovut || cherik || botmon || Yangi.
+M: Qaysi so'z neologizm? || bloger || oraz || mingboshi || tilmoch || Yangi.
+M: Qaysi so'z neologizm? || smartfon || ulus || dubulg'a || yov || Yangi.
+M: Neologizmlar paydo bo'lishiga asosiy sabab? || yangi narsa va tushunchalar || so'zlarning qisqarishi || shevalar || so'zlarning eskirishi || Yangilik.
+M: Neologizm qachon neologizmlikdan chiqadi? || hamma tanib, keng ishlatila boshlaganda || lug'atdan chiqqanda || eskirganda || qisqarganda || Odatiy bo'ladi.
+M: "Tadbirkor" so'zi qanday hosil bo'lgan? || qo'shimcha qo'shib || so'z qo'shib || o'zlashib || qisqartirib || tadbir + kor.
+M: "Bandlik" so'zi qanday hosil bo'lgan? || qo'shimcha qo'shib || so'z qo'shib || o'zlashib || yangi ma'no berib || band + lik.
+M: "Elektron pochta" qanday hosil bo'lgan? || so'z qo'shib || qo'shimcha qo'shib || yangi ma'no berib || qisqartirib || Ikki so'z.
+M: "Smartfon" qanday hosil bo'lgan? || boshqa tildan o'zlashib || qo'shimcha qo'shib || so'z qo'shib || yangi ma'no berib || O'zlashgan.
+M: Kompyuter "sichqoncha"si qanday yangi so'z? || eski so'zga yangi ma'no berilgan || o'zlashgan || qo'shimcha bilan yasalgan || qisqartma || Yangi ma'no.
+M: Qaysi yozuv to'g'ri? || onlayn || online || onlain || onlaiyn || O'zbek yozuvi.
+M: Qaysi yozuv to'g'ri? || bloger || blogger || bloggir || bloqer || O'zbek yozuvi.
+M: "Onlayn ta'lim" ning o'zbekcha muqobili? || masofaviy ta'lim || kunduzgi ta'lim || maktab ta'limi || oliy ta'lim || Masofaviy.
+M: "Prezentatsiya" ning o'zbekcha muqobili? || taqdimot || tadbir || e'lon || maqola || Taqdimot.
+M: Qaysi so'z bir paytlar neologizm bo'lgan, hozir oddiy so'z? || televizor || dron || bloger || cherik || Keng tarqalgan.
+M: Neologizm va eskirgan so'zning umumiy jihati? || ikkalasi ham faol emas || ikkalasi ham eski || ikkalasi ham sheva || ikkalasi ham atama emas || Faol bo'lmagan qatlam.
+M: Qaysi qatorda faqat neologizmlar bor? || dron, bloger, onlayn || dron, sovut, onlayn || cherik, bloger, onlayn || oraz, tilmoch, yov || Yangi.
+M: Qaysi qatorda neologizm yo'q? || sovut, cherik, oraz || dron, cherik, oraz || sovut, bloger, oraz || sovut, cherik, planshet || Eskirgan.
+M: "Plastik karta" qanday hosil bo'lgan? || so'z qo'shib || qo'shimcha qo'shib || yangi ma'no berib || qisqartirib || Ikki so'z.
+M: "Homiylik" so'zida yasovchi qo'shimcha? || -lik || -kor || -li || -chi || homiy + lik.
+M: "Saqlash" (faylni) ma'nosida qanday yangi so'z? || eski so'zga yangi ma'no || o'zlashgan || so'z qo'shilgan || qisqartma || Ma'no kengaygan.
+M: Qaysi soha neologizmlarni ko'p beradi? || fan va texnika || dehqonchilik qadimiy usuli || tarixiy kiyimlar || qadimiy lavozimlar || Yangiliklar.
+M: Rasmiy nutqda o'zlashgan neologizm o'rniga nima afzal? || o'zbekcha muqobili || shevadagi so'z || eskirgan so'z || ibora || Muqobil.
+M: "Planshet" qanday so'z? || neologizm || arxaizm || tarixiy so'z || dialektizm || Yangi qurilma.
+M: Qaysi gapda neologizm bor? || Akam bloger bo'lmoqchi. || Akam askar bo'lmoqchi. || Akam dehqon bo'lmoqchi. || Akam o'qituvchi bo'lmoqchi. || Yangi kasb.
+M: Qaysi gapda neologizm bor? || Dars onlayn o'tdi. || Dars sinfda o'tdi. || Dars ertalab o'tdi. || Dars qiziq o'tdi. || Yangi so'z.
+M: Qaysi gapda eskirgan so'z bor? || Cherik yurishga chiqdi. || Dron osmonga ko'tarildi. || Bloger video joyladi. || Smartfon zaryadlandi. || Arxaizm.
+M: Neologizmning teskarisi (iste'moldan chiqayotgan so'z)? || eskirgan so'z || sinonim || antonim || omonim || Qarama-qarshi.
+M: "Dron" qayerdan o'zlashgan? || boshqa tildan || shevadan || eski turkiydan || arab yozuvidan || O'zlashgan.
+O: Yangi paydo bo'lgan so'zlar qanday ataladi? || neologizm; neologizmlar; yangi so'zlar || Neologizm.
+O: Bitta neologizm yozing. || smartfon; planshet; bloger; dron; onlayn; brifing; tadbirkor; sayt || Masalan, dron.
+O: "Tadbir" ga -kor qo'shib yangi so'z yasang. || tadbirkor || tadbirkor.
+O: "Homiy" ga -lik qo'shib so'z yasang. || homiylik || homiylik.
+O: "Band" ga -lik qo'shib so'z yasang. || bandlik || bandlik.
+O: "Online" so'zini o'zbek yozuvida yozing. || onlayn || onlayn.
+O: "Blogger" so'zini o'zbek yozuvida yozing. || bloger || bloger.
+O: "Onlayn ta'lim" ning o'zbekcha muqobili? (ikki so'z) || masofaviy ta'lim || masofaviy ta'lim.
+O: "Prezentatsiya" ning o'zbekcha muqobilini yozing. || taqdimot || taqdimot.
+O: "Elektron pochta" qanday yo'l bilan hosil bo'lgan? (ikki so'z) || so'z qo'shish; so'z qo'shib || So'z qo'shish.
+O: "Smartfon" qanday yo'l bilan tilga kirgan? (bir so'z) || o'zlashish; o'zlashgan; o'zlashib || O'zlashish.
+O: Kompyuter "sichqoncha"si — eski so'zga nima berilgan? (ikki so'z) || yangi ma'no || Yangi ma'no.
+O: "Dron" neologizmmi yoki arxaizmmi? || neologizm || Neologizm.
+O: "Cherik" neologizmmi yoki arxaizmmi? || arxaizm || Arxaizm.
+O: Neologizmlar paydo bo'lishining asosiy sababi — yangi nima? (bir so'z) || tushuncha; narsa; tushunchalar; narsalar || Yangi tushuncha.
+O: "Televizor" hozir neologizmmi? (ha/yo'q) || yo'q || Keng tarqalgan.
+O: "Dars onlayn o'tdi" gapidagi neologizmni yozing. || onlayn || onlayn.
+O: "Akam bloger bo'lmoqchi" gapidagi neologizmni yozing. || bloger || bloger.
+O: Neologizm va eskirgan so'z qaysi qatlamga kiradi: faol yoki nofaol? || nofaol; faol emas || Nofaol.
+O: "Plastik karta" da nechta so'z bor? (raqamda) || 2; ikki || 2.

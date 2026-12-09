@@ -1,0 +1,72 @@
+@id 3-24
+@goal Badiiy va ilmiy uslubning maqsadi, til vositalari (obraz, tasviriy vositalar, atamalar, ta'riflar) va ularni farqlashni o'rganish; publitsistik uslub bilan qiyoslash.
+## 1. Badiiy uslub
+**Badiiy uslub** — badiiy adabiyot (hikoya, she'r, ertak, roman) uslubi. Maqsadi: o'quvchiga **ta'sir qilish**, voqeani **obrazli** tasvirlash, his-tuyg'u uyg'otish.
+Til vositalari: **o'xshatish** (**oydek yuz**), **sifatlash** (**oltin kuz**), **jonlantirish** (**shamol kuylaydi**), **iboralar**, **ko'chma ma'noli so'zlar**, **eskirgan so'zlar**, **sheva so'zlari** (qahramon nutqida), **undov va ritorik so'roq**.
+Masalan: **Kuz bog'larga oltin libos kiydirdi. Yaproqlar shivirlab yerga to'kilardi.**
+## 2. Ilmiy uslub
+**Ilmiy uslub** — darslik, ilmiy maqola, ensiklopediya, ma'ruza uslubi. Maqsadi: **aniq bilim berish**, tushunchani **ta'riflash, isbotlash**.
+Til vositalari: **atamalar** (**fotosintez, ega, kesim, sifat**), **ta'riflar** (**Sifat — belgini bildiruvchi so'z turkumi**), **jadval, formula, sxema**; so'zlar **o'z ma'nosida**, his-tuyg'usiz; gaplar **mantiqiy izchil** (**birinchidan, demak, shunday qilib**).
+Masalan: **Kuzda kun qisqaradi, havo harorati pasayadi. Barglardagi xlorofill parchalanib, ular sarg'ayadi.**
+## 3. Publitsistik uslub
+**Publitsistik uslub** — gazeta, jurnal, radio-televideniye, ijtimoiy tarmoq uslubi. Jamiyatdagi dolzarb masalani yoritadi va **o'quvchini fikrga undaydi**: **Bugun har birimiz tabiatni asrashimiz shart!**
+## 4. Farqlash
+Bir mavzu turli uslubda yozilishi mumkin. **Badiiy**: kuz — **oltin libos**; **ilmiy**: kuz — **yil fasli, harorat pasayadi**. Badiiy uslubda **ko'chma ma'no va his**, ilmiy uslubda **atama va aniqlik** ustun.
+## 5. Esda tuting
+O'xshatish, jonlantirish — badiiy; atama, ta'rif — ilmiy; dolzarb masala, chaqiriq — publitsistik.
+E: "Kuz bog'larga oltin libos kiydirdi" qaysi uslub? || Badiiy. || badiiy
+E: "Fotosintez" qanday so'z? || Ilmiy atama. || atama
+E: "Shamol kuylaydi" qanday tasviriy vosita? || Jonlantirish. || jonlantirish
+E: "Oydek yuz" qanday vosita? || O'xshatish. || o'xshatish
+E: Darslik qaysi uslubda yoziladi? || Ilmiy uslub. || ilmiy
+E: Gazeta maqolasi qaysi uslub? || Publitsistik. || publitsistik
+M: Badiiy uslubning maqsadi? || obrazli tasvir bilan ta'sir qilish || aniq bilim berish || hujjat rasmiylashtirish || so'rov bildirish || Ta'sir.
+M: Ilmiy uslubning maqsadi? || aniq bilim berish || his-tuyg'u uyg'otish || tabriklash || so'zlashish || Bilim.
+M: Badiiy uslub qayerda qo'llanadi? || hikoya, she'r, roman || darslik, ensiklopediya || ariza, buyruq || gazeta xabari || Adabiyot.
+M: Ilmiy uslub qayerda qo'llanadi? || darslik va ensiklopediyada || ertakda || she'rda || tabriknomada || Fan.
+M: Publitsistik uslub qayerda qo'llanadi? || gazeta, jurnal, televideniye || darslik || ariza || ertak || OAV.
+M: Ilmiy uslubning asosiy belgisi? || atama va ta'riflar || o'xshatishlar || erkalash || sheva so'zlari || Aniqlik.
+M: Badiiy uslubning asosiy belgisi? || obrazlilik, ko'chma ma'no || formula va jadval || qolip iboralar || faqat atamalar || Obraz.
+M: Qaysi gap badiiy uslubda? || Yaproqlar shivirlab yerga to'kilardi. || Kuzda barglar to'kiladi. || Barglarda xlorofill parchalanadi. || Ariza qabul qilindi. || Jonlantirish.
+M: Qaysi gap ilmiy uslubda? || Sifat — belgini bildiruvchi so'z turkumi. || Kuz — oltin fasl. || Ey, go'zal kuz! || Kuz keldi-yu, ko'ngil o'sdi. || Ta'rif.
+M: Qaysi gap publitsistik uslubda? || Har birimiz tabiatni asrashimiz shart! || Fotosintez — o'simliklarda moddalar hosil bo'lishi. || Oydek yuzli qiz kuldi. || Sizdan ruxsat so'rayman. || Chaqiriq.
+M: "Oydek yuz" qanday vosita? || o'xshatish || jonlantirish || sifatlash || ibora || -dek.
+M: "Shamol kuylaydi" qanday vosita? || jonlantirish || o'xshatish || sifatlash || atama || Insonga xos harakat.
+M: "Oltin kuz" qanday vosita? || sifatlash || o'xshatish || jonlantirish || atama || Badiiy aniqlovchi.
+M: Qaysi so'z ilmiy atama? || fotosintez || oydek || shivirlab || jonim || Fan.
+M: Qaysi so'z ilmiy atama? || kesim || bolajon || go'zal || qip-qizil || Tilshunoslik.
+M: Qaysi uslubda so'zlar asosan o'z ma'nosida, his-tuyg'usiz qo'llanadi? || ilmiy || badiiy || so'zlashuv || publitsistik || Aniqlik.
+M: Qaysi uslubda o'xshatish va jonlantirish ko'p? || badiiy || ilmiy || rasmiy || ilmiy-ommabop jadvalda || Obraz.
+M: Ilmiy uslubdagi bog'lovchi vositalar? || birinchidan, demak, shunday qilib || voy, ey, oh || jonim, azizim || ketvossan, kevotti || Mantiq.
+M: Qaysi uslubda jadval, formula, sxema ishlatiladi? || ilmiy || badiiy || so'zlashuv || tabriknomada || Fan.
+M: Badiiy uslubda qahramon nutqida nima uchrashi mumkin? || sheva so'zlari || formula || jadval || qonun moddasi || Jonli nutq.
+M: Bir mavzu turli uslubda yozilishi mumkinmi? || ha || yo'q || faqat ilmiy || faqat badiiy || Kuz misoli.
+M: "Kuzda kun qisqaradi, harorat pasayadi" qaysi uslub? || ilmiy || badiiy || rasmiy || so'zlashuv || Aniq ma'lumot.
+M: "Kuz bog'larga oltin libos kiydirdi" qaysi uslub? || badiiy || ilmiy || rasmiy || publitsistik || Obraz.
+M: Publitsistik uslubning vazifasi? || dolzarb masalani yoritib, fikrga undash || atama ta'riflash || so'rov yozish || erkin suhbat || Jamiyat.
+M: Qaysi asar badiiy uslubda? || ertak || ensiklopediya || ariza || ma'lumotnoma || Adabiyot.
+M: Qaysi asar ilmiy uslubda? || ona tili darsligidagi qoida || she'r || doston || tabriknoma || Qoida.
+M: Ritorik so'roq qaysi uslubga xos? || badiiy va publitsistik || ilmiy || rasmiy || ma'lumotnoma || Ta'sir.
+M: "Demak, sifat belgini bildiradi" gapidagi "demak" qaysi uslubga xos? || ilmiy || badiiy || so'zlashuv || tabriknoma || Xulosa.
+M: Qaysi juftlik to'g'ri? || badiiy — obraz; ilmiy — atama || badiiy — atama; ilmiy — obraz || badiiy — formula; ilmiy — sheva || badiiy — qolip; ilmiy — erkalash || Farq.
+M: Ensiklopediya qaysi uslubda yoziladi? || ilmiy || badiiy || so'zlashuv || publitsistik || Bilim.
+O: Hikoya va she'r qaysi uslubda yoziladi? || badiiy || Badiiy.
+O: Darslik va ensiklopediya qaysi uslubda yoziladi? || ilmiy || Ilmiy.
+O: Gazeta va jurnal maqolalari qaysi uslubda yoziladi? || publitsistik || Publitsistik.
+O: Ilmiy uslubga xos maxsus so'zlar qanday ataladi? || atama; atamalar; termin || Atama.
+O: "Oydek yuz" qanday tasviriy vosita? || o'xshatish || O'xshatish.
+O: "Shamol kuylaydi" qanday tasviriy vosita? || jonlantirish || Jonlantirish.
+O: "Oltin kuz" qanday tasviriy vosita? || sifatlash || Sifatlash.
+O: Bitta ilmiy atama yozing. || fotosintez; ega; kesim; sifat; ot; fe'l; bo'g'in; atom; molekula; xlorofill || Masalan, fotosintez.
+O: "Yaproqlar shivirlab to'kilardi" qaysi uslubda? || badiiy || Badiiy.
+O: "Sifat — belgini bildiruvchi so'z turkumi" qaysi uslubda? || ilmiy || Ilmiy.
+O: "Har birimiz tabiatni asrashimiz shart!" qaysi uslubda? || publitsistik || Publitsistik.
+O: Ilmiy uslubning maqsadi: aniq ... berish. Bo'sh o'rinni to'ldiring. || bilim || bilim.
+O: Badiiy uslubda so'zlar ko'pincha qanday ma'noda keladi: ko'chma yoki o'z? || ko'chma || Ko'chma.
+O: Ilmiy uslubda so'zlar qanday ma'noda keladi: ko'chma yoki o'z? || o'z || O'z ma'nosida.
+O: Ilmiy uslubda ishlatiladigan bitta xulosa so'zini yozing. || demak; shunday qilib; xullas; birinchidan; ikkinchidan || Masalan, demak.
+O: "Oy" so'ziga -dek qo'shib o'xshatish hosil qiling. || oydek || oydek.
+O: Badiiy uslubga xos bitta tasviriy vosita nomini yozing. || o'xshatish; jonlantirish; sifatlash; ibora; mubolag'a || Masalan, o'xshatish.
+O: Ilmiy uslubda qaysi ko'rgazmali vosita ishlatiladi? (bittasini yozing) || jadval; formula; sxema; chizma; diagramma || Masalan, jadval.
+O: "Kuzda harorat pasayadi" qaysi uslubda? || ilmiy || Ilmiy.
+O: Insonga xos harakatni jonsiz narsaga berish qanday ataladi? || jonlantirish || Jonlantirish.

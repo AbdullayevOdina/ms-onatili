@@ -1,0 +1,76 @@
+@id 2-14
+@goal Talaffuzi va yozilishi farq qiladigan so'zlarni (undosh jaranglashuvi/jarangsizlanishi, tovush tushishi, orttirilishi, o'zlashishi) bilish va ularni imlo qoidasiga ko'ra to'g'ri yozish.
+## 1. Talaffuz va yozuv
+Ba'zi so'zlar **aytilishicha emas**, **imlo qoidasiga ko'ra** yoziladi: [kitop] deb aytamiz — **kitob** yozamiz; [maktap] — **maktab**.
+Bunday so'zlarni tekshirish uchun so'zga **unli bilan boshlanadigan qo'shimcha** qo'shib ko'ring: **kitob → kitobi** (b eshitiladi).
+## 2. So'z oxiridagi b, d, g
+So'z oxirida **b, d, g** ba'zan **p, t, k** kabi eshitiladi: **kitob** [kitop], **obod** [obot], **barg** [bark], **maktab** [maktap], **ozod** [ozot].
+Tekshirish: **kitobi, obodon, bargi, maktabi, ozodlik**.
+## 3. Tovush tushishi va orttirilishi
+Talaffuzda ba'zi tovushlar tushadi, yozuvda saqlanadi: [pastga] — **pastga**, [do's] — **do'st**, [g'is] — **g'isht**, [bilan] — **bilan**, [tuzsiz] — **tuzsiz**.
+**Do'st, g'isht, go'sht, past, rost** so'zlari oxirida **t** yoziladi: **do'stlar, go'shtli, rostgo'y**.
+Talaffuzda tovush ortadi, yozilmaydi: [ishshi] emas — **ishi**; [uzzoq] emas — **uzoq**.
+## 4. Qo'shimcha qo'shilganda
+Qo'shimcha talaffuzda moslashsa ham yozuvda o'zgarmaydi: **Toshkentda** [Toshkentta], **otdan** [ottan], **kitobga** [kitopka] — yozuvda **-da, -dan, -ga**.
+Lekin **k, q** bilan tugagan so'zlarga **-ka, -qa**: **ko'kka, toqqa** (bu qoida yozuvda ham aks etadi).
+## 5. Ikki undoshli so'zlar
+Ba'zi so'zlarda qo'sh undosh talaffuz qilinib, yozuvda ham ikkita yoziladi: **katta, achchiq, ikki, chiqqan, millat, tekkan**.
+Qo'sh undoshni tushirib yozish xato: **kata, achiq, iki** — noto'g'ri.
+## 6. Tekshirish qoidasi
+1) So'zga unli bilan boshlanadigan qo'shimcha qo'shing. 2) O'zakdosh so'z toping. 3) Imlo lug'atiga qarang.
+E: [kitop] qanday yoziladi? || kitobi deb tekshiramiz — kitob. || kitob
+E: [do's] qanday yoziladi? || do'stlar — t saqlanadi: do'st. || do'st
+E: [Toshkentta] qanday yoziladi? || Qo'shimcha asl holida: Toshkentda. || Toshkentda
+E: [bark] qanday yoziladi? || bargi — barg. || barg
+E: "Kata" yoki "katta"? || Qo'sh undosh: katta. || katta
+E: So'z oxiridagi undoshni qanday tekshiramiz? || Unli bilan boshlanuvchi qo'shimcha qo'shib. || kitobi
+M: [kitop] deb aytiladigan so'z qanday yoziladi? || kitob || kitop || kitab || kitp || Kitobi.
+M: [maktap] deb aytiladigan so'z qanday yoziladi? || maktab || maktap || mektab || maktb || Maktabi.
+M: [obot] deb aytiladigan so'z qanday yoziladi? || obod || obot || abod || obood || Obodon.
+M: [bark] deb aytiladigan so'z qanday yoziladi? || barg || bark || barq || berg || Bargi.
+M: [do's] deb aytiladigan so'z qanday yoziladi? || do'st || do's || dos || do'ts || Do'stlar.
+M: [g'is] deb aytiladigan so'z qanday yoziladi? || g'isht || g'ish || g'is || gisht || G'ishtlar.
+M: [go'sh] deb aytiladigan so'z qanday yoziladi? || go'sht || go'sh || gosht || go'shit || Go'shtli.
+M: Qaysi so'z to'g'ri yozilgan? || Toshkentda || Toshkentta || Toshkent-da || Toshkentde || -da.
+M: Qaysi so'z to'g'ri yozilgan? || otdan || ottan || ot-dan || otdon || -dan.
+M: Qaysi so'z to'g'ri yozilgan? || kitobga || kitopka || kitobka || kitopga || -ga.
+M: Qaysi so'z to'g'ri yozilgan? || ko'kka || ko'kga || ko'gga || ko'kqa || k + -ka.
+M: Qaysi so'z to'g'ri yozilgan? || toqqa || tog'ga || toqga || tog'qa || g' → q.
+M: Qaysi so'z to'g'ri yozilgan? || katta || kata || kattta || katte || Qo'sh t.
+M: Qaysi so'z to'g'ri yozilgan? || achchiq || achiq || achchik || ashshiq || Qo'sh ch.
+M: Qaysi so'z to'g'ri yozilgan? || ikki || iki || ikkki || ekki || Qo'sh k.
+M: Qaysi so'z to'g'ri yozilgan? || millat || milat || milllat || millet || Qo'sh l.
+M: Qaysi so'z to'g'ri yozilgan? || ozodlik || ozotlik || azodlik || ozodlek || Ozod.
+M: Qaysi so'z to'g'ri yozilgan? || rostgo'y || rosgo'y || rozgo'y || rostgoy || Rost.
+M: Qaysi so'z to'g'ri yozilgan? || do'stlar || do'slar || dostlar || do'stler || Do'st.
+M: Qaysi so'z to'g'ri yozilgan? || uzoq || uzzoq || uzaq || o'zoq || Bitta z.
+M: Qaysi so'z to'g'ri yozilgan? || ishi || ishshi || ishii || eshi || Bitta sh.
+M: So'z oxiridagi undoshni tekshirish usuli? || unli bilan boshlanuvchi qo'shimcha qo'shish || so'zni teskari o'qish || tez aytish || bo'g'inni tushirish || Kitob → kitobi.
+M: So'z oxiridagi b qanday eshitilishi mumkin? || p || m || v || d || Kitop.
+M: So'z oxiridagi d qanday eshitilishi mumkin? || t || b || g || z || Obot.
+M: So'z oxiridagi g qanday eshitilishi mumkin? || k || q || g' || x || Bark.
+M: Qaysi so'zning oxirida yozuvda t bor, talaffuzda tushadi? || go'sht || gul || non || uy || Go'sh.
+M: Qo'shimcha talaffuzda o'zgarsa, yozuvda? || asl holida yoziladi || talaffuzicha yoziladi || tushirib yoziladi || ikkilanadi || Asl holi.
+M: "Barg" so'zini tekshirish uchun qaysi shakl qulay? || bargi || barglar || bargdan || bargsiz || Unli qo'shimcha.
+M: "Obod" so'zini tekshirish uchun qaysi so'z qulay? || obodon || obodga || obodda || obodmi || Unli.
+M: "Kitop" deb yozilgan xatoni qanday tuzatish kerak? || kitob || kitap || kitopp || ketob || Kitobi.
+O: [kitop] deb aytiladigan so'zni to'g'ri yozing. || kitob || Kitob.
+O: [maktap] deb aytiladigan so'zni to'g'ri yozing. || maktab || Maktab.
+O: [obot] deb aytiladigan so'zni to'g'ri yozing. || obod || Obod.
+O: [bark] deb aytiladigan so'zni to'g'ri yozing. || barg || Barg.
+O: [do's] deb aytiladigan so'zni to'g'ri yozing. || do'st || Do'st.
+O: [g'is] deb aytiladigan so'zni to'g'ri yozing. || g'isht || G'isht.
+O: [go'sh] deb aytiladigan so'zni to'g'ri yozing. || go'sht || Go'sht.
+O: [Toshkentta] deb aytiladigan so'zni to'g'ri yozing. || Toshkentda || Toshkentda.
+O: [ottan] deb aytiladigan so'zni to'g'ri yozing. || otdan || Otdan.
+O: [kitopka] deb aytiladigan so'zni to'g'ri yozing. || kitobga || Kitobga.
+O: "Ko'k" so'ziga jo'nalish kelishigini qo'shib yozing. || ko'kka || Ko'kka.
+O: "Tog'" so'ziga jo'nalish kelishigini qo'shib yozing. || toqqa || Toqqa.
+O: "Kata" so'zini to'g'ri yozing. || katta || Katta.
+O: "Achiq" so'zini to'g'ri yozing. || achchiq || Achchiq.
+O: "Iki" so'zini to'g'ri yozing. || ikki || Ikki.
+O: "Kitob" so'zining oxirgi undoshini tekshirish uchun unli bilan boshlanuvchi qo'shimcha qo'shib yozing. || kitobi; kitobim; kitobing; kitobimiz || Kitobi.
+O: "Do'st" so'ziga -lar qo'shib yozing. || do'stlar || Do'stlar.
+O: "Go'sht" so'ziga -li qo'shib yozing. || go'shtli || Go'shtli.
+O: "Ozod" so'ziga -lik qo'shib yozing. || ozodlik || Ozodlik.
+O: Talaffuzda o'zgargan qo'shimcha yozuvda qanday yoziladi? || asl holida; o'zgarmaydi; asl || Asl holida.

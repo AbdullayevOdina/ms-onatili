@@ -1,0 +1,75 @@
+@id 2-13
+@goal Sinonimlar (ma'nodosh so'zlar), sinonimik qator va uning dominantasi, sinonimlarning ma'no nozikliklari va nutqda takrorni oldini olish uchun sinonimlardan foydalanishni o'rganish.
+## 1. Sinonimlar
+**Sinonimlar** (ma'nodosh so'zlar) — talaffuzi va yozilishi har xil, ma'nosi bir xil yoki yaqin so'zlar: **chiroyli — go'zal — ko'rkam — xushro'y**, **yuz — bet — chehra — aft**.
+Sinonimlar bir **so'z turkumiga** oid bo'ladi: **katta — ulkan** (sifat), **ketmoq — jo'namoq** (fe'l).
+## 2. Sinonimik qator
+Bir nechta sinonimdan iborat guruh **sinonimik qator** deyiladi: **yurmoq — odimlamoq — qadam tashlamoq**.
+Qatordagi eng umumiy, betaraf so'z — **dominanta** (bosh so'z): **yuz** — yuz, bet, chehra, aft, turq qatorida dominanta.
+## 3. Sinonimlarning farqi
+Sinonimlar ma'no nozikligi va **uslubiy bo'yog'i** bilan farqlanadi:
+**Chehra, jamol** — ko'tarinki, badiiy; **yuz** — betaraf; **aft, bashara, turq** — salbiy, qo'pol.
+**Katta — ulkan — bahaybat**: belgi darajasi oshib boradi. **Kulmoq — jilmaymoq — xoxolamoq**: kulish darajasi turlicha.
+## 4. Sinonimlarning nutqdagi o'rni
+Sinonimlar bir so'zni **takrorlamaslik** uchun ishlatiladi: **Ali keldi. U ... dedi. So'ng ... aytdi. Keyin ... gapirdi.**
+To'g'ri sinonim tanlash nutqni **aniq va chiroyli** qiladi: onaga — **"Onajonim, siz juda go'zalsiz"** (aft emas!).
+## 5. Sinonim va antonim farqi
+**Sinonim** — ma'nosi yaqin: **do'st — o'rtoq**. **Antonim** — ma'nosi qarama-qarshi: **do'st — dushman**.
+## 6. Sinonimlar lug'ati
+Sinonimlarni **sinonimlar lug'ati**dan topish mumkin. U yozuvchilar, o'quvchilar uchun so'z tanlashda yordam beradi.
+E: "Chiroyli" so'zining sinonimlari? || Go'zal, ko'rkam, xushro'y. || go'zal
+E: "Yuz, bet, chehra, aft" qatorining dominantasi? || Eng umumiy, betaraf so'z — yuz. || yuz
+E: "Chehra" va "bashara" farqi? || Chehra — ko'tarinki; bashara — qo'pol. || uslubiy bo'yoq
+E: "Katta — ulkan — bahaybat" qatorida nima o'zgaradi? || Belgi darajasi ortadi. || daraja
+E: Sinonimlar nima uchun ishlatiladi? || Takrorlamaslik, nutqni boyitish. || takrorlamaslik
+E: "Do'st" so'zining sinonimi va antonimi? || Sinonimi — o'rtoq; antonimi — dushman. || o'rtoq; dushman
+M: Ma'nosi bir xil yoki yaqin, shakli har xil so'zlar? || sinonimlar || antonimlar || omonimlar || paronimlar || Ma'nodosh.
+M: Qaysi juftlik sinonim? || chiroyli — go'zal || chiroyli — xunuk || katta — kichik || issiq — sovuq || Ma'nodosh.
+M: Qaysi juftlik sinonim? || ketmoq — jo'namoq || ketmoq — kelmoq || yozmoq — o'qimoq || turmoq — o'tirmoq || Ma'nodosh.
+M: Qaysi juftlik sinonim emas? || do'st — dushman || do'st — o'rtoq || yuz — chehra || katta — ulkan || Antonim.
+M: Sinonimik qatordagi eng umumiy so'z? || dominanta || antonim || omonim || ibora || Bosh so'z.
+M: "Yuz, bet, chehra, aft" qatorida dominanta? || yuz || chehra || aft || bet || Betaraf.
+M: "Chiroyli, go'zal, ko'rkam" qatorida dominanta? || chiroyli || ko'rkam || go'zal || xushro'y || Eng umumiy.
+M: Qaysi so'z ko'tarinki, badiiy uslubga xos? || chehra || aft || bashara || turq || Chehra.
+M: Qaysi so'z salbiy, qo'pol ma'noli? || bashara || chehra || yuz || jamol || Qo'pol.
+M: "Onamning ... nurli" — qaysi so'z o'rinli? || chehrasi || basharasi || afti || turqi || Hurmat.
+M: "Katta — ulkan — bahaybat" qatorida nima ortib boradi? || belgi darajasi || so'z uzunligi || harflar soni || bo'g'in soni || Daraja.
+M: "Jilmaymoq" qaysi so'zning sinonimi? || kulmoq || yig'lamoq || qichqirmoq || uxlamoq || Kulish.
+M: "Odimlamoq" qaysi so'zning sinonimi? || yurmoq || yugurmoq || o'tirmoq || yotmoq || Yurish.
+M: Sinonimlar odatda qaysi jihatdan bir xil bo'ladi? || so'z turkumi || yozilishi || talaffuzi || harflar soni || Bir turkum.
+M: Sinonimlar nutqda nima uchun ishlatiladi? || takrordan qochish uchun || nutqni chalkashtirish uchun || so'zlarni qisqartirish uchun || imloni o'zgartirish uchun || Takror.
+M: Qaysi qator sinonimik qator? || dedi, aytdi, so'zladi, gapirdi || keldi, ketdi, turdi || katta, kichik, o'rta || oq, qora, qizil || Ma'nodosh.
+M: "Do'st" so'zining sinonimi? || o'rtoq || dushman || yov || raqib || Ma'nodosh.
+M: "Tez" so'zining sinonimi? || chaqqon || sekin || asta || oqshom || Ma'nodosh.
+M: "Ulkan" so'zining sinonimi? || katta || kichik || mitti || ozg'in || Ma'nodosh.
+M: "Aqlli" so'zining sinonimi? || dono || ahmoq || dangasa || sust || Ma'nodosh.
+M: "Mehnatkash" so'zining sinonimi? || tirishqoq || dangasa || yalqov || erinchoq || Ma'nodosh.
+M: "Bahor" va "ko'klam" qanday so'zlar? || sinonimlar || antonimlar || omonimlar || paronimlar || Ma'nodosh.
+M: Sinonimlarni qaysi lug'atdan topish mumkin? || sinonimlar lug'ati || imlo lug'ati || orfoepik lug'at || tarjima lug'ati || Sinonim.
+M: "Xoxolamoq" qanday kulishni bildiradi? || baland ovozda kulish || jim kulish || yig'lash || uxlash || Daraja.
+M: Qaysi qatorda sinonim bo'lmagan so'z bor? || go'zal, ko'rkam, xunuk || go'zal, ko'rkam, chiroyli || katta, ulkan, bahaybat || yuz, bet, chehra || Xunuk — antonim.
+M: Sinonim va antonimning farqi? || sinonim — ma'nodosh, antonim — zid ma'noli || ikkalasi bir xil || sinonim — zid, antonim — ma'nodosh || ikkalasi ma'nodosh || Farq.
+M: "Botir" so'zining sinonimi? || jasur || qo'rqoq || sust || yalqov || Ma'nodosh.
+M: "Vatan" so'zining sinonimi? || yurt || shahar || ko'cha || uy || Ma'nodosh.
+M: "Kulmoq — jilmaymoq — xoxolamoq" qatorida dominanta? || kulmoq || jilmaymoq || xoxolamoq || hech biri || Umumiy.
+M: Bir so'z takrorlangan matnni tuzatish uchun nima qilish kerak? || sinonim bilan almashtirish || antonim qo'yish || so'zni o'chirish || nuqta qo'yish || Sinonim.
+O: Ma'nodosh so'zlar qanday ataladi? || sinonim; sinonimlar || Sinonimlar.
+O: Sinonimik qatordagi eng umumiy so'z qanday ataladi? || dominanta || Dominanta.
+O: "Chiroyli" so'zining sinonimini yozing. || go'zal; ko'rkam; xushro'y; suluv || Go'zal.
+O: "Do'st" so'zining sinonimini yozing. || o'rtoq; oshna; jo'ra || O'rtoq.
+O: "Katta" so'zining sinonimini yozing. || ulkan; bahaybat; yirik; ulug' || Ulkan.
+O: "Ketmoq" so'zining sinonimini yozing. || jo'namoq; yo'l olmoq || Jo'namoq.
+O: "Yuz" so'zining ko'tarinki sinonimini yozing. || chehra; jamol || Chehra.
+O: "Dedi" fe'lining sinonimini yozing. || aytdi; gapirdi; so'zladi || Aytdi.
+O: "Aqlli" so'zining sinonimini yozing. || dono; zukko; oqil || Dono.
+O: "Botir" so'zining sinonimini yozing. || jasur; qahramon; mard; dovyurak || Jasur.
+O: "Vatan" so'zining sinonimini yozing. || yurt; diyor; el || Yurt.
+O: "Bahor" so'zining sinonimini yozing. || ko'klam || Ko'klam.
+O: "Tez" so'zining sinonimini yozing. || chaqqon; jadal; shiddat bilan; ildam || Chaqqon.
+O: "Yuz, bet, chehra, aft" qatorining dominantasini yozing. || yuz || Yuz.
+O: "Mehnatkash" so'zining sinonimini yozing. || tirishqoq; g'ayratli; ishchan || Tirishqoq.
+O: "Do'st" so'zining antonimini yozing. || dushman; yov || Dushman.
+O: Sinonimlar nutqda nima uchun ishlatiladi? || takrordan qochish; takrorlamaslik; takrorni oldini olish || Takrordan qochish.
+O: Sinonimlarni qaysi lug'atdan topish mumkin? || sinonimlar lug'ati; sinonimlar || Sinonimlar lug'ati.
+O: "Kulmoq" fe'lining sinonimini yozing. || jilmaymoq; iljaymoq; xoxolamoq; tirjaymoq || Jilmaymoq.
+O: "Yurmoq" fe'lining sinonimini yozing. || odimlamoq; qadam tashlamoq || Odimlamoq.

@@ -1,0 +1,88 @@
+@id 01
+@goal O'zbek tilidagi 6 ta unli tovushni, ularning tasnifini (til harakati, og'izning ochilishi, lablarning ishtiroki) va talaffuzidagi o'ziga xosliklarni bilish; testlarda unlilarni aniq ajrata olish.
+## 1. Tovush va harf
+Nutqimizni tashkil etuvchi eng kichik birlik — **tovush**. Tovushni eshitamiz va talaffuz qilamiz, **harf** esa tovushning yozuvdagi belgisidir.
+Tovush va harf soni har doim teng bo'lmaydi: **ng** ikki harf bilan yoziladi, lekin bitta tovush ([[ng]] — burun undoshi). Yangi alifboda [[o']], [[g']], [[sh]], [[ch]] o'rniga bitta harf — **o', g', sh, ch** yoziladi.
+Nutq tovushlari ikki guruhga bo'linadi: **unli** va **undosh** tovushlar.
+## 2. Unli tovush nima?
+Unli tovush talaffuz qilinganda o'pkadan chiqayotgan havo og'iz bo'shlig'ida hech qanday to'siqqa uchramaydi. Unlilar faqat **ovozdan** iborat bo'ladi.
+Unlilar **bo'g'in hosil qiladi**: so'zda nechta unli bo'lsa, shuncha bo'g'in bo'ladi. Masalan: **ki-tob** (2 unli — 2 bo'g'in), **o'-qi-tuv-chi** (4 unli — 4 bo'g'in).
+O'zbek adabiy tilida **6 ta unli** bor: **i, e, a, o, u, o'**.
+## 3. Til harakatiga ko'ra (gorizontal) tasnif
+**Til oldi (old qator) unlilari:** i, e, a. Bularni aytganda til oldinga suriladi.
+**Til orqa (orqa qator) unlilari:** u, o', o. Bularni aytganda til orqaga tortiladi.
+## 4. Og'izning ochilishi (tilning ko'tarilishi)ga ko'ra tasnif
+**Yuqori tor unlilar:** i, u — og'iz eng kam ochiladi, til yuqori ko'tariladi.
+**O'rta keng unlilar:** e, o'.
+**Quyi keng unlilar:** a, o — og'iz eng ko'p ochiladi.
+## 5. Lablarning ishtirokiga ko'ra tasnif
+**Lablangan unlilar:** u, o', o — talaffuzda lablar cho'chchayadi.
+**Lablanmagan unlilar:** i, e, a.
+Eslab qolish uchun jadval: **i** — old, tor, lablanmagan; **e** — old, o'rta keng, lablanmagan; **a** — old, keng, lablanmagan; **u** — orqa, tor, lablangan; **o'** — orqa, o'rta keng, lablangan; **o** — orqa, keng, lablangan.
+## 6. Unlilar talaffuzidagi o'ziga xosliklar
+**i** unlisi ba'zi so'zlarda qisqa aytiladi: **bilan, bir, kitob, qishloq**. Qisqa aytilsa ham yoziladi.
+**o** harfi o'zlashma so'zlarda turlicha aytiladi: **tonna, Yevropa** (o' ga yaqin), **direktor, mikrofon**. Yozuvda o yoziladi.
+**a** harfi ruscha-baynalmilal so'zlarda old qator a sifatida aytiladi: **aka, sentabr, noyabr**.
+Ba'zi o'zlashma so'zlarda unli cho'ziq aytiladi va tutuq belgisi bilan ko'rsatiladi: **ma'no, she'r, ta'lim**.
+## 7. Unlilarning yonma-yon kelishi
+O'z qatlam so'zlarida ikki unli yonma-yon kelmaydi. Bunday holat o'zlashma so'zlarga xos: **oila, shoir, mudofaa, matbaa, saodat, kauchuk**.
+Yonma-yon kelgan unlilar orasida **y** eshitilsa ham yozilmaydi: **oila** ([[oyila]] emas), **shoir**, **mutolaa**.
+## 8. Unlilar va yangi alifbo
+Yangi alifboda **o'** unlisi bitta harf bilan yoziladi: **o'qituvchi, ko'z, o'rik**. Unlilar soni o'zgarmaydi — 6 ta.
+Testlarda tez-tez so'raladigan narsa: so'zdagi unlilar soni, berilgan unlining belgilari (qator, kenglik, lablanish) va unli imlosi.
+E: "O'quvchi" so'zida nechta unli bor va ular qaysilar? || o'-quv-chi: o', u, i — 3 ta unli, demak 3 ta bo'g'in. || 3 ta: o', u, i
+E: Orqa qator, quyi keng, lablangan unlini toping. || Orqa qator: u, o', o. Ulardan quyi kengi — o. U lablangan. || o
+E: Qaysi unlilar ham old qator, ham lablanmagan? || Old qator unlilari i, e, a ning barchasi lablanmagan. || i, e, a
+E: "Shoir" so'zida tovushlar ko'pmi yoki harflar? || Yangi alifboda: sh-o-i-r — 4 harf, 4 tovush. Eski yozuvda [[sh]] ikki harf edi. || teng: 4 ta
+E: "Kitobxon" so'zidagi lablangan unlilarni ayting. || ki-tob-xon: i, o, o. Lablanganlari — o, o. || o, o
+E: "Mudofaa" so'zida qaysi hodisa bor? || Ikki bir xil unli yonma-yon kelgan (aa) — o'zlashma so'zlarga xos. || unlilarning yonma-yon kelishi
+M: O'zbek adabiy tilida nechta unli tovush bor? || 6 ta || 5 ta || 7 ta || 8 ta || i, e, a, o, u, o' — 6 ta unli.
+M: Qaysi qatorda faqat til oldi unlilari berilgan? || i, e, a || u, o', o || i, u, o || e, o', a || Til oldi (old qator) unlilari: i, e, a.
+M: Qaysi qatorda faqat til orqa unlilari berilgan? || u, o', o || i, e, a || a, o, u || e, o', i || Orqa qator unlilari: u, o', o.
+M: Yuqori tor unlilarni toping. || i, u || e, o' || a, o || i, e || Og'iz eng kam ochiladigan unlilar — i, u.
+M: Quyi keng unlilarni toping. || a, o || i, u || e, o' || a, e || Og'iz eng ko'p ochiladigan unlilar — a, o.
+M: O'rta keng unlilarni toping. || e, o' || a, o || i, u || u, o' || O'rta keng unlilar — e, o'.
+M: Lablangan unlilar qatorini toping. || u, o', o || i, e, a || a, o, u || e, o', o || Lablar ishtirok etadigan unlilar — u, o', o.
+M: Lablanmagan unlilar qatorini toping. || i, e, a || u, o', o || i, o, a || e, u, a || Lablanmagan unlilar — i, e, a.
+M: Old qator, yuqori tor, lablanmagan unli qaysi? || i || u || e || a || Old qator va tor unli — faqat i.
+M: Orqa qator, o'rta keng, lablangan unli qaysi? || o' || o || u || e || Orqa qatorda o'rta keng unli — o'.
+M: Unli tovushning asosiy belgisi qaysi? || havo og'izda to'siqqa uchramaydi || havo lablarda to'siqqa uchraydi || faqat shovqindan iborat || bo'g'in hosil qila olmaydi || Unlilar ovozdan iborat, havo to'siqsiz chiqadi.
+M: So'zdagi bo'g'inlar soni nimaga teng? || unlilar soniga || undoshlar soniga || harflar soniga || urg'ular soniga || Har bir bo'g'inda bitta unli bo'ladi.
+M: "O'qituvchi" so'zida nechta bo'g'in bor? || 4 ta || 3 ta || 5 ta || 2 ta || o'-qi-tuv-chi — 4 unli, 4 bo'g'in.
+M: "Mustaqillik" so'zida nechta unli bor? || 4 ta || 3 ta || 5 ta || 6 ta || mus-ta-qil-lik: u, a, i, i — 4 ta.
+M: Qaysi so'zda faqat lablangan unlilar bor? || o'quv || kitob || bola || maktab || o'-quv: o', u — ikkalasi lablangan.
+M: Qaysi so'zda faqat lablanmagan unlilar bor? || daftar || qo'shiq || bola || uzum || daf-tar: a, a — lablanmagan.
+M: Qaysi so'zda unlilar yonma-yon kelgan? || oila || olma || ilm || ota || o-i-la: o va i yonma-yon.
+M: Qaysi so'zda ikki bir xil unli yonma-yon kelgan? || matbaa || maktab || mavsum || manba || mat-ba-a: aa.
+M: Unlilarning yonma-yon kelishi qaysi so'zlarga xos? || o'zlashma so'zlarga || o'z qatlam so'zlariga || faqat sheva so'zlariga || faqat qo'shma so'zlarga || O'z qatlamda ikki unli yonma-yon kelmaydi.
+M: Qaysi so'zda i unlisi qisqa talaffuz qilinadi? || bilan || ilm || shoir || tilla || bilan so'zida i qisqa aytiladi, lekin yoziladi.
+M: "Shoir" so'zidagi unlilar orasida qaysi tovush eshitilsa ham yozilmaydi? || y || v || h || ' || [[shoyir]] deb aytilsa ham, shoir yoziladi.
+M: Qaysi so'zda faqat orqa qator unlilari bor? || o'rmon || kitob || bilim || daftar || o'r-mon: o', o — ikkalasi orqa qator unlisi.
+M: Qaysi unli ham old qator, ham o'rta keng? || e || o' || a || i || Old qatorda o'rta keng unli — e.
+M: "Ta'lim" so'zida tutuq belgisi nimani ko'rsatadi? || unlining cho'ziq aytilishini || undoshning yumshoqligini || so'z urg'usini || unlining qisqa aytilishini || Tutuq belgisi a unlisining cho'ziqroq aytilishini bildiradi.
+M: Qaysi so'zda harflar soni tovushlar sonidan ko'p? || tong || tosh || bola || kitob || tong: t-o-n-g — 4 harf, ng bitta tovush, demak 3 tovush.
+M: Qaysi juftlikdagi unlilar faqat og'izning ochilishi bilan farqlanadi? || i — e || i — u || a — o || e — o' || i va e ikkalasi old qator, lablanmagan; farqi — i tor, e o'rta keng.
+M: Qaysi so'zda lablangan unli faqat bitta? || kitob || o'quv || uzum || bo'lim || ki-tob: faqat o lablangan.
+M: Qaysi so'zdagi barcha unlilar til oldi unlilari? || bilim || bo'lim || uzum || qo'zi || bi-lim: i, i — old qator.
+M: "Sentabr" so'zida a qanday unlini ifodalaydi? || old qator keng unlini || orqa qator keng unlini || tor unlini || lablangan unlini || Sentabr, noyabr so'zlarida a old qator keng unlini bildiradi.
+M: Qaysi gapda xato fikr bor? || Unlilar bo'g'in hosil qila olmaydi. || Unlilar 6 ta. || o' — lablangan unli. || i — tor unli. || Aksincha, bo'g'inni aynan unli hosil qiladi.
+O: O'zbek tilida nechta unli tovush bor? (raqam bilan) || 6; olti || i, e, a, o, u, o'.
+O: Old qator, yuqori tor, lablanmagan unlini yozing. || i || Old qator va tor — i.
+O: Orqa qator, yuqori tor, lablangan unlini yozing. || u || Orqa qator tor unli — u.
+O: Orqa qator, o'rta keng unlini yozing. || o' || Orqa qatorda o'rta keng — o'.
+O: Old qator, o'rta keng unlini yozing. || e || Old qatorda o'rta keng — e.
+O: Orqa qator, quyi keng, lablangan unlini yozing. || o || Orqa qator keng unli — o.
+O: Old qator, quyi keng unlini yozing. || a || Old qator keng unli — a.
+O: "O'qituvchi" so'zida nechta bo'g'in bor? (raqam bilan) || 4; to'rt || o'-qi-tuv-chi.
+O: "Kitobxonlik" so'zida nechta unli bor? (raqam bilan) || 4; to'rt || ki-tob-xon-lik: i, o, o, i.
+O: Unlilar qanday guruhga bo'linadi: lablangan va ... ? || lablanmagan || Lablar ishtirokiga ko'ra: lablangan va lablanmagan.
+O: Tilning gorizontal harakatiga ko'ra unlilar til oldi va til ... unlilariga bo'linadi. || orqa; orqa qator || Til oldi va til orqa unlilari.
+O: Og'iz eng ko'p ochiladigan unlilar qanday ataladi? (ikki so'z) || quyi keng; quyi keng unlilar || a, o — quyi keng unlilar.
+O: "Oila" so'zida yonma-yon kelgan ikkinchi unlini yozing. || i || o-i-la: o va i.
+O: So'zda nechta unli bo'lsa, shuncha ... bo'ladi. || bo'g'in || Har bir bo'g'inda bitta unli.
+O: "Mudofaa" so'zida nechta bo'g'in bor? (raqam bilan) || 4; to'rt || mu-do-fa-a.
+O: Unli tovush havo og'izda ... uchramasdan hosil bo'ladi. (bir so'z) || to'siqqa || Unlilarda havo to'siqsiz chiqadi.
+O: "Bilan" so'zida qaysi unli qisqa aytiladi? || i || bi-lan: i qisqa aytiladi.
+O: "Uzum" so'zidagi unlilar lablangan yoki lablanmagan? || lablangan || u, u — lablangan.
+O: "Daftar" so'zidagi unlilar lablanish jihatidan qanday? || lablanmagan || a, a — lablanmagan.
+O: Unlilar faqat ovozdan, undoshlar esa ovoz va ...dan iborat bo'ladi. || shovqin || Undoshlarda shovqin ishtirok etadi.

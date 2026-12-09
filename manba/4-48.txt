@@ -1,0 +1,73 @@
+@id 4-48
+@goal Anton Chexovning “Garov” hikoyasi: garov sharti, mahbusning o'n besh yillik o'zgarishi, bankir obrazi, yakuniy maktub va asarning falsafiy g'oyasini o'rganish.
+@fakt Chexov kasbi bo'yicha **shifokor** bo'lgan va hazillashib: “Tibbiyot — qonuniy xotinim, adabiyot esa — ma'shuqam”, degan.
+## 1. Asar haqida
+**“Garov”** — **Anton Pavlovich Chexov**ning **1889-yil**da yozilgan **falsafiy hikoyasi**. Ikki bobdan iborat. Hikoya **retrospeksiya** (eslash) bilan boshlanadi: keksa **bankir** qorong'i kuz kechasi xonasida u yoqdan bu yoqqa yurib, **o'n besh yil oldingi** ziyofatni eslaydi.
+Ziyofatda **o'lim jazosi** haqida bahs bo'ladi. Ko'pchilik uni **umrbod qamoq** bilan almashtirish kerak deydi. Bankir: o'lim jazosi umrbod qamoqdan **insoniyroq**, deydi. **Yigirma besh yoshli huquqshunos**: “Yashamoq o'lmoqdan afzal, men umrbod qamoqni tanlardim”, — deydi.
+## 2. Garov sharti
+Qizishib ketgan bankir **ikki million** tikadi; huquqshunos **o'z erkini** tikadi: u **o'n besh yil** yolg'izlikda o'tiradi. Qamoq joyi — **bankir chorbog'idagi xilvatgo'sha**; muddat **1870-yil 14-noyabr soat 12** dan **1885-yil 14-noyabr soat 12** gacha.
+Shartlar: odamlarni ko'rmaslik, ular bilan gaplashmaslik, xat olmaslik; ostonadan chiqmaslik. Lekin **kitob, cholg'u (royal), musallas (vino), tamaki** so'rash mumkin; talablar **kichik derazacha** orqali yoziladi. Muddat tugashiga **ikki daqiqa** qolganda chiqsa ham, bankir pul to'lamaydi.
+## 3. Mahbusning o'n besh yili
+**1-yil**: zerikib, yengil kitoblar — ishqiy romanlar, sarguzasht hikoyalar o'qiydi, **royal** chaladi; **vino va tamaki**dan voz kechadi. **2-yil**: musiqa tinadi, **mumtoz asarlar** o'qiydi. **5-yil**: yana musiqa, vino so'raydi; yotib, esnab, yig'lab, yozib-yirtib o'tiradi.
+**6-yil**dan: **tillar, falsafa, tarix**ni o'rganadi; to'rt yilda **olti yuz jild** kitob o'qiydi. **Olti tilda** xat yozib, bilimdonlarga tekshirtiradi: xato bo'lmasa, bog'da **miltiqdan ikki marta o'q uzish**ni so'raydi.
+**11-yil**dan: **Muqaddas kitob (Injil)**, keyin **“Dinlar tarixi”** va **ilohiyot**. Oxirgi **ikki yil**: tabiiy fanlar, **Bayron**, **Shekspir**, kimyo, tibbiyot — tartibsiz o'qiydi; u **halokatga uchragan kemaning parchasi**ga yopishgan odamga o'xshaydi.
+## 4. Yakun va g'oya
+Bankir **kambag'allashgan** (birja o'yinlari); ikki million to'lasa, butkul xonavayron bo'ladi. U **tungi soat uchda** mahbusni **o'ldirmoqchi** bo'lib, xilvatgo'shaga kiradi. Mahbus — **qirq yoshda**, lekin **chol**dek: oqargan soch-soqol, skeletdek oriq; stol ustida uxlab qolgan.
+Yonidagi **maktub**da u kitoblar orqali butun dunyoni ko'rganini, **Monblan va Elbrus** cho'qqilarini egallaganini yozadi; endi dunyoning **barcha ne'matlariga nafrat** bilan qaraydi, hammasi **o'tkinchi, sarob**. Shuni isbotlash uchun **ikki milliondan voz kechadi** va shartni buzish uchun muddatdan **besh soat oldin** qochib chiqadi.
+Bankir uning **peshonasidan o'padi**, yig'laydi; hech qachon **o'zidan bunchalik nafratlanmagan** edi. Ertasi mahbus haqiqatan qochadi. Bankir maktubni olib, **po'lat sandiq**qa qulflab qo'yadi.
+G'oyasi: **pul, hirs va o'tkinchi ne'matlar** inson hayotining mazmuni bo'la olmaydi; bilim insonni o'zgartiradi, lekin odamlardan uzilgan bilim ham **tushkunlik**ka olib kelishi mumkin.
+E: Hikoya muallifi? || Anton Chexov. || Anton Chexov
+E: Garovga nima tikiladi? || Bankir — ikki million, huquqshunos — o'n besh yillik erki. || 2 million va 15 yil
+E: Bahs nima haqida boshlangan? || O'lim jazosi va umrbod qamoq haqida. || O'lim jazosi
+E: Mahbus oxirida nima qiladi? || Ikki milliondan voz kechib, muddatdan besh soat oldin qochadi. || Voz kechadi
+E: Bankir maktubni qayerga qo'yadi? || Po'lat sandiqqa qulflab qo'yadi. || Po'lat sandiq
+M: “Garov” hikoyasining muallifi kim? || Anton Chexov || Lev Tolstoy || Fyodor Dostoyevskiy || Jek London || Muallif — A. P. Chexov.
+M: Ziyofatda qanday mavzuda bahs bo'ladi? || o'lim jazosi va umrbod qamoq || boylik va kambag'allik || din va fan || urush va tinchlik || Bahs o'lim jazosi haqida boshlanadi.
+M: Bankirning fikricha qaysi jazo insoniyroq? || o'lim jazosi || umrbod qamoq || surgun || jarima || Bankir: qatl umrbod qamoqdan insoniyroq.
+M: Huquqshunos garov paytida necha yoshda edi? || yigirma besh || o'n sakkiz || qirq || o'ttiz besh || Yigirma besh yoshli huquqshunos.
+M: Bankir garovga qancha pul tikadi? || ikki million || bir million || o'n besh ming || besh million || “Men garovga ikki million tikaman!”
+M: Huquqshunos necha yil qamoqda o'tirishga rozi bo'ladi? || o'n besh yil || besh yil || o'n yil || yigirma yil || Bankir “besh yil ham chidolmaysiz” deydi, u esa o'n besh yilga rozi bo'ladi.
+M: Mahbus qayerda o'tiradi? || bankir chorbog'idagi xilvatgo'shada || shahar qamoqxonasida || qal'a minorasida || kema tagida || Bankirning chorbog'idagi xilvatgo'shada.
+M: Garov muddati qachon boshlangan? || 1870-yil 14-noyabr || 1885-yil 14-noyabr || 1889-yil 1-yanvar || 1870-yil 1-sentabr || 1870-yil 14-noyabr kunduz soat 12 dan.
+M: Mahbusga nimani qilish taqiqlangan? || odamlarni ko'rish va xat olish || kitob o'qish || cholg'u chalish || vino ichish || U odamlar bilan uchrashmasligi, xat-xabar olmasligi kerak edi.
+M: Mahbus talablarini qanday yetkazadi? || derazachadan qog'ozga yozib || qorovulga aytib || bankirga qo'ng'iroq qilib || maktub jo'natib || Maxsus ochilgan kichik derazacha orqali yozib beradi.
+M: Birinchi yilda mahbus nimadan voz kechadi? || vino va tamakidan || kitobdan || musiqadan || ovqatdan || “Sharob ishtiyoqni alangalatadi... tamaki havoni buzadi.”
+M: Birinchi yili u qanday kitoblar o'qiydi? || yengil ishqiy va sarguzasht kitoblarni || falsafiy asarlarni || Muqaddas kitobni || tibbiyot darsliklarini || Yengil-yelpi mazmundagi kitoblar.
+M: Oltinchi yildan u nimani o'rganishga kirishadi? || tillar, falsafa va tarixni || faqat tibbiyotni || faqat she'riyatni || musiqa nazariyasini || Falsafa, tarix va xorijiy tillarni.
+M: To'rt yilda mahbus qancha kitob o'qiydi? || olti yuz jild || yuz jild || ming jild || o'n besh jild || Olti yuz jildga yaqin kitob.
+M: Mahbus necha tilda xat yozib tekshirtiradi? || olti || ikki || o'n || uch || Olti xorijiy tilda yozilgan xatni.
+M: Xatlarida xato topilmasa, mahbus nima qilinishini so'raydi? || bog'da miltiqdan ikki marta o'q uzishni || royal chalishni || gul ekishni || qo'ng'iroq chalishni || Chorbog'da miltiqdan ikki marta o'q uzilsin.
+M: O'n birinchi yildan mahbus qaysi kitobni o'qiydi? || Muqaddas kitobni || “Don Kixot”ni || “Hamlet”ni || lug'atni || U Muqaddas Kitobni o'qishga tushadi.
+M: Oxirgi ikki yilda u kimlarning asarlarini o'qiydi? || Bayron va Shekspir || Pushkin va Lermontov || Navoiy va Bobur || Gyote va Shiller || Bir qarasang — tabiiy fanlar, bir qarasang — Bayron va Shekspir.
+M: Mahbusning tartibsiz mutolaasi nimaga o'xshatiladi? || halokatga uchragan kema parchasiga yopishgan odamga || cho'lda adashgan karvonga || qafasdagi qushga || o'chayotgan shamga || Kema parchasiga yopishgan kishi holatiga.
+M: Nega bankir mahbusni o'ldirmoqchi bo'ladi? || kambag'allashib, ikki million to'lay olmasligi uchun || mahbus uni haqorat qilgani uchun || qorovul shuni buyurgani uchun || xotini shuni so'ragani uchun || Pulni to'lasa, xonavayron bo'lardi.
+M: Bankir xilvatgo'shaga soat nechada boradi? || tungi uchda || tush paytida || kechki oltida || ertalab to'qqizda || Soat tungi uchga jom urdi.
+M: Mahbus qamoqdan chiqish arafasida necha yoshda edi? || qirq || yigirma besh || oltmish || o'ttiz || “Endigina qirqqa kirgan” bo'lsa ham, choldek ko'rinardi.
+M: Maktubda mahbus qaysi cho'qqilarni egallaganini yozadi? || Monblan va Elbrus || Everest va Pomir || Olimp va Ararat || Kazbek va Tyan-Shan || Kitoblaringizdan Monblan va Elbrus cho'qqilarini zabt etardim.
+M: Mahbus dunyo ne'matlarini nima deb ataydi? || o'tkinchi, haqir, sarob || abadiy boylik || hayot mazmuni || buyuk sovg'a || Hammasi o'tkinchi, haqir, sarob.
+M: Mahbus ikki million haqqidan qanday voz kechadi? || muddatdan besh soat oldin qochib shartni buzadi || pulni bankirga qaytaradi || maktubni yirtadi || o'zini o'ldiradi || Besh soat oldin qochib chiqib, shartni ataylab buzadi.
+M: Maktubni o'qigach, bankir nima qiladi? || mahbusning peshonasidan o'pib, yig'lab chiqib ketadi || uni o'ldiradi || qorovulni chaqiradi || politsiyaga xabar beradi || Peshonasidan o'pib, ko'zlarida yosh bilan chiqib ketadi.
+M: Bankir hayotida qachon o'zidan bunchalik nafratlanmagan edi? || hech qachon || birja o'yinida yutqazganda || garov kuni || ziyofatda || Hatto katta talofat ko'rganda ham bunday nafratlanmagan.
+M: Bankir maktubni oxirida nima qiladi? || po'lat sandiqqa qulflab qo'yadi || yoqib yuboradi || gazetaga beradi || mahbusga qaytaradi || Ortiqcha gap bo'lmasligi uchun maktubni po'lat sandiqqa qulflaydi.
+M: Hikoya qanday kompozitsion usul bilan boshlanadi? || retrospeksiya (eslash) || epilog || maktub || tush || Bankir o'n besh yil oldingi ziyofatni eslaydi.
+M: Hikoyaning asosiy g'oyasi qaysi? || pul va o'tkinchi ne'matlar hayot mazmuni emas || qamoq foydali || kitob o'qish zararli || garov o'ynash yaxshi || Pul, hirs va o'tkinchi lazzatlarning qadrsizligi.
+O: Hikoya muallifining familiyasini yozing. || Chexov || Chexov.
+O: Bankir garovga necha million tikadi? (raqamda) || 2; ikki || 2 million.
+O: Huquqshunos necha yil qamoqda o'tirishi kerak edi? (raqamda) || 15; o'n besh || 15 yil.
+O: Garov muddati qaysi yilda tugashi kerak edi? || 1885 || 1885-yil.
+O: Ziyofatdagi bahs qaysi jazo haqida boshlanadi? (ikki so'z) || o'lim jazosi || O'lim jazosi.
+O: Huquqshunos qaysi jazoni tanlardim, deydi? (ikki so'z) || umrbod qamoq; umrbod qamoqni || Umrbod qamoq.
+O: Mahbus to'rt yilda necha jild kitob o'qiydi? (raqamda) || 600; olti yuz || 600.
+O: Mahbus necha tilda xat yozadi? (raqamda) || 6; olti || 6.
+O: Bog'da miltiqdan necha marta o'q uzilishi kerak edi? (raqamda) || 2; ikki || 2.
+O: O'n birinchi yildan mahbus qanday kitobni o'qiydi? (ikki so'z) || Muqaddas kitob; Injil || Muqaddas kitob.
+O: Oxirgi yillarda u o'qigan ingliz dramaturgi kim? || Shekspir || Shekspir.
+O: Bankir xilvatgo'shaga soat nechada boradi? (raqamda) || 3; uch; uchda || Tungi 3.
+O: Mahbus qamoqdan qanday yoshda chiqadi? (raqamda) || 40; qirq || 40.
+O: Maktubda tilga olingan Kavkazdagi cho'qqi nomini yozing. || Elbrus || Elbrus.
+O: Mahbus muddatdan necha soat oldin qochadi? (raqamda) || 5; besh || 5.
+O: Bankir mahbusning qayeridan o'padi? || peshonasidan; peshona || Peshonasidan.
+O: Bankir maktubni nimaga qulflab qo'yadi? (ikki so'z) || po'lat sandiq; po'lat sandiqqa || Po'lat sandiqqa.
+O: Mutolaa qilgan mahbus nimaga yopishgan odamga o'xshatiladi? (ikki so'z) || kema parchasi; kema parchasiga || Kema parchasiga.
+O: Mahbus ikki million haqqidan voz kechish uchun nima qiladi? (bitta so'z) || qochadi; qochib chiqadi; qochish || Qochadi.
+O: Hikoyada fosh etilgan illatlardan birini yozing (bitta so'z). || hirs; ochko'zlik; pulparastlik; xudbinlik || Hirs (pulparastlik).

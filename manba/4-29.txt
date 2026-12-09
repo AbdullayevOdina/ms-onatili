@@ -1,0 +1,71 @@
+@id 4-29
+@goal Jon Boynning “Yo'l-yo'l pijama kiygan bolakay” romani: Holokost fojiasi bola nigohida, Bruno va Shmuel do'stligi, ramzlar va g'oyani o'rganish.
+@fakt Jon Boyn kitobning birinchi qoralamasini **ikki yarim kunda**, deyarli uxlamay yozganini aytgan.
+## 1. Asar haqida
+**“Yo'l-yo'l pijama kiygan bolakay”** — irland yozuvchisi **Jon Boyn**ning (1971-y. tug'ilgan) **romani** (**2006**). Muallif uni “**masal**” (ibratli hikoya) deb ataydi. Asar **2008-yil**da ekranlashtirilgan.
+Voqealar **Ikkinchi jahon urushi** yillarida kechadi; mavzusi — **Holokost** (fashistlar tomonidan yahudiylarning ommaviy qirilishi). Hikoya **to'qqiz yoshli** nemis bolasi **Bruno**ning **sodda nigohi** orqali beriladi — u atrofidagi dahshatni tushunmaydi; o'quvchi esa tushunadi (**dramatik kinoya**).
+## 2. Syujet
+Bruno **Berlin**dagi besh qavatli uyida yashaydi. Otasi — yuqori martabali harbiy; uni “**Fyurer**” (Bruno “Fury” deb eshitadi) uyiga kelib, yangi lavozimga tayinlaydi. Oila **“Out-With”** degan joyga ko'chadi (Bruno **Osventsim — Auschwitz** nomini shunday noto'g'ri eshitadi); otasi — lager **komendanti**.
+Derazadan Bruno **tikanli sim** ortida **yo'l-yo'l pijama** kiygan odamlarni ko'radi. Kashfiyotchi bo'lishni orzu qilgan bola sim bo'ylab yurib, narigi tomonda o'tirgan oriq bola **Shmuel** bilan tanishadi. Ular **bir kunda** — **1934-yil 15-aprel**da tug'ilgan. Bruno har kuni unga **non, shokolad** olib keladi; ular **sim ikki tomonida** do'stlashadi.
+Uydagi xizmatkor **Pavel** — aslida **shifokor** bo'lgan yahudiy; yosh leytenant **Kotler** shafqatsiz. Bir kuni Shmuel uyga **qadah artish** uchun olib kelinadi; Bruno Kotler oldida qo'rqib, “**uni tanimayman**” deydi — bu **xiyonat**dan keyin qattiq afsuslanadi va kechirim so'raydi.
+## 3. Fojiali yakun
+Ona bolalarni Berlinga qaytarishga qaror qiladi. Ketishdan oldin Shmuel **otasi yo'qolib qolgani**ni aytadi. Bruno uni izlashga yordam bermoqchi bo'lib, Shmuel olib kelgan **yo'l-yo'l pijama**ni kiyadi va sim tagidan **lagerga o'tadi**. Yomg'irda bolalar **“marsh”**ga haydalib, **gaz kamerasi**ga kiritiladi; qorong'ida Bruno Shmuelning **qo'lini qo'yib yubormaydi**. Bruno yo'qoladi; oradan vaqt o'tib otasi sim yonida uning **kiyimlarini** topadi va hammasini tushunadi.
+Bruno singlisi **Gretel**ni “**Umidsiz holat**” deb ataydi; uydagi oqsoch **Mariya**. **Buvisi** o'g'lining harbiy formasidan **nafratlanadi**.
+## 4. Ramzlar va g'oya
+**Tikanli sim** — insonlarni sun'iy **ajratuvchi** to'siq; **yo'l-yo'l pijama** — insonni **raqamga aylantirgan** tuzum ramzi; pijama kiygach Bruno ham “boshqalar”dan farq qilmay qoladi.
+G'oya: **nafrat va mafkura** chegaralari bolalar qalbidagi **do'stlik va insoniylik**ka yot; befarqlik va “bilmaslik” ham fojiaga sherikdir. Yakunda muallif: “Bularning hammasi juda uzoq vaqt oldin bo'lgan va **bunaqasi hech qachon takrorlanmaydi** — hech bo'lmaganda bizning zamonda.”
+E: Roman muallifi? || Jon Boyn. || Jon Boyn
+E: Bosh qahramon? || Bruno. || Bruno
+E: Brunoning do'sti? || Shmuel. || Shmuel
+E: Asar mavzusi? || Holokost. || Holokost
+E: Bruno nechada? || To'qqiz yoshda. || 9
+M: “Yo'l-yo'l pijama kiygan bolakay” muallifi kim? || Jon Boyn || Jek London || Jonatan Svift || Artur Konan Doyl || Irland yozuvchisi Jon Boyn.
+M: Roman qachon nashr etilgan? || 2006-yilda || 1946-yilda || 1986-yilda || 2016-yilda || 2006.
+M: Muallif asarini qanday janrda deb ataydi? || Masal || Ertak || Doston || Tragediya || Ibratli hikoya — masal.
+M: Asar qaysi tarixiy fojia haqida? || Holokost || Xirosima fojiasi || Titanik halokati || Chernobil || Fashistlarning yahudiylarni qirishi.
+M: Bosh qahramon Bruno necha yoshda? || To'qqiz || O'n besh || Olti || O'n ikki || To'qqiz yoshli nemis bolasi.
+M: Bruno oilasi avval qaysi shaharda yashagan? || Berlinda || Varshavada || Parijda || Venada || Besh qavatli uy, Berlin.
+M: Brunoning otasi yangi joyda kim bo'lib ishlaydi? || Lager komendanti || Shifokor || O'qituvchi || Oshpaz || Yuqori martabali harbiy.
+M: Bruno “Out-With” deb qaysi joyni noto'g'ri eshitadi? || Osventsim (Auschwitz) || Berlin || Dachau || Varshava || Konslager nomi.
+M: Bruno “Fury” deb kimni ataydi? || Fyurerni (Gitlerni) || Otasini || Kotlerni || Pavelni || Fyurer so'zini noto'g'ri eshitadi.
+M: Bruno nimani orzu qilardi? || Kashfiyotchi bo'lishni || Askar bo'lishni || Shifokor bo'lishni || Rassom bo'lishni || Sim bo'ylab “kashfiyot”ga chiqadi.
+M: Sim ortidagi odamlar qanday kiyimda edi? || Yo'l-yo'l pijamada || Harbiy formada || Oq xalatda || Qora kostyumda || Mahbuslar kiyimi.
+M: Brunoning sim ortidagi do'sti kim? || Shmuel || Pavel || Kotler || Gretel || Yahudiy bola Shmuel.
+M: Bruno va Shmuel qanday umumiylikka ega? || Bir kunda tug'ilgan || Aka-uka || Bir sinfda o'qigan || Qo'shni bo'lgan || 1934-yil 15-aprel.
+M: Bruno Shmuelga nimalar olib borardi? || Non va shokolad || Kitob || Pul || Kiyim || Ovqat.
+M: Pavel aslida kim edi? || Shifokor || O'qituvchi || Askar || Oshpaz || Yahudiy shifokor, endi xizmatkor.
+M: Leytenant Kotler qanday obraz? || Shafqatsiz yosh zobit || Mehribon do'st || Brunoning amakisi || Shifokor || Salbiy obraz.
+M: Shmuel uyda qanday ish bilan paydo bo'ladi? || Qadahlarni artish uchun || Pol yuvish uchun || Bog'da ishlash uchun || Ovqat pishirish uchun || Kotler uni olib keladi.
+M: Bruno Kotler oldida Shmuel haqida nima deydi? || “Uni tanimayman” || “U mening do'stim” || “U o'g'ri” || “Uni qo'yib yuboring” || Qo'rquvdan xiyonat qiladi.
+M: Brunoning singlisi ismi? || Gretel || Mariya || Meri || Vera || Bruno uni “Umidsiz holat” deydi.
+M: Bruno singlisini nima deb ataydi? || “Umidsiz holat” || “Malika” || “Qo'g'irchoq” || “Kichkintoy” || Hopeless Case.
+M: Uy xizmatkori (oqsoch) ismi? || Mariya || Gretel || Meri || Luiza || Mariya.
+M: Buvisi o'g'lining nimasidan nafratlanadi? || Harbiy formasidan || Uyidan || Ishidan voz kechganidan || Bolalaridan || Fashist formasini yomon ko'radi.
+M: Bruno lagerga nima maqsadda kiradi? || Shmuelning otasini izlashga yordam berish uchun || Qochish uchun || O'ynash uchun || Otasini chaqirish uchun || Otasi yo'qolgan edi.
+M: Lagerga kirish uchun Bruno nima kiyadi? || Yo'l-yo'l pijama || Otasining formasini || Kotlerning kiyimini || Shifokor xalatini || Shmuel olib kelgan pijama.
+M: Bruno va Shmuel qayerda halok bo'ladi? || Gaz kamerasida || Daryoda || Yong'inda || Poyezdda || “Marsh”dan keyin xonaga kiritiladi.
+M: Qorong'ida Bruno nima qiladi? || Shmuelning qo'lini qo'yib yubormaydi || Qochadi || Otasini chaqiradi || Yig'laydi || Do'stlikka sodiq qoladi.
+M: Bruno yo'qolgach otasi sim yonida nimani topadi? || Brunoning kiyimlarini || Xatni || Shmuelni || Kitobni || Hammasini tushunadi.
+M: Tikanli sim ramzi nimani bildiradi? || Insonlarni sun'iy ajratuvchi to'siqni || Bog' chegarasini || Bolalar o'yinini || Tabiatni || Mafkura chegarasi.
+M: Hikoya kimning nigohi orqali beriladi? || Bruno nigohi orqali || Shmuel tilidan || Otasi tilidan || Gretel kundaligidan || Sodda bola nigohi — dramatik kinoya.
+M: Asarning asosiy g'oyasi qaysi? || Nafrat chegaralari insoniylik va do'stlikka yot || Urush qahramonlik maktabi || Tartib hamma narsadan ustun || Bolalar katta bo'lishi kerak || Befarqlik ham fojiaga sherik.
+O: Roman muallifining ismi va familiyasini yozing. || Jon Boyn; Boyn || Jon Boyn.
+O: Roman nashr etilgan yil? || 2006 || 2006.
+O: Bosh qahramon bolaning ismi? || Bruno || Bruno.
+O: Sim ortidagi do'stining ismi? || Shmuel || Shmuel.
+O: Bruno necha yoshda? (raqamda) || 9; to'qqiz || 9.
+O: Bruno oilasi avval yashagan shahar? || Berlin || Berlin.
+O: Brunoning singlisi ismi? || Gretel || Gretel.
+O: Shifokor bo'lgan xizmatkor ismi? || Pavel || Pavel.
+O: Shafqatsiz yosh leytenant familiyasi? || Kotler || Kotler.
+O: Uy oqsochi ismi? || Mariya || Mariya.
+O: Bruno va Shmuel tug'ilgan kun: 15-... (oy nomi). || aprel || Aprel.
+O: Bruno tug'ilgan yil? || 1934 || 1934.
+O: Asar mavzusi bo'lgan tarixiy fojia nomi? || Holokost || Holokost.
+O: Brunoning otasi lagerda kim? || komendant; lager komendanti || Komendant.
+O: Bruno lagerga kirish uchun kiygan kiyim? (ikki so'z) || yo'l-yo'l pijama; pijama || Yo'l-yo'l pijama.
+O: Bruno singlisiga qo'ygan laqab? (ikki so'z) || Umidsiz holat || “Umidsiz holat”.
+O: Bruno va Shmuel o'rtasidagi to'siq nima edi? (ikki so'z) || tikanli sim; sim || Tikanli sim.
+O: Muallif asarini qanday janr deb ataydi? (bir so'z) || masal || Masal.
+O: Bruno qo'rquvdan Shmuelga nisbatan qanday ish qiladi? (bir so'z) || xiyonat; tonadi || Xiyonat — “tanimayman” deydi.
+O: Muallif qaysi millat vakili? || irland; irlandiyalik || Irland.

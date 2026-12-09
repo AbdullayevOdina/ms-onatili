@@ -1,0 +1,71 @@
+@id 4-08
+@goal “Ikki eshik orasi”ning 1-qismi (muqaddima, romanning 1- va 2-qismlari, 1–112 bet): ko'p hikoyachili kompozitsiya, Muzaffar Shomurodov va “Sovuq xabar”, kichkintoy Muzaffar va “Qora amma”, Robiyaning bolaligi, Kimsan bilan muhabbati va Kimsanning frontga ketishini o'rganish.
+@fakt “Ikki eshik orasi”da voqealar bitta hikoyachi emas, **bir necha qahramon tilidan navbatma-navbat** hikoya qilinadi — har bob boshqa personajning “ovozi”.
+## 1. Asar va kompozitsiya
+**“Ikki eshik orasi”** — **O'tkir Hoshimov**ning romani. Nomi hikmatdan: inson umri — **tug'ilish va o'lim** degan **ikki eshik orasi**dagi qisqa yo'l. Voqealar **Ikkinchi jahon urushi** yillari va undan keyin **No'g'ayqo'rg'on** qishlog'ida kechadi. Bu mavzu kitobning **1–112-betlari**ni qamraydi.
+Roman **polifonik** — har bob bir qahramon tilidan: **“Muzaffar Shomurodov hikoyasi”**, **“Kichkintoy Muzaffar hikoyasi”**, **“Qora amma” hikoyasi**, **“Robiya hikoyasi”**. Bir voqea turli ko'zlar bilan ko'rsatiladi.
+## 2. Muqaddima: “Sovuq xabar”
+**Muqaddima yoki eng avvalgi bob** — **qurilish-montaj brigadasining boshlig'i Muzaffar Shomurodov** hikoyasi. Maosh kuni boshliq uni “**dezorganizator**” deb ayblaydi — Muzaffar yaroqsiz **plita**ni ishlatishga ko'nmagan.
+Uyga kelsa, ukasi **Omon**ning qizi **Nilufar** “buvim o'ldilar” deydi. **“Molniya”** telegramma: “**Onang vafot etdi. Juma kuni chiqaramiz.**” Imzo yo'q. Bu — **Qo'qon**dagi onasi haqidagi sovuq xabar.
+## 3. Kichkintoy Muzaffar va “Qora amma” (1-qism)
+Muzaffar bolaligini eslaydi: otasi **Shomurod** — **urushda** o'ng oyog'i yaralangan (o'q **tovonini** uchirgan), oqsoqlanib yuradi. Ota-bola ko'pincha **choyxona**da yashaydi. Muzaffar otasi bilan “**Qora ammam**”nikiga boradi: u yerda hamma narsa top-toza, “**Robi opa**” har kuni chiroq shishasini kul bilan yuvadi; ammaning yuvosh **mushugi** — **Mosh**.
+**“Qora amma” hikoyasi**: o'g'li **Kimsan** frontdan qaytmagan, “daragi chiqmaydi”. Ona Robiyaga “**sovchi keldi**” deydi va Kimsan oldida o'zini gunohkor sezadi: “**Kimsanim, jon bolam, kechir gunohkor onangni!**” Robiya **traktor** haydaydi; brigadir — shaddod **Bashorat**.
+## 4. Robiya hikoyasi (2-qism)
+Robiyaning bolaligi — **1933**-yil ochlik. Otasi — qishloq **muallimi** (“**ma'lim**”); unga **tuhmat** qilinadi, **Oqsoqol (Orif aka)** “bolsheviklik vijdonim”ni o'rtaga qo'yib, uni himoya qiladi. Robiya **Husan buva** va “**Qora amma**” oilasida, **Kimsan** bilan birga o'sadi; Kimsanni dastlab “**kallaxum bola**” deb biladi.
+Qishloqda to'rtta oq uy bor: **kolxoz idorasi**, **klub**, **Umar zakunchi**ning qizil tunuka yopilgan hashamdor uyi va **Rashid abzi**ning kulbasi. **Rashid abzi** — bosmachi **Moxxov** oyog'ini chopgan cho'loq, yog'och oyoqli. Kolxoz — ilg'or **“Qizil dehqon”**.
+Tabibning ko'zoynakli o'g'li **Ochilboy** Robiyaga xat yozadi; **Kimsan** xatni **burda-burda** qilib uning yuziga otadi. Kimsan Robiyadan **sochini chambarak** qilishni so'raydi. Urush boshlanib, Kimsan **frontga** ketadi; Robiya: “**Kutmasam, non ursin!**” deb qasam ichadi. Oqsoqol tishlagan **patir**ni Robiya **ko'rpalar orasiga yashiradi** — Kimsan qaytguncha saqlash uchun. Xayrlashuv — **poyezd** bekatida.
+E: Muqaddima kimning hikoyasi? || Qurilish-montaj brigadasining boshlig'i Muzaffar Shomurodovning. || Muzaffar Shomurodov
+E: “Sovuq xabar” nima edi? || Onasi vafot etgani haqidagi “Molniya” telegramma. || Onasining o'limi
+E: Kichkintoy Muzaffarning otasi kim? || Urushda oyog'i yaralangan Shomurod. || Shomurod
+E: Kimsan Ochilboyning xatini nima qiladi? || Burda-burda qilib yuziga otadi. || Yirtib tashlaydi
+E: Robiya patirni nima qiladi? || Kimsan qaytguncha ko'rpalar orasiga yashiradi. || Yashiradi
+M: “Ikki eshik orasi” romanining muallifi kim? || O'tkir Hoshimov || Tog'ay Murod || Odil Yoqubov || Said Ahmad || Muallif — O'tkir Hoshimov.
+M: Roman nomi nimani anglatadi? || tug'ilish va o'lim orasidagi umr yo'lini || ikki qishloq orasini || ikki oila orasini || ikki urush orasini || Inson umri — ikki eshik orasi.
+M: Romanning kompozitsion o'ziga xosligi nima? || har bob turli qahramon tilidan hikoya qilinadi || faqat muallif hikoya qiladi || she'riy shaklda || maktublardan iborat || Polifonik roman.
+M: Voqealar qaysi qishloqda kechadi? || No'g'ayqo'rg'on || Qatortol || Qumariq || Pskent || No'g'ayqo'rg'on.
+M: Muqaddimada Muzaffar Shomurodov kim? || qurilish-montaj brigadasining boshlig'i || o'qituvchi || shifokor || kolxoz raisi || Brigada boshlig'i.
+M: Boshliq Muzaffarni qanday ayblaydi? || “dezorganizator” deb || o'g'ri deb || dangasa deb || josus deb || Yaroqsiz plitani ishlatmagani uchun.
+M: Uyda Muzaffarni kim kutib oladi? || ukasining qizi Nilufar || o'g'li || xotini || onasi || Ukasi Omonning qizi Nilufar.
+M: Telegramma qanday turdagi edi? || “Molniya” || oddiy xat || ochiq xat || faks || Ko'k hoshiyali “Molniya” telegramma.
+M: Telegrammada nima yozilgan? || “Onang vafot etdi. Juma kuni chiqaramiz.” || “Tezda kel” || “Tabriklaymiz” || “Otang kasal” || Imzosiz qisqa xabar.
+M: Muzaffarning onasi qayerda yashar edi? || Qo'qonda || Toshkentda || Samarqandda || Pskentda || “Qo'qondagi oyim...”
+M: Kichkintoy Muzaffarning otasi kim? || Shomurod || Kimsan || Orif || Umar || Shomurod — urushda yaralangan.
+M: Shomurodning qaysi a'zosi urushda yaralangan? || o'ng oyog'i (tovoni) || chap qo'li || ko'zi || boshi || O'q tovonini uchirib ketgan.
+M: Ota-bola ko'pincha qayerda tunaydi? || choyxonada || kolxoz idorasida || qabristonda || klubda || “Xullas, choyxona — o'zimizning uy.”
+M: Kichkintoy Muzaffar qaysi ammasinikiga boradi? || “Qora amma”nikiga || “Oq amma”nikiga || Xolposh xolanikiga || Bashoratnikiga || “Bugun 'Qora ammam'nikiga boramiz!”
+M: “Qora amma”ning mushugi qanday nomlanadi? || Mosh || Pishak || Oqbosh || Mosh-mosh || Yuvosh mushuk Mosh.
+M: “Qora amma”ning frontdan qaytmagan o'g'li kim? || Kimsan || Shomurod || Ochilboy || Omon || Kimsanning daragi chiqmaydi.
+M: Urush yillari Robiya qanday ish qiladi? || traktor haydaydi || maktabda dars beradi || tikuvchilik qiladi || shifokorlik qiladi || “Qiz bola boshi bilan traktor haydaydi.”
+M: Kolxoz brigadiri bo'lgan shaddod ayol kim? || Bashorat || Xolposh || Zuhra || Robiya || Bashoratxon — jahli tez brigadir.
+M: Robiyaning bolaligidagi ochlik qaysi yilda edi? || 1933 || 1941 || 1945 || 1917 || “Bu yil — o'ttiz uchinchi yilmi?”
+M: Robiyaning otasi qanday kasb egasi? || muallim (“ma'lim”) || savdogar || tabib || mirob || Hamma uni “ma'lim” deydi.
+M: Muallimga tuhmat qilinganda kim uni himoya qiladi? || Oqsoqol (Orif aka) || Umar zakunchi || Rashid abzi || Ochilboy || “Bolsheviklik vijdonimni o'rtaga qo'yib, kafolat beraman.”
+M: Robiya kimlarning oilasida o'sadi? || Husan buva va “Qora amma” oilasida || Umar zakunchi oilasida || Oqsoqol oilasida || tabib oilasida || Kimsan bilan bir hovlida.
+M: Robiya Kimsanni bolaligida qanday atagan? || “kallaxum bola” || “shapko'r” || “polvon” || “tentak” || Avval uni “kallaxum bola” deb biladi.
+M: Kolxozning nomi qanday? || “Qizil dehqon” || “Yangi hayot” || “Kommunizm” || “Oktyabr” || “'Qizil dehqon' ilg'or kolxoz.”
+M: Qishloqdagi qizil tunuka tomli hashamdor uy kimniki? || Umar zakunchiniki || Oqsoqolniki || Rashid abziniki || Husan buvaniki || Kolxozchilar hashar qilib qurib bergan.
+M: Rashid abzining oyog'ini kim chopgan? || bosmachi Moxxov || nemis askari || Umar zakunchi || tabib || “Sen mening oyog'imni chopding, kun keladi...”
+M: Robiyaga xat yozgan ko'zoynakli yigit kim? || tabibning o'g'li Ochilboy || Kimsan || Muzaffar || Omon || Ochilboy — tabibning o'g'li.
+M: Kimsan Robiyadan nima qilishni so'raydi? || sochini chambarak qilishni || ishdan ketishni || unga xat yozishni || o'qishga borishni || “Iltimos, sochingni chambarak qilib olgin.”
+M: Kimsanni kutishiga Robiya qanday qasam ichadi? || “Kutmasam, non ursin!” || “Xudo haqi” || “Onam haqi” || “Qasam ichmayman” || “Ont ichaymi! Non ursin!”
+M: Robiya tishlangan patirni nima qiladi? || ko'rpa-to'shaklar orasiga yashiradi || yeb qo'yadi || Kimsanga beradi || mushukka beradi || Kimsan qaytguncha saqlash uchun.
+O: Roman muallifi kim? (ism va familiya) || O'tkir Hoshimov; Hoshimov || O'tkir Hoshimov.
+O: Voqealar kechgan qishloq nomi. || No'g'ayqo'rg'on || No'g'ayqo'rg'on.
+O: Muqaddimadagi hikoyachining familiyasi. || Shomurodov || Shomurodov.
+O: Muzaffar ukasining qizi kim? || Nilufar || Nilufar.
+O: Telegramma turi. || Molniya || “Molniya”.
+O: Muzaffarning onasi qaysi shaharda vafot etadi? || Qo'qon || Qo'qon.
+O: Kichkintoy Muzaffarning otasi kim? || Shomurod || Shomurod.
+O: Ota-bola ko'pincha qayerda tunaydi? || choyxona; choyxonada || Choyxonada.
+O: “Qora amma”ning mushugi nomi. || Mosh || Mosh.
+O: “Qora amma”ning o'g'li kim? || Kimsan || Kimsan.
+O: Robiya urush yillari qanday mashina haydaydi? || traktor || Traktor.
+O: Shaddod brigadir ayol kim? || Bashorat; Bashoratxon || Bashorat.
+O: Robiyaning bolaligidagi ochlik yili (raqamda). || 1933 || 1933.
+O: Robiyaning otasini qishloqda qanday chaqirishadi? || ma'lim; muallim || “Ma'lim”.
+O: Kolxoz raisi — Oqsoqolning ismi. || Orif; Orif aka; Orif oqsoqol || Orif.
+O: Kolxoz nomi. (ikki so'z) || Qizil dehqon || “Qizil dehqon”.
+O: Yog'och oyoqli cho'loq kishi kim? (ikki so'z) || Rashid abzi; Rashid || Rashid abzi.
+O: Robiyaga xat yozgan tabibning o'g'li. || Ochilboy || Ochilboy.
+O: Kimsan Robiyaga sochini qanday qilishni so'raydi? || chambarak || Chambarak.
+O: Robiyaning qasami: “Kutmasam, ... ursin!” || non || Non.

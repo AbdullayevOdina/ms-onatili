@@ -1,0 +1,81 @@
+@id 19
+@goal Tuzilishiga ko'ra so'zlarni — sodda (tub va yasama), qo'shma, juft va takroriy so'zlarni — farqlash hamda ularning imlosini (qo'shib, ajratib, chiziqcha bilan yozish) bilish.
+## 1. Sodda so'zlar
+**Sodda so'z** bitta o'zakdan iborat bo'ladi. U ikki xil: **tub** va **yasama**.
+**Tub so'z** — tarkibida so'z yasovchi qo'shimcha yo'q: **non, kitob, oq, bor, yaxshi**. Shakl yasovchi va so'z o'zgartuvchi qo'shimchalar uni yasama qilmaydi: **kitoblarimizga** — tub so'z.
+**Yasama so'z** — so'z yasovchi qo'shimcha bilan hosil qilingan: **ishchi, gulzor, bilimdon, beodob**.
+## 2. Qo'shma so'zlar
+**Qo'shma so'z** — ikki va undan ortiq o'zakdan tuzilib, **bir tushuncha** bildiradi: **belbog', oshqozon, toshbaqa, ko'zoynak, karnaygul, Toshkent**.
+Qo'shma otlar asosan **qo'shib** yoziladi: **gultojixo'roz, qo'lqop, bodomqovoq**. Ikkinchi qismi kelishik shaklida bo'lsa ham qo'shib: **ishyoqmas, kungaboqar**.
+Qo'shma fe'llar **ajratib** yoziladi: **olib kelmoq, sotib olmoq, yordam bermoq, qaror qilmoq**.
+Qo'shma sonlar ajratib yoziladi: **o'n besh, ikki yuz**. Ba'zi qo'shma sifatlar ham ajratib yoziladi: **och sariq, to'q qizil**.
+## 3. Juft so'zlar
+**Juft so'z** — ma'nodosh, zid ma'noli yoki yaqin ma'noli ikki so'zning juftlashuvi: **ota-ona, kecha-kunduz, oldi-berdi, mehr-oqibat, bola-chaqa**.
+Juft so'zlar **chiziqcha** bilan yoziladi. Juft so'zning bir qismi mustaqil qo'llanmasligi ham mumkin: **kiyim-kechak, bola-chaqa, qarz-havola** (kechak, chaqa — yolg'iz qo'llanmaydi).
+## 4. Takroriy so'zlar
+**Takroriy so'z** — bir so'zning takrorlanishi: **katta-katta, sekin-sekin, uy-uy, oz-oz**. Chiziqcha bilan yoziladi.
+Qisman takror (kuchaytirish): **qip-qizil, yam-yashil, ko'm-ko'k, dum-dumaloq** — chiziqcha bilan; **oppoq, kapkatta** — qo'shib yoziladi.
+**-ma-** bilan takror: **ketma-ket, yuzma-yuz, qo'lma-qo'l** — chiziqcha bilan yoziladi.
+## 5. Imlo qoidalari jamlanmasi
+Qo'shib yoziladi: qo'shma ot va sifatlar (**belbog', ishyoqmas**), **-rang, -toifa, -simon** kabilar (**qizg'ishrang**).
+Ajratib yoziladi: qo'shma fe'llar (**olib kelmoq**), qo'shma sonlar (**o'n ikki**), **har, hech, bir, u, bu** bilan birikkan ba'zi so'zlar (**har kim, hech narsa, bu yil**).
+Chiziqcha bilan yoziladi: juft va takroriy so'zlar (**ota-ona, sekin-sekin**), **-ma-** bilan takror (**ketma-ket**).
+## 6. Testlar uchun maslahat
+"Sodda so'zni toping" deyilsa — bitta o'zakli so'zni tanlang, qo'shimchalari ko'p bo'lsa ham.
+"Qo'shma so'z" ikki o'zakli va **bir** tushuncha bildiradi; **ota-ona** esa juft so'z — ikki tushuncha birgalikda.
+E: "Kitoblarimizga" sodda yoki yasama? || So'z yasovchi qo'shimcha yo'q — sodda tub so'z. || tub
+E: "Ko'zoynak" qanday so'z? || Ikki o'zak, bir tushuncha — qo'shma so'z. || qo'shma
+E: "Kiyim-kechak" qanday so'z? || Juft so'z (kechak yolg'iz qo'llanmaydi). || juft
+E: "Ketma-ket" qanday yoziladi? || -ma- bilan takror — chiziqcha bilan. || chiziqcha bilan
+E: "Olib kelmoq" qanday yoziladi? || Qo'shma fe'l — ajratib. || ajratib
+E: "Qip-qizil" qanday so'z? || Qisman takroriy so'z (kuchaytirish). || takroriy
+M: Bitta o'zakdan iborat so'z? || sodda so'z || qo'shma so'z || juft so'z || takroriy so'z || Tub yoki yasama.
+M: Qaysi so'z tub? || kitoblarimizga || kitobxon || kitobchi || kitobiy || Yasovchi yo'q.
+M: Qaysi so'z yasama? || bilimdon || bilaman || bildi || bilsa || bil + -im + -don.
+M: Qaysi so'z qo'shma? || toshbaqa || toshlar || toshloq || tosh-metin || Ikki o'zak, bir tushuncha.
+M: Qaysi so'z juft? || mehr-oqibat || katta-katta || belbog' || ketma-ket || Ikki xil so'z.
+M: Qaysi so'z takroriy? || oz-oz || ota-ona || oldi-berdi || bola-chaqa || Bir so'z takrori.
+M: Qo'shma fe'llar qanday yoziladi? || ajratib || qo'shib || chiziqcha bilan || bosh harf bilan || Olib kelmoq.
+M: Qaysi so'z to'g'ri yozilgan? || ishyoqmas || ish yoqmas || ish-yoqmas || ishyoq-mas || Qo'shma sifat — qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || sotib olmoq || sotibolmoq || sotib-olmoq || sotibol moq || Qo'shma fe'l — ajratib.
+M: Qaysi so'z to'g'ri yozilgan? || yuzma-yuz || yuzmayuz || yuzma yuz || yuz-mayuz || -ma- bilan takror.
+M: Qaysi qo'shma son to'g'ri yozilgan? || o'n besh || o'nbesh || o'n-besh || o'nbe'sh || Ajratib.
+M: Qaysi so'z to'g'ri yozilgan? || qo'lqop || qo'l qop || qo'l-qop || qo'lq op || Qo'shma ot.
+M: Juft so'zlar qanday yoziladi? || chiziqcha bilan || qo'shib || ajratib || vergul bilan || Ota-ona.
+M: Qaysi juft so'zning bir qismi mustaqil qo'llanmaydi? || bola-chaqa || ota-ona || kecha-kunduz || oldi-berdi || Chaqa yolg'iz kelmaydi.
+M: Qaysi qatorda faqat qo'shma so'zlar? || belbog', ko'zoynak, karnaygul || ota-ona, kiyim-kechak, oldi-berdi || katta-katta, uy-uy, oz-oz || ishchi, gulzor, bilim || Kompozitsiya.
+M: Qaysi qatorda faqat juft so'zlar? || ota-ona, kecha-kunduz, mehr-oqibat || katta-katta, sekin-sekin, oz-oz || belbog', oshqozon, toshbaqa || ketma-ket, yuzma-yuz, qo'lma-qo'l || Juftlash.
+M: Qaysi qatorda faqat takroriy so'zlar? || katta-katta, sekin-sekin, uy-uy || ota-ona, oldi-berdi, kiyim-kechak || belbog', ko'zoynak, qo'lqop || ishchi, bilimdon, beodob || Takror.
+M: "Yam-yashil" qanday so'z? || qisman takroriy || juft || qo'shma || yasama || Belgi kuchaytirilgan.
+M: Qaysi so'z ajratib yoziladi? || hech narsa || hechnarsa || hech-narsa || hechnar sa || Hech bilan.
+M: Qaysi qo'shma sifat ajratib yoziladi? || to'q qizil || ishyoqmas || bodomqovoq || kungaboqar || Rang darajasi.
+M: Qaysi atoqli ot qo'shma so'z? || Toshkent || Toshloq || Toshchi || Toshim || Tosh + kent.
+M: Qaysi so'z juft emas, takroriy? || qo'lma-qo'l || qo'l-oyoq || qozon-tovoq || oldi-berdi || -ma- bilan takror.
+M: Qaysi so'z to'g'ri yozilgan? || kecha-kunduz || kechakunduz || kecha kunduz || kecha-kun-duz || Juft so'z.
+M: Qaysi so'z yasama emas? || yaxshi || yaxshilik || yaxshila || yaxshilan || Tub so'z.
+M: "Yordam bermoq" qanday so'z? || qo'shma fe'l || juft so'z || takroriy so'z || yasama fe'l || Ajratib yoziladi.
+M: Qaysi so'z to'g'ri yozilgan? || bu yil || buyil || bu-yil || bu yi'l || Ajratib.
+M: "Ota-ona" va "belbog'" farqi nimada? || ota-ona — juft, belbog' — qo'shma || ikkalasi qo'shma || ikkalasi juft || ota-ona — takroriy || Juft — ikki tushuncha.
+M: "Gultojixo'roz" qanday yoziladi? || qo'shib || ajratib || chiziqcha bilan || ikki chiziqcha bilan || Qo'shma ot.
+M: Qaysi so'z tarkibida so'z yasovchi qo'shimcha bor? || beodob || odob || odoblar || odobni || be- prefiksi.
+M: Qaysi so'z to'g'ri yozilgan? || ketma-ket || ketmaket || ketma ket || ket-maket || -ma- takror.
+O: Bitta o'zakdan iborat so'z qanday ataladi? || sodda; sodda so'z || Sodda so'z.
+O: So'z yasovchi qo'shimchasi yo'q sodda so'z qanday ataladi? || tub; tub so'z || Tub so'z.
+O: Ikki o'zakdan tuzilib, bir tushuncha bildiruvchi so'z qanday ataladi? || qo'shma; qo'shma so'z || Qo'shma so'z.
+O: "Ota-ona" qanday so'z? || juft; juft so'z || Juft so'z.
+O: "Katta-katta" qanday so'z? || takroriy; takroriy so'z || Takroriy so'z.
+O: Qo'shma fe'llar qanday yoziladi: qo'shib yoki ajratib? || ajratib || Ajratib.
+O: Juft so'zlar qanday belgi bilan yoziladi? || chiziqcha; defis || Chiziqcha.
+O: "Ish" va "yoqmas" so'zlaridan qo'shma sifat yozing. || ishyoqmas || Ishyoqmas.
+O: "Sotib" va "olmoq" so'zlaridan qo'shma fe'l yozing. || sotib olmoq || Sotib olmoq.
+O: "Yuz" so'zidan -ma- bilan takroriy so'z yozing. || yuzma-yuz || Yuzma-yuz.
+O: "15" sonini so'z bilan yozing. || o'n besh || O'n besh.
+O: "Kiyim-kechak" juft so'zidagi mustaqil qo'llanmaydigan qismni yozing. || kechak || Kechak.
+O: "Qizil" so'zining qisman takroriy shaklini yozing. || qip-qizil || Qip-qizil.
+O: "Yashil" so'zining qisman takroriy shaklini yozing. || yam-yashil || Yam-yashil.
+O: "Kitoblarimizga" so'zi tub yoki yasama? || tub; tub so'z || Tub.
+O: "Bilimdon" so'zi tub yoki yasama? || yasama; yasama so'z || Yasama.
+O: "Qo'l" va "qop" so'zlaridan qo'shma ot yozing. || qo'lqop || Qo'lqop.
+O: "Hech" va "narsa" so'zlarini to'g'ri yozing. || hech narsa || Hech narsa.
+O: "Ket" so'zidan -ma- bilan takroriy so'z yozing. || ketma-ket || Ketma-ket.
+O: "Kecha" va "kunduz" so'zlaridan juft so'z yozing. || kecha-kunduz || Kecha-kunduz.

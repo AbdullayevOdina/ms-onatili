@@ -1,0 +1,68 @@
+@id 4-31
+@goal “Gulliverning sayohatlari”ning 2-qismi (116–242 bet): Laputa, Balnibarbi, Glabbdabdrib, Lagnegg va Guigngnmlar mamlakatiga sayohatlar — soxta ilm, o'lmaslik, aql va inson tabiati haqidagi satirani o'rganish.
+@fakt Svift “Guigngnm” so'zini **ot kishnashi**ga taqlid qilib to'qigan; “**yahu**” so'zi esa keyinchalik ingliz tilida qo'pol, johil odamga nisbatan ishlatila boshlangan.
+## 1. Uchar orol Laputa
+Uchinchi safarda Gulliver **qaroqchilar** tomonidan qoldiriladi va **uchar orol Laputa**ni ko'radi. Orol ulkan **magnit** yordamida harakatlanadi. Laputaliklar faqat **matematika** va **musiqa** bilan band, xayolparast; ularni hushyor qilish uchun **shaqildoqchi** xizmatkorlar **pufak** bilan og'iz va qulog'iga uradi. Orol ostidagi xalqqa itoatsizlik qilsa, orol **quyoshni to'sib** qo'yadi.
+## 2. Lagado akademiyasi
+Pastdagi **Balnibarbi**da **Lagado akademiyasi** bor: olimlar **bodringdan quyosh nuri** olish, uyni **tomidan pastga** qurish, **so'z mashinasi** bilan kitob yozish kabi **bema'ni loyihalar** ustida ishlaydi. Natijada mamlakat **qashshoq**. Bu — **soxta ilm** ustidan kulgi.
+## 3. Glabbdabdrib va Lagnegg
+**Glabbdabdrib** — **sehrgarlar oroli**: hukmdor **o'liklarni** chaqiradi; Gulliver **Iskandar**, **Gannibal**, **Sezar**, **Brut**, **Gomer**, **Aristotel** bilan suhbatlashadi va tarix **yolg'on**larini biladi. **Lagnegg**da **strulbruglar** — **o'lmas** odamlar yashaydi, ammo ular abadiy **qariydi**, kasal va baxtsiz. Gulliver o'lmaslik orzusidan voz kechadi. U **Yaponiya** orqali uyga qaytadi.
+## 4. Guigngnmlar mamlakati
+To'rtinchi safarda “**Adventur**” kemasining matroslari **isyon** qilib, Gulliverni notanish qirg'oqqa tashlaydi. Bu yerda **Guigngnmlar** — **aqlli otlar** hukmron; **yahu**lar — iflos, ochko'z, **odamga o'xshash** maxluqlar. Gulliver otlar tilini o'rganadi. Guigngnmlarda “**yolg'on**” degan so'z yo'q — ular uni “**bo'lmagan narsani aytish**” deydi. Gulliver **urush**, **advokatlar**, **pul** haqida so'zlaganda xo'jayin ot dahshatga tushadi.
+## 5. Qaytish
+Guigngnmlar **kengashi** Gulliverni yahu sifatida **haydashga** qaror qiladi. U **qayiq** yasab ketadi, uni portugal kapitani **Pedro de Mendes** qutqaradi. Uyda Gulliver **odamlarga chiday olmaydi**, **ikki ot** sotib olib, ular bilan har kuni **to'rt soat** suhbatlashadi. G'oya: inson **aqlini** yovuzlikka ishlatsa, **yahu**dan farqi qolmaydi.
+E: Uchar orolning nomi? || Laputa. || Laputa
+E: Laputa nima yordamida harakatlanadi? || Magnit. || magnit
+E: O'lmas odamlar qanday ataladi? || Strulbruglar. || strulbruglar
+E: Aqlli otlar qanday ataladi? || Guigngnmlar. || Guigngnmlar
+E: Gulliverni qutqargan portugal kapitani? || Pedro de Mendes. || Pedro de Mendes
+M: Uchar orol? || Laputa || Liliputiya || Lagnegg || Blefusku || Uchinchi safar.
+M: Laputa qanday harakatlanadi? || ulkan magnit yordamida || shamol bilan || qanotlar bilan || bug' bilan || Magnit.
+M: Laputaliklar nima bilan band? || matematika va musiqa || urush || savdo || dehqonchilik || Xayolparast olimlar.
+M: Shaqildoqchilar nima qiladi? || pufak bilan og'iz va qulog'iga urib hushyor qiladi || qo'shiq aytadi || ovqat beradi || himoya qiladi || Xizmatkorlar.
+M: Itoatsiz xalqni Laputa qanday jazolaydi? || quyoshni to'sib qo'yadi || qo'shin yuboradi || soliq oshiradi || ko'chiradi || Soya.
+M: Orol ostidagi mamlakat? || Balnibarbi || Brobdingneg || Glabbdabdrib || Yaponiya || Pastdagi yer.
+M: Lagado akademiyasi qanday loyihalar bilan band? || bema'ni loyihalar || foydali ixtirolar || urush qurollari || dori-darmon || Soxta ilm.
+M: Olimlar bodringdan nima olmoqchi? || quyosh nuri || shakar || suv || moy || Bema'nilik.
+M: Uyni qanday qurish loyihasi? || tomidan pastga qarab || poydevordan || suv ostida || havoda || Teskari qurilish.
+M: Kitob yozish uchun qanday asbob? || so'z mashinasi || qalam || bosma dastgoh || teleskop || Tasodifiy so'zlar.
+M: Akademiya faoliyati natijasi? || mamlakat qashshoqlashadi || boyiydi || urushda yutadi || tinchlik o'rnatiladi || Satira.
+M: Glabbdabdrib qanday orol? || sehrgarlar oroli || ulkanlar oroli || otlar oroli || mittilar oroli || O'liklar chaqiriladi.
+M: Gulliver kimlarning ruhi bilan suhbatlashadi? || Iskandar, Sezar, Gomer, Aristotel || Napoleon, Pyotr || Shekspir, Bayron || Lyuter, Kalvin || Tarix siymolari.
+M: Gulliver tarixda nimani anglaydi? || tarix yolg'onlarga to'la || tarix to'g'ri || qahramonlar ko'p || hammasi afsona || Haqiqat.
+M: Strulbruglar qayerda yashaydi? || Lagneggda || Laputada || Liliputiyada || Brobdingnegda || O'lmaslar.
+M: Strulbruglarning fojiasi? || abadiy qariydi, kasal va baxtsiz || juda yosh || o'ladi || unutiladi || O'lmaslik la'nati.
+M: Gulliver uchinchi safardan qaysi mamlakat orqali qaytadi? || Yaponiya || Xitoy || Hindiston || Rossiya || Uzoq Sharq.
+M: To'rtinchi safarda Gulliverni kim qirg'oqqa tashlaydi? || isyonchi matroslar || qaroqchilar || otlar || ulkanlar || Isyon.
+M: Guigngnmlar kim? || aqlli otlar || odamlar || maymunlar || itlar || Hukmron.
+M: Yahular kim? || iflos, odamga o'xshash maxluqlar || otlar || mittilar || sehrgarlar || Johil.
+M: Guigngnmlarda qaysi so'z yo'q? || yolg'on || ot || aql || do'st || “Bo'lmagan narsani aytish”.
+M: Gulliver nimalar haqida so'zlab xo'jayinni dahshatga soladi? || urush, advokatlar, pul || musiqa || matematika || ov || Inson jamiyati illatlari.
+M: Guigngnmlar kengashi qanday qaror qiladi? || Gulliverni haydaydi || qirol qiladi || qamaydi || o'ldiradi || Yahu sifatida.
+M: Gulliver qanday ketadi? || qayiq yasab || kemada || otda || suzib || O'z qo'li bilan.
+M: Gulliverni kim qutqaradi? || Pedro de Mendes || Glyumdalklich || imperator || Jakopo || Portugal kapitani.
+M: Uyda Gulliver qanday holatga tushadi? || odamlarga chiday olmaydi || baxtli bo'ladi || yana sayohatga ketadi || olim bo'ladi || Begonalashuv.
+M: Gulliver uyda nimani sotib oladi? || ikki otni || kemani || kitob || uy || Ular bilan suhbatlashadi.
+M: Gulliver otlar bilan kuniga necha soat suhbatlashadi? || to'rt || bir || o'n || yarim || To'rt soat.
+M: To'rtinchi sayohat g'oyasi? || aqlini yovuzlikka ishlatgan inson yahudan farq qilmaydi || otlar yomon || urush zarur || ilm keraksiz || Svift xulosasi.
+M: “Yahu” so'zi keyinchalik ingliz tilida nimani bildiradi? || qo'pol, johil odamni || donishmandni || otni || dengizchini || Ibora.
+O: Uchar orol? || Laputa || Magnit.
+O: Orolni harakatlantiruvchi narsa? || magnit || Ulkan.
+O: Laputaliklar sevgan fanlar? || matematika; musiqa || Xayolparast.
+O: Hushyor qiluvchi xizmatkorlar? || shaqildoqchilar || Pufak.
+O: Orol ostidagi mamlakat? || Balnibarbi || Past.
+O: Bema'ni akademiya shahri? || Lagado || Akademiya.
+O: Bodringdan olinmoqchi bo'lgan narsa? || quyosh nuri; nur || Bema'nilik.
+O: Sehrgarlar oroli? || Glabbdabdrib || O'liklar.
+O: O'lmaslar yashaydigan mamlakat? || Lagnegg || Strulbruglar.
+O: O'lmas odamlar? || strulbruglar || Abadiy qariydi.
+O: Gulliver qaytgan Sharq mamlakati? || Yaponiya || Uchinchi safar.
+O: To'rtinchi safar kemasi? || Adventur || Isyon.
+O: Aqlli otlar? || Guigngnmlar || Hukmron.
+O: Odamga o'xshash maxluqlar? || yahular; yahu || Johil.
+O: Guigngnmlarda yo'q so'z? || yolg'on || Halollik.
+O: Gulliverni qutqargan kapitan? || Pedro de Mendes; Mendes || Portugal.
+O: Gulliver uyda sotib olgan hayvonlar? || ot; otlar; ikki ot || Suhbat.
+O: Gulliver otlar bilan necha soat suhbatlashadi? || to'rt; 4 || Har kuni.
+O: Gulliver Guigngnmlar mamlakatidan nimada ketadi? || qayiq || O'zi yasaydi.
+O: Glabbdabdribda chaqiriladigan kimlar? || o'liklar; ruhlar || Tarix.

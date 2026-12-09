@@ -1,0 +1,76 @@
+@id 2-15
+@goal Lug'at turlarini (izohli, imlo, orfoepik, sinonimlar, antonimlar, tarjima, frazeologik) farqlash, lug'atdan so'zni alifbo tartibida tez topish va lug'at maqolasini o'qish.
+## 1. Lug'at nima?
+**Lug'at** — so'zlar ma'lum tartibda (ko'pincha **alifbo tartibida**) joylashtirilgan va izohlangan kitob.
+Lug'at tuzish bilan **leksikografiya** shug'ullanadi.
+## 2. Lug'at turlari
+**Izohli lug'at** — so'zning **ma'nosini** tushuntiradi ("O'zbek tilining izohli lug'ati").
+**Imlo lug'ati** — so'zning **to'g'ri yozilishini** ko'rsatadi. **Orfoepik lug'at** — **to'g'ri talaffuzini** ko'rsatadi.
+**Sinonimlar lug'ati** — ma'nodosh so'zlar; **antonimlar lug'ati** — zid ma'noli so'zlar; **frazeologik lug'at** — iboralar; **tarjima lug'ati** — boshqa tildagi muqobili (o'zbekcha-inglizcha).
+## 3. So'zni topish tartibi
+Lug'atda so'zlar **alifbo tartibida**: avval birinchi harfga, u bir xil bo'lsa ikkinchi harfga qaraladi: **non, nor, nota**.
+Sahifa tepasidagi **kolontitul** (birinchi va oxirgi so'z) qidirishni tezlashtiradi.
+Fe'llar **-moq** shaklida beriladi: **yozmoq**; otlar **bosh kelishik, birlik**da: **kitob** (kitoblarni emas).
+## 4. Lug'at maqolasi
+**Lug'at maqolasi** — bir so'zga bag'ishlangan qism: **so'z** (qalin harfda) → **turkumi** → **ma'nolari** (1, 2, 3...) → **misollar**.
+Ko'chma ma'no **ko'chma** belgisi bilan, eskirgan so'z **eskirgan** belgisi bilan ko'rsatiladi.
+## 5. Elektron lug'atlar
+Bugun lug'atlar **elektron** shaklda ham bor: internet saytlari va telefon ilovalari. Ularda so'zni qidiruv qatoriga yozib tez topish mumkin.
+## 6. Lug'atdan foydalanish odati
+Notanish so'zni uchratganda — izohli lug'atga, yozilishiga shubha bo'lsa — imlo lug'atiga qarang. Insho yozganda sinonimlar lug'ati so'z boyligini oshiradi.
+E: So'z ma'nosini qaysi lug'atdan bilamiz? || Izohli lug'at. || izohli lug'at
+E: So'zning to'g'ri yozilishi qaysi lug'atda? || Imlo lug'ati. || imlo lug'ati
+E: "Non, nor, nota" — alifbo tartibi qanday aniqlangan? || Birinchi harf bir xil, ikkinchi va uchinchi harfga qaraldi. || alifbo tartibi
+E: Lug'atda "yozdi" qanday beriladi? || -moq shaklida: yozmoq. || yozmoq
+E: O'zbekcha so'zning inglizchasini qaysi lug'atdan topamiz? || Tarjima lug'ati. || tarjima lug'ati
+E: Iboralar qaysi lug'atda izohlanadi? || Frazeologik lug'at. || frazeologik
+M: So'zlar tartibli joylashtirilgan va izohlangan kitob? || lug'at || darslik || roman || jurnal || Lug'at.
+M: Lug'atda so'zlar asosan qanday tartibda joylashadi? || alifbo tartibida || ma'no bo'yicha || uzunligi bo'yicha || tasodifan || Alifbo.
+M: So'z ma'nosini tushuntiruvchi lug'at? || izohli || imlo || orfoepik || tarjima || Izohli.
+M: So'zning to'g'ri yozilishini ko'rsatuvchi lug'at? || imlo || izohli || orfoepik || sinonimlar || Imlo.
+M: So'zning to'g'ri talaffuzini ko'rsatuvchi lug'at? || orfoepik || imlo || izohli || tarjima || Orfoepik.
+M: Ma'nodosh so'zlar lug'ati? || sinonimlar lug'ati || antonimlar lug'ati || imlo lug'ati || frazeologik lug'at || Sinonim.
+M: Zid ma'noli so'zlar lug'ati? || antonimlar lug'ati || sinonimlar lug'ati || orfoepik lug'at || izohli lug'at || Antonim.
+M: Iboralar izohlangan lug'at? || frazeologik || imlo || tarjima || orfoepik || Frazeologik.
+M: O'zbekcha-inglizcha lug'at qaysi turga kiradi? || tarjima || izohli || imlo || orfoepik || Ikki tilli.
+M: Lug'at tuzish bilan shug'ullanuvchi soha? || leksikografiya || fonetika || grammatika || sintaksis || Leksikografiya.
+M: Lug'atda fe'llar qaysi shaklda beriladi? || -moq shaklida || -di shaklida || -yap shaklida || buyruq shaklida || Yozmoq.
+M: Lug'atda otlar qaysi shaklda beriladi? || bosh kelishik, birlik || ko'plik || tushum kelishigi || egalik bilan || Kitob.
+M: Qaysi qator alifbo tartibida? || non, nor, nota || nota, non, nor || nor, non, nota || non, nota, nor || n-o-n, n-o-r, n-o-t.
+M: Qaysi qator alifbo tartibida? || anor, behi, olma, uzum || olma, anor, uzum, behi || uzum, olma, behi, anor || behi, anor, olma, uzum || a, b, o, u.
+M: Sahifa tepasidagi birinchi va oxirgi so'z nima deyiladi? || kolontitul || sarlavha || xatboshi || izoh || Qidirishni tezlashtiradi.
+M: Bir so'zga bag'ishlangan lug'at qismi? || lug'at maqolasi || xatboshi || sarlavha || bob || Maqola.
+M: Lug'at maqolasida so'z ma'nolari qanday beriladi? || raqamlab (1, 2, 3) || harflab || ro'yxatsiz || faqat bitta || Raqamlab.
+M: Lug'atda ko'chma ma'no qanday ko'rsatiladi? || ko'chma belgisi bilan || qizil rangda || yozilmaydi || qavssiz || Belgi.
+M: Notanish so'z ma'nosini bilish uchun qaysi lug'atga qaraymiz? || izohli || imlo || orfoepik || antonimlar || Izohli.
+M: So'z yozilishiga shubha bo'lsa qaysi lug'atga qaraymiz? || imlo || izohli || sinonimlar || frazeologik || Imlo.
+M: Insho yozganda so'z boyligini oshirishga qaysi lug'at yordam beradi? || sinonimlar || imlo || orfoepik || tarjima || Ma'nodosh.
+M: "Kitoblarimizni" so'zi lug'atda qaysi shaklda beriladi? || kitob || kitoblar || kitobimiz || kitobni || Bosh shakl.
+M: "O'qiyapti" so'zi lug'atda qaysi shaklda beriladi? || o'qimoq || o'qi || o'qidi || o'qish || -moq.
+M: Elektron lug'atda so'z qanday topiladi? || qidiruv qatoriga yozib || sahifalab varaqlab || faqat ovoz bilan || topib bo'lmaydi || Qidiruv.
+M: "O'zbek tilining izohli lug'ati" qaysi turga kiradi? || izohli || imlo || tarjima || frazeologik || Izohli.
+M: Alifbo tartibida birinchi harflar bir xil bo'lsa nimaga qaraladi? || ikkinchi harfga || oxirgi harfga || so'z uzunligiga || ma'nosiga || Ikkinchi harf.
+M: Qaysi so'z lug'atda "olma" dan oldin keladi? || anor || uzum || o'rik || shaftoli || A — O dan oldin.
+M: Qaysi so'z lug'atda "kitob" dan keyin keladi? || kuz || kabob || kalit || kelin || U — i dan keyin.
+M: Lug'at maqolasining birinchi qismi? || so'zning o'zi (qalin harfda) || misollar || ko'chma ma'no || sana || So'z.
+M: Qaysi lug'at so'zning kelib chiqishini izohlaydi? || etimologik || imlo || orfoepik || sinonimlar || Etimologik.
+O: So'zlar tartibli joylashtirilgan va izohlangan kitob nima? || lug'at || Lug'at.
+O: Lug'atda so'zlar qanday tartibda joylashadi? || alifbo; alifbo tartibida || Alifbo tartibida.
+O: So'z ma'nosini tushuntiruvchi lug'at? || izohli; izohli lug'at || Izohli lug'at.
+O: So'zning to'g'ri yozilishini ko'rsatuvchi lug'at? || imlo; imlo lug'ati || Imlo lug'ati.
+O: So'zning to'g'ri talaffuzini ko'rsatuvchi lug'at? || orfoepik; orfoepik lug'at || Orfoepik lug'at.
+O: Ma'nodosh so'zlar lug'ati? || sinonimlar; sinonimlar lug'ati || Sinonimlar lug'ati.
+O: Iboralar lug'ati qanday ataladi? || frazeologik; frazeologik lug'at || Frazeologik lug'at.
+O: Ikki tildagi so'zlarni beruvchi lug'at? || tarjima; tarjima lug'ati; ikki tilli lug'at || Tarjima lug'ati.
+O: Lug'at tuzish fani qanday ataladi? || leksikografiya || Leksikografiya.
+O: "Yozdi" fe'li lug'atda qanday beriladi? || yozmoq || Yozmoq.
+O: "Kitoblarimizni" so'zi lug'atda qanday beriladi? || kitob || Kitob.
+O: "Non, nota, nor" so'zlarini alifbo tartibida yozing (vergul bilan). || non, nor, nota || Non, nor, nota.
+O: Bir so'zga bag'ishlangan lug'at qismi? || lug'at maqolasi; maqola || Lug'at maqolasi.
+O: Lug'atda ko'p ma'noli so'z ma'nolari qanday beriladi? || raqamlab; raqam bilan; tartib raqami bilan || Raqamlab.
+O: "O'qiyapti" so'zi lug'atda qanday beriladi? || o'qimoq || O'qimoq.
+O: Notanish so'z ma'nosi qaysi lug'atdan qaraladi? || izohli; izohli lug'at || Izohli lug'at.
+O: So'zning kelib chiqishini izohlovchi lug'at? || etimologik; etimologik lug'at || Etimologik lug'at.
+O: Sahifa tepasidagi birinchi va oxirgi so'z nima deyiladi? || kolontitul || Kolontitul.
+O: Zid ma'noli so'zlar lug'ati? || antonimlar; antonimlar lug'ati || Antonimlar lug'ati.
+O: "Behi, anor, olma" so'zlarini alifbo tartibida yozing (vergul bilan). || anor, behi, olma || Anor, behi, olma.

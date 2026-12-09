@@ -1,0 +1,76 @@
+@id 47
+@goal Nutq uslublarini — so'zlashuv, rasmiy, ilmiy, publitsistik, badiiy — ularning maqsadi, qo'llanish doirasi, til xususiyatlari va janrlariga ko'ra farqlash; uslubiy xatolarni topish.
+## 1. Uslub nima?
+**Nutq uslubi** — nutq maqsadi va vaziyatiga qarab til vositalarini tanlash usuli. O'zbek tilida beshta uslub ajratiladi: **so'zlashuv, rasmiy, ilmiy, publitsistik, badiiy**.
+Uslub **kimga, nima maqsadda, qayerda** gapirilayotganiga bog'liq.
+## 2. So'zlashuv uslubi
+Kundalik muloqot, oila, do'stlar orasida. **Erkin, emotsional**, to'liqsiz gaplar, undov, yuklamalar, qisqartmalar, kichraytish-erkalash qo'shimchalari: **— Qayoqqa? — Uyga. Voy, ketdingmi-a?**
+Janrlari: suhbat, shaxsiy xat, telefon suhbati. Sheva so'zlari uchrashi mumkin.
+## 3. Rasmiy uslub
+Davlat idoralari, huquq, ish yuritish. **Aniq, qisqa, standart** iboralar (**qaror qilinsin, ma'lumot uchun, iltimos qilaman**), bir ma'noli so'zlar, hissiy bo'yoqsiz.
+Janrlari: **ariza, tushuntirish xati, ma'lumotnoma, buyruq, bayonnoma, ishonchnoma, tavsifnoma, qonun, shartnoma**.
+## 4. Ilmiy uslub
+Fan, ta'lim. **Atamalar**, aniqlik, mantiqiylik, isbot, murakkab qo'shma gaplar, **biz** shakli, majhul nisbat (**o'rganildi, aniqlandi**).
+Janrlari: **darslik, maqola, dissertatsiya, referat, annotatsiya, tezis, ma'ruza**. Ilmiy-ommabop kichik turi ham bor.
+## 5. Publitsistik va badiiy uslub
+**Publitsistik** — OAV, minbar. **Ta'sir etish va xabar berish**: dolzarb mavzu, ritorik so'roq, murojaat, chaqiriq, ijtimoiy-siyosiy leksika. Janrlari: **maqola, ocherk, reportaj, felyeton, intervyu, nutq**.
+**Badiiy** — adabiyot. **Obrazlilik, emotsionallik**: o'xshatish, sifatlash, jonlantirish, metafora; barcha uslub vositalaridan foydalanadi. Janrlari: **she'r, hikoya, roman, drama**.
+## 6. Uslubiy xatolar va esse
+**Uslubiy xato** — so'z yoki ifodani uslubga mos kelmaydigan joyda qo'llash: arizada **"Assalomu alaykum, aka!"**; esseda **"prikol", "zo'r"**.
+**Esse** — publitsistik-ilmiy uslubga yaqin: adabiy til me'yorlari, dalil, mantiq. So'zlashuv so'zlari, sheva, jargon, vulgarizm **ishlatilmaydi**; takror va kalkalardan qoching.
+E: "Qaror qilinsin" qaysi uslubga xos? || Rasmiy uslub. || rasmiy
+E: Ariza qaysi uslub janri? || Rasmiy uslub. || rasmiy
+E: "Fotosintez jarayoni o'rganildi" qaysi uslub? || Atama, majhul nisbat — ilmiy. || ilmiy
+E: Reportaj qaysi uslub janri? || Publitsistik. || publitsistik
+E: "— Qayoqqa? — Uyga." qaysi uslub? || To'liqsiz gaplar — so'zlashuv. || so'zlashuv
+E: Esseda "prikol" so'zini ishlatish? || Uslubiy xato — jargon. || uslubiy xato
+M: Nutq maqsadi va vaziyatiga qarab til vositalarini tanlash usuli? || nutq uslubi || nutq turi || matn || janr || Uslub.
+M: O'zbek tilida nechta nutq uslubi ajratiladi? || 5 || 3 || 4 || 6 || So'zlashuv, rasmiy, ilmiy, publitsistik, badiiy.
+M: Kundalik muloqot uslubi? || so'zlashuv || rasmiy || ilmiy || publitsistik || Erkin.
+M: Davlat idoralari, ish yuritish uslubi? || rasmiy || ilmiy || badiiy || so'zlashuv || Ariza.
+M: Fan va ta'lim uslubi? || ilmiy || rasmiy || badiiy || publitsistik || Atamalar.
+M: Ommaviy axborot vositalari uslubi? || publitsistik || ilmiy || rasmiy || so'zlashuv || Ta'sir va xabar.
+M: Obrazlilik va emotsionallik qaysi uslubga xos? || badiiy || rasmiy || ilmiy || so'zlashuv || Adabiyot.
+M: Qaysi janr rasmiy uslubga oid? || tushuntirish xati || ocherk || hikoya || maqola (ilmiy) || Ish yuritish.
+M: Qaysi janr ilmiy uslubga oid? || annotatsiya || felyeton || ishonchnoma || shaxsiy xat || Ilmiy.
+M: Qaysi janr publitsistik uslubga oid? || felyeton || bayonnoma || dissertatsiya || roman || OAV.
+M: Qaysi janr badiiy uslubga oid? || doston || ariza || referat || reportaj || Adabiyot.
+M: Qaysi qatorda faqat rasmiy uslub janrlari? || ariza, buyruq, bayonnoma, tavsifnoma || maqola, ocherk, reportaj || darslik, referat, tezis || she'r, hikoya, roman || Rasmiy.
+M: Qaysi qatorda faqat publitsistik janrlar? || ocherk, reportaj, intervyu, felyeton || ariza, buyruq, ma'lumotnoma || referat, annotatsiya || roman, qissa, drama || Publitsistik.
+M: Atamalar ko'p qo'llanadigan uslub? || ilmiy || so'zlashuv || badiiy || publitsistik || Termin.
+M: Standart iboralar (ma'lumot uchun, qaror qilinsin) qaysi uslubga xos? || rasmiy || badiiy || so'zlashuv || publitsistik || Qolip.
+M: To'liqsiz gaplar, undov, erkalash qo'shimchalari qaysi uslubga xos? || so'zlashuv || rasmiy || ilmiy || publitsistik || Erkin nutq.
+M: Ritorik so'roq, chaqiriq, murojaat qaysi uslubga xos? || publitsistik || rasmiy || ilmiy || so'zlashuv || Ta'sir etish.
+M: Barcha uslub vositalaridan foydalanuvchi uslub? || badiiy || rasmiy || ilmiy || publitsistik || Qahramon nutqi.
+M: Qaysi gap ilmiy uslubga xos? || Tajriba natijasida moddaning tarkibi aniqlandi. || Voy, qanday chiroyli! || Ariza yozishingizni so'rayman. || Oy kumush nurini sochdi. || Majhul, atama.
+M: Qaysi gap badiiy uslubga xos? || Tong oqarib, olam uyg'ondi. || Majlis qaror qiladi. || Moddaning zichligi o'lchandi. || Ertaga ishga chiqaman. || Jonlantirish.
+M: Qaysi gap rasmiy uslubga xos? || Menga 3 kunlik ta'til berishingizni so'rayman. || Qani, ketdik! || Shamol yig'lardi. || Atom yadrosi o'rganildi. || Ariza.
+M: Arizada "Salom, aka!" iborasi qanday xato? || uslubiy xato || imlo xatosi || punktuatsion xato || grammatik xato || Uslubga mos emas.
+M: Esse qaysi uslublarga yaqin? || publitsistik va ilmiy || so'zlashuv || rasmiy || faqat badiiy || Dalil va mantiq.
+M: Esseda qaysi so'zni ishlatish o'rinli? || shubhasiz || zo'r || prikol || koroche || Adabiy.
+M: Ilmiy uslubda muallif ko'pincha qanday shakl ishlatadi? || biz (kamtarlik) || men || sen || ular || Biz o'rgandik.
+M: Qaysi janr ilmiy-ommabop bo'lishi mumkin? || ilmiy maqola (ommaviy jurnal) || buyruq || ishonchnoma || ariza || Ilmiy-ommabop.
+M: Rasmiy uslubda so'zlar qanday bo'ladi? || aniq, bir ma'noli, hissiyotsiz || obrazli || shevaga boy || emotsional || Aniqlik.
+M: Uslub nimaga bog'liq? || kimga, nima maqsadda, qayerda gapirilishiga || faqat so'z soniga || faqat zamonga || faqat alifboga || Vaziyat.
+M: Intervyu qaysi uslub janri? || publitsistik || rasmiy || ilmiy || badiiy || OAV.
+M: Qaysi xususiyat so'zlashuv uslubiga xos emas? || standart iboralar || to'liqsiz gaplar || undovlar || emotsionallik || Rasmiyga xos.
+O: Nutq maqsadi va vaziyatiga qarab til vositalarini tanlash usuli? || nutq uslubi; uslub || Nutq uslubi.
+O: O'zbek tilida nechta nutq uslubi bor? || 5; besh; beshta || Beshta.
+O: Kundalik muloqot uslubi? || so'zlashuv; so'zlashuv uslubi || So'zlashuv.
+O: Ariza, buyruq qaysi uslub janrlari? || rasmiy; rasmiy uslub || Rasmiy.
+O: Darslik, referat qaysi uslub janrlari? || ilmiy; ilmiy uslub || Ilmiy.
+O: Ocherk, reportaj qaysi uslub janrlari? || publitsistik; publitsistik uslub || Publitsistik.
+O: She'r, roman qaysi uslub janrlari? || badiiy; badiiy uslub || Badiiy.
+O: Atamalar ko'p qo'llanadigan uslub? || ilmiy || Ilmiy.
+O: Obrazlilik qaysi uslubning asosiy belgisi? || badiiy || Badiiy.
+O: Ta'sir etish va xabar berish qaysi uslubning maqsadi? || publitsistik || Publitsistik.
+O: So'zni uslubga mos kelmaydigan joyda qo'llash qanday xato? || uslubiy; uslubiy xato || Uslubiy xato.
+O: Esseda jargon ishlatish mumkinmi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Rasmiy uslubdagi xizmat hujjatlaridan birini yozing. || ariza; buyruq; bayonnoma; ma'lumotnoma; ishonchnoma; tavsifnoma; tushuntirish xati || Ariza.
+O: Ilmiy uslub janrlaridan birini yozing. || darslik; maqola; dissertatsiya; referat; annotatsiya; tezis; ma'ruza; ilmiy maqola || Referat.
+O: Publitsistik uslub janrlaridan birini yozing. || maqola; ocherk; reportaj; felyeton; intervyu; nutq || Ocherk.
+O: To'liqsiz gaplar va undovlar ko'p qo'llanadigan uslub? || so'zlashuv || So'zlashuv.
+O: Barcha uslub vositalaridan foydalana oladigan uslub? || badiiy || Badiiy.
+O: Ilmiy uslubda ko'p qo'llanadigan fe'l nisbati (o'rganildi)? || majhul; majhul nisbat || Majhul.
+O: Kulgili, tanqidiy publitsistik janr? || felyeton || Felyeton.
+O: Kitob yoki maqolaning qisqa mazmuni qanday ataladi? || annotatsiya || Annotatsiya.

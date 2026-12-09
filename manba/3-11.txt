@@ -1,0 +1,74 @@
+@id 3-11
+@goal Son so'z turkumi, miqdor va tartib sonlar, miqdor sonlarning aniq, chama, jam, taqsim va kasr turlarini farqlash.
+## 1. Son nima?
+**Son** — narsaning **miqdorini** yoki **tartibini** bildiruvchi so'z turkumi. **Nechta? qancha? nechanchi?** so'roqlariga javob beradi: **uchta uzuk, o'n dona quti, birinchi qator**.
+Sonlar **so'z** yoki **raqam** bilan ifodalanadi: **besh — 5, beshinchi — 5-**.
+## 2. Miqdor va tartib son
+**Miqdor son** narsaning sonini bildiradi (**nechta? qancha?**): **ikki, beshta, o'n dona**.
+**Tartib son** narsaning tartibini bildiradi (**nechanchi?**): **birinchi, yigirmanchi**. U **-(i)nchi** qo'shimchasi bilan yasaladi: **ikki + nchi = ikkinchi, besh + inchi = beshinchi**.
+## 3. Miqdor sonning turlari
+**Aniq miqdor**: **uchta uzuk, o'n dona quti**.
+**Chama (taxmin)**: **-tacha, -lab, -larcha**: **beshtacha bola, o'nlab she'rlar, o'n ikki litrcha sut**.
+**Jam**: **-ov, -ala, -ovlon**: **uchalasi, beshovi, ikkovlon**.
+**Taqsim**: **-tadan**: **o'ntadan olma, ikkitadan daftar**.
+**Kasr**: **uchdan bir, yarim, chorak**.
+## 4. Sodda va murakkab son
+**Sodda son** bitta so'zdan iborat: **bir, o'n, yuz, ming**. **Murakkab son** bir nechta so'zdan tuziladi va **ajratib** yoziladi: **o'n ikki, yuz yigirma besh, ikki ming yigirma besh**.
+## 5. Esda tuting
+**Nechta?** — miqdor; **nechanchi?** — tartib. **-tacha, -lab** — chama; **-tadan** — taqsim; **-ala, -ov** — jam.
+E: "Uchinchi" qaysi son? || Tartib son (nechanchi?). || tartib
+E: "Beshtacha" qanday ma'no? || Chama (taxmin). || chama
+E: "O'ntadan" qanday ma'no? || Taqsim. || taqsim
+E: "Uchalasi" qanday ma'no? || Jam. || jam
+E: "Uchdan bir" qaysi tur? || Kasr. || kasr
+E: "O'n ikki" qanday yoziladi? || Ajratib — murakkab son. || ajratib
+M: Son nimani bildiradi? || miqdor yoki tartibni || belgini || harakatni || narsa nomini || Son.
+M: Tartib son qaysi so'roqqa javob beradi? || nechanchi? || nechta? || qanday? || kim? || Tartib.
+M: Miqdor son qaysi so'roqqa javob beradi? || nechta? || nechanchi? || qaysi? || nima qildi? || Miqdor.
+M: Qaysi so'z tartib son? || birinchi || bir || bitta || bittadan || -inchi.
+M: Qaysi so'z miqdor son? || yigirma || yigirmanchi || ikkinchi || uchinchi || Nechta?
+M: Tartib son yasovchi qo'shimcha? || -(i)nchi || -ta || -tadan || -ala || ikkinchi.
+M: Qaysi so'z to'g'ri yozilgan? || ikkinchi || ikkiinchi || ikkichi || ikkinchiy || ikki + nchi.
+M: Qaysi so'z to'g'ri yozilgan? || beshinchi || beshnchi || beshinchiy || beshchi || besh + inchi.
+M: "Beshtacha bola" da son qanday ma'noda? || chama || aniq || jam || taqsim || Taxmin.
+M: "O'nlab she'rlar" da son qanday ma'noda? || chama || taqsim || kasr || tartib || -lab.
+M: "Uchalasi keldi" da son qanday ma'noda? || jam || chama || taqsim || kasr || -ala.
+M: "Beshovi" qanday son? || jam || taqsim || chama || tartib || -ov.
+M: "Ikkitadan daftar" da son qanday ma'noda? || taqsim || jam || kasr || chama || -tadan.
+M: "Yarim" qanday son? || kasr || jam || tartib || chama || Bo'lak.
+M: "Chorak" qanday son? || kasr || taqsim || jam || tartib || To'rtdan bir.
+M: "Uchta uzuk" da son qanday ma'noda? || aniq miqdor || chama || jam || tartib || Aniq.
+M: Qaysi son chama bildiradi? || o'n ikki litrcha || o'n ikki litr || o'n ikkinchi || o'n ikkitadan || -cha.
+M: Qaysi so'z taqsim son? || beshtadan || beshta || beshinchi || beshala || -tadan.
+M: Qaysi qatorda faqat tartib sonlar bor? || birinchi, uchinchi, o'ninchi || birinchi, uchta, o'ninchi || bir, uch, o'n || birinchi, uchala, o'ninchi || -inchi.
+M: Qaysi qatorda faqat jam sonlar bor? || ikkalasi, uchovi, beshovi || ikkalasi, uchta, beshovi || ikkinchi, uchovi, beshovi || ikkitadan, uchovi, beshovi || Jam.
+M: Qaysi son murakkab? || o'n ikki || o'n || ikki || ming || Ikki so'z.
+M: Qaysi son sodda? || yuz || o'n besh || yuz yigirma || ikki ming || Bir so'z.
+M: Qaysi yozuv to'g'ri? || o'n ikki || o'nikki || o'n-ikki || o'nikkki || Ajratib.
+M: Qaysi yozuv to'g'ri? || yuz yigirma besh || yuzyigirmabesh || yuz-yigirma-besh || yuz yigirmabesh || Ajratib.
+M: "Birinchi qator" birikmasida son qaysi so'roqqa javob beradi? || nechanchi? || nechta? || qanday? || qaysi? || Tartib.
+M: Qaysi so'z son emas? || birga || birinchi || bir || bittadan || Birga — ravish.
+M: "Ikkovlon" qanday son? || jam || taqsim || kasr || tartib || -ovlon.
+M: "Uchdan bir" qanday son? || kasr || jam || taqsim || chama || Kasr.
+M: Qaysi gapda tartib son bor? || Men beshinchi sinfda o'qiyman. || Menda beshta kitob bor. || Beshovimiz bordik. || Beshtadan olma oldik. || -inchi.
+M: Qaysi gapda taqsim son bor? || Har biriga uchtadan konfet berildi. || Uchta konfet bor. || Uchinchi konfet. || Uchalasi keldi. || -tadan.
+O: Narsaning tartibini bildiruvchi son qanday ataladi? || tartib; tartib son || Tartib son.
+O: Narsaning miqdorini bildiruvchi son qanday ataladi? || miqdor; miqdor son || Miqdor son.
+O: Tartib son yasovchi qo'shimchani yozing. || -inchi; -nchi; inchi; nchi; -(i)nchi || -(i)nchi.
+O: "Ikki" ni tartib songa aylantiring. || ikkinchi || ikkinchi.
+O: "Besh" ni tartib songa aylantiring. || beshinchi || beshinchi.
+O: "Uch" ni tartib songa aylantiring. || uchinchi || uchinchi.
+O: "Yigirma" ni tartib songa aylantiring. || yigirmanchi || yigirmanchi.
+O: "Besh" ga -tacha qo'shib chama son yasang. || beshtacha || beshtacha.
+O: "O'n" ga -lab qo'shib chama son yasang. || o'nlab || o'nlab.
+O: "O'n" ga -tadan qo'shib taqsim son yasang. || o'ntadan || o'ntadan.
+O: "Uch" ga -ala va -si qo'shib jam son yasang. || uchalasi || uchalasi.
+O: "Besh" ga -ov va -i qo'shib jam son yasang. || beshovi || beshovi.
+O: "Yarim" qaysi turdagi son? || kasr; kasr son || Kasr.
+O: "O'ntadan olma" da son qanday ma'noda? || taqsim || Taqsim.
+O: "Beshtacha bola" da son qanday ma'noda? || chama; taxmin || Chama.
+O: "Uchalasi" qanday son? || jam; jam son || Jam.
+O: Bir nechta so'zdan tuzilgan son qanday ataladi? || murakkab; murakkab son || Murakkab son.
+O: Murakkab sonlar qanday yoziladi: qo'shib yoki ajratib? || ajratib || Ajratib.
+O: "12" sonini so'z bilan yozing. || o'n ikki || o'n ikki.
+O: "Nechanchi?" so'rog'iga javob bo'ladigan bitta so'z yozing. || birinchi; ikkinchi; uchinchi; to'rtinchi; beshinchi; oltinchi; yettinchi; sakkizinchi; to'qqizinchi; o'ninchi || Masalan, birinchi.

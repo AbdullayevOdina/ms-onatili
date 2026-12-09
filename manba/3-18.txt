@@ -1,0 +1,74 @@
+@id 3-18
+@goal Harf birikmalari va yangi o'zbek alifbosi: Ş, Ç, Ö, Ğ harflari, ng birikmasi va tutuq belgisining yozilishi, eski yozuvdagi so'zlarni yangi alifboga o'girishni o'rganish.
+## 1. Eski yozuvdagi harf birikmalari
+Lotin yozuviga asoslangan eski o'zbek alifbosida ba'zi tovushlar **ikki belgi** bilan yozilgan: [[o']], [[g']], [[sh]], [[ch]], ng. Masalan: [[o'g'il]], [[shahar]], [[choy]], tong.
+## 2. Yangi alifbo
+Yangi o'zbek alifbosida bu tovushlar **bitta harf** bilan yoziladi:
+[[o']] → **ö**: [[o'quvchi]] → **o'quvchi**. [[g']] → **ğ**: [[g'isht]] → **g'isht**.
+[[sh]] → **ş**: [[shahar]] → **shahar**. [[ch]] → **ç**: [[choy]] → **choy**.
+Bosh harflar: **Ö, Ğ, Ş, Ç**: [[Shahnoza]] → **Shahnoza**, [[Chorvoq]] → **Chorvoq**, [[O'zbekiston]] → **O'zbekiston**.
+## 3. ng birikmasi
+**ng** yangi alifboda ham **ikki harf** bilan yoziladi: **tong, ming, dengiz, ko'ngil**.
+**ng** bitta (burun) tovush bo'lsa, bo'g'inda bo'linmaydi: **de-ngiz, ko'-ngil**. Qo'shimcha qo'shilganda **n** va **g** alohida tovush bo'lishi mumkin: **non-ga, ilon-ga**.
+## 4. Tutuq belgisi
+Tutuq belgisi yangi alifboda ham saqlanadi va **ʼ** shaklida yoziladi: **ma'no, ta'lim, san'at, she'r**.
+## 5. O'girish tartibi
+So'zni o'qing → [[o']], [[g']], [[sh]], [[ch]] ni toping → bitta harfga almashtiring → tutuqni **ʼ** bilan yozing, **ng** ni o'zgartirmang. Masalan: [[cho'ng'ir]] → **cho'ng'ir**, [[sho'rva]] → **sho'rva**, [[chiroqcha]] → **chiroqcha**.
+## 6. Esda tuting
+Yangi alifboda **[[o']], [[g']], [[sh]], [[ch]]** yo'q — o'rniga **Ö, Ğ, Ş, Ç**. **ng** va tutuq (**ʼ**) qoladi. Platformada javobni eski yozuvda yozsangiz ham qabul qilinadi.
+E: [[shahar]] yangi alifboda? || shahar || shahar
+E: [[choy]] yangi alifboda? || choy || choy
+E: [[o'g'il]] yangi alifboda? || o'g'il || o'g'il
+E: "tong" yangi alifboda o'zgaradimi? || Yo'q: ng qoladi — tong. || tong
+E: [[ma'no]] yangi alifboda? || ma'no (tutuq saqlanadi). || ma'no
+E: [[Chorvoq]] yangi alifboda? || Chorvoq || Chorvoq
+M: Eski yozuvdagi [[sh]] yangi alifboda qaysi harf? || sh || [[ch]] || [[s]] || ç || Bitta harf.
+M: Eski yozuvdagi [[ch]] yangi alifboda qaysi harf? || ch || sh || [[c]] || ğ || Bitta harf.
+M: Eski yozuvdagi [[o']] yangi alifboda qaysi harf? || o' || [[o]] || [[u]] || g' || Bitta harf.
+M: Eski yozuvdagi [[g']] yangi alifboda qaysi harf? || g' || [[g]] || [[q]] || o' || Bitta harf.
+M: Yangi alifboda qaysi birikma ikki harf bilan qoladi? || ng || [[sh]] || [[ch]] || [[o']] || ng.
+M: Yangi alifboda tutuq belgisi qanday yoziladi? || ʼ || [[o']] || - || tutuq olib tashlanadi || ʼ.
+M: [[shahar]] yangi alifboda qanday yoziladi? || shahar || [[shahar]] || [[sahar]] || chahar || Ş.
+M: [[choy]] yangi alifboda qanday yoziladi? || choy || [[choy]] || [[coy]] || shoy || Ç.
+M: [[o'quvchi]] yangi alifboda qanday yoziladi? || o'quvchi || [[o'quvchi]] || o'quvshi || [[oquvçi]] || Ö va Ç.
+M: [[g'isht]] yangi alifboda qanday yoziladi? || g'isht || [[g'isht]] || [[gisht]] || g'icht || Ğ va Ş.
+M: [[O'zbekiston]] yangi alifboda qanday yoziladi? || O'zbekiston || [[O'zbekiston]] || [[Ozbekiston]] || [[ÖZbekiston]] || Ö.
+M: [[Shahnoza]] yangi alifboda qanday yoziladi? || Shahnoza || [[Shahnoza]] || [[Sahnoza]] || [[ŞHahnoza]] || Ş.
+M: "dengiz" yangi alifboda qanday yoziladi? || dengiz || [[denğiz]] || [[deñiz]] || [[degiz]] || ng qoladi.
+M: "ming" yangi alifboda qanday yoziladi? || ming || [[minğ]] || [[miñ]] || [[mig]] || ng qoladi.
+M: [[ma'no]] yangi alifboda qanday yoziladi? || ma'no || [[mano]] || [[ma-no]] || [[maano]] || Tutuq ʼ.
+M: [[san'at]] yangi alifboda qanday yoziladi? || san'at || [[sanat]] || [[san-at]] || [[saanat]] || Tutuq ʼ.
+M: [[sho'rva]] yangi alifboda qanday yoziladi? || sho'rva || [[sho'rva]] || [[shorva]] || cho'rva || Ş va Ö.
+M: [[cho'ng'ir]] yangi alifboda qanday yoziladi? || cho'ng'ir || [[cho'ng'ir]] || [[chongir]] || sho'ng'ir || Ç, Ö, Ğ.
+M: [[chiroqcha]] yangi alifboda qanday yoziladi? || chiroqcha || [[chiroqcha]] || [[çiroqcha]] || shiroqsha || Ikki Ç.
+M: [[Chorvoq]] yangi alifboda qanday yoziladi? || Chorvoq || [[Chorvoq]] || [[ÇHorvoq]] || Shorvoq || Ç.
+M: Qaysi so'zda yangi alifboda ş harfi bor? || [[qushcha]] || [[qizcha]] || [[kitob]] || [[tong]] || [[sh]] bor.
+M: Qaysi so'zda yangi alifboda ç harfi bor? || [[ko'cha]] || [[ko'sha]] || [[ko'za]] || [[ko'ngil]] || [[ch]] bor.
+M: Qaysi so'zda yangi alifboda ö harfi bor? || [[to'p]] || [[top]] || [[tup]] || [[tong]] || [[o']] bor.
+M: Qaysi so'zda yangi alifboda ğ harfi bor? || [[tog']] || [[tok]] || [[toq]] || [[tong]] || [[g']] bor.
+M: "dengiz" so'zi qanday bo'g'inlarga bo'linadi? || de-ngiz || den-giz || deng-iz || d-engiz || ng bo'linmaydi.
+M: "nonga" so'zi qanday bo'g'inlarga bo'linadi? || non-ga || no-nga || nong-a || n-onga || n va g alohida.
+M: Yangi alifbodagi so'zlardan qaysi biri to'g'ri? || go'sht || [[go'sht]] || [[goşt]] || [[ğoşht]] || Ğ, Ö, Ş.
+M: Yangi alifbodagi so'zlardan qaysi biri to'g'ri? || cho'ntak || [[cho'ntak]] || [[çontak]] || [[chöntak]] || Ç, Ö.
+M: Yangi alifboda nechta yangi bosh harf paydo bo'ladi (Ö, Ğ, Ş, Ç)? || 4 || 2 || 3 || 5 || Ö, Ğ, Ş, Ç.
+M: Qaysi qatorda yangi alifbo harflari to'g'ri berilgan? || Ö, Ğ, Ş, Ç || [[O']], [[G']], [[Sh]], [[Ch]] || O, G, S, C || Ö, Ğ, [[Sh]], [[Ch]] || Bitta harf.
+O: Eski yozuvdagi [[sh]] yangi alifboda qaysi harf bilan yoziladi? || sh || Ş.
+O: Eski yozuvdagi [[ch]] yangi alifboda qaysi harf bilan yoziladi? || ch || Ç.
+O: Eski yozuvdagi [[o']] yangi alifboda qaysi harf bilan yoziladi? || o' || Ö.
+O: Eski yozuvdagi [[g']] yangi alifboda qaysi harf bilan yoziladi? || g' || Ğ.
+O: Yangi alifboda o'zgarmay ikki harf bilan qoladigan birikmani yozing. || ng || ng.
+O: [[shahar]] so'zini yangi alifboda yozing. || shahar || shahar.
+O: [[choy]] so'zini yangi alifboda yozing. || choy || choy.
+O: [[o'g'il]] so'zini yangi alifboda yozing. || o'g'il || o'g'il.
+O: [[maktab o'quvchisi]] ni yangi alifboda yozing. || maktab o'quvchisi || maktab o'quvchisi.
+O: [[g'isht]] so'zini yangi alifboda yozing. || g'isht || g'isht.
+O: [[sho'rva]] so'zini yangi alifboda yozing. || sho'rva || sho'rva.
+O: [[ko'cha]] so'zini yangi alifboda yozing. || ko'cha || ko'cha.
+O: [[ma'no]] so'zini yangi alifboda yozing. || ma'no || ma'no.
+O: "tong" so'zini yangi alifboda yozing. || tong || tong.
+O: [[O'zbekiston]] so'zini yangi alifboda yozing. || O'zbekiston; o'zbekiston || O'zbekiston.
+O: [[Shahnoza]] ismini yangi alifboda yozing. || Shahnoza; shahnoza || Shahnoza.
+O: [[Chorvoq]] nomini yangi alifboda yozing. || Chorvoq; chorvoq || Chorvoq.
+O: "dengiz" so'zini bo'g'inlarga ajrating (chiziqcha bilan). || de-ngiz || de-ngiz.
+O: Tutuq belgisi yangi alifboda saqlanadimi? (ha/yo'q) || ha || Ha.
+O: [[cho'ntak]] so'zini yangi alifboda yozing. || cho'ntak || cho'ntak.

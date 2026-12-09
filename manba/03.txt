@@ -1,0 +1,84 @@
+@id 03
+@goal So'zni bo'g'inlarga ajratish, bo'g'in turlarini, urg'uning o'rni va vazifasini, qo'sh va qator undoshlarning qo'llanishini bilish.
+## 1. Bo'g'in
+Bir havo zarbi bilan aytiladigan tovush yoki tovushlar birikmasi **bo'g'in** deyiladi. Har bir bo'g'inda bitta **unli** bo'ladi: so'zda nechta unli bo'lsa, shuncha bo'g'in bor.
+Bitta unlining o'zi ham bo'g'in bo'la oladi: **o-na, a-ka, u-zum**. Undosh esa yolg'iz bo'g'in hosil qilmaydi.
+## 2. Bo'g'in turlari
+**Ochiq bo'g'in** unli bilan tugaydi: **ba-ra-ka, bo-la**. **Yopiq bo'g'in** undosh bilan tugaydi: **ish, kun, maktab**dagi **mak**, **tab**.
+Boshlanishiga ko'ra: **berkitilgan** bo'g'in undosh bilan boshlanadi (**ki-tob**), **berkitilmagan** bo'g'in unli bilan boshlanadi (**ol-ma** dagi **ol**).
+## 3. Bo'g'in ko'chirish qoidalari
+So'z satrdan satrga bo'g'inlab ko'chiriladi: **mak-tab, o'qi-tuv-chi**.
+Bitta harfni satr oxirida qoldirib ham, keyingi satrga o'tkazib ham bo'lmaydi: **a-ka** emas, **aka** butunligicha ko'chiriladi; **oila** — **oi-la** emas, ko'chirilmaydi (o-i-la bo'linsa bitta harf qoladi).
+Qisqartma so'zlar (**BMT, O'zMU**), raqam bilan birga yozilgan so'zlar (**5-sinf**), shaxs nomining bosh harflari (**A. Qodiriy**) ajratib ko'chirilmaydi.
+**ng** bitta tovushni bildiradi, shuning uchun ko'chirishda bo'linmaydi: **si-ngil, de-ngiz, ko'ng-lim**.
+## 4. Urg'u
+So'zdagi bir bo'g'inning boshqalariga nisbatan kuchliroq aytilishi **urg'u** deyiladi. O'zbek tilida urg'u odatda **oxirgi bo'g'inga** tushadi: **kitob, maktab, o'quvchi**.
+Qo'shimcha qo'shilsa, urg'u odatda qo'shimchaga ko'chadi: **kitob — kitoblar — kitoblarim**.
+Ba'zi qo'shimchalar urg'u olmaydi: **-mi, -chi, -da** (yuklama), **-dir**, kesimlik qo'shimchalari, bo'lishsizlik **-ma**: **ko'rmadim** (urg'u **ko'r** bo'g'inida).
+## 5. Urg'uning vazifasi
+Urg'u ba'zan so'z ma'nosini farqlaydi: **olma** (meva, urg'u oxirida) — **olma** (olmoq fe'lining bo'lishsiz shakli, urg'u birinchi bo'g'inda); **yangi** (sifat) — **yangi** (ravish, hozirgina).
+Bunday so'zlar yozilishi bir xil bo'lib, urg'usi bilan farqlanadi.
+Gap urg'usi (mantiqiy urg'u) gapdagi eng muhim so'zni ajratadi: **Men kecha keldim** — qaysi so'z kuchli aytilsa, shu ta'kidlanadi.
+## 6. Qo'sh undoshlar
+Bir xil undoshlarning yonma-yon kelishi **qo'sh undosh** deyiladi: **katta, ikki, achchiq, issiq, to'qqiz, yetti, sakkiz, muallim, tashakkur, xurram**.
+Qo'sh undosh so'z o'zagida bo'ladi (**katta, ikki**) yoki qo'shimcha qo'shilganda hosil bo'ladi: **qishloq+ga → qishloqqa**, **tog'+ga → toqqa**, **etak+ka → etakka**.
+Qo'sh undosh yozuvda ham ikki harf bilan yoziladi. Xato: [[kata]], [[iki]], [[achiq]].
+## 7. Qator undoshlar
+Har xil undoshlarning yonma-yon kelishi **qator undosh** deyiladi: **do'st, g'isht, bayram, Toshkent, sport, tekst, artist**.
+So'z oxirida ikki-uch undoshning qatorlashuvi ko'proq o'zlashma so'zlarda uchraydi: **tekst, kontrakt, gorizont**. Talaffuzda oxirgi undosh tushib qolsa ham yoziladi: **do'st** ([[do's]] emas), **g'isht**, **Toshkent**.
+E: "O'qituvchilar" so'zini bo'g'inlarga ajrating. || Unlilar: o', i, u, i, a — 5 ta. || o'-qi-tuv-chi-lar
+E: "Maktab" so'zidagi bo'g'inlar ochiqmi yoki yopiq? || mak (k bilan tugaydi), tab (b bilan tugaydi) — ikkalasi yopiq. || ikkalasi yopiq
+E: "Bola" so'zida urg'u qaysi bo'g'inda? || O'zbek tilida urg'u odatda oxirgi bo'g'inga tushadi: bo-LA. || la
+E: "Ko'rmadim" so'zida urg'u qayerda? || Bo'lishsizlik -ma urg'u olmaydi, urg'u undan oldingi bo'g'inga tushadi. || ko'r
+E: "Achchiq" so'zida qanday undosh bor? || ch-ch — bir xil undosh yonma-yon: qo'sh undosh. || qo'sh undosh
+E: "Do'st" so'zida qanday undosh bor? || s va t — har xil undosh yonma-yon: qator undosh. || qator undosh
+M: Bo'g'inni hosil qiluvchi tovush qaysi? || unli || undosh || jarangli undosh || sonor undosh || Har bo'g'inda bitta unli bo'ladi.
+M: "Mustaqillik" so'zi nechta bo'g'indan iborat? || 4 ta || 3 ta || 5 ta || 6 ta || mus-ta-qil-lik.
+M: "O'quvchilarimiz" so'zida nechta bo'g'in bor? || 6 ta || 5 ta || 7 ta || 4 ta || o'-quv-chi-la-ri-miz.
+M: Ochiq bo'g'in qanday tovush bilan tugaydi? || unli || undosh || jarangsiz undosh || ng || Ochiq bo'g'in unli bilan tugaydi.
+M: Qaysi so'zda barcha bo'g'inlar ochiq? || bola || maktab || ishchi || do'st || bo-la: ikkalasi unli bilan tugaydi.
+M: Qaysi so'zda barcha bo'g'inlar yopiq? || maktab || bola || ona || daryo || mak-tab: ikkalasi undosh bilan tugaydi.
+M: Qaysi so'zning birinchi bo'g'ini berkitilmagan (unli bilan boshlangan)? || olma || bola || kitob || qalam || ol-ma: unli bilan boshlangan.
+M: Qaysi so'z to'g'ri bo'g'inlarga ajratilgan? || mak-tab || ma-kt-ab || makt-ab || ma-ktab || So'z bo'g'inga unlilar bo'yicha ajratiladi: mak-tab.
+M: Qaysi so'zni satrdan satrga ko'chirib bo'lmaydi? || aka || maktab || daftar || qalam || a-ka deb bo'linsa satrda bitta harf qoladi.
+M: Qaysi birlik satrdan satrga bo'lib ko'chirilmaydi? || BMT || maktab || bolalar || o'quvchi || Qisqartmalar bo'lib ko'chirilmaydi.
+M: O'zbek tilida urg'u odatda qaysi bo'g'inga tushadi? || oxirgi || birinchi || o'rtadagi || oxiridan oldingi || Odatda oxirgi bo'g'in urg'uli.
+M: Qaysi qo'shimcha urg'u olmaydi? || -mi || -lar || -ning || -chi (kasb bildiruvchi) || -mi yuklamasi urg'u olmaydi.
+M: "Kelmadi" so'zida urg'u qaysi bo'g'inda? || kel || ma || di || urg'usiz || Bo'lishsizlik -ma urg'u olmaydi, urg'u kel bo'g'inida.
+M: Urg'u bilan ma'nosi farqlanadigan so'zni toping. || olma || kitob || daryo || maktab || olma (meva) — olma (olmoq fe'li).
+M: Qo'sh undosh qaysi so'zda bor? || katta || kitob || do'st || bayram || t-t — bir xil undosh.
+M: Qator undosh qaysi so'zda bor? || do'st || katta || ikki || issiq || s-t — har xil undoshlar.
+M: Qaysi so'z to'g'ri yozilgan? || to'qqiz || to'qiz || toqqiz || to'kkiz || To'qqiz — qo'sh q bilan.
+M: Qaysi so'z to'g'ri yozilgan? || tashakkur || tashakur || tashshakur || tashakkkur || Tashakkur — qo'sh k bilan.
+M: Qaysi so'z to'g'ri yozilgan? || muallim || mualim || muallimm || mualliym || Muallim — qo'sh l bilan.
+M: Qaysi so'z xato yozilgan? || [[achiq]] || achchiq || issiq || yetti || To'g'risi: achchiq.
+M: "Qishloq" so'ziga -ga qo'shilganda qanday yoziladi? || qishloqqa || qishloqga || qishloqg'a || qishlokka || q bilan tugagan so'zga -ga qo'shilsa -qa bo'ladi: qishloqqa.
+M: "Etak" so'ziga -ga qo'shilganda qanday yoziladi? || etakka || etakga || etagga || etakqa || k bilan tugagan so'zga -ga → -ka: etakka.
+M: Talaffuzda oxirgi undosh tushsa ham yoziladigan so'zni toping. || g'isht || g'ish || g'isd || g'ishd || G'isht — t aytilmasa ham yoziladi.
+M: "Toshkent" so'zida qanday hodisa bor? || qator undosh (nt) || qo'sh undosh || ikki unli yonma-yon || tovush orttirilishi || n-t — qator undosh.
+M: Mantiqiy urg'u nimani ajratadi? || gapdagi eng muhim so'zni || so'zdagi oxirgi bo'g'inni || qo'shimchani || bo'g'in chegarasini || Mantiqiy urg'u gapda ta'kidlanadigan so'zni ko'rsatadi.
+M: "A. Qodiriy" yozuvini qanday ko'chirish kerak? || bir satrda, ajratmasdan || A. bir satrda, Qodiriy keyingisida || Qo-diriy qilib || istalgancha || Bosh harf familiyadan ajratib ko'chirilmaydi.
+M: "Ikki" so'zida nechta bo'g'in bor? || 2 ta || 1 ta || 3 ta || 4 ta || ik-ki.
+M: Qaysi so'zda qo'sh undosh qo'shimcha qo'shilganda hosil bo'lgan? || toqqa || katta || ikki || yetti || tog'+ga → toqqa.
+M: Qaysi gap to'g'ri? || Undosh yolg'iz bo'g'in hosil qilmaydi. || Har bir bo'g'inda ikkita unli bo'ladi. || Urg'u har doim birinchi bo'g'inda. || Qo'sh undosh bitta harf bilan yoziladi. || Bo'g'in uchun unli shart.
+M: "Daryo" so'zining bo'g'inlari qaysi? || dar-yo || da-ryo || dary-o || d-ar-yo || dar-yo: 2 unli, 2 bo'g'in.
+O: "Kitobxonlar" so'zida nechta bo'g'in bor? (raqam bilan) || 4; to'rt || ki-tob-xon-lar.
+O: "Maktab" so'zini bo'g'inlarga ajrating (chiziqcha bilan). || mak-tab || Unlilar a, a.
+O: Unli bilan tugaydigan bo'g'in qanday ataladi? || ochiq; ochiq bo'g'in || bo-la.
+O: Undosh bilan tugaydigan bo'g'in qanday ataladi? || yopiq; yopiq bo'g'in || mak-tab.
+O: So'zdagi bir bo'g'inning kuchliroq aytilishi nima deyiladi? || urg'u || Urg'u.
+O: O'zbek tilida urg'u odatda qaysi bo'g'inga tushadi? || oxirgi; oxirgi bo'g'in; oxirgi bo'g'inga || kitob, maktab.
+O: Bir xil undoshlarning yonma-yon kelishi nima deyiladi? || qo'sh undosh; qo'sh undoshlar || katta, ikki.
+O: Har xil undoshlarning yonma-yon kelishi nima deyiladi? || qator undosh; qator undoshlar || do'st, Toshkent.
+O: "Kata" so'zini to'g'ri yozing. || katta || Qo'sh t bilan.
+O: "To'qiz" so'zini to'g'ri yozing. || to'qqiz || Qo'sh q bilan.
+O: "Qishloq + ga" ni to'g'ri yozing. || qishloqqa || -ga → -qa.
+O: "Tog' + ga" ni to'g'ri yozing. || toqqa || g' → q, -ga → -qa.
+O: "Ko'rmadim" so'zida urg'u qaysi bo'g'inda? (bo'g'inni yozing) || ko'r || -ma urg'u olmaydi.
+O: "Achiq" so'zini to'g'ri yozing. || achchiq || Qo'sh ch bilan.
+O: "Sakiz" so'zini to'g'ri yozing. || sakkiz || Qo'sh k bilan.
+O: "G'ish" (qurilish materiali) so'zini to'g'ri yozing. || g'isht || Oxiridagi t yoziladi.
+O: "Do's" (o'rtoq) so'zini to'g'ri yozing. || do'st || Oxiridagi t yoziladi.
+O: "Oila" so'zida nechta bo'g'in bor? (raqam bilan) || 3; uch || o-i-la.
+O: Gapdagi muhim so'zni ajratadigan urg'u qanday ataladi? || mantiqiy urg'u; mantiqiy; gap urg'usi || Mantiqiy urg'u.
+O: "Tashakur" so'zini to'g'ri yozing. || tashakkur || Qo'sh k bilan.

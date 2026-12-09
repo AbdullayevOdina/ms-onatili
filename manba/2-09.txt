@@ -1,0 +1,77 @@
+@id 2-09
+@goal Fe'lning uch zamonini — o'tgan, hozirgi va kelasi zamonni — ularning so'roqlari va qo'shimchalari orqali aniqlash, gapda zamonlarni to'g'ri qo'llash.
+## 1. Fe'l zamoni
+Fe'l harakatning **qachon** bo'lganini ko'rsatadi. Fe'lning uchta zamoni bor: **o'tgan, hozirgi, kelasi**.
+## 2. O'tgan zamon
+Harakat **so'zlanayotgan paytdan oldin** bo'lgan: **nima qildi? nima qilgan?**
+Qo'shimchalari: **-di** (o'qidi), **-gan** (o'qigan), **-ib** (o'qibdi — eshitilgan voqea).
+Misol: **Kecha yomg'ir yog'di. Bobom ko'p kitob o'qigan.**
+## 3. Hozirgi zamon
+Harakat **ayni paytda** davom etmoqda: **nima qilyapti?**
+Qo'shimchalari: **-yap** (o'qiyapti), **-moqda** (o'qimoqda — kitobiy).
+Misol: **Ukam hozir dars qilyapti. Qor yog'moqda.**
+## 4. Kelasi zamon
+Harakat **keyin** bo'ladi: **nima qiladi? nima qilmoqchi?**
+Qo'shimchalari: **-a/-y** (o'qiydi, boradi), **-moqchi** (o'qimoqchi), **-r/-ar** (borar — taxmin).
+Misol: **Ertaga sayrga boramiz. Men shifokor bo'lmoqchiman.**
+## 5. Zamonni aniqlash yo'li
+Gapda payt so'zlariga qarang: **kecha, o'tgan yili** — o'tgan; **hozir, ayni paytda** — hozirgi; **ertaga, keyin** — kelasi.
+Fe'lga so'roq bering: **nima qildi?** — o'tgan; **nima qilyapti?** — hozirgi; **nima qiladi?** — kelasi.
+## 6. Matnda zamonlar
+Hikoyada voqealar odatda **o'tgan zamonda** beriladi. Bir matnda zamonni sababsiz almashtirmang: **Kecha bog'ga bordik va olma terdik** (bordik, terdik — ikkalasi o'tgan).
+E: "Kecha yomg'ir yog'di" gapidagi fe'l qaysi zamonda? || -di, kecha — o'tgan zamon. || o'tgan
+E: "Ukam dars qilyapti" gapidagi fe'l qaysi zamonda? || -yap — hozirgi zamon. || hozirgi
+E: "Ertaga sayrga boramiz" gapidagi fe'l qaysi zamonda? || -a, ertaga — kelasi zamon. || kelasi
+E: Fe'lning nechta zamoni bor? || O'tgan, hozirgi, kelasi. || 3
+E: "Men shifokor bo'lmoqchiman" qaysi zamon? || -moqchi — kelasi zamon. || kelasi
+E: "Qor yog'moqda" qaysi zamon? || -moqda — hozirgi zamon. || hozirgi
+M: Fe'lning nechta zamoni bor? || 3 || 2 || 4 || 5 || O'tgan, hozirgi, kelasi.
+M: So'zlanayotgan paytdan oldin bo'lgan harakat qaysi zamonda? || o'tgan || hozirgi || kelasi || hech qaysi || Oldin.
+M: Ayni paytda davom etayotgan harakat qaysi zamonda? || hozirgi || o'tgan || kelasi || hech qaysi || Hozir.
+M: Keyin bo'ladigan harakat qaysi zamonda? || kelasi || o'tgan || hozirgi || hech qaysi || Keyin.
+M: O'tgan zamon qo'shimchasi? || -di || -yap || -moqchi || -moqda || O'qidi.
+M: Hozirgi zamon qo'shimchasi? || -yap || -di || -gan || -moqchi || O'qiyapti.
+M: Kelasi zamon maqsad qo'shimchasi? || -moqchi || -di || -yap || -gan || O'qimoqchi.
+M: Qaysi fe'l o'tgan zamonda? || yozdi || yozyapti || yozadi || yozmoqchi || -di.
+M: Qaysi fe'l hozirgi zamonda? || o'ynayapti || o'ynadi || o'ynaydi || o'ynagan || -yap.
+M: Qaysi fe'l kelasi zamonda? || boradi || bordi || boryapti || borgan || -a.
+M: Qaysi fe'l o'tgan zamonda? || ko'rgan || ko'ryapti || ko'radi || ko'rmoqchi || -gan.
+M: Qaysi fe'l hozirgi zamonda? || yog'moqda || yog'di || yog'adi || yog'gan || -moqda.
+M: "Kecha" so'zi bor gapda fe'l odatda qaysi zamonda? || o'tgan || hozirgi || kelasi || farqi yo'q || Kecha.
+M: "Ertaga" so'zi bor gapda fe'l odatda qaysi zamonda? || kelasi || o'tgan || hozirgi || farqi yo'q || Ertaga.
+M: "Hozir" so'zi bor gapda fe'l odatda qaysi zamonda? || hozirgi || o'tgan || kelasi || farqi yo'q || Hozir.
+M: "Nima qildi?" so'rog'iga javob beruvchi fe'l qaysi zamonda? || o'tgan || hozirgi || kelasi || buyruq || O'tgan.
+M: "Nima qilyapti?" so'rog'iga javob beruvchi fe'l qaysi zamonda? || hozirgi || o'tgan || kelasi || buyruq || Hozirgi.
+M: "Nima qiladi?" so'rog'iga javob beruvchi fe'l qaysi zamonda? || kelasi (hozirgi-kelasi) || o'tgan || hozirgi davom || buyruq || Kelasi.
+M: Qaysi gapda zamon to'g'ri qo'llangan? || Kecha bog'ga bordik. || Kecha bog'ga boramiz. || Ertaga bog'ga bordik. || Hozir bog'ga bordik. || Kecha — o'tgan.
+M: Qaysi gapda zamon noto'g'ri qo'llangan? || Ertaga kinoga bordik. || Ertaga kinoga boramiz. || Kecha kinoga bordik. || Hozir kinoga ketyapmiz. || Ertaga — kelasi.
+M: Hikoyada voqealar odatda qaysi zamonda beriladi? || o'tgan || hozirgi || kelasi || buyruq || O'tgan.
+M: "Bobom ko'p kitob o'qigan" gapidagi fe'l qaysi zamonda? || o'tgan || hozirgi || kelasi || buyruq || -gan.
+M: "Kelibdi" fe'li qaysi zamonda? || o'tgan (eshitilgan) || hozirgi || kelasi || buyruq || -ib.
+M: "Borar" fe'li qanday ma'no beradi? || kelasi zamon, taxmin || o'tgan zamon || hozirgi zamon || buyruq || -ar.
+M: "O'qi" fe'lining o'tgan zamon shakli? || o'qidi || o'qiyapti || o'qiydi || o'qimoqchi || -di.
+M: "Yoz" fe'lining hozirgi zamon shakli? || yozyapti || yozdi || yozadi || yozgan || -yap.
+M: "Kel" fe'lining kelasi zamon shakli? || keladi || keldi || kelyapti || kelgan || -a.
+M: "Kecha bog'ga bordik va olma terdik" — fe'llar qaysi zamonda? || ikkalasi o'tgan || biri o'tgan, biri kelasi || ikkalasi hozirgi || ikkalasi kelasi || Izchil.
+M: Qaysi payt so'zi kelasi zamonga xos? || keyin || kecha || o'tgan yili || hozir || Keyin.
+M: Qaysi payt so'zi o'tgan zamonga xos? || o'tgan yili || ertaga || hozir || keyingi hafta || O'tgan.
+O: Fe'lning nechta zamoni bor? || 3; uch; uchta || Uchta.
+O: O'tgan zamon qo'shimchasini yozing (-di yoki -gan). || di; -di; gan; -gan || -di.
+O: Hozirgi zamon qo'shimchasini yozing. || yap; -yap; moqda; -moqda || -yap.
+O: Kelasi zamon maqsad qo'shimchasini yozing. || moqchi; -moqchi || -moqchi.
+O: "O'qi" fe'lini o'tgan zamonda (-di) yozing. || o'qidi || O'qidi.
+O: "Yoz" fe'lini hozirgi zamonda (-yap) yozing. || yozyapti || Yozyapti.
+O: "Bor" fe'lini kelasi zamonda (-a) yozing. || boradi || Boradi.
+O: "Kel" fe'lini o'tgan zamonda (-di) yozing. || keldi || Keldi.
+O: "O'yna" fe'lini hozirgi zamonda (-yap) yozing. || o'ynayapti || O'ynayapti.
+O: "Kecha yomg'ir yog'di" gapidagi fe'l qaysi zamonda? || o'tgan; o'tgan zamon || O'tgan.
+O: "Ukam dars qilyapti" gapidagi fe'l qaysi zamonda? || hozirgi; hozirgi zamon || Hozirgi.
+O: "Ertaga sayrga boramiz" gapidagi fe'l qaysi zamonda? || kelasi; kelasi zamon || Kelasi.
+O: "Ertaga" so'zi qaysi zamonga ishora qiladi? || kelasi || Kelasi.
+O: "Kecha" so'zi qaysi zamonga ishora qiladi? || o'tgan || O'tgan.
+O: Hikoya odatda qaysi zamonda yoziladi? || o'tgan; o'tgan zamon || O'tgan.
+O: "Ertaga kinoga bordik" gapini to'g'rilab yozing. || Ertaga kinoga boramiz.; Ertaga kinoga boramiz; ertaga kinoga boramiz || Ertaga kinoga boramiz.
+O: "Nima qilyapti?" so'rog'i qaysi zamonga xos? || hozirgi; hozirgi zamon || Hozirgi.
+O: "Nima qildi?" so'rog'i qaysi zamonga xos? || o'tgan; o'tgan zamon || O'tgan.
+O: "O'qi" fe'lini -moqchi bilan kelasi zamonda, I shaxs birlikda yozing. || o'qimoqchiman || O'qimoqchiman.
+O: "Qor yog'moqda" gapidagi fe'l qaysi zamonda? || hozirgi; hozirgi zamon || Hozirgi.

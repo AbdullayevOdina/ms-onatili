@@ -1,0 +1,75 @@
+@id 3-08
+@goal Sifat darajalari: oddiy, qiyosiy (-roq), orttirma (eng, juda, qip-qizil) va ozaytirma (-ish, -imtir) darajalarini farqlash hamda ularning imlosini o'rganish.
+## 1. Sifat darajasi nima?
+Bir xil belgi narsalarda turlicha — ko'p yoki oz bo'lishi mumkin. Belgining **ortiq yoki kamligini** bildiruvchi shakllar **sifat darajalari** deyiladi.
+## 2. Oddiy daraja
+Belgi **odatdagi me'yorda**: **baland tog', shirin olma, oq qog'oz**. Oddiy daraja uchun maxsus qo'shimcha yo'q. Boshqa darajalar shundan hosil bo'ladi.
+## 3. Qiyosiy daraja
+Belgini **boshqa narsa bilan solishtirib** ko'rsatadi. **-roq** qo'shimchasi bilan hosil bo'ladi: **balandroq, shirinroq, arzonroq**.
+Ko'pincha **-dan**, **ko'ra, qaraganda, nisbatan** so'zlari bilan keladi: **Po'lat temirdan qattiqroq. Karim menga qaraganda sabrliroq.**
+## 4. Orttirma daraja
+Belgining **me'yordan ortiq** ekanini bildiradi.
+**So'z bilan**: **eng, juda, g'oyat, o'ta, nihoyatda**: **eng baland, juda chiroyli, g'oyat go'zal**. Bu so'zlar sifatdan **alohida** yoziladi.
+**Birinchi bo'g'inni takrorlash bilan**: **qip-qizil, yam-yashil, sap-sariq, ko'm-ko'k, qop-qora, yap-yangi** — **chiziqcha** bilan yoziladi. **Oppoq** esa **qo'shib** yoziladi.
+## 5. Ozaytirma daraja
+Belgining **me'yordan kam** ekanini bildiradi.
+**-ish**: **oqish, ko'kish, qizg'ish, sarg'ish**. **-imtir/-mtir**: **ko'kimtir, qoramtir, sarg'imtir**. **-gina/-kina/-qina**: **kichkinagina, yengilgina**. **Och** so'zi: **och sariq, och yashil**.
+Imlo: **qizil + ish = qizg'ish**, **sariq + ish = sarg'ish** (so'z o'zgaradi).
+## 6. Esda tuting
+**-roq** — solishtirish; **eng, juda, qip-** — ortiqlik; **-ish, -imtir** — kamlik.
+E: "Balandroq" qaysi darajada? || Qiyosiy (-roq). || qiyosiy
+E: "Eng baland" qaysi darajada? || Orttirma. || orttirma
+E: "Ko'kish" qaysi darajada? || Ozaytirma (-ish). || ozaytirma
+E: "Qizil" ni orttirma darajaga qo'ying. || qip-qizil || qip-qizil
+E: "Sariq" + -ish qanday yoziladi? || sarg'ish || sarg'ish
+E: "Oq" ning orttirma darajasi qanday yoziladi? || oppoq (qo'shib). || oppoq
+M: Sifat darajasi nimani bildiradi? || belgining ortiq-kamligini || narsaning sonini || harakat vaqtini || so'z turkumini || Daraja.
+M: Qiyosiy daraja qo'shimchasi? || -roq || -ish || -imtir || -li || Solishtirish.
+M: "Shirinroq" qaysi darajada? || qiyosiy || oddiy || orttirma || ozaytirma || -roq.
+M: "Juda shirin" qaysi darajada? || orttirma || qiyosiy || oddiy || ozaytirma || juda.
+M: "Oqish" qaysi darajada? || ozaytirma || qiyosiy || orttirma || oddiy || -ish.
+M: "Shirin olma" birikmasidagi sifat qaysi darajada? || oddiy || qiyosiy || orttirma || ozaytirma || Me'yorda.
+M: "Qip-qizil" qaysi darajada? || orttirma || ozaytirma || qiyosiy || oddiy || Takror.
+M: "Ko'kimtir" qaysi darajada? || ozaytirma || orttirma || qiyosiy || oddiy || -imtir.
+M: Qaysi so'z orttirma darajada? || g'oyat go'zal || go'zalroq || go'zal || go'zalgina || g'oyat.
+M: Qaysi so'z ozaytirma darajada? || sarg'ish || sap-sariq || sariqroq || eng sariq || -ish.
+M: Qaysi so'z qiyosiy darajada? || arzonroq || eng arzon || juda arzon || arzon || -roq.
+M: Qaysi so'z to'g'ri yozilgan? || qip-qizil || qipqizil || qip qizil || qib-qizil || Chiziqcha.
+M: Qaysi so'z to'g'ri yozilgan? || yam-yashil || yamyashil || yap-yashil || yam yashil || Chiziqcha.
+M: Qaysi so'z to'g'ri yozilgan? || oppoq || op-poq || op-oq || opoq || Qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || ko'm-ko'k || ko'mko'k || ko'p-ko'k || kom-ko'k || Chiziqcha.
+M: Qaysi so'z to'g'ri yozilgan? || qizg'ish || qizilish || qizilg'ish || qizgish || qizil + ish.
+M: Qaysi so'z to'g'ri yozilgan? || sarg'ish || sariqish || sarg'iqish || sarqish || sariq + ish.
+M: Qaysi birikma to'g'ri yozilgan? || eng baland || engbaland || eng-baland || en baland || Alohida.
+M: Qaysi gapda qiyosiy daraja bor? || Po'lat temirdan qattiqroq. || Po'lat juda qattiq. || Po'lat qattiq. || Po'lat qop-qattiq. || -roq.
+M: Qaysi gapda orttirma daraja bor? || Bu eng yaxshi kitob. || Bu yaxshiroq kitob. || Bu yaxshi kitob. || Bu kitob. || eng.
+M: Qaysi gapda ozaytirma daraja bor? || Osmon ko'kimtir edi. || Osmon ko'm-ko'k edi. || Osmon ko'k edi. || Osmon eng ko'k edi. || -imtir.
+M: Qiyosiy daraja ko'pincha qaysi so'z bilan keladi? || qaraganda || eng || juda || och || Solishtirish.
+M: Orttirma daraja hosil qilmaydigan so'z? || och || juda || eng || g'oyat || Och — ozaytirma.
+M: "Och sariq" qaysi darajada? || ozaytirma || orttirma || qiyosiy || oddiy || och.
+M: "Nihoyatda chiroyli" qaysi darajada? || orttirma || qiyosiy || oddiy || ozaytirma || nihoyatda.
+M: "Qoramtir" qaysi darajada? || ozaytirma || orttirma || qiyosiy || oddiy || -mtir.
+M: "Qop-qora" qaysi darajada? || orttirma || ozaytirma || qiyosiy || oddiy || Takror.
+M: Qaysi qatorda faqat orttirma daraja bor? || eng katta, juda katta, g'oyat katta || eng katta, kattaroq, juda katta || kattagina, juda katta, eng katta || katta, juda katta, eng katta || Hammasi ortiqlik.
+M: Qaysi qatorda faqat ozaytirma daraja bor? || oqish, ko'kish, qoramtir || oqish, oppoq, qoramtir || oqroq, ko'kish, qoramtir || oq, ko'kish, qoramtir || Hammasi kamlik.
+M: Boshqa darajalar qaysi darajadan hosil qilinadi? || oddiy || qiyosiy || orttirma || ozaytirma || Asos.
+O: Belgini solishtirib ko'rsatuvchi daraja qanday ataladi? || qiyosiy; qiyosiy daraja || Qiyosiy.
+O: Qiyosiy daraja qo'shimchasini yozing. || -roq; roq || -roq.
+O: "Baland" ni qiyosiy darajaga qo'ying. || balandroq || balandroq.
+O: "Shirin" ni qiyosiy darajaga qo'ying. || shirinroq || shirinroq.
+O: "Qizil" ni takror bilan orttirma darajaga qo'ying. || qip-qizil || qip-qizil.
+O: "Yashil" ni takror bilan orttirma darajaga qo'ying. || yam-yashil || yam-yashil.
+O: "Sariq" ni takror bilan orttirma darajaga qo'ying. || sap-sariq || sap-sariq.
+O: "Oq" ni orttirma darajaga qo'ying (bir so'z). || oppoq || oppoq.
+O: "Ko'k" ni takror bilan orttirma darajaga qo'ying. || ko'm-ko'k || ko'm-ko'k.
+O: "Qora" ni takror bilan orttirma darajaga qo'ying. || qop-qora || qop-qora.
+O: "Oq" ga -ish qo'shib ozaytirma darajani yozing. || oqish || oqish.
+O: "Ko'k" ga -ish qo'shib ozaytirma darajani yozing. || ko'kish || ko'kish.
+O: "Qizil" ga -ish qo'shib ozaytirma darajani yozing. || qizg'ish || qizg'ish.
+O: "Sariq" ga -ish qo'shib ozaytirma darajani yozing. || sarg'ish || sarg'ish.
+O: "Qora" ga -mtir qo'shib ozaytirma darajani yozing. || qoramtir || qoramtir.
+O: "Ko'k" ga -imtir qo'shib ozaytirma darajani yozing. || ko'kimtir || ko'kimtir.
+O: "Eng baland" qaysi darajada? || orttirma; orttirma daraja || Orttirma.
+O: "Oqish" qaysi darajada? || ozaytirma; ozaytirma daraja || Ozaytirma.
+O: Belgi me'yorda bo'lgan daraja qanday ataladi? || oddiy; oddiy daraja || Oddiy.
+O: "Yangi" ni takror bilan orttirma darajaga qo'ying. || yap-yangi || yap-yangi.

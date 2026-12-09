@@ -1,0 +1,70 @@
+@id 4-44
+@goal Nazar Eshonqulning “Maymun yetaklagan odam” hikoyasi: hikoyachi va keksa rassom obrazlari, suratlar ramzi, e'tiqod va tanazzul mavzusi, yakunning ma'nosini o'rganish.
+## 1. Asar haqida
+**“Maymun yetaklagan odam”** — zamonaviy o'zbek yozuvchisi **Nazar Eshonqul**ning **falsafiy-ramziy hikoyasi**. Hikoya **birinchi shaxs**da — kitoblar bilan ishlaydigan, tarjimon yozuvchi yigit tilidan beriladi. Voqea “**uch yillar oldin**” bo'lgan: u ijaraga ko'chib kelgan ko'chadagi qo'shni **keksa rassom** haqida hikoya qiladi.
+Asar **retrospektiv** tarzda, hikoyachi xotiralari asosida qurilgan. Unda tashqi voqeadan ko'ra **ichki kechinma, ramz va falsafiy o'y** muhim.
+## 2. Keksa rassom
+Chol egnida **ellikinchi yillar andozasidagi kitel**, yuzi “**badjahl ma'budlarning haykali**”ga o'xshaydi; odamlarga **adovat va kibr** bilan qaraydi. Hovlisi keng, lekin **chirkin, shilta hid** bilan to'la.
+Yigirmanchi yillarda u **komsomol** bo'lgan, **bosmachilarga qarshi** kurashgan; o'ttizinchi yillarda **mas'ul vazifalar**da ishlagan, keyin nafaqaga chiqib, uyga qamalib olgan. Xotini ellikinchi yillar oxirida o'lgan. Yolg'iz o'g'li — **qimorboz**, avval **kissavur**, **qotillik** qilib qamalgan; otasidan pul so'rab, uni **ikki marta urgan**. Cholga **uy bekasi** (beva ayol) va mahalla ovqat kiritib turadi.
+## 3. Suratlar ramzi
+Ayvonda qirqqa yaqin surat **yillar tartibida** terilgan (1957, 1947, 1937, 1928, 1926...). Eng birinchisi — **1921-yil**: quyuq **o'rmondan maymunni yetaklab chiqayotgan barvasta yigit**; ko'zlarida **ishonch va qat'iyat**, maymun bo'ynidagi **kishan** tarang. Bu — yoshlik, e'tiqod, “yangi hayot” ishtiyoqi ramzi.
+Keyingi suratlarga **mavhumlik** kiradi, ranglarni **qora rang** egallaydi; o'ttizinchi yillardagi suratlar butkul qora. Huvillagan qishloqlar, qabristonlar, murda ortilgan aravalar, **panjarali kameralar**, **niqob kiygan odamlar**, quzg'unlar tasvirlangan. Ular hikoyachiga “**umid qo'shinlari tashlab ketgan umrning tashlandiq qarorgohlari**”dek tuyuladi.
+## 4. Suhbat va yakun
+Chol: “**Biz tushunarsiz yashadik**”; yaxshilik va yomonlikni **hech farqlab bo'lmaydi**, deydi. Misol: **yigirma yetti yil** amalda o'tirgan do'sti odamlarni ayab, rejani qog'ozda “bajargan”; o'rniga kelgan boshliq buyruqni kuch bilan bajarib, odamlarni xarob qilgan. **E'tiqod** so'zini chol **qirq yildan beri** ishlatmaydi: ishongan narsasi **puch, yolg'on** chiqqan.
+Bahorda chol **vafot etadi**. Hikoyachi uning **so'nggi suratini** topadi: o'sha o'rmon, lekin endi **maymun umidsiz, munkaygan cholni o'rmon sari yetaklab ketmoqda**. Bu — **rollarning almashuvi**: inson o'zi bo'ysundirmoqchi bo'lgan kuchning quliga aylangan.
+Hikoyachiga cholning uyini olishni taklif qilishadi; u chirkin hidni eslab rad etadi: “**Hozircha uysiz yashab turaman.**” G'oyasi: **soxta e'tiqod** va **mustabid tuzum**ga xizmat qilgan umr — **ma'naviy tanazzul**; hikoyachi bu “meros”dan voz kechadi.
+E: Hikoya muallifi? || Nazar Eshonqul. || Nazar Eshonqul
+E: Cholning birinchi surati qachon chizilgan? || 1921-yilda. || 1921
+E: Birinchi suratda kim kimni yetaklaydi? || Yigit maymunni o'rmondan yetaklab chiqadi. || Yigit — maymunni
+E: Oxirgi suratda-chi? || Maymun munkaygan cholni o'rmon sari yetaklaydi. || Maymun — cholni
+E: Hikoyachi oxirida nima deydi? || “Hozircha uysiz yashab turaman.” || Uyni olmaydi
+M: “Maymun yetaklagan odam” hikoyasining muallifi kim? || Nazar Eshonqul || Abdulla Qahhor || O'tkir Hoshimov || Erkin A'zam || Muallif — Nazar Eshonqul.
+M: Hikoya kimning tilidan beriladi? || ijarada yashovchi yozuvchi-tarjimon yigitning || keksa rassomning || uy bekasining || rassomning o'g'lining || Birinchi shaxsdagi hikoyachi — kitoblar bilan ishlaydigan yigit.
+M: Voqea qachon bo'lgan? || uch yillar oldin || o'ttiz yil oldin || kecha || urush yillarida || “Bu voqea uch yillar oldin bo'lgan edi.”
+M: Chol yuzining o'xshatilishi qaysi? || badjahl ma'budlarning haykaliga || farishtaga || bolaga || qushga || Yuzi badjahl ma'budlarning haykaliga o'xshab ketardi.
+M: Chol egnida qanday kiyim bor edi? || ellikinchi yillar andozasidagi kitel || to'n || frak || harbiy shinel || Ellikinchi yillar andozasida tikilgan kitel.
+M: Chol yigirmanchi yillarda kim bo'lgan? || komsomol, bosmachilarga qarshi kurashchi || ruhoniy || savdogar || dehqon || U komsomol bo'lgan, bosmachilarga qarshi kurashgan.
+M: Cholning o'g'li qanday odam? || qimorboz, sobiq kissavur va qotil || taniqli rassom || shifokor || olim || Qimorboz, avval kissavur, qotillik uchun qamalgan.
+M: O'g'li otasiga nima qiladi? || pul so'rab uni uradi || unga qaraydi || suratlarini sotadi || uni boshqa shaharga olib ketadi || Pul topib bermasa, g'ovg'a ko'taradi, ikki marta urgan.
+M: Cholning hovlisi qanday hid bilan tavsiflanadi? || chirkin va shilta hid || gul hidi || non hidi || bo'yoq hidi || Hovlidan chirkin va badbo'y hid kelardi.
+M: Chol suratlari ayvonda qanday terilgan? || yillar tartibida || rangiga qarab || tasodifan || kattaligiga qarab || 1957, 1947, 1937, 1928, 1926 va hokazo tartibda.
+M: Ayvonda nechtaga yaqin surat bor edi? || qirqqa yaqin || o'ntacha || yuzta || besh yuzta || Bor-yo'g'i qirqqa yaqin surat va eskiz.
+M: Cholning birinchi surati qaysi yilda chizilgan? || 1921 || 1937 || 1957 || 1947 || Oxirgi burchakdagi suratda 1921 sanasi.
+M: Birinchi suratda nima tasvirlangan? || o'rmondan maymunni yetaklab chiqayotgan yigit || ovchilar || qishloq to'yi || shahar ko'chasi || Quyuq o'rmondan maymunni yetaklab chiqayotgan barvasta yigit.
+M: Birinchi suratdagi yigitning ko'zlarida nima bor? || ishonch va qat'iyat || qo'rquv || g'am || g'azab || Ko'zlari tiyrak va ishonch bilan porlab turar edi.
+M: Keyingi yillardagi suratlarda qaysi rang ustunlik qiladi? || qora || qizil || yashil || oq || Boshqa ranglar o'rnini qora ranglar egallaydi.
+M: Keyingi suratlarda nimalar tasvirlangan? || huvillagan qishloqlar, kameralar, niqobli odamlar || bahor bog'lari || bolalar o'yini || dengiz manzarasi || Qabriston, murdalar ortilgan aravalar, panjarali kameralar va boshqalar.
+M: Hikoyachi suratlarni nimaga o'xshatadi? || umid qo'shinlari tashlab ketgan umrning tashlandiq qarorgohlariga || bahor bog'iga || bayram dasturxoniga || muzey zaliga || Ular tashlandiq qarorgohlarga o'xshab tuyuldi.
+M: Chol “Biz ... yashadik” deydi. Qaysi so'z tushirib qoldirilgan? || tushunarsiz || baxtli || halol || boy || “Ha, to'g'ri, biz tushunarsiz yashadik.”
+M: Chol yaxshilik va yomonlik haqida qanday xulosaga kelgan? || ularni hech farqlab bo'lmaydi || yaxshilik doim yengadi || yomonlik yo'q || ular bir xil emas || Yaxshilik kimgadir yomonlik, yomonlik kimgadir yaxshilik.
+M: Cholning do'sti amal kursisida necha yil o'tirgan? || yigirma yetti || o'n || qirq || besh || Yigirma yetti yil amal kursisini hech kimga bermagan.
+M: Do'sti odamlarni qanday “himoya qilgan”? || reja bajarildi deb qog'ozga qo'l qo'yib || ish haqini oshirib || zavodni yopib || ishchilarni bo'shatib || Hamma ish bajarildi deb qog'ozga qo'l qo'yib beravergan.
+M: Chol “e'tiqod” so'zini necha yildan beri ishlatmaydi? || qirq yildan oshiq || ikki yil || o'n yil || hech qachon ishlatmagan || “Bu so'zni ishlatmay qo'yganimga qirq yildan oshib ketdi.”
+M: Chol bilan suhbatdan keyin hikoyachi nima qiladi? || ko'nglini ko'tarish uchun quvnoq hikoyalar o'qiydi || rassomlikni boshlaydi || cholga ko'chib o'tadi || o'g'lini qidiradi || Uzoq vaqt faqat quvnoq hikoyalar o'qib yurdi.
+M: Hikoyachi o'sha paytda kimning hikoyalarini tarjima qilayotgan edi? || Onettining || Chexovning || Kafkaning || Xemingueyning || Onettining hikoyalarini tarjima qilayotgandi.
+M: Chol qachon vafot etadi? || bahor boshida || qish o'rtasida || yozda || kuzda || Bahor boshida, hikoyachi qaytishidan uch kun oldin.
+M: Cholning so'nggi suratida nima tasvirlangan? || maymun munkaygan cholni o'rmon sari yetaklab ketmoqda || yigit maymunni yetaklamoqda || cholning portreti || bo'sh o'rmon || Maymun umidsiz cholni o'rmon sari yetaklab ketardi.
+M: Birinchi va so'nggi suratlar qiyosi nimani anglatadi? || inson o'zi bo'ysundirmoqchi bo'lgan kuchning quliga aylanganini || rassomning mahorati oshganini || maymunning o'sganini || o'rmon yo'qolganini || Rollar almashgan: yetaklovchi endi yetaklanuvchi.
+M: Hikoyachi cholning uyini olishga qanday javob beradi? || “Hozircha uysiz yashab turaman” deb rad etadi || darhol rozi bo'ladi || pul so'raydi || o'g'liga berishni so'raydi || U chirkin hidni eslab rad etadi.
+M: Hikoyada qanday ruh ustun? || falsafiy-ramziy, mahzun || hajviy || sarguzasht || ishqiy || Asar ramz va falsafiy o'yga qurilgan.
+M: Hikoyaning asosiy g'oyasi qaysi? || soxta e'tiqod va zulmga xizmat qilgan umr ma'naviy tanazzulga olib keladi || rassomlik foydasiz || pul eng muhim || qarilik baxt || Puch e'tiqodga bag'ishlangan umr fojiasi.
+O: Hikoya muallifining ismi va familiyasini yozing. || Nazar Eshonqul; Eshonqul || Nazar Eshonqul.
+O: Cholning kasbini yozing. || rassom || Rassom.
+O: Birinchi surat qaysi yilda chizilgan? || 1921 || 1921.
+O: Birinchi suratda yigit qaysi hayvonni yetaklaydi? || maymun; maymunni || Maymunni.
+O: Birinchi suratda yigit maymunni qayerdan olib chiqmoqda? || o'rmon; o'rmondan || O'rmondan.
+O: Maymunning bo'yniga nima solingan? || kishan; zanjir || Kishan.
+O: Keyingi suratlarda qaysi rang ustunlik qiladi? || qora || Qora.
+O: Chol egnidagi kiyim nomini yozing. || kitel || Kitel.
+O: Chol yoshligida qaysi tashkilot a'zosi bo'lgan? || komsomol || Komsomol.
+O: Chol yoshligida kimlarga qarshi kurashgan? || bosmachilar; bosmachilarga || Bosmachilarga.
+O: Cholning o'g'li qanday odam edi? (bitta so'z) || qimorboz; kissavur; qotil || Qimorboz.
+O: Cholning do'sti amalda necha yil o'tirgan? (raqamda) || 27; yigirma yetti || 27.
+O: Chol qaysi so'zni qirq yildan beri ishlatmaydi? || e'tiqod || E'tiqod.
+O: Chol “biz qanday yashadik” deydi? (bitta so'z) || tushunarsiz || Tushunarsiz.
+O: Cholga ovqat kiritib turgan ayol kim? (ikki so'z) || uy bekasi; beva ayol || Uy bekasi.
+O: Hikoyachi kimning hikoyalarini tarjima qilayotgan edi? || Onetti; Onettining || Onetti.
+O: Chol yilning qaysi faslida vafot etadi? || bahor; bahorda || Bahor.
+O: So'nggi suratda kim kimni yetaklab ketmoqda? (ikki so'z) || maymun cholni; maymun odamni || Maymun cholni.
+O: Hikoyachi cholning uyini oladimi? (ha/yo'q) || yo'q || Yo'q.
+O: Hikoyaning yakuniy gapidagi kalit so'z: “Hozircha ... yashab turaman.” || uysiz || Uysiz.

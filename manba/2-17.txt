@@ -1,0 +1,73 @@
+@id 2-17
+@goal Joy nomlari (shahar, qishloq, daryo, tog', ko'cha, mahalla, davlat) va ular tarkibidagi turdosh so'zlarning imlosini, qo'shma joy nomlarining qo'shib va ajratib yozilishini o'rganish.
+## 1. Joy nomlari
+Joy nomlari — **atoqli ot**lar, **bosh harf** bilan yoziladi: **O'zbekiston, Toshkent, Farg'ona, Zarafshon, Chimyon**.
+Joy nomlarini o'rganuvchi fan — **toponimika**, joy nomlari — **toponimlar**.
+## 2. Turdosh so'z bilan kelgan nomlar
+Joy nomidan keyingi turdosh so'z (**shahar, viloyat, tuman, daryo, ko'l, tog', ko'cha, mahalla**) **kichik harf** bilan yoziladi: **Samarqand shahri, Farg'ona viloyati, Chirchiq daryosi, Navoiy ko'chasi, Bodomzor mahallasi**.
+## 3. Qo'shib yoziladigan joy nomlari
+Ikki so'zdan tuzilib, bitta nom bo'lib qolgan joy nomlari **qo'shib** yoziladi: **Amudaryo, Sirdaryo, Toshkent, Yangiyo'l, Oqtepa, Qizilqum, Mirzacho'l, Beshariq, Oqqo'rg'on**.
+**-obod, -tepa, -qo'rg'on, -kent** qismli nomlar ham qo'shib: **Kattaqo'rg'on, Yangiobod, Toshkent**.
+## 4. Ajratib va chiziqcha bilan yoziladigan nomlar
+Har bir qismi alohida bosh harf bilan yoziladigan nomlar: **Buyuk Britaniya, Janubiy Afrika, O'rta Osiyo, Shimoliy Amerika**.
+Ikki qismli ba'zi chet nomlar chiziqcha bilan: **Nyu-York, Rio-de-Janeyro, San-Fransisko**.
+## 5. Ko'cha va maydon nomlari
+Ko'cha, maydon, bog' nomlarida atoqli qism bosh harf bilan: **Amir Temur ko'chasi, Mustaqillik maydoni, Alisher Navoiy nomidagi bog'**.
+## 6. Esda tuting
+Davlat nomlari bosh harf bilan: **O'zbekiston Respublikasi, Qozog'iston, Turkiya**. **Respublika, davlat** so'zlari rasmiy nomda bosh harf bilan yozilishi mumkin: **O'zbekiston Respublikasi**.
+E: "Samarqand shahri" qanday yoziladi? || Nom — bosh harf, "shahri" — kichik harf. || Samarqand shahri
+E: "Amu + daryo" qanday yoziladi? || Qo'shib: Amudaryo. || Amudaryo
+E: "Nyu-York" qanday yoziladi? || Chiziqcha bilan. || Nyu-York
+E: "O'rta Osiyo" qanday yoziladi? || Ajratib, har biri bosh harf bilan. || O'rta Osiyo
+E: Joy nomlari qanday ataladi? || Toponimlar. || toponim
+E: "Navoiy ko'chasi" qanday yoziladi? || Atoqli qism bosh harf, "ko'chasi" kichik. || Navoiy ko'chasi
+M: Joy nomlari qanday harf bilan yoziladi? || bosh harf || kichik harf || qo'shtirnoqda || faqat katta harflar bilan || Atoqli ot.
+M: Joy nomlarini o'rganuvchi fan? || toponimika || fonetika || leksikologiya || sintaksis || Toponimika.
+M: Qaysi yozuv to'g'ri? || Samarqand shahri || Samarqand Shahri || samarqand shahri || Samarqand-shahri || Turdosh so'z kichik.
+M: Qaysi yozuv to'g'ri? || Farg'ona viloyati || Farg'ona Viloyati || farg'ona viloyati || Farg'ona-viloyati || Viloyat — kichik.
+M: Qaysi yozuv to'g'ri? || Chirchiq daryosi || Chirchiq Daryosi || chirchiq daryosi || Chirchiqdaryosi || Daryo — kichik.
+M: Qaysi yozuv to'g'ri? || Amudaryo || Amu daryo || Amu-daryo || amudaryo || Qo'shib.
+M: Qaysi yozuv to'g'ri? || Sirdaryo || Sir daryo || Sir-daryo || sirdaryo || Qo'shib.
+M: Qaysi yozuv to'g'ri? || Yangiyo'l || Yangi yo'l (shahar) || Yangi-yo'l || yangiyo'l || Qo'shib.
+M: Qaysi yozuv to'g'ri? || Qizilqum || Qizil qum || Qizil-qum || qizilqum || Qo'shib.
+M: Qaysi yozuv to'g'ri? || Kattaqo'rg'on || Katta qo'rg'on || Katta-qo'rg'on || kattaqo'rg'on || Qo'shib.
+M: Qaysi yozuv to'g'ri? || O'rta Osiyo || O'rta osiyo || o'rta Osiyo || O'rtaosiyo || Ikkalasi bosh harf.
+M: Qaysi yozuv to'g'ri? || Buyuk Britaniya || Buyuk britaniya || buyuk Britaniya || Buyukbritaniya || Ikkalasi bosh harf.
+M: Qaysi yozuv to'g'ri? || Nyu-York || Nyu York || NyuYork || nyu-york || Chiziqcha.
+M: Qaysi yozuv to'g'ri? || San-Fransisko || San Fransisko || SanFransisko || san-fransisko || Chiziqcha.
+M: Qaysi yozuv to'g'ri? || Amir Temur ko'chasi || Amir temur ko'chasi || Amir Temur Ko'chasi || amir Temur ko'chasi || Atoqli qism bosh harf.
+M: Qaysi yozuv to'g'ri? || Mustaqillik maydoni || Mustaqillik Maydoni || mustaqillik maydoni || Mustaqillik-maydoni || Maydon — kichik.
+M: Qaysi yozuv to'g'ri? || Bodomzor mahallasi || Bodomzor Mahallasi || bodomzor mahallasi || Bodom zor mahallasi || Mahalla — kichik.
+M: Qaysi yozuv to'g'ri? || O'zbekiston Respublikasi || O'zbekiston respublikasi || o'zbekiston Respublikasi || O'zbekistonrespublikasi || Rasmiy nom.
+M: Qaysi yozuv to'g'ri? || Mirzacho'l || Mirza cho'l || Mirza-cho'l || mirzacho'l || Qo'shib.
+M: Qaysi qatorda faqat joy nomlari? || Buxoro, Xiva, Termiz || Aziz, Lola, Karim || Olapar, Momiq || "Shum bola", "Gulxan" || Toponimlar.
+M: Qaysi so'z toponim emas? || Navro'z || Navoiy (shahar) || Nukus || Namangan || Bayram.
+M: Qaysi yozuvda xato bor? || toshkent shahri || Toshkent shahri || Termiz shahri || Xiva shahri || Toshkent — bosh harf.
+M: Qaysi yozuvda xato bor? || Zarafshon Daryosi || Zarafshon daryosi || Sirdaryo || Amudaryo || Daryosi — kichik.
+M: Qaysi yozuvda xato bor? || Janubiy afrika || Janubiy Afrika || Shimoliy Amerika || O'rta Osiyo || Afrika — bosh harf.
+M: Qaysi nom qo'shib yoziladi? || Oqtepa || O'rta Osiyo || Nyu-York || Buyuk Britaniya || Bir nom.
+M: Qaysi nom chiziqcha bilan yoziladi? || Rio-de-Janeyro || Oqtepa || Yangiobod || Sirdaryo || Chet nom.
+M: Qaysi nom ajratib yoziladi? || Shimoliy Amerika || Amudaryo || Beshariq || Olmaliq || Ikkalasi bosh harf.
+M: Joy nomidan keyingi "shahar, tuman" so'zlari qanday yoziladi? || kichik harf bilan || bosh harf bilan || qo'shtirnoqda || qo'shib || Turdosh.
+M: "Chimyon" qanday so'z? || joy nomi (toponim) || kishi ismi || hayvon laqabi || bayram || Tog'.
+M: Qaysi yozuv to'g'ri? || Beshariq tumani || Besh ariq tumani || Beshariq Tumani || beshariq tumani || Qo'shib, tuman kichik.
+O: Joy nomlari qanday ataladi? || toponim; toponimlar || Toponimlar.
+O: Joy nomlarini o'rganuvchi fan? || toponimika || Toponimika.
+O: "samarqand shahri" ni to'g'ri yozing. || Samarqand shahri || Samarqand shahri.
+O: "farg'ona viloyati" ni to'g'ri yozing. || Farg'ona viloyati || Farg'ona viloyati.
+O: "Amu" va "daryo" dan joy nomini to'g'ri yozing. || Amudaryo || Amudaryo.
+O: "Sir" va "daryo" dan joy nomini to'g'ri yozing. || Sirdaryo || Sirdaryo.
+O: "Qizil" va "qum" dan cho'l nomini to'g'ri yozing. || Qizilqum || Qizilqum.
+O: "Katta" va "qo'rg'on" dan shahar nomini to'g'ri yozing. || Kattaqo'rg'on || Kattaqo'rg'on.
+O: "nyu york" shahar nomini to'g'ri yozing. || Nyu-York || Nyu-York.
+O: "o'rta osiyo" nomini to'g'ri yozing. || O'rta Osiyo || O'rta Osiyo.
+O: "buyuk britaniya" nomini to'g'ri yozing. || Buyuk Britaniya || Buyuk Britaniya.
+O: "amir temur ko'chasi" ni to'g'ri yozing. || Amir Temur ko'chasi || Amir Temur ko'chasi.
+O: "mustaqillik maydoni" ni to'g'ri yozing. || Mustaqillik maydoni || Mustaqillik maydoni.
+O: "chirchiq daryosi" ni to'g'ri yozing. || Chirchiq daryosi || Chirchiq daryosi.
+O: Joy nomidan keyingi "shahri, viloyati" so'zlari qanday harf bilan yoziladi? || kichik; kichik harf || Kichik harf.
+O: "Yangi" va "yo'l" dan shahar nomini to'g'ri yozing. || Yangiyo'l || Yangiyo'l.
+O: "Mirza" va "cho'l" dan joy nomini to'g'ri yozing. || Mirzacho'l || Mirzacho'l.
+O: "o'zbekiston respublikasi" ni to'g'ri yozing. || O'zbekiston Respublikasi || O'zbekiston Respublikasi.
+O: "shimoliy amerika" ni to'g'ri yozing. || Shimoliy Amerika || Shimoliy Amerika.
+O: "Besh" va "ariq" dan tuman nomini to'g'ri yozing. || Beshariq || Beshariq.

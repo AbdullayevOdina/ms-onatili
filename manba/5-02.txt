@@ -1,0 +1,76 @@
+@id 5-02
+@goal Epik janrlar — roman, qissa, hikoya, novella, ertak, doston, masal, latifa va ocherkning hajmi, voqealar ko'lami va o'ziga xos belgilarini farqlashni o'rganish.
+@fakt Dunyodagi ilk romanlardan biri sifatida ko'pincha yapon adibasi Murasaki Sikibuning XI asrda yozilgan **“Genji haqida qissa”**si tilga olinadi.
+## 1. Roman
+**Roman** — eng **yirik** epik janr. Ko'p qahramonli, ko'p syujet chiziqli, **uzoq davr**dagi voqealarni keng qamrab oladi. O'zbek adabiyotidagi **birinchi roman — Abdulla Qodiriyning “O'tkan kunlar”i** (1922–1926).
+Masalan: **“Kecha va kunduz”** (Cho'lpon), **“Lolazor”** (M. M. Do'st), **“Otamdan qolgan dalalar”** (T. Murod).
+## 2. Qissa
+**Qissa** — **o'rta hajmli** epik janr: romandan kichik, hikoyadan katta. Bir necha qahramon, bir asosiy voqealar zanjiri. Masalan: **“Oq kema”** (Ch. Aytmatov), **“Sudxo'rning o'limi”** (S. Ayniy), **“Jamila”** (Ch. Aytmatov).
+## 3. Hikoya va novella
+**Hikoya** — **kichik hajmli** epik janr: hayotdan bir lavha, kam qahramon, qisqa vaqt. Masalan: **“Anor”** (A. Qahhor), **“Xameleon”** (A. Chexov).
+**Novella** — kutilmagan **keskin yakun**li qisqa hikoya.
+## 4. Ertak, masal, latifa
+**Ertak** — xalq og'zaki ijodiga xos, **to'qima (fantastik)** voqealar asosidagi asar: **“Zumrad va Qimmat”**.
+**Masal** — hayvonlar, narsalar timsolida kishilar xulqini fosh etuvchi, **ibratli xulosali** qisqa asar (ko'pincha she'riy): Gulxaniy, Krilov masallari.
+**Latifa** — kulgili, qisqa, kutilmagan yakunli hikoyacha: **Nasriddin Afandi latifalari**.
+## 5. Doston va ocherk
+**Doston** — **she'riy** (ba'zan nasr aralash) yirik epik asar: **“Alpomish”** (xalq dostoni), **“Farhod va Shirin”** (Navoiy).
+**Ocherk** — **real** voqea va shaxslar haqidagi badiiy-publitsistik asar.
+## 6. Esda tuting
+Hajm bo'yicha: **roman > qissa > hikoya**. She'riy epik asar — **doston**; ibratli xulosa — **masal**; kulgili qisqa — **latifa**.
+E: Eng yirik epik janr? || Roman. || roman
+E: O'zbek adabiyotidagi birinchi roman? || “O'tkan kunlar” — Abdulla Qodiriy. || O'tkan kunlar
+E: Romandan kichik, hikoyadan katta janr? || Qissa. || qissa
+E: “Alpomish” qanday janr? || Xalq dostoni. || doston
+E: Nasriddin Afandi hikoyalari qaysi janr? || Latifa. || latifa
+E: Hayvonlar timsolida ibrat beruvchi asar? || Masal. || masal
+M: Eng yirik epik janr? || roman || hikoya || qissa || latifa || Ko'lam.
+M: O'zbek adabiyotidagi birinchi roman? || “O'tkan kunlar” || “Kecha va kunduz” || “Mehrobdan chayon” || “Navoiy” || Qodiriy.
+M: “O'tkan kunlar” muallifi? || Abdulla Qodiriy || Abdulhamid Cho'lpon || Oybek || G'afur G'ulom || Qodiriy.
+M: “Kecha va kunduz” romani muallifi? || Abdulhamid Cho'lpon || Abdulla Qodiriy || Oybek || Abdulla Qahhor || Cho'lpon.
+M: O'rta hajmli epik janr? || qissa || roman || latifa || fard || Oraliq.
+M: “Oq kema” janri? || qissa || roman || doston || masal || Aytmatov.
+M: “Sudxo'rning o'limi” janri? || qissa || g'azal || komediya || latifa || Ayniy.
+M: Kichik hajmli epik janr? || hikoya || roman || qissa || doston || Lavha.
+M: “Anor” hikoyasi muallifi? || Abdulla Qahhor || G'afur G'ulom || Odil Yoqubov || Erkin A'zam || Qahhor.
+M: Kutilmagan keskin yakunli qisqa hikoya? || novella || ocherk || doston || qissa || Novella.
+M: To'qima, fantastik voqealar asosidagi xalq asari? || ertak || ocherk || roman || latifa || Ertak.
+M: Hayvonlar timsolida kishilar xulqini fosh etuvchi asar? || masal || latifa || ocherk || doston || Ibrat.
+M: Kulgili, qisqa, kutilmagan yakunli hikoyacha? || latifa || masal || doston || qissa || Afandi.
+M: She'riy yirik epik asar? || doston || hikoya || latifa || ocherk || Nazm.
+M: “Alpomish” janri? || doston || roman || qissa || g'azal || Xalq dostoni.
+M: “Farhod va Shirin” dostoni muallifi? || Alisher Navoiy || Bobur || Lutfiy || Ogahiy || “Xamsa”.
+M: Real voqea va shaxslar haqidagi asar? || ocherk || ertak || masal || doston || Hujjatli.
+M: Hajm bo'yicha to'g'ri tartib? || roman > qissa > hikoya || hikoya > qissa > roman || qissa > roman > hikoya || roman > hikoya > qissa || Kattadan kichikka.
+M: Ko'p syujet chiziqli, uzoq davrni qamraydigan janr? || roman || hikoya || latifa || novella || Keng qamrov.
+M: Qaysi asar roman? || “Lolazor” || “Anor” || “Xameleon” || “Alpomish” || M. M. Do'st.
+M: Qaysi asar hikoya? || “Xameleon” || “O'tkan kunlar” || “Oq kema” || “Alpomish” || Chexov.
+M: Qaysi asar qissa? || “Jamila” || “Anor” || “Kecha va kunduz” || “Farhod va Shirin” || Aytmatov.
+M: Masal ko'pincha qanday shaklda bo'ladi? || she'riy || dramatik || ilmiy || rasmiy || Nazm.
+M: Masallari bilan mashhur o'zbek mumtoz shoiri? || Gulxaniy || Bobur || Mashrab || Furqat || “Zarbulmasal”.
+M: Latifalar qahramoni? || Nasriddin Afandi || Alpomish || Farhod || Otabek || Kulgi.
+M: “Zumrad va Qimmat” janri? || ertak || roman || doston || qissa || Xalq.
+M: Qaysi janr nazmda emas, odatda nasrda? || hikoya || doston || g'azal || ruboiy || Nasr.
+M: “O'tkan kunlar” qachon yozilgan? || 1922–1926-yillar || 1950-yillar || XIX asr || 1990-yillar || Birinchi roman.
+M: Qissa va romanning farqi? || qissa hajmi va qamrovi kichikroq || qissa she'riy bo'ladi || roman qisqaroq || farqi yo'q || Hajm.
+M: Hikoyada odatda nechta voqea markazda bo'ladi? || bitta lavha || o'nlab voqea || ko'p syujet chiziq || umuman voqea yo'q || Lavha.
+O: Eng yirik epik janr qanday ataladi? || roman || Roman.
+O: O'zbek adabiyotidagi birinchi roman nomini yozing (qo'shtirnoqsiz). || O'tkan kunlar; o'tkan kunlar || “O'tkan kunlar”.
+O: “O'tkan kunlar” muallifining familiyasini yozing. || Qodiriy; qodiriy || Qodiriy.
+O: Romandan kichik, hikoyadan katta janr qanday ataladi? || qissa || Qissa.
+O: Kichik hajmli epik janr qanday ataladi? || hikoya || Hikoya.
+O: Kutilmagan keskin yakunli qisqa hikoya qanday ataladi? || novella || Novella.
+O: Ibratli xulosali, hayvonlar timsolidagi asar qanday ataladi? || masal || Masal.
+O: Nasriddin Afandi hikoyalari qanday janrda? || latifa || Latifa.
+O: She'riy yirik epik asar qanday ataladi? || doston || Doston.
+O: “Alpomish” qanday janrda? || doston; xalq dostoni || Doston.
+O: Real voqealar haqidagi badiiy-publitsistik asar qanday ataladi? || ocherk || Ocherk.
+O: “Oq kema” muallifining familiyasini yozing. || Aytmatov; aytmatov || Aytmatov.
+O: “Anor” hikoyasi muallifining familiyasini yozing. || Qahhor; qahhor || Qahhor.
+O: “Kecha va kunduz” muallifining taxallusini yozing. || Cho'lpon; cho'lpon || Cho'lpon.
+O: “Sudxo'rning o'limi” qanday janrda? || qissa || Qissa.
+O: “Farhod va Shirin” muallifini yozing. || Navoiy; Alisher Navoiy; navoiy || Navoiy.
+O: “Xameleon” hikoyasi muallifining familiyasini yozing. || Chexov; chexov || Chexov.
+O: Masallari bilan mashhur o'zbek shoiri (“Zarbulmasal” muallifi)? || Gulxaniy; gulxaniy || Gulxaniy.
+O: To'qima voqealar asosidagi xalq asari qanday ataladi? || ertak || Ertak.
+O: “Lolazor” romani qanday janrda? || roman || Roman.

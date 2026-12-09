@@ -1,0 +1,78 @@
+@id 26
+@goal Otning ma'no turlarini — atoqli va turdosh, aniq va mavhum, yakka va jamlovchi otlarni — farqlash, ot yasalishi va atoqli otlar imlosini bilish.
+## 1. Ot haqida umumiy ma'lumot
+**Ot** — predmet ma'nosini bildiruvchi turkum: **kim? nima? qayer?** — **o'quvchi, daftar, Buxoro**.
+Ot son (birlik, ko'plik), egalik, kelishik va kesimlik shakllarida o'zgaradi. Gapda **ega, to'ldiruvchi, kesim, aniqlovchi, hol** bo'ladi.
+## 2. Atoqli va turdosh otlar
+**Atoqli ot** — yakka predmetning maxsus nomi: kishi ismi (**Alisher**), joy (**Toshkent, Amudaryo**), tashkilot, asar (**"O'tkan kunlar"**), hayvon laqabi (**Olapar**). **Bosh harf** bilan yoziladi.
+**Turdosh ot** — bir turdagi predmetlarning umumiy nomi: **shahar, daryo, kitob, it**. Kichik harf bilan yoziladi.
+Turdosh ot atoqli otga o'tishi mumkin: **Lola** (ism) ← **lola** (gul). Atoqli ot turdoshga ham o'tadi: **Navoiy** (shoir) → **navoiyshunos**.
+## 3. Aniq va mavhum otlar
+**Aniq ot** — ko'rish, ushlash mumkin bo'lgan predmet: **stol, daraxt, suv, odam**.
+**Mavhum ot** — tushuncha, his, holat: **baxt, mehr, sevinch, do'stlik, aql, vijdon**. Ko'pincha **-lik, -ch, -im, -onch** bilan yasaladi: **yaxshilik, quvonch, bilim, ishonch**.
+## 4. Yakka va jamlovchi otlar
+**Jamlovchi ot** — bir xil predmetlar to'dasini birlik shaklda bildiradi: **xalq, poda, to'da, armiya, olomon, oila, guruh**.
+**Yakka ot** — bitta predmet: **odam, qo'y, askar**.
+Jamlovchi otlar odatda **-lar** olmasdan ham ko'plik ma'nosiga ega.
+## 5. Otning yasalishi
+Qo'shimcha bilan: **-chi** (ishchi), **-kor** (paxtakor), **-dor** (do'kondor), **-zor** (olmazor), **-lik** (do'stlik), **-xona** (oshxona), **-shunos** (tilshunos), **-gar** (savdogar), **-dosh** (sinfdosh), **-ma** (qatlama), **-q** (**tara → taroq**).
+So'z qo'shish bilan: **belbog', oshqozon, kungaboqar**. Juftlash: **ota-ona, qozon-tovoq**.
+## 6. Atoqli otlar imlosi
+Ko'p so'zli atoqli otlarda har bir so'z bosh harf bilan: **Sirdaryo viloyati**, **Mustaqillik maydoni**; tashkilotlarda birinchi so'z: **O'zbekiston Respublikasi Oliy Majlisi**.
+Asar, gazeta nomlari **qo'shtirnoqda**: **"Kecha va kunduz"** romani, **"Ma'rifat"** gazetasi.
+E: "Amudaryo" qanday ot? || Yakka joyning nomi — atoqli ot. || atoqli
+E: "Daryo" qanday ot? || Umumiy nom — turdosh ot. || turdosh
+E: "Quvonch" qanday ot? || His-tuyg'u — mavhum ot. || mavhum
+E: "Xalq" qanday ot? || To'da ma'nosi birlikda — jamlovchi ot. || jamlovchi
+E: "Olmazor" qanday yasalgan? || olma + -zor. || -zor
+E: "Kecha va kunduz" romani nomi qanday yoziladi? || Qo'shtirnoqda, bosh harf bilan. || "Kecha va kunduz"
+M: Predmet ma'nosini bildiruvchi turkum? || ot || sifat || fe'l || ravish || Kim? nima?
+M: Qaysi so'z atoqli ot? || Samarqand || shahar || kitob || daryo || Maxsus nom.
+M: Qaysi so'z turdosh ot? || shahar || Buxoro || Alisher || Olapar || Umumiy nom.
+M: Qaysi so'z mavhum ot? || mehr || stol || daraxt || suv || Tushuncha.
+M: Qaysi so'z aniq ot? || daraxt || baxt || vijdon || sevinch || Ko'rish mumkin.
+M: Qaysi so'z jamlovchi ot? || poda || qo'y || sigir || cho'pon || To'da.
+M: Qaysi qatorda faqat jamlovchi otlar? || xalq, olomon, armiya, oila || odam, askar, qo'y || stol, daftar, qalam || baxt, mehr, aql || To'da ma'nosi.
+M: Qaysi qatorda faqat mavhum otlar? || baxt, aql, do'stlik, ishonch || tosh, suv, non || poda, to'da, guruh || Toshkent, Navoiy, Olapar || Tushuncha.
+M: Atoqli otlar qanday yoziladi? || bosh harf bilan || kichik harf bilan || qo'shtirnoqda || chiziqcha bilan || Bosh harf.
+M: Qaysi atoqli ot to'g'ri yozilgan? || Sirdaryo viloyati || sirdaryo viloyati || Sirdaryo Viloyati || sirdaryo Viloyati || Viloyat — kichik harf.
+M: Qaysi gapda turdosh ot atoqli otga o'tgan? || Lola darsga keldi || Lola ochildi || Bog'da lola ko'p || Lola qizil || Ism.
+M: Qaysi so'z -lik bilan yasalgan mavhum ot? || yaxshilik || yaxshi || yaxshiroq || yaxshila || -lik.
+M: "Tilshunos" so'zidagi ot yasovchi? || -shunos || -shun || -nos || -os || Fan egasi.
+M: "Oshxona" so'zidagi ot yasovchi? || -xona || -ona || -shxona || -na || Joy oti.
+M: "Sinfdosh" so'zidagi ot yasovchi? || -dosh || -osh || -sh || -fdosh || Birgalik.
+M: "Savdogar" so'zidagi ot yasovchi? || -gar || -ar || -ogar || -dogar || Kasb egasi.
+M: Asar nomi qanday yoziladi? || qo'shtirnoqda, bosh harf bilan || kichik harf bilan || qavs ichida || chiziqcha bilan || "O'tkan kunlar".
+M: Qaysi gazeta nomi to'g'ri yozilgan? || "Ma'rifat" gazetasi || Ma'rifat Gazetasi || "ma'rifat" gazetasi || "Ma'rifat Gazetasi" || Qo'shtirnoq.
+M: Hayvon laqabi qanday yoziladi? || bosh harf bilan || kichik harf bilan || qo'shtirnoqda || chiziqcha bilan || Olapar.
+M: Ot gapda qaysi bo'lak bo'la olmaydi? || hech qaysi (barchasi bo'la oladi) || ega || to'ldiruvchi || kesim || Ot ko'p vazifali.
+M: "Bilim" qanday ot? || mavhum || aniq || jamlovchi || atoqli || Tushuncha.
+M: "Oila" qanday ot? || jamlovchi || yakka || atoqli || mavhum || To'plam.
+M: Qaysi so'z yasama ot? || paxtakor || paxta || kitob || daryo || -kor.
+M: Qaysi so'z qo'shma ot? || kungaboqar || kungay || kunlik || kunduz || Kun + boqar.
+M: Qaysi so'z juft ot? || qozon-tovoq || qozonchi || qozonlar || qozonda || Juftlash.
+M: "Navoiyshunos" so'zida qanday hodisa bor? || atoqli otdan turdosh ot yasalgan || turdosh ot atoqliga o'tgan || juftlash || qisqartma || Navoiy → navoiyshunos.
+M: Qaysi tashkilot nomi to'g'ri yozilgan? || O'zbekiston Respublikasi Oliy Majlisi || o'zbekiston respublikasi oliy majlisi || O'zbekiston respublikasi oliy majlisi || O'ZBEKISTON Respublikasi Oliy majlisi || Rasmiy nom.
+M: "Sevinch" so'zi qanday yasalgan? || sevin + -ch || sev + -inch || se + -vinch || tub || -ch mavhum ot.
+M: Qaysi so'z ot emas? || sekin || sevinch || sinf || sabr || Ravish.
+M: "Olmazor" so'zining ma'nosi? || olma ko'p o'sgan joy || olma sotuvchi || olma navi || olmali || -zor — joy.
+O: Yakka predmetning maxsus nomi qanday ot? || atoqli; atoqli ot || Atoqli ot.
+O: Bir turdagi predmetlarning umumiy nomi qanday ot? || turdosh; turdosh ot || Turdosh ot.
+O: Tushuncha, his-tuyg'uni bildiruvchi ot? || mavhum; mavhum ot || Mavhum ot.
+O: To'da ma'nosini birlikda bildiruvchi ot? || jamlovchi; jamlovchi ot || Jamlovchi ot.
+O: Atoqli otlar qanday harf bilan yoziladi? || bosh; bosh harf || Bosh harf.
+O: "Olma" so'zidan -zor bilan ot yasang. || olmazor || Olmazor.
+O: "Ish" so'zidan -chi bilan ot yasang. || ishchi || Ishchi.
+O: "Do'st" so'zidan -lik bilan mavhum ot yasang. || do'stlik || Do'stlik.
+O: "Til" so'zidan -shunos bilan ot yasang. || tilshunos || Tilshunos.
+O: "Sinf" so'zidan -dosh bilan ot yasang. || sinfdosh || Sinfdosh.
+O: "Ishon" fe'lidan -ch bilan mavhum ot yasang. || ishonch || Ishonch.
+O: "Bil" fe'lidan -im bilan ot yasang. || bilim || Bilim.
+O: "Xalq" so'zi qanday ot (jamlovchi yoki yakka)? || jamlovchi || Jamlovchi.
+O: "Mehr" so'zi qanday ot (aniq yoki mavhum)? || mavhum || Mavhum.
+O: "Daraxt" so'zi qanday ot (aniq yoki mavhum)? || aniq || Aniq.
+O: Ot qaysi so'roqlarga javob beradi (birini yozing)? || kim; nima; qayer; kim?; nima?; qayer? || Kim? nima? qayer?
+O: "Osh" so'zidan -xona bilan ot yasang. || oshxona || Oshxona.
+O: "Savdo" so'zidan -gar bilan ot yasang. || savdogar || Savdogar.
+O: Asar va gazeta nomlari qanday tinish belgisi ichida yoziladi? || qo'shtirnoq; qo'shtirnoqda; qo'shtirnoq ichida || Qo'shtirnoq.
+O: "Paxta" so'zidan -kor bilan ot yasang. || paxtakor || Paxtakor.

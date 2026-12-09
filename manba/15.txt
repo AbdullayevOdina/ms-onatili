@@ -1,0 +1,83 @@
+@id 15
+@goal Frazeologizmlar (iboralar) va ularning belgilarini, ibora–maqol–so'z birikmasi farqini, iboralarning sinonim/antonimligini hamda lug'at turlarini (izohli, imlo, orfoepik, frazeologik, tarjima) bilish.
+## 1. Frazeologizm (ibora) nima?
+**Ibora (frazeologizm)** — ikki va undan ortiq so'zdan tuzilgan, ko'chma ma'noli, tarkibi barqaror va **bir butun ma'no** anglatuvchi birlik: **qo'li ochiq** (saxiy), **tepa sochi tikka bo'lmoq** (g'azablanmoq), **og'zi qulog'ida** (juda xursand).
+Ibora ma'nosi tarkibidagi so'zlar ma'nosining yig'indisi emas: **ko'zi to'rt bo'lmoq** — "intiq kutmoq".
+Gapda ibora **bitta gap bo'lagi** vazifasini bajaradi: **U qo'li ochiq odam** — **qo'li ochiq** aniqlovchi.
+## 2. Iboraning belgilari
+**Barqarorlik**: tarkibidagi so'zni almashtirib bo'lmaydi — **tarvuzi qo'ltig'idan tushdi** ("tarvuzi" o'rniga "qovuni" deyilmaydi).
+**Ko'chma, yaxlit ma'no**, **obrazlilik** va ko'pincha **bir so'z bilan almashtirilishi**: **ko'z ochib yumguncha — tez**, **quloq solmoq — tinglamoq**.
+Ibora tayyor holda qo'llanadi, nutq jarayonida yangidan tuzilmaydi.
+## 3. Ibora, maqol va erkin birikma
+**Erkin so'z birikmasi** — so'zlar o'z ma'nosida: **qo'li issiq choy** emas, **issiq choy**; **og'zini ochdi** (shifokor oldida — erkin; hayratdan — ibora).
+**Maqol** — tugal fikr, xulosa, ko'pincha hukm bildiruvchi **gap**: **Ishlagan tishlaydi**. **Ibora** esa gap emas, gap bo'lagi.
+**Matal** — ko'chma ma'noli, lekin hukm-xulosa bermaydigan ifoda: **Tuyaga minib, echki bo'lib yurmoq**.
+## 4. Iboralarning ma'noviy munosabatlari
+**Sinonim iboralar**: **ko'ngli tog'dek ko'tarildi — boshi osmonga yetdi** (juda xursand bo'ldi); **jon kuydirmoq — bel bog'lamoq**.
+**Antonim iboralar**: **qo'li ochiq — qo'li qisiq**; **dimog'i chog' — tarvuzi qo'ltig'idan tushdi**.
+**Ko'p ma'noli iboralar** ham bor: **ko'z yummoq** — 1) uxlamoq, 2) vafot etmoq, 3) e'tibor bermaslik.
+## 5. Leksikografiya va lug'at turlari
+**Leksikografiya** — lug'at tuzish nazariyasi va amaliyoti bilan shug'ullanuvchi bo'lim.
+**Izohli lug'at** — so'z ma'nolarini izohlaydi ("O'zbek tilining izohli lug'ati", 5 jildli). **Imlo lug'ati** — to'g'ri yozilishni ko'rsatadi. **Orfoepik lug'at** — to'g'ri talaffuzni ko'rsatadi.
+**Frazeologik lug'at** — iboralarni izohlaydi (Sh. Rahmatullayev). **Tarjima (ikki tilli) lug'at** — so'zning boshqa tildagi muqobilini beradi. Shuningdek **sinonimlar, antonimlar, omonimlar, etimologik, terminologik** lug'atlar bor.
+**Etimologik lug'at** — so'zning kelib chiqishini izohlaydi.
+## 6. Lug'atdan foydalanish
+Lug'atda so'zlar **alifbo tartibida** joylashadi. Fe'llar **-moq** shaklida beriladi: **o'qimoq, yozmoq**.
+Ko'p ma'noli so'zning ma'nolari raqamlab beriladi; ko'chma ma'no **ko'chma** belgisi bilan ko'rsatiladi.
+Esseda iboralardan o'rinli foydalanish nutqni **obrazli** qiladi, lekin ma'nosini noto'g'ri ishlatish xato hisoblanadi.
+E: "Qo'li ochiq" iborasining ma'nosi? || Bir butun ko'chma ma'no: saxiy. || saxiy
+E: "Ko'zi to'rt bo'lmoq" iborasi qaysi so'zga teng? || Intiq kutmoq. || intiq kutmoq
+E: "Ishlagan tishlaydi" ibora yoki maqolmi? || Tugal fikr, hukm bildiruvchi gap — maqol. || maqol
+E: "Qo'li ochiq" iborasining antonimi? || Qo'li qisiq (xasis). || qo'li qisiq
+E: So'zning kelib chiqishi qaysi lug'atda beriladi? || Etimologik lug'atda. || etimologik lug'at
+E: Lug'atda fe'llar qaysi shaklda beriladi? || -moq shaklida: yozmoq. || -moq
+M: Ibora (frazeologizm) qanday birlik? || ko'chma, yaxlit ma'noli barqaror so'z birikmasi || tugal fikr bildiruvchi gap || erkin so'z birikmasi || qo'shma so'z || Ma'no tarkib yig'indisi emas.
+M: Qaysi biri ibora? || tepa sochi tikka bo'lmoq || issiq choy || Ishlagan tishlaydi || katta uy || G'azablanmoq ma'nosida.
+M: "Og'zi qulog'ida" iborasining ma'nosi? || juda xursand || juda och || juda charchagan || juda jahldor || Quvonch ifodasi.
+M: "Tarvuzi qo'ltig'idan tushdi" iborasining ma'nosi? || hafsalasi pir bo'ldi || juda quvondi || boyib ketdi || shoshib qoldi || Umidi puchga chiqdi.
+M: Iboraning asosiy belgisi qaysi? || tarkibi barqaror || so'zlari erkin almashadi || doim to'liq gap bo'ladi || faqat bir so'zdan iborat || So'zini almashtirib bo'lmaydi.
+M: Gapda ibora odatda qanday vazifa bajaradi? || bitta gap bo'lagi || ikki gap bo'lagi || mustaqil gap || kirish so'z || Yaxlit holda bir bo'lak.
+M: Qaysi biri maqol? || Bilim — baxt keltirar || qo'li ochiq || ko'z ochib yumguncha || qulog'i ding || Tugal fikr — gap.
+M: "Ko'z ochib yumguncha" iborasi qaysi so'zga ma'nodosh? || tez || sekin || ko'p || kam || Juda qisqa vaqtda.
+M: "Qo'li qisiq" qanday odam? || xasis || saxiy || mehnatkash || dangasa || Antonimi — qo'li ochiq.
+M: "Dimog'i chog'" iborasining antonimi? || tarvuzi qo'ltig'idan tushdi || og'zi qulog'ida || boshi osmonga yetdi || ko'ngli tog'dek ko'tarildi || Kayfiyati tushdi.
+M: "Boshi osmonga yetdi" iborasining sinonimi? || ko'ngli tog'dek ko'tarildi || tarvuzi qo'ltig'idan tushdi || qo'li qisiq || yuragi yorildi || Ikkalasi — juda xursand bo'ldi.
+M: "Quloq solmoq" iborasi qaysi fe'lga teng? || tinglamoq || gapirmoq || ko'rmoq || uxlamoq || Eshitmoq, tinglamoq.
+M: Qaysi gapda "og'zini ochdi" erkin birikma? || Shifokor bemorning og'zini ochdi || Hayratdan og'zini ochib qoldi || U og'zini ochmasidan sir bilinib qoldi || Gapga og'iz ochmay o'tirdi || To'g'ri ma'noda qo'llangan.
+M: "Ko'z yummoq" iborasining ma'nolaridan biri emas? || ko'z ochmoq || uxlamoq || vafot etmoq || e'tibor bermaslik || Ko'p ma'noli ibora.
+M: "Yuragi yorilay dedi" iborasining ma'nosi? || qattiq qo'rqdi || juda xursand bo'ldi || kasal bo'ldi || charchadi || Qo'rquv ifodasi.
+M: "Jon kuydirmoq" iborasining ma'nosi? || astoydil harakat qilmoq || kasal bo'lmoq || olovda kuymoq || qo'rqmoq || Butun kuchini sarflamoq.
+M: Lug'at tuzish bilan shug'ullanuvchi bo'lim? || leksikografiya || frazeologiya || fonetika || morfemika || Lug'atchilik.
+M: So'zlarning ma'nosini izohlovchi lug'at? || izohli lug'at || imlo lug'ati || orfoepik lug'at || tarjima lug'ati || Ma'nolarini tushuntiradi.
+M: So'zning to'g'ri yozilishi qaysi lug'atda? || imlo lug'ati || orfoepik lug'at || etimologik lug'at || frazeologik lug'at || Orfografik lug'at.
+M: To'g'ri talaffuzni ko'rsatuvchi lug'at? || orfoepik lug'at || imlo lug'ati || izohli lug'at || sinonimlar lug'ati || Orfoepiya — talaffuz.
+M: So'zning kelib chiqishini izohlovchi lug'at? || etimologik lug'at || terminologik lug'at || imlo lug'ati || tarjima lug'ati || Etimologiya — so'z tarixi.
+M: Iboralar izohlangan lug'at? || frazeologik lug'at || imlo lug'ati || orfoepik lug'at || omonimlar lug'ati || Frazeologik lug'at.
+M: O'zbek-ingliz lug'ati qaysi turga kiradi? || tarjima lug'ati || izohli lug'at || imlo lug'ati || etimologik lug'at || Ikki tilli lug'at.
+M: Fan sohasidagi atamalar lug'ati? || terminologik lug'at || frazeologik lug'at || orfoepik lug'at || sinonimlar lug'ati || Atamalar lug'ati.
+M: Izohli lug'atda "yozmoq" so'zi qaysi shaklda beriladi? || yozmoq || yozdi || yozish || yozadi || Fe'l -moq shaklida.
+M: Lug'atda so'zlar qanday tartibda joylashadi? || alifbo tartibida || ma'no tartibida || paydo bo'lish tartibida || bo'g'in soni bo'yicha || Alifbo tartibi.
+M: Qaysi biri matal? || Tuyaga minib, echki bo'lib yurmoq || Ishlagan tishlaydi || Bilim — baxt keltirar || Mehnat — rohat || Hukm bermaydi.
+M: Qaysi qatorda faqat iboralar berilgan? || qo'li ochiq, qulog'i ding, ko'zi to'rt || issiq choy, katta uy, qo'li ochiq || qizil olma, ko'zi to'rt, yashil bog' || oq qog'oz, uzun yo'l, qulog'i ding || Hammasi ko'chma, barqaror.
+M: "Qulog'i ding" iborasining ma'nosi? || hushyor, ziyrak || kar || dangasa || xursand || Diqqat bilan tinglaydi.
+M: "Ko'zi to'rt bo'lmoq" iborasining sinonimi? || yo'liga ko'z tikmoq || ko'z yummoq || ko'z bo'yamoq || ko'zdan qochirmoq || Intiq kutmoq.
+O: Ko'chma, yaxlit ma'noli barqaror so'z birikmasi nima deyiladi? || ibora; frazeologizm; frazeologik birikma || Ibora.
+O: "Qo'li ochiq" iborasining bir so'zli ma'nodoshini yozing. || saxiy; sahiy || Saxiy.
+O: "Qo'li ochiq" iborasining antonimini yozing. || qo'li qisiq || Qo'li qisiq.
+O: "Ko'z ochib yumguncha" iborasini bir so'z bilan ifodalang. || tez; tezda; bir zumda; zumda || Tez.
+O: "Tepa sochi tikka bo'lmoq" iborasi qanday holatni bildiradi? || g'azablanmoq; jahli chiqmoq; g'azab; jahl; achchiqlanmoq || G'azab.
+O: Lug'at tuzish nazariyasi va amaliyoti qanday ataladi? || leksikografiya || Leksikografiya.
+O: So'z ma'nolari izohlanadigan lug'at turi qanday ataladi? || izohli lug'at; izohli || Izohli lug'at.
+O: To'g'ri talaffuz qaysi lug'atda beriladi? || orfoepik lug'at; orfoepik; orfoepiya lug'ati || Orfoepik lug'at.
+O: To'g'ri yozilish qaysi lug'atda beriladi? || imlo lug'ati; imlo; orfografik lug'at; orfografik || Imlo lug'ati.
+O: So'zning kelib chiqishi qaysi lug'atda izohlanadi? || etimologik lug'at; etimologik || Etimologik lug'at.
+O: Iboralar izohlangan lug'at qanday ataladi? || frazeologik lug'at; frazeologik || Frazeologik lug'at.
+O: Lug'atda fe'llar qaysi qo'shimcha bilan beriladi? || -moq; moq || -moq.
+O: Tugal fikr va hukm bildiruvchi xalq hikmatli gapi nima? || maqol || Maqol.
+O: "Og'zi qulog'ida" iborasi qanday holatni bildiradi? || xursand; juda xursand; quvonch; xursandlik || Quvonch.
+O: "Tarvuzi qo'ltig'idan tushdi" iborasining bir so'zli ma'nodoshini yozing. || hafsalasi pir bo'ldi; xafa bo'ldi; xafa; ma'yus; umidsizlandi; ruhi tushdi || Xafa bo'ldi.
+O: "Quloq solmoq" iborasiga ma'nodosh fe'lni -moq shaklida yozing. || tinglamoq; eshitmoq || Tinglamoq.
+O: Gapda ibora nechta gap bo'lagi vazifasini bajaradi? || bitta; 1; bir || Bitta.
+O: "Ko'z yummoq" iborasi necha ma'noli ekanini ko'rsating (bitta ma'noli yoki ko'p ma'noli). || ko'p ma'noli; ko'p || Ko'p ma'noli.
+O: "Ishlagan tishlaydi" — ibora, maqol yoki matal? || maqol || Maqol.
+O: Ikki tilli lug'at qanday ataladi? || tarjima lug'ati; tarjima; ikki tilli lug'at || Tarjima lug'ati.

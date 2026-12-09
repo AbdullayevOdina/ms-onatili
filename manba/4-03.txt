@@ -1,0 +1,73 @@
+@id 4-03
+@goal “O'tkan kunlar”ning 3-qismi (1–17-boblar, 155–220 bet): Musulmonqulning qulashi va qipchoq qirg'ini, Kumushning Toshkentga kelishi, kundoshlik fojiasi, Kumushning o'limi, Otabekning taqdiri va asar g'oyasini o'rganish.
+@fakt Kumushning qabr toshida shunday yozilgan: “Bunda madfun **kundash balosining** namoyon bir qurbonidir”. Lavhaga ko'ra u **1248**-yil tug'ilib, **1269**-yil hijriyda vafot etgan.
+## 1. Musulmonqulning qulashi va qipchoq qirg'ini (1–3-boblar)
+3-qism **Musulmonqul istibdodiga xotima** bilan ochiladi: uning zulmidan Qo'qon xalqi to'yadi. Toshkent a'yonlari **Xudoyorxon**ga maxfiy **noma** yozib, qipchoqlarni **qatli om** qilishga tayyorlanadi; bu fitnadan **Yusufbek hoji**ni chetda tutishadi.
+Otabek **Qoymas darbozasi**dan kirganda **boshi kesilgan qipchoqlar**ni ko'radi — “**Qipchoqqa qirg'in**” boshlangan. Yusufbek hoji o'g'liga dard bilan aytadi: o'zaro qirg'in oxiri **o'rus istibdodi**ni keltiradi; “**Temur Ko'ragon**, **Mirzo Bobur**, **Forobiy**, **Ulug'bek**, **Ali Sino**” yetishgan o'lkani halokatga sudrayotganlar tangri qahriga sazovor.
+## 2. Yarashuv va mehmonlar (4–11-boblar)
+**Usta Alim** xatidan qutidor haqiqatni bilgani ma'lum bo'ladi. Yusufbek hoji o'g'lidan “**Marg'ilonda nima ishlar qilding?**” deb so'raydi va qudalarni hurmat qilishni buyuradi (“**Oy etak bilan yopilmas**”).
+Kumushdan **maktub** keladi: u **qizil ipak** bilan chatilgan, “**Yusuf savdosida beqaror Zulayho** ismidan, **Majnun ishqida yig'lagan Layli** otidan” deb boshlanadi. **Zaynab** esa erining sovuqligidan iztirob chekadi.
+**Qutidor**, **Oftob oyim** va **Kumush** Toshkentga keladi; Yusufbek hoji Kumush bilan Zaynabga “**egachi-singildek** bo'linglar” deydi. O'zbek oyim “**uch yil** bo'lsa-yu bir yo'li kelmadingiz” deb gina qiladi. Ziyofatda **qimiz** tortiladi; Otabekning ichkari xotinlar majlisidagi topishmog'i (“**qizil gulning ham, oq gulning ham o'z isi bor**”) kulgiga sabab bo'ladi.
+## 3. Kundoshlik fojiasi (13–16-boblar)
+Qutidor **yigirma kun**dan so'ng Marg'ilonga qaytadi, **Kumush Toshkentda qoladi** (“**Eson bo'lsaq ko'risharmiz**”).
+**Xushro'ybibi** — Zaynabning **opasi**, onasi **Mohirabonu**; eri **Nusratbek**, o'zi farzandsiz, qahri qattiq ayol. U singlisini kundoshga qarshi gijgijlaydi; Zaynab: “**Esimni kiritdingiz, opa**”, deydi (“**Esini kirgizdi**”). Muallif: “**Kundashlik uyda kunda janjal**.”
+**Kumushning oy-kuni yaqin**: O'zbek oyim **beshik** yasatadi, nabirasi o'g'il bo'lishiga ishonadi. Zaynab bergan **sutlik atala**dan so'ng Kumush **qusib**, og'ir ahvolga tushadi; **o'g'il** tug'ib, **vafot etadi**. Yettinchi kuni chaqaloqqa “**Yodgorbek**” deb ism qo'yiladi. Zaynab **jinni** bo'lib qoladi.
+## 4. Xotima va g'oya (17-bob, “Yozg'uchidan”)
+Otabek qutidor aravasini o'zi haydab **Marg'ilonga** ketadi. Bir yildan so'ng **usta Alim** bilan Toshkentga keladi; Kumush qabri yonida majnuna **Zaynab**: “**Men Kumush!**” deydi. Otabek **Toshkentga qaytib kelmaydi**.
+**1277**-yil kuzida **Qanoatsho** **Avliyo ota**dan xat yozadi: Otabek **Olmaota** ustidagi **o'rus bilan to'qnashuv**da qahramonona urushib **shahid** bo'lgan. “**Yozg'uchidan**”: **Yodgorbek** 1919–1920 yillardagi **ochlik** yillarida vafot etgan, **ikki o'g'li** qolgan.
+G'oya: **o'zaro nizolar, jaholat, zulm va eskicha odatlar** (ko'pxotinlik, kundoshlik) xalqni halokatga eltadi; **sof muhabbat, sadoqat, vatanparvarlik** ulug'lanadi.
+E: 3-qism qanday bob bilan ochiladi? || “Musulmonqul istibdodiga xotima”. || Musulmonqul istibdodiga xotima
+E: Kumushning maktubi qanday so'zlar bilan boshlanadi? || “Yusuf savdosida beqaror Zulayho ismidan...” || Zulayho, Layli
+E: Zaynabni kim gijgijlaydi? || Opasi Xushro'ybibi. || Xushro'ybibi
+E: Kumushning o'g'liga qanday ism qo'yiladi? || Yodgorbek. || Yodgorbek
+E: Otabekning halokati haqida kim xabar beradi? || Avliyo otadan Qanoatsho. || Qanoatsho
+M: 3-qism qaysi bob bilan ochiladi? || “Musulmonqul istibdodiga xotima” || “Ota-ona orzusi” || “Otabek Yusufbek hoji o'g'li” || “Xotima” || 3-qism Musulmonqul zulmining tugashi bilan boshlanadi.
+M: Toshkent a'yonlari maxfiy nomani kimga yozadi? || Xudoyorxonga || Musulmonqulga || Azizbekka || Normuhammad qushbegiga || Nomani xonga yuborishga qaror qilinadi.
+M: A'yonlar fitnasidan kimni chetda tutishadi? || Yusufbek hojini || Otabekni || Hasanalini || qutidorni || Majlisning qo'rqinchi Yusufbek hojidan edi.
+M: Otabek boshi kesilgan qipchoqlarni qaysi darboza yonida ko'radi? || Qoymas || Qashqar || Kamolon || Samarqand || Qoymas darbozasidan kirganda.
+M: Yusufbek hoji o'zaro qirg'in nimaga olib keladi, deb qo'rqadi? || o'rus istibdodiga || xon o'limiga || ocharchilikka || savdo kasodiga || “O'rus istibdodi... Turkistonimizni bulg'atar.”
+M: Yusufbek hoji nutqida tilga olinmagan shaxs kim? || Alisher Navoiy || Temur Ko'ragon || Mirzo Bobur || Ulug'bek || U Temur, Bobur, Forobiy, Ulug'bek va Ali Sinoni tilga oladi.
+M: Qutidor haqiqatni kim orqali biladi? || usta Alim || Hasanali || Rahmat || Ziyo shohichi || Usta Alim Otabekka qutidor bilan uchrashganini yozadi.
+M: “Oy etak bilan yopilmas” bobida Yusufbek hoji o'g'lidan nima so'raydi? || “Marg'ilonda nima ishlar qilding?” || “Nega uylanding?” || “Pulni qayerga qo'yding?” || “Qachon ketasan?” || Kutilmagan savol Otabekni dovdiratadi.
+M: Kumushning maktubi nima bilan chatilgan? || qizil ipak bilan || oq ip bilan || tilla ip bilan || sim bilan || “Sakkiz buklanib, qizil ipak bilan chatilg'an.”
+M: Maktubda Kumush o'zini qaysi qahramonlarga qiyoslaydi? || Zulayho va Layli || Shirin va Layli || Tohir va Zuhra || Farhod va Shirin || “Yusuf savdosida beqaror Zulayho... Majnun ishqida yig'lag'an Layli...”
+M: Qudalarni kutib olishda Yusufbek hoji kelinlarga nima tilaydi? || egachi-singildek bo'lishni || tezroq ajrashishni || Marg'ilonga ketishni || ko'p farzand ko'rishni || “Bir-birlaringizga egachi-singildek bo'lmoqlaringizni tilayman.”
+M: O'zbek oyim qudalardan nega gina qiladi? || uch yil bir marta ham kelmaganlari uchun || sovg'a olib kelmaganlari uchun || kech qolganlari uchun || Kumushni olib kelmaganlari uchun || “Nahotki uch yil bo'lsayu — bir yo'li... kelmasalaringiz.”
+M: O'zbek oyim maqtanib, o'z uyida kim mehmon bo'lganini aytadi? || Xudoyorxon || Musulmonqul || Azizbek || Normuhammad qushbegi || “Xudoyorxon ham bir kun kechasi kelib bizga mehmon bo'ldilar.”
+M: Mehmonlarga qanday ichimlik tortiladi? || qimiz || musallas || sharbat || ayron || Zaynab qimizni kosalarga quyadi.
+M: Qutidor Toshkentda necha kun mehmon bo'ladi? || yigirma || uch || qirq || yetti || Toshkentga kelishning yigirmanchi kunidan qaytish fikriga tushadi.
+M: Qutidor qaytganda Kumush qayerda qoladi? || Toshkentda || Marg'ilonda || Qo'qonda || Oqmasjidda || “Eson bo'lsaq ko'risharmiz” — Kumush Toshkentda qoladi.
+M: Xushro'ybibi Zaynabga kim bo'ladi? || opasi || onasi || kundoshi || xolasi || Xushro'ybibi — Zaynabning egachisi.
+M: Zaynabning onasi kim? || Mohirabonu || O'zbek oyim || Oftob oyim || Oybodoq || Mohirabonudan ikki o'g'il, ikki qiz tug'ilgan.
+M: Xushro'yning eri kim? || Nusratbek || Azimbek || Karimbek || Komilbek || Eri Nusratbek.
+M: Xushro'yning hayotidagi asosiy qayg'u nima? || farzandsizlik || kambag'allik || kasallik || eri uni tashlab ketgani || “Shuncha muddatdan beri ona bo'lolmag'anidan xafa.”
+M: Opasi bilan suhbatdan keyin Zaynab nima deydi? || “Esimni kiritdingiz, opa” || “Men Kumushni sevaman” || “Uyga qaytaman” || “Otabekdan ajrashaman” || Bob nomi — “Esini kirgizdi”.
+M: Kumushning oy-kuni yaqinlashganda O'zbek oyim nima bilan band bo'ladi? || beshik yasatish va aqiqa tashvishi || Marg'ilonga ketish || Zaynabni uzatish || hajga tayyorlanish || U beshik yasatish bilan mashg'ul edi.
+M: Kumush nimadan so'ng og'ir ahvolga tushadi? || Zaynab bergan sutlik ataladan || dori ichgandan || yiqilgandan || sovuq qotgandan || Atalani yarim kosa ichgach, to'xtovsiz qusadi.
+M: Kumushning qabr toshida u nimaning qurboni deb yozilgan? || kundash balosining || urushning || ocharchilikning || vabo kasalining || “Bunda madfun kundash balosining namoyon bir qurbonidir.”
+M: Zaynabning taqdiri qanday bo'ladi? || jinni bo'lib qoladi || qamaladi || Marg'ilonga ketadi || Otabek bilan yarashadi || Fojiadan o'n kun o'tib jinni bo'lib qoladi.
+M: Otabek qutidor aravasini haydab qayerga ketadi? || Marg'ilonga || Qo'qonga || Oqmasjidga || Avliyo otaga || U Hasanalini otdan tushirib, o'zi haydab ketadi.
+M: Bir yildan so'ng Otabek kim bilan Toshkentga keladi? || usta Alim bilan || Hasanali bilan || qutidor bilan || Yodgorbek bilan || “Bir yildan so'ng Otabek usta Alim bilan birga Toshkand keldi.”
+M: Qanoatsho xatni qayerdan yozadi? || Avliyo otadan || Olmaotadan || Qo'qondan || Marg'ilondan || “Qanoatsho Avliyo otadan yozar edi.”
+M: “Yozg'uchidan” qismiga ko'ra Yodgorbek qachon vafot etgan? || 1919–1920 yillardagi ochlik yillarida || 1277-yilda || bolaligida || urushda || “O'n to'qqiz va yigirmanchi ochliq yillari miyonasida.”
+M: Romanning asosiy g'oyasi qaysi? || nizolar, jaholat va eski odatlar xalqni halokatga eltishi, sof muhabbat ulug'lanishi || boylik baxt keltirishi || ko'pxotinlikni ma'qullash || xonlarni ulug'lash || Muallif “qora kunlar”dan saboq chiqaradi.
+O: Qipchoqlarni qatli om qilish haqidagi nomani qaysi xonga yuborishadi? || Xudoyorxon; Xudoyor || Xudoyorxon.
+O: Otabek qaysi darbozadan kirib, boshi kesilgan qipchoqlarni ko'radi? || Qoymas || Qoymas.
+O: Yusufbek hoji qaysi bosqinchilar istibdodidan qo'rqadi? || o'rus; ruslar; o'ruslar || O'rus istibdodi.
+O: Kumushning maktubi qanday ip bilan chatilgan? (ikki so'z) || qizil ipak; ipak || Qizil ipak.
+O: Maktubda Majnun ishqida yig'lagan qahramon kim? || Layli || Layli.
+O: Kumush bilan birga Toshkentga kelgan onasi kim? (ikki so'z) || Oftob oyim || Oftob oyim.
+O: Ziyofatda qanday ichimlik tortiladi? || qimiz || Qimiz.
+O: Qutidor Toshkentda necha kun turadi? (raqamda) || 20; yigirma || 20.
+O: Zaynabning opasi kim? || Xushro'ybibi; Xushro'y || Xushro'ybibi.
+O: Zaynabning onasi kim? || Mohirabonu; Mohira oyim; Mohira || Mohirabonu.
+O: Xushro'yning eri kim? || Nusratbek || Nusratbek.
+O: Muallif kundoshlik haqida qanday maqol keltiradi? (to'rt so'z) || Kundashlik uyda kunda janjal; Kundoshlik uyda kunda janjal || “Kundashlik uyda kunda janjal.”
+O: Kumush qaysi taomdan keyin og'ir ahvolga tushadi? (ikki so'z) || sutlik atala; atala || Sutlik atala.
+O: Kumushning o'g'lining ismi. || Yodgorbek; Yodgor || Yodgorbek.
+O: Kumush qabr toshiga ko'ra qaysi hijriy yilda vafot etgan? (raqamda) || 1269 || 1269.
+O: Zaynab qabriston yonida nima deydi? (ikki so'z) || Men Kumush; Men Kumush! || “Men Kumush!”
+O: Otabekning halokati haqida xat yozgan kishi kim? || Qanoatsho || Qanoatsho.
+O: Otabek qaysi shahar ustidagi jangda halok bo'ladi? || Olmaota || Olmaota.
+O: Otabekning halokati xabar qilingan yil (hijriy, raqamda). || 1277 || 1277.
+O: Romanning so'nggi qismi nomi. || Yozg'uchidan || “Yozg'uchidan”.

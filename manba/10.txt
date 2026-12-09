@@ -1,0 +1,81 @@
+@id 10
+@goal Adabiy talaffuz me'yorlarini (orfoepiya) bilish: yozilishi va aytilishi farq qiladigan so'zlar, urg'u, o'zlashma so'zlar talaffuzi; adabiy talaffuzni sheva talaffuzidan farqlash.
+## 1. Orfoepiya nima?
+**Orfoepiya** (yunoncha «to'g'ri nutq») — adabiy talaffuz me'yorlari majmuyi va ularni o'rganadigan bo'lim. **Orfografiya** to'g'ri yozishni, orfoepiya esa **to'g'ri aytishni** o'rgatadi.
+Adabiy talaffuz radio, televideniye, sahna, maktab va rasmiy nutq uchun majburiy hisoblanadi.
+## 2. Yozilishi va aytilishi farq qiladigan holatlar
+So'z oxiridagi jarangli undosh jarangsiz aytiladi: **kitob** [[kitop]], **ozod** [[ozot]], **barg** [[bark]].
+Ikki undosh orasidagi yoki so'z oxiridagi undosh ba'zan tushib aytiladi: **do'st** [[do's]], **g'isht** [[g'ish]], **Toshkent** [[Toshken]]; adabiy talaffuzda imkon qadar to'liq aytish tavsiya etiladi.
+Qo'shimcha chegarasida undoshlar moslashadi: **tushdi** [[tushti]], **ketdi** [[ketti]], **qishloqda** [[qishloqta]] — yozuvda asliga muvofiq yoziladi.
+## 3. Unlilar talaffuzi
+**i** qisqa aytiladi: **bilan, bir, kitob**. **o** o'zlashmalarda turlicha: **tonna, direktor**.
+Unlilar orasida **y** eshitilishi: **shoir** [[shoyir]], **oila** [[oyila]] — yozilmaydi.
+Tutuqli so'zlarda cho'ziqlik saqlanadi: **ma'no, she'r, ta'lim**.
+## 4. Undoshlar talaffuzi
+**q** va **k**, **g'** va **g** farqlanib aytilishi shart: **qo'l** — **ko'l**, **g'or** — **gor** emas.
+**x** va **h** farqi: **xol** (yuzdagi dog') — **hol** (ahvol), **xalq** — **halq** emas.
+**f** o'zlashmalarda aniq aytiladi: **fabrika, fan, telefon** ([[pabrika]] — sheva talaffuzi).
+**ng** — burun undoshi, **n+g** emas: **tong, ming**.
+## 5. Urg'u va talaffuz
+Urg'u odatda oxirgi bo'g'inda; lekin o'zlashmalarda o'z o'rnida qoladi: **direktor** (rus tilidagi urg'u), **mashina, teatr**.
+Urg'u bilan ma'no farqlanadigan so'zlar: **olma** (meva) — **olma** (fe'l), **yangi** (sifat) — **yangi** (ravish).
+## 6. Adabiy va sheva talaffuzi
+Shevalarda o' ba'zan [[u]] kabi, a — [[ä]] kabi aytiladi; adabiy talaffuzda me'yoriy shakl qo'llanadi.
+Sheva talaffuziga xos xatolar: [[pabrika]] (fabrika), [[ishkap]] (shkaf), [[istakan]] (stakan) — so'z boshiga unli orttirish yoki f ni p deb aytish.
+Adabiy talaffuzni o'zlashtirish uchun badiiy matnni ovoz chiqarib o'qish, radio-teleboshlovchilar nutqini tinglash, orfoepik lug'atlardan foydalanish foydali.
+E: "Kitob" qanday aytiladi va yoziladi? || Aytilishi [[kitop]], yozilishi kitob. || [[kitop]] / kitob
+E: "Ketdi" so'zining talaffuzidagi o'zgarish qanday? || d jarangsizlashib [[ketti]] aytiladi, yozuvda ketdi. || [[ketti]]
+E: Orfoepiya nimani o'rganadi? || Adabiy talaffuz me'yorlarini. || to'g'ri talaffuzni
+E: "Stakan" so'zini adabiy talaffuz qiling. || So'z boshiga unli qo'shilmaydi: stakan. || stakan
+E: "Xol" va "hol" so'zlarining farqi nimada? || xol — yuzdagi dog', hol — ahvol; x va h farqlanib aytiladi. || x — h
+E: "Shoir" so'zida qaysi tovush eshitiladi, lekin yozilmaydi? || Unlilar orasida y eshitiladi. || y
+M: Adabiy talaffuz me'yorlarini o'rganuvchi bo'lim qaysi? || orfoepiya || orfografiya || grafika || leksikologiya || Orfoepiya — to'g'ri talaffuz.
+M: To'g'ri yozish qoidalarini o'rganuvchi bo'lim qaysi? || orfografiya || orfoepiya || fonetika || morfologiya || Orfografiya — imlo.
+M: «Orfoepiya» so'zi qaysi tildan olingan? || yunon || lotin || arab || fors || Yunoncha «to'g'ri nutq».
+M: Qaysi so'zda yozilishi va aytilishi farq qiladi? || ozod || ona || olma || bola || ozod [[ozot]] aytiladi.
+M: Qaysi so'zda yozilishi va aytilishi bir xil? || bola || kitob || ketdi || do'st || bola — bir xil.
+M: "Ketdi" qanday talaffuz qilinadi? || [[ketti]] || [[ketdi]] (aynan) || [[kedi]] || [[keddi]] || d jarangsizlashadi.
+M: "Barg" qanday talaffuz qilinadi? || [[bark]] || [[barg]] (aynan) || [[barq]] || [[barx]] || Oxirgi g jarangsizlashadi.
+M: Qaysi talaffuz shevaga xos? || [[pabrika]] || fabrika || telefon || fan || f o'rniga p — sheva.
+M: Qaysi talaffuz adabiy? || stakan || [[istakan]] || [[ustakan]] || [[stakon]] || Boshiga unli qo'shilmaydi.
+M: Qaysi talaffuz adabiy? || shkaf || [[ishkap]] || [[shkap]] || [[ishkaf]] || Adabiy: shkaf.
+M: Qaysi juftlik x va h farqiga misol? || xol — hol || xat — xalq || hayot — havo || xola — xabar || Ma'no farqi tovush bilan.
+M: Qaysi juftlik q va k farqiga misol? || qo'l — ko'l || qo'l — qo'y || ko'l — ko'z || qol — qor || q va k ma'no farqlaydi.
+M: Unlilar orasida y eshitiladigan, lekin yozilmaydigan so'z? || oila || uy || bayram || toy || [[oyila]] aytiladi.
+M: Tutuqli so'zlarda unli qanday aytiladi? || cho'ziqroq || qisqaroq || tushib qoladi || urg'usiz || ma'no — a cho'ziq.
+M: Urg'u bilan ma'no farqlanadigan so'zni toping. || yangi || kitob || daraxt || maktab || yangi (sifat) — yangi (ravish).
+M: Adabiy talaffuz qayerda majburiy? || radio va televideniyeda || do'stlar suhbatida || shevali qo'shiqda || uy sharoitida || Rasmiy va ommaviy nutqda.
+M: "ng" qanday tovush? || bitta burun undoshi || n va g — ikki tovush || unli || jarangsiz undosh || ng — bitta tovush.
+M: "Qishloqda" qanday aytiladi? || [[qishloqta]] || [[qishloqda]] (aynan) || [[qishlogda]] || [[qishlokta]] || d jarangsizlashadi.
+M: Qaysi so'zda i qisqa aytiladi? || bilan || ilm || tilla || ishla || bilan — i qisqa.
+M: Orfoepik lug'atda nima beriladi? || so'zlarning to'g'ri talaffuzi || so'zlarning tarjimasi || so'zlarning kelib chiqishi || sinonimlar || Orfoepik lug'at — talaffuz lug'ati.
+M: "Do'st" so'zining adabiy talaffuzi bo'yicha tavsiya? || t ni ham aytish || t ni tashlab aytish || [[do'z]] deb aytish || [[dost]] deb aytish || Imkon qadar to'liq aytiladi.
+M: Qaysi xato talaffuz sheva ta'siridan? || o' o'rniga u aytish || q va k ni farqlash || f ni aniq aytish || ng ni bitta tovush aytish || Shevada o' [[u]] ga yaqin aytiladi.
+M: "Tushdi" so'zi qanday aytiladi? || [[tushti]] || [[tushdi]] (aynan) || [[tuzdi]] || [[tushshi]] || d → t.
+M: Qaysi so'z o'zlashma va urg'usi oxirgi bo'g'inda emas? || direktor || kitob || maktab || o'quvchi || direktor — o'z urg'usi bilan.
+M: Orfografiya va orfoepiyaning farqi nimada? || biri yozishni, biri aytishni o'rgatadi || ikkalasi ham faqat yozish || ikkalasi ham faqat talaffuz || farqi yo'q || Orfografiya — yozuv, orfoepiya — talaffuz.
+M: "Telefon" so'zini qanday aytish kerak? || f bilan || p bilan || v bilan || h bilan || [[telepon]] — sheva.
+M: Qaysi so'zda yozuv va talaffuz mos? || olma || kitob || ozod || ketdi || olma — mos.
+M: Adabiy talaffuzni o'rganish uchun qaysi biri eng foydali? || ovoz chiqarib o'qish va boshlovchilarni tinglash || faqat sheva so'zlarini yodlash || so'zlarni tez aytish || faqat yozish mashqi || Talaffuz eshitish va takrorlash bilan o'rganiladi.
+M: Qaysi gap to'g'ri? || Talaffuzda o'zgarsa ham, so'z asliga muvofiq yoziladi. || So'z qanday aytilsa, shunday yoziladi. || Sheva talaffuzi adabiy me'yordir. || Orfoepiya imlo qoidalaridir. || kitob — [[kitop]] aytilsa ham kitob.
+M: "Mashina" so'zida urg'u qaysi bo'g'inda (adabiy talaffuzda)? || shi || ma || na || urg'usiz || O'zlashmada urg'u o'z o'rnida: ma-SHI-na.
+O: Adabiy talaffuz me'yorlarini o'rganuvchi bo'lim nomi? || orfoepiya || Orfoepiya.
+O: To'g'ri yozish qoidalari bo'limi nomi? || orfografiya; imlo || Orfografiya.
+O: "Kitop" deb aytiladigan so'z qanday yoziladi? || kitob || b yoziladi.
+O: "Ozot" deb aytiladigan so'z qanday yoziladi? || ozod || d yoziladi.
+O: "Ketti" deb aytiladigan so'z qanday yoziladi? || ketdi || d yoziladi.
+O: "Bark" deb aytiladigan so'z (daraxt bargi) qanday yoziladi? || barg || g yoziladi.
+O: "Pabrika" so'zining adabiy shaklini yozing. || fabrika || f bilan.
+O: "Istakan" so'zining adabiy shaklini yozing. || stakan || unli qo'shilmaydi.
+O: "Ishkap" so'zining adabiy shaklini yozing. || shkaf || shkaf.
+O: "Oyila" deb aytiladigan so'z qanday yoziladi? || oila || y yozilmaydi.
+O: "Shoyir" deb aytiladigan so'z qanday yoziladi? || shoir || y yozilmaydi.
+O: "Tushti" deb aytiladigan so'z qanday yoziladi? || tushdi || d yoziladi.
+O: "Do's" deb aytiladigan so'z qanday yoziladi? || do'st || t yoziladi.
+O: «Orfoepiya» so'zi qaysi tildan olingan? || yunon; yunoncha; yunon tili || Yunoncha.
+O: So'zlarning to'g'ri talaffuzini beruvchi lug'at qanday ataladi? || orfoepik lug'at; orfoepik || Orfoepik lug'at.
+O: "Xol" — yuzdagi dog'; "ahvol" ma'nosidagi so'zni yozing. || hol || h bilan.
+O: "Telepon" so'zining adabiy shaklini yozing. || telefon || f bilan.
+O: "Qishloqta" deb aytiladigan so'z qanday yoziladi? || qishloqda || -da yoziladi.
+O: "Ko'l" bilan q orqali farqlanadigan, tana a'zosini bildiruvchi so'zni yozing. || qo'l || q — k farqi.
+O: "G'isht" so'zida talaffuzda ko'pincha qaysi tovush tushadi? || t || [[g'ish]].

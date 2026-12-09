@@ -1,0 +1,66 @@
+@id 4-23
+@goal “Sag'ri teri tilsimi”ning 1-qismi — “Tilsim”: Rafael de Valantenning qimorxonadagi mag'lubiyati, antikvar do'koni, tilsimli terining sharti va birinchi istak — ziyofatni o'rganish.
+@fakt “Sag'ri” — eshak yoki **qulon** terisidan ishlangan, donador yuzali charm; Balzak tilsimni aynan shunday teridan yasalgan deb tasvirlagan.
+## 1. Qimorxonada
+Roman **Parij**dagi **Pale-Royal** qimorxonasida boshlanadi. Yosh, rangpar yigit — **Rafael de Valanten** — so'nggi **oltin tangasi**ni tikadi va **yutqazadi**. Qimorxona darbon uning **shlyapasini** oladi — bu “eshikdan kirgan zahoti mol-mulkingni topshirasan” degan ramz. Rafael **Sena** daryosiga tashlanib o'zini o'ldirmoqchi bo'ladi, lekin **kechni kutadi**.
+## 2. Antikvar do'koni
+Vaqt o'tkazish uchun Rafael **Volter sohili**dagi **antikvar do'koni**ga kiradi: unda butun dunyo tarixidan narsalar — haykallar, qurollar, rasmlar to'plangan. Do'kon egasi — sirli, juda keksa **chol**. U Rafaelga devorga osilgan **sag'ri teri** parchasini ko'rsatadi.
+## 3. Tilsim sharti
+Teriga **sanskritcha** (aslida arabcha harflar bilan) yozuv bitilgan: “**Meni egallasang, hamma narsani egallaysan, ammo hayoting menga tegishli bo'ladi... Har bir istaging bilan men kichrayaman — kunlaring kabi.**” Chol o'zining uzoq umri sirini aytadi: u **xohlamagani va harakat qilmagani** uchun uzoq yashagan; “**Istamoq bizni kuydiradi, qila olmoq — yemiradi, bilmoq esa uzoq yashatadi**”.
+## 4. Birinchi istak — ziyofat
+Rafael terini oladi va darhol **dabdabali ziyofat**, sharob, ayollar istaydi. Do'kondan chiqqach u do'stlari — jurnalist **Emil** va boshqalar bilan uchrashadi; ular uni bankir **Tayfer**ning **ziyofati**ga olib boradi. U yerda **kurtizanlar** — **Akilina** va **Efrasiya**, bahslar, mastlik. Ziyofat oxirida Rafael Emilga o'z hayotini so'zlab berishni boshlaydi.
+E: Rafael qimorxonada nimani yutqazadi? || So'nggi oltin tangasini. || so'nggi tangasini
+E: Rafael qaysi daryoga tashlanmoqchi bo'ladi? || Sena. || Sena
+E: Rafael sag'ri terini qayerda topadi? || Antikvar do'konida. || antikvar do'koni
+E: Teri har istakda nima bo'ladi? || Kichrayadi. || kichrayadi
+E: Rafaelning birinchi istagi nima? || Dabdabali ziyofat. || ziyofat
+M: Roman qaysi shaharda boshlanadi? || Parij || London || Rim || Vena || Parij qimorxonasi.
+M: Qimorxona qayerda joylashgan? || Pale-Royalda || Luvrda || Monmartrda || Versalda || Pale-Royal.
+M: Bosh qahramon kim? || Rafael de Valanten || Edmon Dantes || Pechorin || Gulliver || Yosh olim.
+M: Rafael qimorga nima tikadi? || so'nggi oltin tangasini || uyini || otini || kitobini || Oxirgi pul.
+M: Qimorxona darbon Rafaeldan nima oladi? || shlyapasini || pulini || paltosini || uzugini || Ramziy odat.
+M: Rafael yutqazgach nima qilmoqchi bo'ladi? || o'zini Senaga tashlamoqchi || qochmoqchi || qarz olmoqchi || uylanmoqchi || O'z joniga qasd.
+M: Rafael nega o'z niyatini kechga qoldiradi? || kechni kutadi || suv sovuq || politsiya bor || do'sti chaqiradi || Kunduzi odamlar ko'p.
+M: Antikvar do'koni qayerda? || Volter sohilida || Pale-Royalda || Monmartrda || Londonda || Parij sohili.
+M: Do'konda nimalar bor? || butun dunyo tarixidan buyumlar || faqat kitoblar || faqat qurollar || oziq-ovqat || Antik narsalar.
+M: Do'kon egasi kim? || juda keksa sirli chol || yosh ayol || Rafaelning otasi || bankir || Antikvar.
+M: Terining yozuvi qaysi tilda deb ataladi? || sanskrit || lotin || fransuz || yunon || Arabcha harflar bilan.
+M: Teri yozuvidagi asosiy shart? || hamma narsa seniki, ammo hayoting meniki || pul beraman || abadiy yashaysan || sevgi beraman || Tilsim sharti.
+M: Teri istakdan keyin nima bo'ladi? || kichrayadi || kattalashadi || yonadi || rangi o'zgaradi || Kunlar kabi.
+M: Chol nima uchun uzoq yashagan? || xohlamagan va harakat qilmagan || boy bo'lgan || teridan foydalangan || dori ichgan || Bilish bilan yashagan.
+M: Cholning hikmati: “Istamoq bizni ..., qila olmoq — yemiradi” || kuydiradi || boyitadi || yashatadi || quvontiradi || Uch kuch.
+M: Chol bo'yicha uzoq yashatadigan narsa? || bilmoq || istamoq || qila olmoq || sevmoq || Bilim.
+M: Rafaelning birinchi istagi? || dabdabali ziyofat || o'lim || bilim || Polina || Ziyofat va ayollar.
+M: Do'kondan chiqqach Rafael kimlarni uchratadi? || do'stlarini || Polinani || Fedorani || cholni || Emil va boshqalar.
+M: Rafaelning jurnalist do'sti? || Emil || Rastinyak || Tayfer || Jonatan || Emil.
+M: Ziyofat kimning uyida bo'ladi? || bankir Tayferning || Fedoraning || Rafaelning || cholning || Bankir.
+M: Ziyofatdagi kurtizanlardan biri? || Akilina || Polina || Fedora || Vera || Akilina va Efrasiya.
+M: Istak darhol bajarilishi nimani ko'rsatadi? || tilsim haqiqiy kuchga ega || tasodifni || cholning yolg'onini || do'stlarning hazilini || Fantastik unsur.
+M: Romanning janri? || falsafiy-fantastik roman || tarixiy roman || detektiv || komediya || Falsafiy asar.
+M: Roman qaysi turkumga kiradi? || “Inson komediyasi” || “Rugon-Makkarlar” || “Uch mushketyor” || “Urush va tinchlik” || Balzak turkumi.
+M: Romanning muallifi? || Onore de Balzak || Viktor Gyugo || Aleksandr Dyuma || Gi de Mopassan || Fransuz adibi.
+M: Roman qachon yozilgan? || 1831 || 1631 || 1931 || 1871 || XIX asr boshi.
+M: Teri qanday hayvon terisidan? || qulon (eshak) || ilon || ayiq || bo'ri || Sag'ri charm.
+M: 1-qism oxirida Rafael Emilga nima qiladi? || hayotini so'zlab berishni boshlaydi || teri beradi || kurashadi || xayrlashadi || 2-qismga o'tish.
+M: Tilsim nimaning ramzi? || inson umri va istaklari || boylik || sevgi || bilim || Hayot kuchi kamayishi.
+M: Rafaelning tilsimni olishiga sabab? || hayotdan umid uzgani || boyligi || ilmiy qiziqish || cholning majburlashi || Yo'qotadigan narsasi yo'q.
+O: Bosh qahramon? || Rafael; Rafael de Valanten || Yosh olim.
+O: Romandagi tilsimli buyum? || sag'ri teri; teri || Tilsim.
+O: Qimorxona joylashgan joy? || Pale-Royal || Parij.
+O: Rafael tashlanmoqchi bo'lgan daryo? || Sena || Parij.
+O: Tilsim topilgan do'kon turi? || antikvar; antikvar do'koni || Eski buyumlar.
+O: Do'kon qaysi sohilda? || Volter sohili; Volter || Parij.
+O: Teri har istakdan keyin nima bo'ladi? || kichrayadi || Umr kabi.
+O: Yozuv qaysi til deb ataladi? || sanskrit || Arab harflari.
+O: Chol hikmati: “Bilmoq ... yashatadi” || uzoq || Uzoq umr.
+O: Rafaelning birinchi istagi? || ziyofat; dabdabali ziyofat || Dabdaba.
+O: Ziyofat egasi? || Tayfer || Bankir.
+O: Rafaelning jurnalist do'sti? || Emil || Do'st.
+O: Ziyofatdagi kurtizan? || Akilina; Efrasiya || Ikki ayol.
+O: Qimorxona darbon olgan narsa? || shlyapa || Ramz.
+O: Muallif? || Balzak; Onore de Balzak || Fransuz.
+O: Balzak turkumi? || Inson komediyasi || 90 dan ortiq asar.
+O: Roman yili? || 1831 || XIX asr.
+O: Rafael qimorda nima yutqazadi? || tanga; oltin tanga; so'nggi tangasi || Oxirgi pul.
+O: Antikvar cholning yoshi qanday? || juda keksa; keksa || Sirli chol.
+O: 1-qismning nomi? || Tilsim || Birinchi qism.

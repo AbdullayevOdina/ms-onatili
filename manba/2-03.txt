@@ -1,0 +1,76 @@
+@id 2-03
+@goal So'roq gap va buyruq gapni tanish, ularning ohangi, tuzilishi va oxiridagi tinish belgilarini to'g'ri qo'yish.
+## 1. So'roq gap
+**So'roq gap** — biror narsani bilish uchun **savol** beriladigan gap: **Sen qayerga ketyapsan? Darsni tayyorladingmi?**
+So'roq gap oxiriga **so'roq belgisi (?)** qo'yiladi. U **so'roq ohangi** bilan aytiladi — so'roq so'zida ohang ko'tariladi.
+## 2. So'roq gapni hosil qiluvchi vositalar
+**So'roq so'zlar**: **kim? nima? qayer? qachon? qanday? nega? nechta? qaysi?** — **Kim keldi?**
+**So'roq yuklamalari**: **-mi, -chi, -a**: **Kitobni o'qidingmi? Sen-chi?**
+Faqat **ohang** bilan ham: **Ertaga kelasan?**
+## 3. Buyruq gap
+**Buyruq gap** — buyruq, iltimos, maslahat, chaqiriq bildiradi: **Kitobni ol. Iltimos, eshikni yoping. Ko'proq kitob o'qing.**
+Buyruq gapda fe'l **buyruq shaklida** bo'ladi: **o'qi, o'qing, o'qisin, o'qiylik**.
+Oddiy buyruq yoki iltimos — oxirida **nuqta**; kuchli his bilan buyurilsa — **undov belgisi**: **To'xta!**
+## 4. Iltimos va hurmat
+Iltimos ma'nosini kuchaytirish uchun **iltimos, marhamat** so'zlari ishlatiladi va vergul bilan ajratiladi: **Iltimos, darsga kechikmang.**
+Kattalarga **-ing, -ingiz** shakli bilan murojaat qilinadi: **O'tiring. Marhamat, kiring.**
+## 5. So'roq va buyruq gapni farqlash
+So'roq gap — **javob** kutadi: **Soat necha?** Buyruq gap — **harakat** kutadi: **Soatga qara.**
+## 6. Yozishda e'tibor bering
+So'roq gapdan keyin so'roq belgisini unutmang. **-mi** yuklamasi so'zga **qo'shib** yoziladi: **keldingmi**; **-chi** — chiziqcha bilan: **sen-chi**.
+E: "Sen qayerga ketyapsan?" qanday gap? || Savol beradi — so'roq gap. || so'roq gap
+E: So'roq gap oxiriga qanday belgi qo'yiladi? || So'roq belgisi. || ?
+E: "Kitobni ol." qanday gap? || Buyruq beradi — buyruq gap. || buyruq gap
+E: "To'xta!" gapida nima uchun undov belgisi? || Kuchli his bilan buyruq. || undov belgisi
+E: "Keldingmi" so'zida -mi qanday yozilgan? || Qo'shib. || qo'shib
+E: "Iltimos, eshikni yoping." Nima uchun vergul? || "Iltimos" so'zi ajratiladi. || vergul
+M: Savol beriladigan gap? || so'roq gap || darak gap || buyruq gap || undov gap || Savol.
+M: So'roq gap oxiriga qaysi belgi qo'yiladi? || so'roq belgisi || nuqta || vergul || ikki nuqta || ?
+M: Qaysi gap so'roq gap? || Bugun nechanchi sana? || Bugun bayram. || Bugun o'qi. || Bugun bayram! || Savol.
+M: Qaysi so'z so'roq so'zi? || qachon || ertaga || bugun || kecha || So'roq.
+M: Qaysi yuklama so'roq ma'nosini beradi? || -mi || -lar || -ga || -dan || O'qidingmi?
+M: Qaysi gapda so'roq faqat ohang bilan ifodalangan? || Ertaga kelasan? || Ertaga kelasanmi? || Qachon kelasan? || Sen-chi? || So'roq so'zi yo'q.
+M: Buyruq, iltimos, maslahat bildiruvchi gap? || buyruq gap || so'roq gap || darak gap || istak gap || Buyruq.
+M: Qaysi gap buyruq gap? || Darsingni tayyorla. || Darsimni tayyorladim. || Darsingni tayyorladingmi? || Darsni kim tayyorladi? || Buyruq.
+M: Buyruq gapda fe'l qaysi shaklda bo'ladi? || buyruq shaklida || o'tgan zamonda || so'roq shaklida || bo'lishsiz shaklda || O'qi, o'qing.
+M: Kuchli his bilan aytilgan buyruq gap oxiriga qaysi belgi? || undov belgisi || nuqta || so'roq belgisi || vergul || To'xta!
+M: Oddiy iltimos gap oxiriga qaysi belgi qo'yiladi? || nuqta || so'roq belgisi || ikki nuqta || tire || Iltimos, kiring.
+M: Qaysi gap to'g'ri yozilgan? || Iltimos, eshikni yoping. || Iltimos eshikni yoping. || Iltimos, eshikni yoping? || iltimos, eshikni yoping. || Vergul va nuqta.
+M: Qaysi gap to'g'ri yozilgan? || Darsni tayyorladingmi? || Darsni tayyorlading mi? || Darsni tayyorlading-mi? || Darsni tayyorladingmi. || -mi qo'shib.
+M: Qaysi gap to'g'ri yozilgan? || Sen-chi? || Senchi? || Sen chi? || Sen-chi. || -chi chiziqcha bilan.
+M: Kattalarga hurmat bilan buyruq qanday aytiladi? || O'tiring. || O'tir. || O'tirsin. || O'tiray. || -ing.
+M: So'roq gap nimani kutadi? || javobni || harakatni || hech narsani || xabarni || Javob.
+M: Buyruq gap nimani kutadi? || harakatni || javobni || xabarni || savolni || Bajarish.
+M: Qaysi gap so'roq gap emas? || Kitobni menga ber. || Kitob kimniki? || Kitobni o'qidingmi? || Qaysi kitob? || Buyruq.
+M: "Kim keldi?" gapida so'roqni nima ifodalagan? || kim so'zi || keldi so'zi || ohang yo'q || nuqta || So'roq olmoshi.
+M: "Soatga qara" qanday gap? || buyruq gap || so'roq gap || darak gap || undov gap || Buyruq.
+M: Qaysi gapning oxiriga so'roq belgisi kerak? || Sen qaysi sinfda o'qiysan || Men beshinchi sinfda o'qiyman || Beshinchi sinfda o'qi || Qanday yaxshi sinf || So'roq.
+M: "Marhamat, kiring." gapida "marhamat" nima uchun vergul bilan ajratilgan? || iltimos-hurmat so'zi || ega || kesim || so'roq so'zi || Ajratiladi.
+M: Qaysi so'z so'roq so'zi emas? || albatta || nega || qanday || nechta || Modal so'z.
+M: Qaysi gapda buyruq ma'nosi bor? || Ko'proq kitob o'qing. || Ko'p kitob o'qidim. || Kitob o'qiysanmi? || Kitob o'qish foydali. || Maslahat.
+M: So'roq gapda ohang qanday bo'ladi? || so'roq so'zida ko'tariladi || doim pasayadi || o'zgarmaydi || pichirlab aytiladi || So'roq ohangi.
+M: "Ertaga kelasanmi?" gapida so'roqni nima ifodalagan? || -mi yuklamasi || ertaga || kelasan || nuqta || Yuklama.
+M: Qaysi gap buyruq gap emas? || U darsga keldi. || Darsga kel. || Darsga kelinglar. || Darsga kelsin. || Darak.
+M: "O'qisin" fe'li qaysi shaklda? || buyruq (III shaxs) || o'tgan zamon || so'roq || bo'lishsiz || -sin.
+M: "O'qiylik" fe'li qaysi shaklda? || buyruq (I shaxs ko'plik) || o'tgan zamon || so'roq || bo'lishsiz || -ylik.
+M: Qaysi gap to'g'ri yozilgan? || Qachon kelasan? || Qachon kelasan. || qachon kelasan? || Qachon, kelasan? || So'roq belgisi.
+O: Savol beriladigan gap qanday ataladi? || so'roq gap; so'roq || So'roq gap.
+O: So'roq gap oxiriga qaysi belgi qo'yiladi? || so'roq belgisi; so'roq || So'roq belgisi.
+O: Buyruq, iltimos bildiruvchi gap qanday ataladi? || buyruq gap; buyruq || Buyruq gap.
+O: So'roq yuklamasini yozing (qo'shib yoziladigan). || mi; -mi || -mi.
+O: "Sen" so'ziga -chi yuklamasini qo'shib yozing. || sen-chi || Sen-chi.
+O: "Kelding" so'ziga -mi yuklamasini qo'shib yozing. || keldingmi || Keldingmi.
+O: So'roq so'zlardan birini yozing. || kim; nima; qayer; qachon; qanday; nega; nechta; qaysi || Kim, nima, qachon.
+O: "Kitob o'qidim" gapini so'roq gapga aylantiring (-mi bilan). || Kitob o'qidingmi?; Kitob o'qidimmi?; kitob o'qidingmi?; Kitob o'qidingmi || Kitob o'qidingmi?
+O: Kuchli his bilan aytilgan buyruq gap oxiriga qaysi belgi qo'yiladi? || undov belgisi; undov || Undov belgisi.
+O: "O'qimoq" fe'lini hurmat ma'nosidagi buyruq shaklida yozing. || o'qing; o'qingiz || O'qing.
+O: "Iltimos eshikni yoping" gapida qaysi so'zdan keyin vergul qo'yiladi? || iltimos || Iltimos.
+O: So'roq gap nimani kutadi: javobni yoki harakatni? || javobni; javob || Javobni.
+O: Buyruq gap nimani kutadi: javobni yoki harakatni? || harakatni; harakat || Harakatni.
+O: "Darsga kel" qanday gap? || buyruq gap; buyruq || Buyruq gap.
+O: "Darsga kelasanmi?" qanday gap? || so'roq gap; so'roq || So'roq gap.
+O: "Kel" fe'lini III shaxs buyruq shaklida yozing. || kelsin || Kelsin.
+O: "Kel" fe'lini I shaxs ko'plik buyruq shaklida yozing. || kelaylik || Kelaylik.
+O: Oddiy iltimos gap oxiriga qanday belgi qo'yiladi? || nuqta || Nuqta.
+O: "Qachon kelasan" gapining oxiriga qaysi belgi qo'yiladi? || so'roq belgisi; so'roq; ? || So'roq belgisi.
+O: "-chi" yuklamasi qanday yoziladi: qo'shib yoki chiziqcha bilan? || chiziqcha bilan; chiziqcha || Chiziqcha bilan.

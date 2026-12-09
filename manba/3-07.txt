@@ -1,0 +1,74 @@
+@id 3-07
+@goal Tub va yasama sifatlarni farqlash, sifat yasovchi qo'shimchalar (old va oxirgi), qo'shma sifatlar va ularning imlosini o'rganish.
+## 1. Tub va yasama sifat
+**Tub sifat** yasalmagan, bo'linmaydigan sifat: **yashil, oq, katta, shirin, yaxshi**.
+**Yasama sifat** boshqa so'zdan hosil qilingan: **iqtidorli** (iqtidor + li), **sersuv** (ser + suv), **ozg'in** (oz + g'in).
+## 2. Qo'shimcha qo'shib yasash
+So'z oxiriga qo'shiladiganlar: **-li** (aqlli, kuchli), **-siz** (suvsiz, aqlsiz), **-dor** (obro'dor, mevador), **-chan** (ishchan, kuyunchan), **-kor** (ijodkor, mehnatkor), **-gi/-ki/-qi** (kuzgi, kechki, tashqi), **-iy/-viy** (ilmiy, ma'naviy), **-simon** (odamsimon), **-ma** (qaynatma), **-g'in/-qin** (ozg'in, jo'shqin).
+So'z oldiga qo'shiladiganlar: **ser-** (sersuv, sermeva), **be-** (beg'am, beor), **no-** (nomard, notanish), **ba-** (baquvvat), **xush-** (xushbo'y, xushfe'l), **bad-** (badbo'y, badfe'l).
+## 3. So'z qo'shib yasash (qo'shma sifat)
+Ikki so'z qo'shilib bir belgi bildiradi: **ko'ngilochar, bug'doyrang, sofdil, toshbag'ir, mehnatsevar, kamgap**.
+**Yasama va qo'shma sifatlar asosan qo'shib yoziladi**: **sofdil, bug'doyrang, kamgap**.
+## 4. Ma'nosi qarama-qarshi qo'shimchalar
+**-li** va **-siz**: **aqlli — aqlsiz, suvli — suvsiz**. **ser-** va **be-**: **sermeva — bemeva, serharakat — beharakat**. **xush-** va **bad-**: **xushbo'y — badbo'y**.
+## 5. Imlo
+**-li** qo'shilganda so'z oxiridagi undosh tushmaydi: **aqlli, tilli** (ikkita **l**).
+**-iy** qo'shilganda unli bilan tugagan so'zga **-viy** qo'shiladi: **ma'no — ma'naviy, kimyo — kimyoviy**.
+## 6. Esda tuting
+Sifatdan qo'shimchani ajrating: qolgan qism mustaqil so'z bo'lsa (**aql-li**), sifat yasama.
+E: "Iqtidorli" tub yoki yasama? || Yasama: iqtidor + li. || yasama
+E: "Sersuv" qanday yasalgan? || ser- + suv (old qo'shimcha). || ser-
+E: "Ko'ngilochar" qanday yasalgan? || Ko'ngil + ochar — so'z qo'shib. || so'z qo'shib
+E: "Aqlli" so'zining antonimini -siz bilan yasang. || aqlsiz || aqlsiz
+E: "Xushbo'y" ning zid ma'nolisi? || badbo'y || badbo'y
+E: "Bug'doyrang" qanday yoziladi? || Qo'shib. || qo'shib
+M: Qaysi sifat tub? || yashil || iqtidorli || sersuv || ozg'in || Yasalmagan.
+M: Qaysi sifat yasama? || kuchli || oq || katta || shirin || kuch + li.
+M: Qaysi sifat old qo'shimcha bilan yasalgan? || sermeva || mevali || mevador || mevasiz || ser-.
+M: Qaysi sifat so'z qo'shib yasalgan? || bug'doyrang || bug'doyli || bug'doysiz || bug'doyzor || Bug'doy + rang.
+M: -siz qo'shimchasi qanday ma'no beradi? || yo'qlik || borlik || ko'plik || kichraytirish || Suvsiz.
+M: -li qo'shimchasi qanday ma'no beradi? || borlik || yo'qlik || o'xshashlik || vaqt || Suvli.
+M: -simon qo'shimchasi qanday ma'no beradi? || o'xshashlik || yo'qlik || joy || hurmat || Odamsimon.
+M: "Ijodkor" so'zida sifat yasovchi qo'shimcha? || -kor || -dor || -chan || -li || ijod + kor.
+M: "Ishchan" so'zida sifat yasovchi qo'shimcha? || -chan || -kor || -siz || -ma || ish + chan.
+M: "Obro'dor" so'zida sifat yasovchi qo'shimcha? || -dor || -li || -chan || -iy || obro' + dor.
+M: "Ilmiy" so'zida sifat yasovchi qo'shimcha? || -iy || -viy || -li || -gi || ilm + iy.
+M: Qaysi so'z to'g'ri yozilgan? || ma'naviy || ma'noiy || ma'noviy || ma'naviyy || -viy.
+M: Qaysi so'z to'g'ri yozilgan? || kimyoviy || kimyoiy || kimyovi || kimyaviyy || Kimyo + viy.
+M: "Beg'am" so'zida old qo'shimcha? || be- || ba- || no- || ser- || be + g'am.
+M: "Notanish" so'zida old qo'shimcha? || no- || be- || bad- || xush- || no + tanish.
+M: "Baquvvat" so'zida old qo'shimcha? || ba- || be- || bad- || no- || ba + quvvat.
+M: "Xushbo'y" so'zining zid ma'nolisi? || badbo'y || xushfe'l || bebo'y || serbo'y || bad-.
+M: "Sermeva" so'zining zid ma'nolisi? || bemeva || mevali || mevador || sermevali || be-.
+M: "Aqlli" so'zining zid ma'nolisi? || aqlsiz || beaql || noaql || badaql || -siz.
+M: Qaysi qatorda faqat yasama sifatlar bor? || suvli, sersuv, suvsiz || suv, oq, katta || suvli, oq, katta || suv, sersuv, katta || Hammasi yasalgan.
+M: Qaysi qatorda faqat tub sifatlar bor? || oq, katta, shirin || oq, kuchli, shirin || aqlli, katta, shirin || oq, katta, sersuv || Yasalmagan.
+M: Qaysi qo'shma sifat to'g'ri yozilgan? || sofdil || sof dil || sof-dil || So'fdil || Qo'shib.
+M: Qaysi qo'shma sifat to'g'ri yozilgan? || kamgap || kam gap || kam-gap || kamgapp || Qo'shib.
+M: Qaysi so'z to'g'ri yozilgan? || aqlli || aqli || aqllli || aqil || Aql + li.
+M: "Kuzgi" so'zida sifat yasovchi qo'shimcha? || -gi || -ki || -qi || -li || kuz + gi.
+M: "Kechki" so'zida sifat yasovchi qo'shimcha? || -ki || -gi || -qi || -i || kech + ki.
+M: "Tashqi" so'zida sifat yasovchi qo'shimcha? || -qi || -gi || -ki || -i || tash + qi.
+M: "Ozg'in" qanday yasalgan? || oz + g'in || o + zg'in || ozg' + in || yasalmagan || -g'in.
+M: "Jo'shqin" so'zida sifat yasovchi qo'shimcha? || -qin || -in || -shqin || -gin || jo'sh + qin.
+M: Qaysi sifat yasama emas? || qora || qorali || serqor || qorasiz || Tub.
+O: Yasalmagan sifat qanday ataladi? || tub; tub sifat || Tub sifat.
+O: Boshqa so'zdan hosil qilingan sifat qanday ataladi? || yasama; yasama sifat || Yasama sifat.
+O: "Suv" so'ziga ser- qo'shib sifat yasang. || sersuv || sersuv.
+O: "Suv" so'ziga -siz qo'shib sifat yasang. || suvsiz || suvsiz.
+O: "Kuch" so'ziga -li qo'shib sifat yasang. || kuchli || kuchli.
+O: "Ijod" so'ziga -kor qo'shib sifat yasang. || ijodkor || ijodkor.
+O: "Ish" so'ziga -chan qo'shib sifat yasang. || ishchan || ishchan.
+O: "Meva" so'ziga -dor qo'shib sifat yasang. || mevador || mevador.
+O: "Ilm" so'ziga -iy qo'shib sifat yasang. || ilmiy || ilmiy.
+O: "Ma'no" so'zidan -viy bilan sifat yasang. || ma'naviy || ma'naviy.
+O: "Odam" so'ziga -simon qo'shib sifat yasang. || odamsimon || odamsimon.
+O: "Xushbo'y" sifatining zid ma'nolisini yozing. || badbo'y || badbo'y.
+O: "Aqlli" sifatining zid ma'nolisini yozing. || aqlsiz || aqlsiz.
+O: "Tanish" so'ziga no- qo'shib sifat yasang. || notanish || notanish.
+O: "Iqtidorli" so'zidagi sifat yasovchi qo'shimchani yozing. || -li; li || -li.
+O: "Ozg'in" so'zidagi sifat yasovchi qo'shimchani yozing. || -g'in; g'in || -g'in.
+O: "Ko'ngil" va "ochar" so'zlaridan qo'shma sifat yasang. || ko'ngilochar || ko'ngilochar.
+O: "Bug'doy" va "rang" so'zlaridan qo'shma sifat yasang. || bug'doyrang || bug'doyrang.
+O: Qo'shma sifatlar qanday yoziladi: qo'shib yoki ajratib? || qo'shib || Qo'shib.
+O: "Quvvat" so'ziga ba- qo'shib sifat yasang. || baquvvat || baquvvat.

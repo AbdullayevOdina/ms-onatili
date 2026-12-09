@@ -1,0 +1,72 @@
+@id 3-09
+@goal Xalq o'yinlari nomlarining yozilishi, o'yin paytida aytiladigan so'zlar bilan nomlangan o'yinlar, asar, gazeta, korxona nomlarida qo'shtirnoq imlosini o'rganish.
+## 1. Xalq o'yinlari nomi
+Xalq o'yinlari nomi **qo'shtirnoqsiz**, **kichik harf** bilan yoziladi: **Qizlar bekinmachoq o'ynayapti. O'g'il bolalar chillak o'ynashga tayyorlanmoqda.**
+Shunday yoziladigan o'yinlar: **bekinmachoq, chillak, lanka, quvlashmachoq, arqon tortish, oq suyak, besh tosh**. Sport o'yinlari ham shunday: **futbol, shaxmat, voleybol**.
+## 2. Aytiladigan so'z bilan nomlangan o'yin
+O'yin uni o'ynash chog'ida **aytiladigan so'z va jumlalar** bilan nomlangan bo'lsa, **qo'shtirnoq ichida**, **birinchi so'zi bosh harf** bilan yoziladi: Menga **“Kim oladi-ya shuginani-ya?”** o'yini yoqadi. Bolalar **“Oq terakmi, ko'k terak?”** o'ynashdi.
+## 3. Qo'shtirnoq qayerda yana qo'llanadi?
+**Asar nomlari**: **“O'tkan kunlar”** romani, **“Bastakor”** she'ri.
+**Gazeta, jurnal, tashkilot, korxona nomlari**: **“Ma'rifat”** gazetasi, **“Gulxan”** jurnali, **“Navro'z”** restorani.
+Bunday nomlarning **birinchi so'zi bosh harf** bilan yoziladi. Turdosh so'z (**romani, gazetasi, jurnali**) qo'shtirnoqdan **tashqarida** va **kichik harf** bilan yoziladi.
+**Ko'chirma gap** ham qo'shtirnoq ichida beriladi: Onam: **“Ehtiyot bo'l”**, — dedi.
+## 4. Qo'shtirnoqqa olinmaydigan nomlar
+Kishi ismlari, joy nomlari, xalq o'yinlari, bayram nomlari qo'shtirnoqqa olinmaydi: **Anvar, Toshkent, Navro'z bayrami, chillak**.
+## 5. Esda tuting
+O'yin nomi **oddiy so'z** bo'lsa — qo'shtirnoqsiz, kichik harf; **aytiladigan jumla** bo'lsa — qo'shtirnoq, bosh harf.
+E: "bekinmachoq" qanday yoziladi? || Qo'shtirnoqsiz, kichik harf bilan. || qo'shtirnoqsiz
+E: "Kim oladi-ya shuginani-ya?" o'yini nomi qanday yoziladi? || Qo'shtirnoq ichida, bosh harf bilan. || qo'shtirnoq ichida
+E: "O'tkan kunlar romani" — qaysi qism qo'shtirnoqqa olinadi? || O'tkan kunlar. || O'tkan kunlar
+E: "Ma'rifat gazetasi" da "gazetasi" so'zi qanday yoziladi? || Qo'shtirnoqdan tashqarida, kichik harf bilan. || tashqarida
+E: "Chillak" so'zi qaysi harf bilan boshlanadi (gap o'rtasida)? || Kichik harf: chillak. || kichik
+E: "Navro'z" bayram nomi qo'shtirnoqqa olinadimi? || Yo'q. || yo'q
+M: Xalq o'yinlari nomi qanday yoziladi? || qo'shtirnoqsiz, kichik harf bilan || qo'shtirnoqda, bosh harf bilan || qo'shtirnoqsiz, bosh harf bilan || qo'shtirnoqda, kichik harf bilan || bekinmachoq.
+M: Aytiladigan jumla bilan nomlangan o'yin nomi qanday yoziladi? || qo'shtirnoqda, birinchi so'zi bosh harf bilan || qo'shtirnoqsiz, kichik harf bilan || hamma so'zi bosh harf bilan || faqat bosh harflar bilan || “Kim oladi-ya shuginani-ya?”
+M: Qaysi gap to'g'ri yozilgan? || Qizlar bekinmachoq o'ynayapti. || Qizlar “bekinmachoq” o'ynayapti. || Qizlar Bekinmachoq o'ynayapti. || Qizlar “Bekinmachoq” o'ynayapti. || Kichik harf.
+M: Qaysi gap to'g'ri yozilgan? || Bolalar chillak o'ynashdi. || Bolalar Chillak o'ynashdi. || Bolalar “chillak” o'ynashdi. || Bolalar “Chillak” o'ynashdi. || Xalq o'yini.
+M: Qaysi gap to'g'ri yozilgan? || Menga “Kim oladi-ya shuginani-ya?” o'yini yoqadi. || Menga kim oladi-ya shuginani-ya o'yini yoqadi. || Menga “kim oladi-ya shuginani-ya?” o'yini yoqadi. || Menga Kim Oladi-ya Shuginani-ya o'yini yoqadi. || Qo'shtirnoq, bosh harf.
+M: Qaysi o'yin nomi qo'shtirnoqsiz yoziladi? || lanka || “Oq terakmi, ko'k terak?” || “Kim oladi-ya shuginani-ya?” || hammasi qo'shtirnoqda || Oddiy so'z.
+M: Qaysi o'yin nomi qo'shtirnoqda yoziladi? || “Oq terakmi, ko'k terak?” || chillak || bekinmachoq || quvlashmachoq || Aytiladigan jumla.
+M: Qaysi birikma to'g'ri yozilgan? || “O'tkan kunlar” romani || “O'tkan kunlar romani” || O'tkan kunlar romani || “o'tkan kunlar” romani || Turdosh so'z tashqarida.
+M: Qaysi birikma to'g'ri yozilgan? || “Gulxan” jurnali || “Gulxan jurnali” || Gulxan jurnali || “gulxan” jurnali || Nom qo'shtirnoqda.
+M: Qaysi birikma to'g'ri yozilgan? || “Ma'rifat” gazetasi || “Ma'rifat” Gazetasi || “ma'rifat” gazetasi || Ma'rifat “gazetasi” || Bosh harf nomda.
+M: Qaysi birikma to'g'ri yozilgan? || “Navro'z” restorani || Navro'z restorani || “Navro'z restorani” || “navro'z” restorani || Korxona nomi.
+M: Qaysi so'z qo'shtirnoqqa olinmaydi? || Toshkent || “Bastakor” (she'r) || “Gulxan” (jurnal) || “Ma'rifat” (gazeta) || Joy nomi.
+M: Qaysi so'z qo'shtirnoqqa olinmaydi? || Anvar || “O'tkan kunlar” || “Gulxan” || “Navro'z” (restoran) || Kishi ismi.
+M: Asar nomida qaysi so'z bosh harf bilan yoziladi? || birinchi so'zi || hamma so'zi || oxirgi so'zi || hech biri || “O'tkan kunlar”.
+M: "romani, gazetasi, jurnali" so'zlari qanday yoziladi? || qo'shtirnoqdan tashqarida, kichik harf bilan || qo'shtirnoq ichida || bosh harf bilan || qo'shtirnoq ichida, bosh harf bilan || Turdosh so'z.
+M: Qaysi gap to'g'ri yozilgan? || Biz futbol o'ynadik. || Biz Futbol o'ynadik. || Biz “futbol” o'ynadik. || Biz “Futbol” o'ynadik. || Sport o'yini.
+M: Qaysi gap to'g'ri yozilgan? || Akam shaxmat o'ynaydi. || Akam “shaxmat” o'ynaydi. || Akam Shaxmat o'ynaydi. || Akam “Shaxmat” o'ynaydi. || Kichik harf.
+M: Ko'chirma gap qanday beriladi? || qo'shtirnoq ichida || qavs ichida || chiziqcha bilan || belgisiz || “Ehtiyot bo'l”.
+M: Qaysi bayram nomi to'g'ri yozilgan? || Navro'z bayrami || “Navro'z” bayrami || “Navro'z bayrami” || navro'z bayrami || Qo'shtirnoqsiz, bosh harf.
+M: Qaysi qatorda faqat qo'shtirnoqsiz yoziladigan o'yinlar bor? || chillak, lanka, bekinmachoq || chillak, “Oq terakmi, ko'k terak?”, lanka || “Kim oladi-ya shuginani-ya?”, lanka, chillak || barchasi qo'shtirnoqda || Xalq o'yinlari.
+M: Qaysi so'z o'yin nomi sifatida kichik harf bilan yoziladi? || quvlashmachoq || Toshkent || Navro'z || Anvar || Xalq o'yini.
+M: Qo'shtirnoq qaysi holatda ishlatilmaydi? || kishi ismida || asar nomida || gazeta nomida || ko'chirma gapda || Anvar.
+M: "Bastakor she'ri" da qaysi qism qo'shtirnoqqa olinadi? || Bastakor || she'ri || ikkalasi || hech biri || Asar nomi.
+M: Qo'shtirnoq ichidagi nomning birinchi harfi? || bosh harf || kichik harf || ixtiyoriy || chiziqcha bilan || “Gulxan”.
+M: "Arqon tortish" o'yini qanday yoziladi? || arqon tortish (qo'shtirnoqsiz) || “Arqon tortish” || “arqon tortish” || Arqon Tortish || Xalq o'yini.
+M: Qaysi gapda imlo xatosi bor? || Ukam “chillak” o'ynadi. || Ukam chillak o'ynadi. || Ukam lanka o'ynadi. || Ukam futbol o'ynadi. || Qo'shtirnoq ortiqcha.
+M: Qaysi gapda imlo xatosi bor? || Men O'tkan kunlar romanini o'qidim. || Men “O'tkan kunlar” romanini o'qidim. || Men “Bastakor” she'rini o'qidim. || Men “Gulxan” jurnalini o'qidim. || Qo'shtirnoq yo'q.
+M: Qaysi gapda imlo xatosi bor? || Opam “ma'rifat” gazetasini o'qiydi. || Opam “Ma'rifat” gazetasini o'qiydi. || Opam “Gulxan” jurnalini o'qiydi. || Opam kitob o'qiydi. || Bosh harf kerak.
+M: "Oq suyak" o'yini nomi qanday yoziladi? || oq suyak || “Oq suyak” || Oq Suyak || “oq suyak” || Xalq o'yini.
+M: "Besh tosh" o'yini nomi qanday yoziladi? || besh tosh || “Besh tosh” || Besh Tosh || “besh tosh” || Xalq o'yini.
+O: Xalq o'yinlari nomi qanday harf bilan yoziladi: kichik yoki bosh? || kichik; kichik harf || Kichik harf.
+O: Xalq o'yinlari nomi qo'shtirnoqqa olinadimi? (ha/yo'q) || yo'q || Yo'q.
+O: Aytiladigan jumla bilan nomlangan o'yin nomi qo'shtirnoqqa olinadimi? (ha/yo'q) || ha || Ha.
+O: Bunday o'yin nomining nechanchi so'zi bosh harf bilan yoziladi? (raqamda) || 1; birinchi || Birinchi.
+O: "Qizlar bekinmachoq o'ynayapti" gapidagi o'yin nomini yozing. || bekinmachoq || bekinmachoq.
+O: Asar nomlari qanday tinish belgisi ichida yoziladi? || qo'shtirnoq || Qo'shtirnoq.
+O: "O'tkan kunlar romani" da qo'shtirnoqqa olinadigan qismni yozing (qo'shtirnoqsiz). || O'tkan kunlar; o'tkan kunlar || O'tkan kunlar.
+O: "Gulxan jurnali" da qo'shtirnoqqa olinadigan so'zni yozing (qo'shtirnoqsiz). || Gulxan; gulxan || Gulxan.
+O: "Ma'rifat gazetasi" da qo'shtirnoqdan tashqarida qoladigan so'zni yozing. || gazetasi || gazetasi.
+O: Ko'chirma gap qanday belgi ichida beriladi? || qo'shtirnoq || Qo'shtirnoq.
+O: "Toshkent" qo'shtirnoqqa olinadimi? (ha/yo'q) || yo'q || Joy nomi.
+O: "Navro'z bayrami" da "Navro'z" qo'shtirnoqqa olinadimi? (ha/yo'q) || yo'q || Bayram nomi.
+O: Sport o'yini "futbol" qanday harf bilan boshlanadi (gap o'rtasida)? || kichik; kichik harf || Kichik.
+O: Bitta xalq o'yini nomini yozing. || chillak; bekinmachoq; lanka; quvlashmachoq; arqon tortish; oq suyak; besh tosh || Masalan, chillak.
+O: "Ukam “chillak” o'ynadi" gapida qaysi belgi ortiqcha? || qo'shtirnoq || Qo'shtirnoq.
+O: "Bastakor she'ri" da qo'shtirnoqqa olinadigan so'zni yozing (qo'shtirnoqsiz). || Bastakor; bastakor || Bastakor.
+O: Asar nomi ichida birinchi so'z qanday harf bilan yoziladi: kichik yoki bosh? || bosh; bosh harf || Bosh harf.
+O: "Quvlashmachoq" o'yini qo'shtirnoqqa olinadimi? (ha/yo'q) || yo'q || Xalq o'yini.
+O: "Oq terakmi, ko'k terak?" o'yini qo'shtirnoqqa olinadimi? (ha/yo'q) || ha || Jumla.
+O: Gazeta nomidan keyingi "gazetasi" so'zi qanday harf bilan yoziladi? || kichik; kichik harf || Kichik.

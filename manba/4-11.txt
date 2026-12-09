@@ -1,0 +1,70 @@
+@id 4-11
+@goal “Otamdan qolgan dalalar”ning 1-qismi (1–74 bet, 1–5-boblar): Jamoliddin ketmon va Oqpodsho davri, Aqrab qo'rboshi qismati, Ziyodning o'limi, Dehqonqulning uylanishi va paxta yakkahokimligi muhitini o'rganish.
+@fakt Tog'ay Murod romanni **“Birlashgan Millatlar Tashkiloti”**ga bag'ishlagan — yozuvchi o'zbek dehqonining fojiasini butun dunyoga eshittirmoqchi bo'lgan.
+## 1. Bobolar: Jamoliddin ketmon va Oqpodsho
+Roman hikoyachisi — **Dehqonqul**. 1-bobda uning bobosi **Jamoliddin ketmon** tong saharda **Cho'lpon yulduz**ga qarab duo qiladi: yer — uning imoni. Qishloqda **Ibodin soqov** qatiq sotadi — u **Hayotxon momo**ning yolg'iz o'g'li.
+Chor istilosi: **general Skobelev**, **kapitan Kayshovskiy**, xalqni qo'zg'olonga chorlagan **Umarxon eshon**. **Oqpodsho** isyonchilarga hukm chiqaradi: “**bitta o'ris uchun o'nta o'zbak**”; **200 dan ortiq** o'zbek Rusiyaga surgun qilinadi.
+## 2. Ota: Aqrab qo'rboshi
+Dehqonqulning otasi — **Aqrab qo'rboshi**; hikoyachi “**bosmachi demanglar**” deb iltimos qiladi. Surxon odatida er-xotin bir-birini **farzandining ismi** bilan chaqiradi. Ota **Chanishev** va **qizillar** qo'liga tushadi va: “**Men o'zbakman! O'zbak qayerda tavallud topadi, ana o'sha yerda umr kechiradi**”, deydi — **baliq** suvsiz yashay olmagani kabi.
+Chanishev uni: “**sen asl jigit ekansan**”, deb tan oladi.
+## 3. Ziyodning o'limi
+Maktab bolalari **paxta terimi**ga haydaladi. **5-sinf**dagi **Ziyod** bilan **10-sinf**dagi **Qorayev** (80–90 kilo) bir xil norma oladi. Direktorning egizak qizlari — **Roza Lyuksemburg** va **Klara Setkin**; maktabda **Qizil bayroq**. Ziyod halok bo'ladi — “**paxta urib ketgan bola**”; Dehqonqul o'zini aybdor sanaydi.
+## 4. Uylanish va yer haydash
+Maqol: “**Yer haydasang kuz hayda, kuz haydamasang yuz hayda**”. Yer **40 sm** chuqur haydaladi. **Oq qo'lqop** kiygan ayol rahbar ko'rsatma beradi, rais “**Dono fikr!**” deb ma'qullaydi. Dehqonqul **xolasining qizi**ga uylanadi; to'ynomada: “**Atirgul hidlari olamga ketdi**”.
+## 5. Saraton va “Ideologiya”
+Saraton issig'ida **saraton telpak**; xalq ob-havo ishorasi — “**Tulki qiziga to'y berdi**”. Rais telefonda “**Ideologiya**” laqabli rahbar bilan gaplashadi; eshakdan yiqilib, “**dotatsiya**” so'zini unutib qo'yadi. **Takasoqol** o'tlar chopiladi. Kinoya: tuzum dehqonni yerdan ham, so'zdan ham begonalashtiradi.
+E: Jamoliddin ketmon kimga qarab duo qiladi? || Cho'lpon yulduzga. || Cho'lpon yulduz
+E: Oqpodsho hukmida necha o'zbek bir o'ris uchun? || O'nta. || o'nta
+E: Dehqonqulning otasi kim? || Aqrab qo'rboshi. || Aqrab
+E: Paxta dalasida halok bo'lgan bola kim? || Ziyod. || Ziyod
+E: Dehqonqul kimga uylanadi? || Xolasining qiziga. || xolasining qizi
+M: Romanda voqealar kimning tilidan hikoya qilinadi? || Dehqonqul || Jamoliddin ketmon || Aqrab qo'rboshi || Ziyod || Hikoyachi — Dehqonqul.
+M: Dehqonqulning bobosi kim? || Jamoliddin ketmon || Ibodin soqov || Umarxon eshon || Toshboyev || Ketmon — uning laqabi.
+M: Jamoliddin ketmon tongda qaysi yulduzga qarab duo qiladi? || Cho'lpon yulduz || Qutb yulduzi || Hulkar || Somon yo'li || Cho'lpon — tong yulduzi.
+M: Ibodin soqov nima sotadi? || qatiq || non || qovun || tuz || U Hayotxon momoning o'g'li.
+M: Ibodin soqov kimning yolg'iz o'g'li? || Hayotxon momo || Qurbonoy xola || Oyimtilla || Zebi || Hayotxon momoning yagona farzandi.
+M: Chor qo'shini generalining nomi? || Skobelev || Kaufman || Chernyayev || Kuropatkin || General Skobelev.
+M: 1-bobda tilga olingan kapitan kim? || Kayshovskiy || Chanishev || Ivan Ivanovich || Kuzmin || Kapitan Kayshovskiy.
+M: Xalqni qo'zg'olonga chorlagan kim? || Umarxon eshon || Ibodin soqov || Aqrab || Jamoliddin || Umarxon eshon — diniy rahnamo.
+M: Oqpodsho hukmi qanday? || bitta o'ris uchun o'nta o'zbak || bitta o'ris uchun bitta o'zbak || hammasi oqlanadi || faqat rahbarlar jazolanadi || Adolatsiz hukm.
+M: Rusiyaga qancha o'zbek surgun qilinadi? || 200 dan ortiq || 20 ga yaqin || 50 ta || 1000 dan ortiq || 200 dan ortiq kishi.
+M: Dehqonqulning otasi qanday nomlanadi? || Aqrab qo'rboshi || Aqrab mingboshi || Aqrab eshon || Aqrab rais || Qo'rboshi — qurolli guruh boshlig'i.
+M: Hikoyachi otasini qanday atamaslikni so'raydi? || bosmachi || dehqon || qo'rboshi || bek || “Bosmachi demanglar.”
+M: Surxon odatida er-xotin bir-birini qanday chaqiradi? || farzandining ismi bilan || ismi bilan || “dada-oyi” deb || laqab bilan || Masalan, “Dehqonqulning otasi”.
+M: Aqrabni kim qo'lga oladi? || Chanishev va qizillar || Skobelev || Ivan Ivanovich || Kayshovskiy || Qizil askarlar komandiri Chanishev.
+M: Aqrab o'zini nima deb ataydi? || o'zbak || bosmachi || qo'rboshi || dehqon || “Men o'zbakman!”
+M: Aqrab vatanga bog'liqlikni qaysi jonzotga qiyoslaydi? || baliq || qush || ot || bo'ri || Baliq suvsiz yashamaydi.
+M: Chanishev Aqrabga qanday baho beradi? || sen asl jigit ekansan || sen xoinsan || sen qo'rqoqsan || sen dehqonsan || Dushman ham uning mardligini tan oladi.
+M: Ziyod nechanchi sinfda o'qiydi? || 5-sinf || 3-sinf || 8-sinf || 10-sinf || Kichkina bola.
+M: Ziyod kim bilan bir xil norma oladi? || 10-sinfdagi Qorayev || direktor || Dehqonqul || o'qituvchi || Qorayev 80–90 kilo.
+M: Direktorning egizak qizlari ismi? || Roza Lyuksemburg va Klara Setkin || Roza va Lola || Zebi va Oyisha || Lenina va Stalina || Kommunistik ismlar — kinoya.
+M: Ziyod qanday ta'riflanadi? || paxta urib ketgan bola || urushda o'lgan bola || kasal bola || yetim bola || Paxta yakkahokimligi qurboni.
+M: Ziyodning o'limida kim o'zini aybdor sanaydi? || Dehqonqul || direktor || Qorayev || rais || Hikoyachi vijdon azobida.
+M: “Yer haydasang kuz hayda...” maqolining davomi? || kuz haydamasang yuz hayda || bahor hayda || qishda dam ol || yozda ek || Xalq tajribasi.
+M: Yer qanchalik chuqur haydaladi? || 40 sm || 10 sm || 1 metr || 20 sm || 40 santimetr.
+M: Ko'rsatma beruvchi ayol rahbarning belgisi? || oq qo'lqop || qizil ro'mol || qora plash || ko'zoynak || Yerdan yiroq rahbar.
+M: Rais rahbar fikrini qanday ma'qullaydi? || “Dono fikr!” || “To'g'ri!” || “Bajaramiz!” || “Rahmat!” || Laganbardorlik kinoyasi.
+M: Dehqonqul kimga uylanadi? || xolasining qiziga || raisning qiziga || qo'shni qizga || direktor qiziga || Qarindosh qiz.
+M: To'ynomadagi she'r satri? || “Atirgul hidlari olamga ketdi” || “Bahor keldi” || “Yor-yor” || “Paxta ishqi” || To'ynoma she'ri.
+M: “Tulki qiziga to'y berdi” nimani bildiradi? || quyosh chiqib turib yomg'ir yog'ishi || qor yog'ishi || zilzila || tutilish || Xalq ob-havo iborasi.
+M: Rais eshakdan yiqilib qaysi so'zni unutadi? || dotatsiya || ideologiya || paxta || reja || Byurokratik atama — kinoya.
+O: Jamoliddin ketmon duo qiladigan yulduz? || Cho'lpon; Cho'lpon yulduz || Tong yulduzi.
+O: Ibodin soqovning onasi kim? || Hayotxon momo; Hayotxon || Yolg'iz o'g'il.
+O: Chor generali kim? || Skobelev || Istilochi.
+O: Qo'zg'olon rahnamosi kim? || Umarxon eshon; Umarxon || Eshon.
+O: Hukm: bitta o'ris uchun nechta o'zbak? || o'nta; 10 || Adolatsiz hukm.
+O: Dehqonqulning otasi kim? || Aqrab qo'rboshi; Aqrab || Qo'rboshi.
+O: Hikoyachi qaysi so'zni ishlatmaslikni so'raydi? || bosmachi || Tarixiy atama.
+O: Aqrabni qo'lga olgan komandir? || Chanishev || Qizillar.
+O: Aqrab o'zini qanday millat deb ataydi? || o'zbak; o'zbek || “Men o'zbakman!”
+O: Aqrab vatanni qaysi jonzotga qiyoslaydi? || baliq || Suvsiz yashamaydi.
+O: Paxtada halok bo'lgan bola? || Ziyod || 5-sinf o'quvchisi.
+O: Ziyod bilan bir normani olgan 10-sinf o'quvchisi? || Qorayev || 80–90 kilo.
+O: Direktorning egizak qizlaridan biri? || Roza Lyuksemburg; Klara Setkin; Roza; Klara || Kommunistik ismlar.
+O: Maqol: “Yer haydasang kuz hayda, kuz haydamasang ... hayda” || yuz || Xalq maqoli.
+O: Yer necha santimetr chuqur haydaladi? || 40 || 40 sm.
+O: Rahbar ayol qo'lida nima bor? || oq qo'lqop; qo'lqop || Ramziy detal.
+O: Rais qaysi ibora bilan ma'qullaydi? || Dono fikr || Laganbardorlik.
+O: Dehqonqul kimga uylanadi? || xolasining qiziga; xolasining qizi || Qarindosh.
+O: Saratonda kiyiladigan bosh kiyim? || saraton telpak; telpak || Issiqdan saqlaydi.
+O: Rais unutgan so'z? || dotatsiya || Eshakdan yiqilgach.

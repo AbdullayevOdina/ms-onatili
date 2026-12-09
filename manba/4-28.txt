@@ -1,0 +1,68 @@
+@id 4-28
+@goal “Graf Monte Kristo”ning 3-qismi (498–745 bet, Uchinchi qism): grafning Parijga kelishi, Alber mehmonlari, Mersedes bilan uchrashuv, Bertuchcho hikoyasi va Otey uyi, Danglar, Vilfor, Morrel oilalari va Gayde orqali qasos rejasining boshlanishini o'rganish.
+@fakt Roman 1844–1846 yillarda “**Journal des Débats**” gazetasida bo'lib-bo'lib bosilgan; o'quvchilar har yangi sonni intiqlik bilan kutgan.
+## 1. Alberning mehmonlari
+**21-may** soat **10:30** da vikont **Alber de Morser** uyida nonushta: mehmonlar — vazirlik kotibi **Debre**, jurnalist **Boshan**, **Shato-Reno**, kapitan **Maksimilian Morrel**. Aynan belgilangan daqiqada **graf Monte Kristo** kirib keladi. Alber uni onasi **Mersedes** va otasi **graf de Morser** (Fernan) bilan tanishtiradi; Mersedes grafni ko'rib **rangi o'chadi**.
+## 2. Bertuchcho va Otey uyi
+Graf **Otey**dagi uyni sotib oladi — u ilgari **markiz de Sen-Meran**niki edi. Boshqaruvchi **Bertuchcho** bu nomdan dahshatga tushadi va **vendetta** (qon qasosi) hikoyasini aytadi: u akasining o'limi uchun **Vilfor**dan qasos olmoqchi bo'lgan; aynan shu bog'da Vilfor **tirik chaqaloq**ni yashikda **ko'mgan**; Bertuchcho uni qazib olib, singlisi **Assunta** bilan **Benedetto** deb tarbiyalagan — bola **jinoyatchi** bo'lib o'sgan.
+## 3. Danglar va Vilfor xonadonlari
+Graf **Danglar** bankida **cheksiz kredit** ochtiradi. U Danglar xonimning **otlari**ni sotib olib, keyin qaytarib, oilaga yaqinlashadi. Vilfor uyida u **Vilfor xonim** (Eloiza) bilan **zaharlar** — **toksikologiya** haqida suhbatlashadi; Vilforning otasi — falaj **Nuartye**, qizi — **Valentina**.
+## 4. Morrel oilasi va Valentina
+Graf Morrellar uyida **Jyuli** va **Maksimilian**ni ko'rib, “**Sindbod dengizchi**” haqidagi hikoyani tinglab hayajonlanadi. **Maksimilian** va **Valentina** bog' devori ortidan yashirincha uchrashadi (“**Piram va Fisba**”).
+## 5. Gayde va qasos tarmog'i
+Grafning yonida go'zal **alban** qizi **Gayde** yashaydi — **Yanina** hokimi **Ali-Tebelin**ning qizi; teatrda u Fernanni ko'rib qaltiraydi. Graf Danglarni **telegraf** orqali yolg'on xabar bilan **birjada** zarar ko'rdiradi, Parijga **major Kavalkanti** va “o'g'li” **Andrea Kavalkanti**ni olib keladi (aslida — **Benedetto**). Qasos to'ri asta-sekin tortiladi.
+E: Alber nonushtaga qaysi kunni belgilagan? || 21-may. || 21-may
+E: Mersedesning eri kim? || Graf de Morser (Fernan). || Fernan
+E: Grafning boshqaruvchisi? || Bertuchcho. || Bertuchcho
+E: Vilfor ko'mgan chaqaloq kim bo'lib o'sadi? || Benedetto. || Benedetto
+E: Grafning yonidagi alban qizi? || Gayde. || Gayde
+M: Alber nonushtasi qachon? || 21-may, soat 10:30 || 1-yanvar, tushda || 5-sentyabr, kechqurun || 14-iyul, ertalab || Graf aniq kelishi.
+M: Nonushtadagi jurnalist? || Boshan || Debre || Shato-Reno || Danglar || Gazeta xodimi.
+M: Vazirlik kotibi mehmon? || Debre || Boshan || Kadruss || Bertuchcho || Vazirlikda ishlaydi.
+M: Nonushtadagi kapitan? || Maksimilian Morrel || Alber || Franz || Fernan || Morrelning o'g'li.
+M: Graf nonushtaga qachon keladi? || aynan belgilangan daqiqada || kechikib || kelmaydi || erta tongda || Aniqlik.
+M: Mersedes grafni ko'rib nima bo'ladi? || rangi o'chadi || kuladi || qochadi || hushidan ketadi || Uni taniydi.
+M: Graf Parijda qayerda uy sotib oladi? || Oteyda || Versalda || Monmartrda || Marselda || Otey uyi.
+M: Otey uyi ilgari kimniki edi? || markiz de Sen-Meranniki || Danglarniki || Morrelniki || Kadrussniki || Vilforning qaynotasi.
+M: Bertuchcho nimadan dahshatga tushadi? || Otey nomini eshitib || graf ovozidan || pul yo'qligidan || Gaydeni ko'rib || Yashirin o'tmish.
+M: Bertuchcho qanday qasos olmoqchi bo'lgan? || vendetta — Vilfordan || Danglardan || Fernandan || Kadrussdan || Akasining o'limi uchun.
+M: Vilfor bog'da nima qiladi? || tirik chaqaloqni yashikda ko'madi || xazina yashiradi || xat yoqadi || qochadi || Dahshatli sir.
+M: Chaqaloqni kim qutqaradi? || Bertuchcho || Vilfor || Mersedes || Kadruss || Yashikni qazib oladi.
+M: Bolani kim tarbiyalaydi? || Assunta || Mersedes || Gayde || Jyuli || Bertuchchoning singlisi.
+M: Benedetto qanday odam bo'lib o'sadi? || jinoyatchi || olim || ruhoniy || dengizchi || Yomon yo'l.
+M: Graf Danglar bankida nima ochtiradi? || cheksiz kredit || hisobni yopadi || qarz oladi || filial || Boylik namoyishi.
+M: Graf Danglar xonimning nimasini sotib oladi? || otlarini || uyini || olmosini || kemasini || Keyin qaytaradi.
+M: Vilfor xonim bilan graf nima haqida gaplashadi? || zaharlar — toksikologiya || musiqa || moda || siyosat || Xavfli suhbat.
+M: Vilforning falaj otasi? || Nuartye || Sen-Meran || Danglar || Kavalkanti || Bonapartchi.
+M: Vilforning qizi? || Valentina || Ejeni || Jyuli || Gayde || Maksimilianning sevgilisi.
+M: Graf Morrellar uyida nimadan hayajonlanadi? || Sindbod dengizchi haqidagi hikoyadan || Gaydedan || puldan || Vilfordan || O'z yaxshiligi.
+M: Maksimilian va Valentina qanday uchrashadi? || bog' devori ortidan yashirincha || balda ochiq || teatrda || cherkovda || “Piram va Fisba”.
+M: Gayde qaysi xalqdan? || alban || grek || italyan || turk || Alban qizi.
+M: Gaydening otasi? || Ali-Tebelin || Fernan || Danglar || Nuartye || Yanina hokimi.
+M: Gayde teatrda kimni ko'rib qaltiraydi? || Fernanni || Vilforni || Danglarni || Alberni || Otasining sotqini.
+M: Graf Danglarga qanday zarar yetkazadi? || telegraf orqali yolg'on xabar bilan birjada || o'g'irlik bilan || duel bilan || sud orqali || Birja nayrangi.
+M: Major Kavalkantining ismi? || Bartolomeo || Andrea || Luiji || Peppino || Italyan zodagoni qiyofasi.
+M: Andrea Kavalkanti aslida kim? || Benedetto || Alber || Franz || Vampa || Soxta zodagon.
+M: Alber kimning qiziga unashtirilgani haqida gap yuradi? || Ejeni Danglar || Valentina || Gayde || Jyuli || Bankir qizi.
+M: Graf Parijga kimning taklifi bilan keladi? || Alberning || Danglarning || Vilforning || Mersedesning || Rimdagi qutqaruv.
+M: 3-qismda grafning asosiy maqsadi? || dushmanlaridan qasos olish rejasini boshlash || Parijda dam olish || uylanish || xazina sarflash || Qasos tarmog'i.
+O: Nonushta egasi? || Alber; Alber de Morser || Vikont.
+O: Jurnalist mehmon? || Boshan || Gazeta.
+O: Grafning boshqaruvchisi? || Bertuchcho || Korsikalik.
+O: Graf sotib olgan uy joyi? || Otey || Parij yonida.
+O: Otey uyining sobiq egasi? || Sen-Meran; markiz de Sen-Meran || Markiz.
+O: Korsikacha qon qasosi? || vendetta || Bertuchcho.
+O: Vilfor ko'mgan bola? || Benedetto || Jinoyatchi.
+O: Bolani tarbiyalagan ayol? || Assunta || Bertuchchoning singlisi.
+O: Graf Danglar bankida ochtirgan narsa? || kredit; cheksiz kredit || Boylik.
+O: Vilforning otasi? || Nuartye || Falaj.
+O: Vilforning qizi? || Valentina || Sevgi.
+O: Valentinaning sevgilisi? || Maksimilian; Maksimilian Morrel || Kapitan.
+O: Morrelning qizi? || Jyuli || Morrellar.
+O: Alban qizi? || Gayde || Grafning yonida.
+O: Gaydening otasi? || Ali-Tebelin; Ali || Yanina.
+O: Grafning birjadagi quroli? || telegraf || Yolg'on xabar.
+O: Soxta zodagon? || Kavalkanti; Andrea Kavalkanti || Italyan.
+O: Andrea aslida kim? || Benedetto || Bertuchchoning tarbiyalanuvchisi.
+O: Mersedesning eri? || Fernan; graf de Morser || Morser.
+O: Vilfor xonim bilan suhbat mavzusi? || zahar; zaharlar; toksikologiya || Xavfli.

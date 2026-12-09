@@ -1,0 +1,75 @@
+@id 3-01
+@goal F, v, p undoshlarining talaffuzi va imlosini, ularning so'z boshida, o'rtasida va oxirida qo'llanishini hamda o'zlashma so'zlardagi f–p, v–f almashinuvini farqlashni o'rganish.
+## 1. F undoshi
+**F** — lab-tish, jarangsiz undosh. Asosan **o'zlashma** (arab, fors, rus) so'zlarda keladi: **fikr, fasl, fan, futbol, afsus, sifat, kafil, telefon**.
+Og'zaki nutqda ba'zan **f** o'rniga **p** aytiladi: [pikr], [poydali] — bu **xato**. To'g'risi: **fikr, foydali, fil, Fotima**.
+## 2. V undoshi
+**V** — lab-tish (yoki lab-lab), jarangli undosh: **vatan, vaqt, suv, ov, buvi, avtobus, avgust, Navro'z**.
+So'z oxirida **v** ba'zan **f** kabi eshitiladi, lekin **v** yoziladi: **suv** [suf], **ov** [of], **yov, birov, tayyorlov**.
+O'zbekcha so'zlarda **v** ko'pincha **unlidan keyin** keladi: **sovuq, ovoz, savol**.
+## 3. P undoshi
+**P** — lab-lab, jarangsiz undosh: **pul, paxta, qop, top, kapalak, tuproq**.
+**P** va **f** ma'noni farqlaydi: **fil** (hayvon) deb yozish kerak, **pil** deb emas.
+## 4. Tekshirish usuli
+So'z oxiridagi undoshni tekshirish uchun **unli bilan boshlanadigan qo'shimcha** qo'shing: **suv → suvi** (v eshitiladi), **qop → qopi** (p).
+O'zlashma so'zlarni **imlo lug'ati**dan tekshiring: **fevral, futbol, fizika, faxr**.
+## 5. Qo'sh undosh
+Ba'zi so'zlarda **v** yoki **p** qo'sh keladi: **avvalo, avval, tappa, lappak**. Ularni bitta harf bilan yozish xato.
+## 6. Esda tuting
+Adabiy talaffuzda **f** ni **p** deb aytmaslik kerak: **fabrika** (pabrika emas), **foyda** (poyda emas), **fasl** (pasl emas).
+E: [pikr] qanday yoziladi? || O'zlashma so'z — fikr. || fikr
+E: [suf] (ichimlik) qanday yoziladi? || suvi — v: suv. || suv
+E: "Qop" so'zining oxiri qanday tekshiriladi? || qopi — p. || qop
+E: "Avval" so'zida nechta v bor? || Ikkita. || 2
+E: [poyda] qanday yoziladi? || foyda. || foyda
+E: "Fil" yoki "pil"? || fil. || fil
+M: Qaysi so'z f bilan yoziladi? || fikr || pul || paxta || qop || O'zlashma.
+M: Qaysi so'z v bilan tugaydi? || suv || qop || tup || kitob || Suvi.
+M: Qaysi so'z p bilan tugaydi? || qop || suv || ov || yov || Qopi.
+M: [pikr] qanday yoziladi? || fikr || pikr || fikir || vikr || F.
+M: [poyda] qanday yoziladi? || foyda || poyda || voyda || foydaa || F.
+M: [suf] (ichimlik) qanday yoziladi? || suv || suf || sub || sup || V.
+M: [of] (ovchilik) qanday yoziladi? || ov || of || op || ob || V.
+M: Qaysi so'z to'g'ri yozilgan? || fil || pil || vil || fill || Hayvon.
+M: Qaysi so'z to'g'ri yozilgan? || futbol || putbol || vutbol || futbool || F.
+M: Qaysi so'z to'g'ri yozilgan? || fabrika || pabrika || vabrika || fabrka || F.
+M: Qaysi so'z to'g'ri yozilgan? || telefon || telepon || televon || telefun || F.
+M: Qaysi so'z to'g'ri yozilgan? || avtobus || aftobus || aptobus || avtabus || V.
+M: Qaysi so'z to'g'ri yozilgan? || avgust || afgust || apgust || avgist || V.
+M: Qaysi so'z to'g'ri yozilgan? || avval || aval || avvval || afval || Qo'sh v.
+M: Qaysi so'z to'g'ri yozilgan? || fasl || pasl || vasl || fasil || F.
+M: Qaysi so'z to'g'ri yozilgan? || birov || birof || birop || birob || V.
+M: Qaysi so'z to'g'ri yozilgan? || sifat || sipat || sivat || sifet || F.
+M: Qaysi so'z to'g'ri yozilgan? || kapalak || kafalak || kavalak || kapalok || P.
+M: Qaysi so'z to'g'ri yozilgan? || tuproq || tufroq || tuvroq || tuproqq || P.
+M: Qaysi so'z to'g'ri yozilgan? || fevral || pevral || fefral || fevrol || F, v.
+M: "Suv" so'zini tekshirish uchun qaysi shakl qulay? || suvi || suvlar || suvsiz || suvga || Unli.
+M: Qaysi undosh jarangli? || v || f || p || t || Jarangli.
+M: Qaysi undosh lab-lab? || p || f || s || t || Ikki lab.
+M: F qanday so'zlarda ko'proq uchraydi? || o'zlashma so'zlarda || faqat qadimgi turkiy so'zlarda || hech qayerda || faqat fe'llarda || O'zlashma.
+M: Qaysi talaffuz adabiy me'yorga mos? || [fasl] || [pasl] || [vasl] || [basl] || F.
+M: Qaysi so'zda xato bor? || pabrika || futbol || fikr || foyda || Fabrika.
+M: Qaysi so'zda xato bor? || birof || birov || suv || yov || Birov.
+M: Qaysi so'zda xato bor? || aval || avval || avvalo || avtobus || Avval.
+M: "Fan" so'zidagi birinchi undosh? || f || p || v || b || Fan.
+M: Qaysi qatorda xato yo'q? || fikr, suv, qop || pikr, suv, qop || fikr, suf, qop || fikr, suv, qof || Hammasi to'g'ri.
+O: [pikr] deb aytiladigan so'zni to'g'ri yozing. || fikr || Fikr.
+O: [poyda] deb aytiladigan so'zni to'g'ri yozing. || foyda || Foyda.
+O: [suf] (ichimlik) so'zini to'g'ri yozing. || suv || Suv.
+O: [pabrika] so'zini to'g'ri yozing. || fabrika || Fabrika.
+O: [aftobus] so'zini to'g'ri yozing. || avtobus || Avtobus.
+O: "Suv" so'ziga III shaxs egalik qo'shib yozing. || suvi || Suvi.
+O: "Qop" so'ziga III shaxs egalik qo'shib yozing. || qopi || Qopi.
+O: "Aval" so'zini to'g'ri yozing. || avval || Avval.
+O: "Pil" (hayvon) so'zini to'g'ri yozing. || fil || Fil.
+O: [pasl] so'zini to'g'ri yozing. || fasl || Fasl.
+O: [birof] so'zini to'g'ri yozing. || birov || Birov.
+O: [telepon] so'zini to'g'ri yozing. || telefon || Telefon.
+O: [putbol] so'zini to'g'ri yozing. || futbol || Futbol.
+O: Lab-tish, jarangsiz undoshni yozing. || f || F.
+O: Lab-lab, jarangsiz undoshni yozing. || p || P.
+O: "Ov" so'ziga III shaxs egalik qo'shib yozing. || ovi || Ovi.
+O: [sipat] so'zini to'g'ri yozing. || sifat || Sifat.
+O: [afgust] so'zini to'g'ri yozing. || avgust || Avgust.
+O: O'zlashma so'zlarni qaysi lug'atdan tekshirish kerak? || imlo; imlo lug'ati || Imlo lug'ati.
+O: [pevral] so'zini to'g'ri yozing. || fevral || Fevral.

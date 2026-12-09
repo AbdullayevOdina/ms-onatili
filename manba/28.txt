@@ -1,0 +1,79 @@
+@id 28
+@goal Olti kelishikning — bosh, qaratqich, tushum, jo'nalish, o'rin, chiqish — qo'shimchalari, so'roqlari, ma'nolari, belgili-belgisiz qo'llanishi va imlosini bilish.
+## 1. Kelishik nima?
+**Kelishik** — otni (va otlashgan so'zni) gapdagi boshqa so'zlarga bog'lovchi so'z o'zgartuvchi shakl. O'zbek tilida **oltita** kelishik bor.
+**Bosh kelishik** — qo'shimchasiz: **kim? nima? qayer?** — gapda ko'pincha **ega**: **Bola keldi**.
+## 2. Qaratqich va tushum kelishiklari
+**Qaratqich: -ning** — **kimning? nimaning? qayerning?** — qarashlilikni bildiradi, gapda **qaratqich aniqlovchi**: **maktabning hovlisi**.
+**Tushum: -ni** — **kimni? nimani? qayerni?** — harakat o'tgan predmet, gapda **vositasiz to'ldiruvchi**: **kitobni o'qidi**.
+Belgisiz qo'llanishi: **maktab hovlisi** (qaratqich belgisiz), **kitob o'qidi** (tushum belgisiz — noaniq predmet).
+## 3. Jo'nalish kelishigi
+**Jo'nalish: -ga (-ka, -qa)** — **kimga? nimaga? qayerga?** — harakatning yo'nalishi, maqsadi: **maktabga bordi, ishga ketdi**.
+**k** bilan tugagan so'zga **-ka**, **q** bilan tugaganga **-qa**: **tilakka, ko'kka; qishloqqa, toqqa**. **g'** bilan tugaganga **-ga** emas **-qa**: **tog' → toqqa**, **bog' → boqqa**.
+## 4. O'rin va chiqish kelishiklari
+**O'rin-payt: -da** — **kimda? nimada? qayerda? qachon?** — harakat o'rni yoki payti: **uyda o'qidi, kuzda keldi**.
+**Chiqish: -dan** — **kimdan? nimadan? qayerdan?** — harakat boshlanish nuqtasi, sabab, qiyos, material: **shahardan keldi, qo'rquvdan titradi, undan baland, yog'ochdan yasalgan**.
+Gapda o'rin va chiqish kelishigidagi so'zlar odatda **hol** yoki **vositali to'ldiruvchi** bo'ladi.
+## 5. Kelishik qo'shimchalarining imlosi
+Qo'shimchalar talaffuzda o'zgarsa ham yozuvda asl holida yoziladi: **Toshkentda** ([toshkentta] emas), **kitobdan**, **otning** ([otting] emas).
+**-ni** va **-ning** farqi: **kitobni o'qidi** (tushum), **kitobning muqovasi** (qaratqich).
+Egalik III shaxsdan keyin kelishik odatdagidek qo'shiladi: **uyiga, uyida, uyidan**; she'riyatda **-na, -nda** shakllari uchraydi: **uyina, ko'nglinda**.
+## 6. Testlar uchun maslahat
+So'roq bering: **-ning** — kimning?; **-ni** — kimni?; **-ga** — kimga?; **-da** — qayerda?; **-dan** — qayerdan?
+Belgisiz kelishiklarda ma'noga qarang: **maktab direktori** — qaratqich (maktabning), **kitob o'qidi** — tushum (nimani?).
+E: "Maktabning hovlisi" birikmasida -ning qaysi kelishik? || Qaratqich. || qaratqich
+E: "Kitobni o'qidi" gapida -ni qaysi kelishik? || Tushum. || tushum
+E: "Tog'" so'ziga jo'nalish kelishigi qo'shing. || g' → q: toqqa. || toqqa
+E: "Qo'rquvdan titradi" gapida -dan qanday ma'no beradi? || Sabab. || sabab
+E: "Maktab direktori" birikmasida qaysi kelishik belgisiz? || Qaratqich (maktabning). || qaratqich
+E: "Toshkentda" qanday yoziladi? || Talaffuzga qaramay -da. || Toshkentda
+M: O'zbek tilida nechta kelishik bor? || 6 || 5 || 7 || 4 || Bosh, qaratqich, tushum, jo'nalish, o'rin, chiqish.
+M: Qo'shimchasiz kelishik? || bosh || qaratqich || tushum || o'rin || Bola keldi.
+M: Qaratqich kelishigi qo'shimchasi? || -ning || -ni || -ga || -dan || Kimning?
+M: Tushum kelishigi qo'shimchasi? || -ni || -ning || -da || -ga || Kimni?
+M: Jo'nalish kelishigi qo'shimchasi? || -ga || -da || -dan || -ni || Kimga?
+M: O'rin-payt kelishigi qo'shimchasi? || -da || -dan || -ga || -ning || Qayerda?
+M: Chiqish kelishigi qo'shimchasi? || -dan || -da || -ni || -ga || Qayerdan?
+M: Bosh kelishikdagi so'z gapda ko'pincha qanday bo'lak? || ega || to'ldiruvchi || hol || aniqlovchi || Bola keldi.
+M: Tushum kelishigidagi so'z gapda qanday bo'lak? || vositasiz to'ldiruvchi || ega || qaratqich aniqlovchi || hol || Kitobni o'qidi.
+M: Qaratqich kelishigidagi so'z gapda qanday bo'lak? || qaratqich aniqlovchi || ega || hol || kesim || Maktabning hovlisi.
+M: "Tilak" so'ziga jo'nalish kelishigi qo'shilgan shakl? || tilakka || tilakga || tilaqqa || tilagga || k + -ka.
+M: "Qishloq" so'ziga jo'nalish kelishigi qo'shilgan shakl? || qishloqqa || qishloqga || qishloqka || qishlog'ga || q + -qa.
+M: "Bog'" so'ziga jo'nalish kelishigi qo'shilgan shakl? || boqqa || bog'ga || bog'qa || bokka || g' → q.
+M: "Kuzda keldi" gapida -da qanday ma'no beradi? || payt || o'rin || sabab || material || Qachon?
+M: "Yog'ochdan yasalgan" birikmasida -dan ma'nosi? || material || sabab || qiyos || boshlanish nuqtasi || Nimadan?
+M: "Undan baland" birikmasida -dan ma'nosi? || qiyos || sabab || material || o'rin || Solishtirish.
+M: "Shahardan keldi" gapida -dan ma'nosi? || boshlanish nuqtasi || sabab || qiyos || material || Qayerdan?
+M: Qaysi birikmada qaratqich kelishigi belgisiz? || maktab direktori || maktabning direktori || maktabga bordi || maktabda o'qidi || Maktab(ning).
+M: Qaysi gapda tushum kelishigi belgisiz? || U kitob o'qidi || U kitobni o'qidi || U kitobning varag'ini ochdi || U kitobga qaradi || Nima o'qidi?
+M: Qaysi so'z to'g'ri yozilgan? || Toshkentda || Toshkentta || Toshkent-da || Toshkentdaa || -da asl holida.
+M: Qaysi so'z to'g'ri yozilgan? || otning || otting || ot-ning || otnig || -ning asl holida.
+M: Qaysi gapda -ni tushum kelishigi? || Kitobni o'qidim || Kitobning muqovasi chiroyli || Kitobga qaradim || Kitobda rasm bor || Nimani?
+M: "Ishga ketdi" gapida -ga qanday ma'no beradi? || maqsad, yo'nalish || o'rin || sabab || qiyos || Qayerga?
+M: Qaysi so'z o'rin kelishigida? || uyda || uydan || uyga || uyni || -da.
+M: Qaysi so'z chiqish kelishigida? || maktabdan || maktabda || maktabga || maktabni || -dan.
+M: "Do'stimning kitobi" birikmasida qaratqich kelishigidagi so'z? || do'stimning || kitobi || do'stim || kitob || -ning.
+M: Kelishik qo'shimchalari qaysi turga kiradi? || so'z o'zgartuvchi || so'z yasovchi || shakl yasovchi || prefiks || Bog'laydi.
+M: "Ko'k" so'ziga jo'nalish kelishigi qo'shilgan shakl? || ko'kka || ko'kga || ko'gga || ko'qqa || k + -ka.
+M: "Qo'rquvdan titradi" gapida -dan ma'nosi? || sabab || material || qiyos || o'rin || Nima sababdan?
+M: "Uyida" so'zida qanday tartib bor? || egalik + o'rin kelishigi || o'rin + egalik || ko'plik + o'rin || egalik + chiqish || Uy-i-da.
+O: O'zbek tilida nechta kelishik bor? || 6; olti || Oltita.
+O: Qaratqich kelishigi qo'shimchasini yozing. || ning; -ning || -ning.
+O: Tushum kelishigi qo'shimchasini yozing. || ni; -ni || -ni.
+O: Jo'nalish kelishigining asosiy qo'shimchasini yozing. || ga; -ga || -ga.
+O: O'rin-payt kelishigi qo'shimchasini yozing. || da; -da || -da.
+O: Chiqish kelishigi qo'shimchasini yozing. || dan; -dan || -dan.
+O: Qo'shimchasiz kelishik qanday ataladi? || bosh; bosh kelishik || Bosh kelishik.
+O: "Tog'" so'ziga jo'nalish kelishigini qo'shib yozing. || toqqa || Toqqa.
+O: "Qishloq" so'ziga jo'nalish kelishigini qo'shib yozing. || qishloqqa || Qishloqqa.
+O: "Tilak" so'ziga jo'nalish kelishigini qo'shib yozing. || tilakka || Tilakka.
+O: "Bog'" so'ziga jo'nalish kelishigini qo'shib yozing. || boqqa || Boqqa.
+O: "Toshkent" so'ziga o'rin kelishigini qo'shib yozing. || Toshkentda || Toshkentda.
+O: "Maktab direktori" birikmasida qaysi kelishik belgisiz qo'llangan? || qaratqich || Qaratqich.
+O: Tushum kelishigidagi so'z gapda qanday bo'lak bo'ladi? || vositasiz to'ldiruvchi; to'ldiruvchi || Vositasiz to'ldiruvchi.
+O: "Yog'ochdan yasalgan" birikmasida -dan qanday ma'no beradi? || material; ashyo || Material.
+O: "Undan baland" birikmasida -dan qanday ma'no beradi? || qiyos; qiyoslash; solishtirish || Qiyos.
+O: "Kuzda" so'zida -da qanday ma'no beradi: o'rin yoki payt? || payt || Payt.
+O: "Ot" so'ziga qaratqich kelishigini qo'shib yozing. || otning || Otning.
+O: "Ko'k" so'ziga jo'nalish kelishigini qo'shib yozing. || ko'kka || Ko'kka.
+O: "Do'stimning kitobi" birikmasidagi qaratqich kelishigidagi so'zni yozing. || do'stimning || Do'stimning.

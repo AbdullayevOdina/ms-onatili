@@ -1,0 +1,80 @@
+@id 37
+@goal Gapni maqsadiga ko'ra (darak, so'roq, buyruq), his-hayajonga ko'ra (undov), tuzilishiga ko'ra (sodda va qo'shma; yig'iq va yoyiq; to'liq va to'liqsiz; bir bosh bo'lakli va ikki bosh bo'lakli) farqlash.
+## 1. Gap haqida
+**Gap** — nisbiy tugal fikr ifodalovchi, grammatik va ohang jihatdan shakllangan nutq birligi: **Bahor keldi.**
+Gapning asosiy belgisi — **kesim** va **tugal ohang**. Gapni **sintaksis** o'rganadi.
+## 2. Maqsadiga ko'ra turlari
+**Darak gap** — xabar beradi, oxirida **nuqta**: **Bugun havo issiq.**
+**So'roq gap** — savol, oxirida **so'roq belgisi**: **Kim keldi? Kitobni o'qidingmi?** So'roq **so'roq olmoshi, -mi, -chi** yuklamalari yoki ohang bilan ifodalanadi. **Ritorik so'roq** — javob talab qilmaydi: **Vatanni kim sevmaydi?**
+**Buyruq gap** — buyruq, iltimos, maslahat: **Kitobni o'qing. Iltimos, eshikni yoping.**
+## 3. Undov gap
+His-hayajon bilan aytilgan har qanday gap **undov gap** bo'ladi va oxiriga **undov belgisi** qo'yiladi: **Qanday go'zal kun! Tezroq yuring!**
+Darak, so'roq, buyruq gap ham kuchli his bilan aytilsa undov gapga aylanadi.
+## 4. Tuzilishiga ko'ra turlari
+**Sodda gap** — bitta grammatik asos (ega + kesim): **Qor yog'di.** **Qo'shma gap** — ikki va undan ortiq asos: **Qor yog'di, yerlar oqardi.**
+**Yig'iq gap** — faqat bosh bo'laklar: **Qor yog'di.** **Yoyiq gap** — ikkinchi darajali bo'lak ham bor: **Kechasi qalin qor yog'di.**
+**To'liq gap** — barcha zarur bo'laklar bor. **To'liqsiz gap** — ba'zi bo'lak tushib qolgan, lekin kontekstdan tiklanadi: **— Qayerga ketyapsan? — Maktabga.**
+## 5. Bir bosh bo'lakli gaplar
+**Ikki bosh bo'lakli gap**: ega va kesim bor: **Bolalar o'ynadi.**
+**Bir bosh bo'lakli gap**: faqat bitta bosh bo'lak bor: **Kitob o'qing** (shaxsi aniq), **Bu yerda chekilmaydi** (shaxsi umumlashgan), **Bahor. Tong.** (atov gap).
+**Atov gap** — faqat bosh kelishikdagi ot bilan narsa-hodisa mavjudligini bildiradi: **Kuz. Bog'. Sariq barglar.**
+**So'z-gap** — gap bo'laklariga ajralmaydigan gap: **Ha. Yo'q. Rahmat. Albatta.**
+## 6. Tinish belgilari va test maslahati
+Gap oxirida: **.** (darak, yumshoq buyruq), **?** (so'roq), **!** (undov, kuchli buyruq), **...** (fikr tugallanmagan), **?!** (hayratli so'roq).
+Gap turini aniqlashda avval **maqsadni**, keyin **ohangni**, so'ng **tuzilishni** tekshiring.
+E: "Bugun havo issiq." qanday gap? || Xabar beradi — darak gap. || darak
+E: "Vatanni kim sevmaydi?" qanday so'roq? || Javob talab qilmaydi — ritorik so'roq. || ritorik
+E: "Kechasi qalin qor yog'di" yig'iqmi, yoyiqmi? || Ikkinchi darajali bo'laklar bor — yoyiq. || yoyiq
+E: "— Qayerga? — Maktabga." qanday gap? || Bo'lak tushgan — to'liqsiz gap. || to'liqsiz
+E: "Kuz. Bog'." qanday gap? || Atov gap. || atov
+E: "Qor yog'di, yerlar oqardi" sodda yoki qo'shma? || Ikki grammatik asos — qo'shma gap. || qo'shma
+M: Nisbiy tugal fikr ifodalovchi nutq birligi? || gap || so'z birikmasi || so'z || ibora || Bahor keldi.
+M: Gapni o'rganuvchi bo'lim? || sintaksis || morfologiya || fonetika || leksikologiya || Sintaksis.
+M: Xabar beruvchi gap? || darak gap || so'roq gap || buyruq gap || atov gap || Nuqta bilan.
+M: Javob talab qilmaydigan so'roq gap? || ritorik so'roq || darak gap || buyruq gap || atov gap || Kim sevmaydi?
+M: Qaysi gap buyruq gap? || Iltimos, eshikni yoping. || Eshik yopiq. || Eshik yopiqmi? || Eshik! || Iltimos.
+M: Qaysi gap so'roq gap? || Kitobni o'qidingmi? || Kitobni o'qidim. || Kitobni o'qi. || Qanday kitob! || -mi.
+M: Qaysi gap undov gap? || Qanday go'zal kun! || Bugun kun go'zal. || Bugun kun go'zalmi? || Kun go'zal bo'lsin. || His-hayajon.
+M: Kuchli his bilan aytilgan gap qanday ataladi? || undov gap || darak gap || atov gap || so'z-gap || Undov belgisi.
+M: Bitta grammatik asosli gap? || sodda gap || qo'shma gap || murakkab gap || ko'chirma gap || Ega + kesim.
+M: Faqat bosh bo'laklardan iborat gap? || yig'iq gap || yoyiq gap || qo'shma gap || to'liqsiz gap || Qor yog'di.
+M: Qaysi gap yoyiq? || Kecha kuchli shamol esdi. || Shamol esdi. || Qor yog'di. || Bolalar o'ynadi. || Ikkinchi darajali bo'lak bor.
+M: Qaysi gap yig'iq? || Qushlar sayradi. || Qushlar bog'da sayradi. || Erta tongda qushlar sayradi. || Qushlar shod sayradi. || Faqat ega va kesim.
+M: Kontekstdan tiklanadigan bo'lagi tushgan gap? || to'liqsiz gap || to'liq gap || atov gap || so'z-gap || — Maktabga.
+M: Faqat bosh kelishikdagi ot bilan mavjudlikni bildiruvchi gap? || atov gap || so'z-gap || to'liqsiz gap || buyruq gap || Kuz.
+M: Gap bo'laklariga ajralmaydigan gap? || so'z-gap || atov gap || yig'iq gap || to'liqsiz gap || Ha. Yo'q.
+M: Qaysi gap so'z-gap? || Rahmat. || Kuz keldi. || Bahor. || Kim? || Bo'laklarga ajralmaydi.
+M: Qaysi gap atov gap? || Tong. || Tong otdi. || Tongda turdi. || Tong otdimi? || Mavjudlik.
+M: Qaysi gap qo'shma gap? || Quyosh chiqdi, havo isidi. || Quyosh chiqdi. || Quyosh erta chiqdi. || Quyosh va oy chiqdi. || Ikki asos.
+M: "Quyosh va oy ko'rindi" gapi sodda yoki qo'shma? || sodda (uyushiq ega) || qo'shma || atov || so'z-gap || Bitta kesim.
+M: Darak gap oxiriga qanday belgi qo'yiladi? || nuqta || so'roq belgisi || undov belgisi || vergul || Darak — nuqta.
+M: Hayratli so'roq gap oxiriga qanday belgi qo'yiladi? || ?! || ?. || !. || ... || So'roq + undov.
+M: Fikr tugallanmagan gap oxiriga qaysi belgi? || ko'p nuqta || nuqta || vergul || ikki nuqta || ...
+M: "Kitob o'qing" gapida ega bormi? || yo'q, bir bosh bo'lakli gap || ha, kitob ega || ha, siz ega bor || ha, o'qing ega || Shaxs aniq, ega yo'q.
+M: Gapning asosiy belgisi? || kesim va tugal ohang || ega || aniqlovchi || hol || Kesim.
+M: Ikki bosh bo'lakli gap qaysi? || Bolalar o'ynadi. || Kech. || O'qing! || Rahmat. || Ega + kesim.
+M: "Bu yerda chekilmaydi" qanday gap? || bir bosh bo'lakli (shaxsi umumlashgan) || ikki bosh bo'lakli || atov gap || so'z-gap || Ega yo'q.
+M: So'roq gap qaysi vositalar bilan hosil qilinadi? || so'roq olmoshi, -mi, -chi, ohang || faqat nuqta || faqat egalik || faqat kelishik || Kim? -mi?
+M: Qaysi gap darak gap? || Men kitob o'qidim. || Kitob o'qi! || Kitob o'qidingmi? || Qanday kitob! || Xabar.
+M: Qaysi gap ritorik so'roq? || Ona mehrini kim unutadi? || Soat necha? || Qachon kelasan? || Kitob qayerda? || Javob kutilmaydi.
+M: "Tezroq yuring!" qanday gap? || buyruq, undov gap || darak gap || so'roq gap || atov gap || Buyruq + kuchli his.
+O: Nisbiy tugal fikr ifodalovchi birlik? || gap || Gap.
+O: Gapni o'rganuvchi bo'lim? || sintaksis || Sintaksis.
+O: Xabar beruvchi gap qanday ataladi? || darak; darak gap || Darak gap.
+O: Savol ifodalovchi gap qanday ataladi? || so'roq; so'roq gap || So'roq gap.
+O: Buyruq, iltimos ifodalovchi gap qanday ataladi? || buyruq; buyruq gap || Buyruq gap.
+O: Kuchli his bilan aytilgan gap qanday ataladi? || undov; undov gap || Undov gap.
+O: Javob talab qilmaydigan so'roq qanday ataladi? || ritorik; ritorik so'roq || Ritorik so'roq.
+O: Bitta grammatik asosli gap qanday ataladi? || sodda; sodda gap || Sodda gap.
+O: Ikki va undan ortiq grammatik asosli gap qanday ataladi? || qo'shma; qo'shma gap || Qo'shma gap.
+O: Faqat bosh bo'laklardan iborat gap qanday ataladi? || yig'iq; yig'iq gap || Yig'iq gap.
+O: Ikkinchi darajali bo'lagi bor gap qanday ataladi? || yoyiq; yoyiq gap || Yoyiq gap.
+O: Bo'lagi tushib qolgan, kontekstdan tiklanadigan gap? || to'liqsiz; to'liqsiz gap || To'liqsiz gap.
+O: "Kuz." kabi gap qanday ataladi? || atov; atov gap || Atov gap.
+O: "Ha. Yo'q. Rahmat." kabi gaplar qanday ataladi? || so'z-gap; so'z gaplar; so'z-gaplar || So'z-gap.
+O: Darak gap oxiriga qanday belgi qo'yiladi? || nuqta || Nuqta.
+O: So'roq gap oxiriga qanday belgi qo'yiladi? || so'roq belgisi; so'roq || So'roq belgisi.
+O: Undov gap oxiriga qanday belgi qo'yiladi? || undov belgisi; undov || Undov belgisi.
+O: Gapning asosiy grammatik belgisi qaysi bo'lak? || kesim || Kesim.
+O: "Qor yog'di" gapi yig'iq yoki yoyiq? || yig'iq || Yig'iq.
+O: "Kechasi qalin qor yog'di" gapi yig'iq yoki yoyiq? || yoyiq || Yoyiq.

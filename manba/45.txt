@@ -1,0 +1,77 @@
+@id 45
+@goal O'zbek tilidagi tinish belgilarining (nuqta, so'roq, undov, vergul, nuqtali vergul, ikki nuqta, tire, ko'p nuqta, qavs, qo'shtirnoq) qo'llanish qoidalarini jamlab, punktuatsion xatolarni topish va tuzatish.
+## 1. Punktuatsiya va tinish belgilari
+**Punktuatsiya** — tinish belgilari tizimi va ularni qo'llash qoidalari. O'zbek tilida 10 ta tinish belgisi bor: **. ? ! , ; : — ... ( ) " "**.
+Tinish belgilari gap **oxirida** (nuqta, so'roq, undov, ko'p nuqta) va gap **ichida** (vergul, nuqtali vergul, ikki nuqta, tire, qavs, qo'shtirnoq) qo'llanadi.
+## 2. Vergul qo'yiladigan asosiy o'rinlar
+1) Bog'lovchisiz **uyushiq bo'laklar** orasida: **olma, nok, uzum**. 2) **Ammo, lekin, biroq** oldidan. 3) **Undalma**ni ajratishda: **Ali, kel.**
+4) **Kirish so'z**larni ajratishda: **Albatta, kelaman.** 5) **Ajratilgan bo'laklar**: **Akam, shifokor, keldi.** 6) Qo'shma gap qismlari orasida: **Agar kelsang, boramiz.**
+7) **Ha, yo'q** so'z-gaplaridan keyin: **Ha, bilaman.** 8) **Undov**dan keyin: **Voy, qo'rqib ketdim!**
+## 3. Vergul qo'yilmaydigan o'rinlar
+Ega va kesim orasida: **Bola keldi** (Bola, keldi — xato). Yakka **va, hamda, yoki** oldidan: **olma va nok**.
+**Deb** oldidan: **Keladi deb o'yladim.** Ko'makchi fe'llar orasida: **o'qib chiqdi**. Turg'un birikmalar ichida.
+## 4. Ikki nuqta va tire
+**Ikki nuqta**: umumlashtiruvchi so'zdan keyin (**hamma: ...**); muallif gapidan keyin (**U dedi: "..."**); bog'lovchisiz qo'shma gapda izoh/sabab (**Bildim: u to'g'ri**).
+**Tire**: ega va kesim orasida (ikkalasi ot): **Toshkent — poytaxt**; uyushiqlardan keyin umumlashtiruvchi so'zdan oldin; bog'lovchisiz qo'shma gapda natija/zidlik; dialog boshida; ko'chirmadan keyin (**", —**).
+## 5. Boshqa belgilar
+**Nuqtali vergul** — murakkab uyushiq bo'laklar yoki qo'shma gap qismlari ichida vergul bo'lsa. **Ko'p nuqta** — fikr tugallanmaganda, hayajon, sukut: **U... u kelmadi.**
+**Qavs** — izoh (kiritma) uchun: **Navoiy (1441–1501) ...** **Qo'shtirnoq** — ko'chirma, iqtibos, asar/tashkilot nomi, ko'chma/kinoyali ma'no: **"O'tkan kunlar"**, **"Bilimdon" do'stim**.
+## 6. Esse uchun punktuatsiya
+Milliy sertifikat esse mezonlarida **punktuatsion xatolar** alohida baholanadi. Eng ko'p uchraydigan xatolar: kirish so'zdan keyin vergul tushishi, **ammo/lekin** oldidan vergul tushishi, ega va kesim orasiga vergul qo'yish, **ya'ni** dan keyin vergulni unutish.
+Yozib bo'lgach, har bir gapni o'qib chiqing: kirish so'z bormi? undalma bormi? zidlov bormi? qo'shma gapmi?
+E: "Albatta men kelaman" gapidagi xato? || Kirish so'zdan keyin vergul yo'q: Albatta, men kelaman. || Albatta, men kelaman.
+E: "Bola, maktabga ketdi" gapidagi xato? || Ega va kesim orasida vergul qo'yilmaydi. || Bola maktabga ketdi.
+E: "Ha bilaman" gapidagi xato? || Ha dan keyin vergul: Ha, bilaman. || Ha, bilaman.
+E: "Navoiy (1441–1501)" — qavs nima uchun? || Izoh (kiritma). || izoh
+E: "Ko'p o'qidi lekin o'tolmadi" gapidagi xato? || Lekin oldidan vergul: ..., lekin ... || vergul
+E: Gap oxirida qo'llanadigan belgilar? || Nuqta, so'roq, undov, ko'p nuqta. || . ? ! ...
+M: Tinish belgilari tizimi va qoidalari? || punktuatsiya || orfografiya || orfoepiya || grafika || Punktuatsiya.
+M: Qaysi gapda vergul to'g'ri qo'yilgan? || Afsuski, u kelmadi. || Afsuski u, kelmadi. || Afsuski u kelmadi, || Afsuski, u, kelmadi. || Kirish so'z.
+M: Qaysi gapda vergul noto'g'ri qo'yilgan? || Bola, keldi. || Bola keldi, lekin ketdi. || Ali, kel. || Ha, keldi. || Ega va kesim orasida.
+M: Qaysi gapda vergul to'g'ri qo'yilgan? || Olma, nok va uzum pishdi. || Olma, nok, va uzum pishdi. || Olma nok va uzum, pishdi. || Olma, nok va, uzum pishdi. || Va oldidan vergul yo'q.
+M: Qaysi gapda tinish belgisi to'g'ri? || Toshkent — O'zbekiston poytaxti. || Toshkent, O'zbekiston poytaxti. || Toshkent: O'zbekiston poytaxti. || Toshkent; O'zbekiston poytaxti. || Ot + ot — tire.
+M: Qaysi gapda tinish belgisi to'g'ri? || Do'stim, kitobni olib kel. || Do'stim kitobni, olib kel. || Do'stim kitobni olib kel, || Do'stim: kitobni olib kel. || Undalma.
+M: Qaysi gapda tinish belgisi to'g'ri? || Bog'da hamma narsa bor: olma, nok, uzum. || Bog'da hamma narsa bor, olma, nok, uzum. || Bog'da hamma narsa bor — olma: nok, uzum. || Bog'da hamma narsa bor; olma nok uzum. || Umumlashtiruvchi so'z.
+M: Qaysi gapda tinish belgisi to'g'ri? || Keladi deb o'yladim. || Keladi, deb o'yladim. || Keladi deb, o'yladim. || Keladi: deb o'yladim. || Deb oldidan vergul yo'q.
+M: Qaysi gapda tinish belgisi to'g'ri? || Ha, men tayyorman. || Ha men tayyorman. || Ha men, tayyorman. || Ha: men tayyorman. || Ha dan keyin vergul.
+M: Qaysi gapda tinish belgisi to'g'ri? || Voy, qo'lim kuydi! || Voy qo'lim kuydi! || Voy qo'lim, kuydi! || Voy: qo'lim kuydi! || Undovdan keyin vergul.
+M: Qaysi gapda tinish belgisi to'g'ri? || U kuldi, ammo hech narsa demadi. || U kuldi ammo hech narsa demadi. || U kuldi ammo, hech narsa demadi. || U kuldi: ammo hech narsa demadi. || Ammo oldidan.
+M: Fikr tugallanmagan, sukut bildiruvchi belgi? || ko'p nuqta || nuqta || nuqtali vergul || tire || ...
+M: Izoh (kiritma) uchun qaysi belgi ishlatiladi? || qavs || qo'shtirnoq || ikki nuqta || nuqtali vergul || ( )
+M: Asar nomi qaysi belgi ichida yoziladi? || qo'shtirnoq || qavs || tire || ikki nuqta || "O'tkan kunlar".
+M: Kinoyali ma'nodagi so'z qaysi belgi ichida yoziladi? || qo'shtirnoq || qavs || tire || nuqta || "Bilimdon".
+M: Ichida vergul bo'lgan murakkab uyushiq bo'laklar orasiga? || nuqtali vergul || ikki nuqta || tire || ko'p nuqta || ;
+M: Dialog boshida qaysi belgi qo'yiladi? || tire || qo'shtirnoq || ikki nuqta || vergul || — Salom.
+M: Qaysi gapda tinish belgisi to'g'ri? || Agar vaqt bo'lsa, kelaman. || Agar vaqt bo'lsa kelaman. || Agar, vaqt bo'lsa kelaman. || Agar vaqt, bo'lsa, kelaman. || Ergash gapdan keyin vergul.
+M: Qaysi gapda tinish belgisi to'g'ri? || Menimcha, bu to'g'ri qaror. || Menimcha bu to'g'ri qaror. || Menimcha bu, to'g'ri qaror. || Menimcha: bu to'g'ri qaror. || Kirish so'z.
+M: Qaysi gapda tinish belgisi to'g'ri? || Akam, tajribali muhandis, ko'prik qurdi. || Akam tajribali muhandis ko'prik qurdi. || Akam, tajribali muhandis ko'prik qurdi. || Akam tajribali muhandis, ko'prik qurdi. || Ajratilgan izohlovchi — ikki tomondan.
+M: Qaysi gapda tinish belgisi to'g'ri? || Yomg'ir yog'di — ekinlar ko'kardi. || Yomg'ir yog'di: ekinlar ko'kardi. || Yomg'ir yog'di; ekinlar, ko'kardi. || Yomg'ir, yog'di ekinlar ko'kardi. || Natija — tire.
+M: Qaysi gapda tinish belgisi to'g'ri? || Men bildim: sen haqsan. || Men bildim — sen haqsan. || Men bildim, sen: haqsan. || Men bildim sen haqsan. || Izoh — ikki nuqta.
+M: Qaysi gapda tinish belgisi to'g'ri? || "Kel", — dedi u. || "Kel." — dedi u. || "Kel" — dedi, u. || "Kel": dedi u. || Ko'chirmadan keyin vergul va tire.
+M: O'zbek tilida nechta tinish belgisi bor? || 10 || 8 || 12 || 6 || . ? ! , ; : — ... ( ) " "
+M: Qaysi belgi faqat gap oxirida qo'llanadi? || so'roq belgisi || vergul || tire || qavs || Gap oxiri.
+M: Qaysi gapda vergul ortiqcha? || Ukam, va singlim keldi. || Ukam va singlim keldi. || Ukam, singlim keldi. || Ukam keldi, singlim ketdi. || Va oldidan.
+M: Qaysi gapda tinish belgisi tushib qolgan? || Birinchidan bu foydali. || Birinchidan, bu foydali. || Bu, birinchidan, foydali. || Bu foydali, birinchidan. || Kirish so'z.
+M: Qaysi gapda tinish belgisi tushib qolgan? || Ona Vatanim seni sevaman! || Ona Vatanim, seni sevaman! || Ona Vatanim! Seni sevaman! || Seni sevaman, ona Vatanim! || Undalma.
+M: Esse mezonlarida punktuatsion xato qanday baholanadi? || alohida mezon sifatida || hisobga olinmaydi || faqat imlo bilan || faqat uslub bilan || Savodxonlik.
+M: "Ya'ni" dan keyin odatda qaysi belgi qo'yiladi? || vergul || nuqta || tire || qavs || Ya'ni, ...
+O: Tinish belgilari tizimi va qoidalari qanday ataladi? || punktuatsiya || Punktuatsiya.
+O: O'zbek tilida nechta tinish belgisi bor? || 10; o'n; o'nta || O'nta.
+O: Kirish so'z qaysi belgi bilan ajratiladi? || vergul || Vergul.
+O: Undalma qaysi belgi bilan ajratiladi? || vergul || Vergul.
+O: Ega va kesim orasiga vergul qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Ikkalasi ot bo'lgan ega va kesim orasiga qaysi belgi qo'yiladi? || tire || Tire.
+O: Umumlashtiruvchi so'zdan keyin uyushiq bo'laklar kelsa qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: "Ammo, lekin" oldidan qaysi belgi qo'yiladi? || vergul || Vergul.
+O: "Deb" oldidan vergul qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Izoh (kiritma) uchun qaysi belgi ishlatiladi? || qavs; qavs yoki tire || Qavs.
+O: Asar nomlari qaysi belgi ichida yoziladi? || qo'shtirnoq || Qo'shtirnoq.
+O: Fikr tugallanmaganini bildiruvchi belgi? || ko'p nuqta || Ko'p nuqta.
+O: Murakkab qismlar orasiga qo'yiladigan, vergul va nuqta orasidagi belgi? || nuqtali vergul || Nuqtali vergul.
+O: Dialogdagi har bir replika qaysi belgi bilan boshlanadi? || tire || Tire.
+O: "Ha" so'z-gapidan keyin qaysi belgi qo'yiladi? || vergul || Vergul.
+O: "Albatta men kelaman" gapini to'g'ri yozing. || Albatta, men kelaman.; Albatta, men kelaman; albatta, men kelaman || Albatta, men kelaman.
+O: "Ali kel" gapini undalma bilan to'g'ri yozing. || Ali, kel.; Ali, kel; Ali, kel! || Ali, kel.
+O: "Ko'p o'qidi lekin o'tolmadi" gapida qaysi so'z oldidan vergul qo'yiladi? || lekin || Lekin.
+O: Gap oxirida qo'yiladigan belgilardan birini yozing (so'z bilan). || nuqta; so'roq belgisi; undov belgisi; ko'p nuqta; so'roq; undov || Nuqta.
+O: Ko'chirmadan keyin muallif gapi kelsa, qaysi belgilar qo'yiladi? || vergul va tire; vergul, tire || Vergul va tire.

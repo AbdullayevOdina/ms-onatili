@@ -1,0 +1,79 @@
+@id 31
+@goal Ravishning ma'no turlarini (holat, payt, o'rin, miqdor-daraja, sabab, maqsad), yasalishi, darajalari va imlosini bilish hamda uni sifatdan farqlash.
+## 1. Ravish haqida
+**Ravish** — harakatning belgisini, belgining belgisini yoki holatini bildiradi: **tez yurdi, juda chiroyli, kecha keldi**.
+Ravish o'zgarmaydi (kelishik, egalik olmaydi). Gapda asosan **hol** vazifasida keladi.
+## 2. Ravishning ma'no turlari
+**Holat ravishi** — **qanday? qay holda?**: **tez, sekin, piyoda, birdan, asta, ochiqchasiga, do'stona**.
+**Payt ravishi** — **qachon?**: **kecha, bugun, ertaga, hozir, endi, kechqurun, yozin-qishin, hamisha**.
+**O'rin ravishi** — **qayerda? qayerga?**: **yuqori, past, ichkari, tashqari, olg'a, orqaga, uzoqda, yaqinda**.
+**Miqdor-daraja ravishi** — **qancha? qay darajada?**: **ko'p, oz, juda, g'oyat, sal, biroz, nihoyatda, xiyla**.
+**Sabab ravishi** — **nega?**: **noiloj, chorasiz, majburan, bekordan-bekorga**. **Maqsad ravishi** — **nima maqsadda?**: **ataylab, atay, qasddan, jo'rttaga**.
+## 3. Ravish yasalishi
+Qo'shimchalar: **-cha** (o'zbekcha, bolalarcha), **-larcha** (qahramonlarcha), **-ona** (do'stona, mardona), **-an** (tasodifan, majburan, qisman), **-lab** (haftalab, oylab), **-day/-dek** (toshdek), **-chasiga** (ochiqchasiga), **-in** (yozin).
+Qo'shma ravish: **hech qachon, bir zum, har doim, shu zahoti, bu yerda** — ajratib yoziladi. Juft ravish: **erta-kech, kecha-kunduz**. Takror: **sekin-sekin, asta-asta, oz-oz**.
+## 4. Ravish darajalari
+Holat ravishlari darajalanadi: **tez — tezroq — eng tez / juda tez — tez-tez**.
+**Qiyosiy**: **-roq**: **sekinroq, ko'proq**. **Orttirma**: **juda, eng, g'oyat**.
+## 5. Ravish va sifat farqi
+Sifat **otga** bog'lanadi: **tez poyezd**. Ravish **fe'lga** (yoki sifat-ravishga) bog'lanadi: **tez yurdi**.
+**Yaxshi bola** (sifat) — **yaxshi o'qiydi** (ravish). **Ko'p o'qidi** — ravish (fe'lga bog'langan).
+## 6. Imlo eslatmalari
+**Bir zum, hech qachon, har doim, shu zahoti** — ajratib; **birdan, biroz, birpas, birga, birvarakay, hamisha, allaqachon** — qo'shib.
+**Erta-indin, kecha-kunduz, yozin-qishin** — chiziqcha bilan. **Asta-sekin** — chiziqcha bilan.
+E: "Tez yurdi" gapida "tez" qaysi turkum? || Fe'lga bog'langan — ravish. || ravish
+E: "Kecha keldi" gapidagi "kecha" qanday ravish? || Qachon? — payt ravishi. || payt
+E: "Ataylab qildi" gapidagi "ataylab" qanday ravish? || Nima maqsadda? — maqsad ravishi. || maqsad
+E: "Do'stona" qanday yasalgan? || do'st + -ona. || -ona
+E: "Hech qachon" qanday yoziladi? || Qo'shma ravish — ajratib. || ajratib
+E: "Juda chiroyli" birikmasida "juda" qanday ravish? || Miqdor-daraja ravishi. || miqdor-daraja
+M: Harakat belgisini bildiruvchi turkum? || ravish || sifat || son || olmosh || Tez yurdi.
+M: Ravish gapda asosan qanday bo'lak? || hol || aniqlovchi || ega || to'ldiruvchi || Hol.
+M: Qaysi so'z holat ravishi? || piyoda || kecha || ichkari || juda || Qay holda?
+M: Qaysi so'z payt ravishi? || ertaga || yuqori || sekin || ko'p || Qachon?
+M: Qaysi so'z o'rin ravishi? || tashqari || hozir || birdan || sal || Qayerda?
+M: Qaysi so'z miqdor-daraja ravishi? || biroz || ataylab || orqaga || kechqurun || Qancha?
+M: Qaysi so'z maqsad ravishi? || jo'rttaga || noiloj || yuqorida || bugun || Nima maqsadda?
+M: Qaysi so'z sabab ravishi? || noiloj || ataylab || tez || ichkari || Nega?
+M: Qaysi gapda "tez" ravish? || U tez yurdi || Tez poyezd keldi || Tez mashina o'tdi || Tez daryo oqadi || Fe'lga bog'langan.
+M: Qaysi gapda "yaxshi" sifat? || Yaxshi bola keldi || U yaxshi o'qiydi || Yaxshi gapirdi || Yaxshi yozdi || Otga bog'langan.
+M: "Qahramonlarcha" so'zidagi ravish yasovchi? || -larcha || -cha || -archa || -rcha || Qahramon + -larcha.
+M: "Tasodifan" so'zidagi ravish yasovchi? || -an || -fan || -n || -dan || Tasodif + -an.
+M: "Mardona" so'zidagi ravish yasovchi? || -ona || -dona || -na || -a || Mard + -ona.
+M: "Oylab" so'zidagi ravish yasovchi? || -lab || -ab || -b || -oylab || Oy + -lab.
+M: "Toshdek" so'zidagi ravish yasovchi? || -dek || -ek || -shdek || -k || O'xshatish.
+M: Qaysi ravish to'g'ri yozilgan? || hech qachon || hechqachon || hech-qachon || hechqa chon || Ajratib.
+M: Qaysi ravish to'g'ri yozilgan? || birdan || bir dan || bir-dan || birrdan || Qo'shib.
+M: Qaysi ravish to'g'ri yozilgan? || biroz || birroz || bir-oz || bi roz || Biroz — qo'shib yoziladi.
+M: Qaysi ravish to'g'ri yozilgan? || kecha-kunduz || kechakunduz || kecha kunduz || kechakun duz || Juft ravish.
+M: Qaysi ravish to'g'ri yozilgan? || asta-sekin || astasekin || asta sekin || astas-ekin || Chiziqcha bilan.
+M: Qaysi ravish qiyosiy darajada? || sekinroq || sekin || juda sekin || sekin-sekin || -roq.
+M: Ravish kelishik qo'shimchasini oladimi? || yo'q, o'zgarmaydi || ha, doim || faqat egalik oladi || faqat ko'plik oladi || O'zgarmas turkum.
+M: "Ochiqchasiga" qanday ravish? || holat || payt || o'rin || miqdor || Qay holda?
+M: "Yozin-qishin" qanday ravish? || payt || o'rin || holat || maqsad || Qachon?
+M: "Olg'a" qanday ravish? || o'rin || payt || holat || sabab || Qayerga?
+M: Qaysi qatorda faqat payt ravishlari? || kecha, bugun, ertaga, hozir || tez, sekin, asta || yuqori, past, ichkari || juda, ko'p, oz || Qachon?
+M: Qaysi qatorda faqat o'rin ravishlari? || yuqori, ichkari, orqaga, uzoqda || kecha, hozir, endi || ataylab, atay, qasddan || juda, sal, biroz || Qayerda?
+M: "O'zbekcha gapirdi" gapida "o'zbekcha" qaysi turkum? || ravish || sifat || ot || son || -cha ravish yasovchi.
+M: "Hamisha" qanday yoziladi? || qo'shib || ajratib || chiziqcha bilan || ikki so'z || Hamisha.
+M: "Majburan" qanday ravish? || sabab || payt || o'rin || miqdor || Nega? — majbur bo'lgani uchun.
+O: Harakat belgisini bildiruvchi turkum? || ravish || Ravish.
+O: Ravish gapda asosan qaysi bo'lak bo'ladi? || hol || Hol.
+O: "Qachon?" so'rog'iga javob beruvchi ravish turi? || payt; payt ravishi || Payt ravishi.
+O: "Qayerda?" so'rog'iga javob beruvchi ravish turi? || o'rin; o'rin ravishi || O'rin ravishi.
+O: "Qay holda?" so'rog'iga javob beruvchi ravish turi? || holat; holat ravishi || Holat ravishi.
+O: "Ataylab" qanday ravish? || maqsad; maqsad ravishi || Maqsad ravishi.
+O: "Noiloj" qanday ravish? || sabab; sabab ravishi || Sabab ravishi.
+O: "Do'st" so'zidan -ona bilan ravish yasang. || do'stona || Do'stona.
+O: "Qahramon" so'zidan -larcha bilan ravish yasang. || qahramonlarcha || Qahramonlarcha.
+O: "Tasodif" so'zidan -an bilan ravish yasang. || tasodifan || Tasodifan.
+O: "Hafta" so'zidan -lab bilan ravish yasang. || haftalab || Haftalab.
+O: "Sekin" ravishini qiyosiy darajada yozing. || sekinroq || Sekinroq.
+O: "Hech" va "qachon" so'zlarini to'g'ri yozing. || hech qachon || Hech qachon.
+O: "Bir" va "dan" qismlaridan iborat ravishni yozing. || birdan || Birdan.
+O: "Asta" va "sekin" so'zlaridan juft ravish yozing. || asta-sekin || Asta-sekin.
+O: "Tez yurdi" gapida "tez" qaysi turkum? || ravish || Ravish.
+O: "Tez poyezd" birikmasida "tez" qaysi turkum? || sifat || Sifat.
+O: "Juda" qanday ravish? || miqdor-daraja; daraja; miqdor; miqdor-daraja ravishi || Miqdor-daraja.
+O: "Mard" so'zidan -ona bilan ravish yasang. || mardona || Mardona.
+O: Ravish kelishik qo'shimchasi oladimi (ha yoki yo'q)? || yo'q || Yo'q.

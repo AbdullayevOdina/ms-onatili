@@ -1,0 +1,78 @@
+@id 11
+@goal So'zning leksik ma'nosi, bir ma'noli va ko'p ma'noli so'zlar, bosh va ko'chma ma'no hamda ko'chma ma'no hosil qilish usullari (metafora, metonimiya, sinekdoxa, vazifadoshlik)ni farqlash.
+## 1. So'z va leksik ma'no
+**Leksikologiya** tilning lug'at tarkibini o'rganadi. So'zning narsa, belgi, harakatni atab kelishi uning **leksik ma'nosi** deyiladi: **kitob** — o'qish uchun mo'ljallangan bosma asar.
+So'zning grammatik ma'nosi qo'shimchalar orqali ifodalanadi: **kitoblarimiz** — ko'plik, egalik.
+Leksik ma'no **atash** (nominativ) vazifasini bajaradi; ba'zi so'zlar faqat grammatik vazifada keladi (ko'makchi, bog'lovchi).
+## 2. Bir ma'noli va ko'p ma'noli so'zlar
+**Bir ma'noli** so'zlar faqat bitta ma'noga ega: ko'pincha atamalar — **kvadrat, ega, fonetika, sinus**.
+**Ko'p ma'noli** (polisemantik) so'zlar bir nechta bog'liq ma'noga ega: **ko'z** — odamning ko'zi, buloqning ko'zi, uzukning ko'zi, derazaning ko'zi.
+Ko'p ma'noli so'zning ma'nolari o'zaro **bog'liq** bo'ladi — bu uni omonimdan farqlaydi (omonimlarda ma'nolar bog'lanmagan: **o't** — olov, **o't** — maysa).
+## 3. Bosh va ko'chma ma'no
+**Bosh (o'z) ma'no** — so'zning dastlabki, boshqa so'zlarga bog'liq bo'lmagan asosiy ma'nosi: **oyoq** — odam yoki hayvonning oyog'i.
+**Ko'chma ma'no** bosh ma'no asosida o'xshashlik yoki aloqadorlik tufayli hosil bo'ladi: **stolning oyog'i, ishning oxiri (oyog'i)**.
+Ko'chma ma'no so'z boshqa so'zlar bilan birikkanda ochiladi: **sovuq** (havo) — bosh ma'no, **sovuq** gap — ko'chma.
+## 4. Ma'no ko'chish usullari
+**Metafora** — o'xshashlik asosida: **choynakning tumshug'i, tog' etagi, oltin kuz, tosh yurak**.
+**Metonimiya** — aloqadorlik (yaqinlik) asosida: **Navoiyni o'qidim** (asarlarini), **zal qarsak chaldi** (zaldagi odamlar), **bir kosa ichdi** (kosadagi ovqatni).
+**Sinekdoxa** — butun o'rniga qism yoki qism o'rniga butun: **Uyda besh jon bor** (besh kishi), **qo'li gul** (o'zi mohir).
+**Vazifadoshlik** — vazifa o'xshashligi asosida: **qanot** (qush qanoti → samolyot qanoti), **siyoh** (qora rangli → har xil rangli siyoh).
+## 5. Ko'chma ma'no va badiiy nutq
+Ko'chma ma'nolar nutqni ta'sirchan qiladi. Badiiy matnda ular tasviriy vosita sifatida ishlatiladi (metafora, jonlantirish, sifatlash).
+Ko'chma ma'nodagi so'z lug'atda **ko'chma** belgisi bilan beriladi. Testlarda gapdagi so'zning qaysi ma'noda kelganini kontekstdan aniqlash kerak.
+E: "Buloqning ko'zi" birikmasida ko'z qaysi ma'noda? || O'xshashlik asosida ko'chgan ma'no — metafora. || ko'chma, metafora
+E: "Zal qarsak chaldi" gapida qaysi usul bor? || Zal — zaldagi odamlar: aloqadorlik — metonimiya. || metonimiya
+E: "Uyda besh jon bor" gapida qanday ko'chish bor? || Qism (jon) butun (kishi) o'rnida — sinekdoxa. || sinekdoxa
+E: "Samolyot qanoti" — qaysi usul? || Vazifa o'xshashligi — vazifadoshlik. || vazifadoshlik
+E: "Sinus" so'zi bir ma'nolimi yoki ko'p ma'noli? || Atama — bir ma'noli. || bir ma'noli
+E: "O't" (olov) va "o't" (maysa) ko'p ma'noli so'zmi? || Ma'nolar bog'liq emas — omonim. || omonim
+M: Tilning lug'at tarkibini o'rganuvchi bo'lim qaysi? || leksikologiya || fonetika || morfologiya || sintaksis || Leksikologiya.
+M: Qaysi so'z bir ma'noli? || fonetika || ko'z || oyoq || bosh || Atamalar odatda bir ma'noli.
+M: Qaysi so'z ko'p ma'noli? || ko'z || kvadrat || sinus || fonetika || ko'z: odam, buloq, uzuk ko'zi.
+M: Qaysi birikmada so'z bosh ma'noda kelgan? || bolaning oyog'i || stolning oyog'i || ishning oyog'i || tog'ning etagi || Bosh ma'no: tana a'zosi.
+M: Qaysi birikmada so'z ko'chma ma'noda kelgan? || sovuq gap || sovuq havo || sovuq suv || sovuq kun || Gap — sovuq bo'lmaydi: ko'chma.
+M: Metafora qaysi asosda hosil bo'ladi? || o'xshashlik || aloqadorlik || qism-butun || vazifa o'xshashligi || Metafora — o'xshashlik.
+M: Metonimiya qaysi asosda hosil bo'ladi? || aloqadorlik (yaqinlik) || o'xshashlik || vazifa o'xshashligi || qarama-qarshilik || Metonimiya — aloqadorlik.
+M: "Navoiyni o'qidim" gapida qaysi usul? || metonimiya || metafora || sinekdoxa || vazifadoshlik || Muallif o'rniga asar.
+M: "Choynakning tumshug'i" — qaysi usul? || metafora || metonimiya || sinekdoxa || vazifadoshlik || Shakl o'xshashligi.
+M: "Bir kosa ichdi" — qaysi usul? || metonimiya || metafora || sinekdoxa || jonlantirish || Idish o'rniga ichidagi.
+M: "Uyda besh jon bor" — qaysi usul? || sinekdoxa || metafora || metonimiya || vazifadoshlik || Qism butun o'rnida.
+M: "Samolyot qanoti" — qaysi usul? || vazifadoshlik || metafora || metonimiya || sinekdoxa || Vazifasi o'xshash.
+M: "Oltin kuz" birikmasida "oltin" qaysi ma'noda? || ko'chma (metafora) || bosh ma'no || omonim || atama || Rang o'xshashligi.
+M: "Tosh yurak" birikmasida qanday ko'chish bor? || metafora || metonimiya || sinekdoxa || vazifadoshlik || Qattiqlik o'xshashligi.
+M: Ko'p ma'noli so'zni omonimdan farqlovchi belgi? || ma'nolar o'zaro bog'liq || shakli boshqa || talaffuzi boshqa || turkumi boshqa || Polisemiyada ma'nolar bog'liq.
+M: Qaysi juftlik omonim? || o't (olov) — o't (maysa) || ko'z (odam) — ko'z (buloq) || oyoq (odam) — oyoq (stol) || bosh (odam) — bosh (ish) || Ma'nolari bog'liq emas.
+M: "Zal qarsak chaldi" gapida "zal" qaysi ma'noda? || zaldagi odamlar || bino || xona || jihoz || Metonimiya.
+M: Qaysi gapda "bosh" ko'chma ma'noda? || Ishning boshi qiyin. || Boshim og'riyapti. || Bola boshini ko'tardi. || Qo'zining boshi oq. || Boshlanish ma'nosi — ko'chma.
+M: "Qo'li gul" iborasida qanday ko'chish bor? || sinekdoxa || metonimiya || vazifadoshlik || omonimiya || Qism (qo'l) shaxs o'rnida.
+M: "Tog' etagi" birikmasida "etak" qaysi usulda ko'chgan? || metafora || metonimiya || sinekdoxa || vazifadoshlik || Joylashuv o'xshashligi.
+M: Ko'chma ma'no qachon ochiladi? || so'z boshqa so'zlar bilan birikkanda || so'z yolg'iz kelganda || faqat lug'atda || faqat she'rda || Kontekstda ochiladi.
+M: So'zning grammatik ma'nosi qanday ifodalanadi? || qo'shimchalar orqali || faqat urg'u orqali || faqat lug'atda || ma'no ko'chishi orqali || -lar, -im kabi.
+M: "Siyoh" so'zining "har xil rangli siyoh" ma'nosi qaysi usulda? || vazifadoshlik || metafora || metonimiya || sinekdoxa || Vazifa bir xil.
+M: "Derazaning ko'zi" — "ko'z" qaysi ma'noda? || ko'chma || bosh || omonim || atama || Shakl o'xshashligi bilan ko'chgan.
+M: Leksik ma'no nima? || so'zning narsa-hodisani atash ma'nosi || so'zning qo'shimcha orqali ifodalanadigan ma'nosi || so'zning talaffuzi || so'zning bo'g'inlari || kitob — o'qish uchun asar.
+M: Qaysi gapda "achchiq" bosh ma'noda? || Qalampir achchiq ekan. || Achchiq haqiqatni aytdi. || Achchiq so'z dil og'ritadi. || Achchig'i chiqdi. || Ta'm ma'nosi — bosh.
+M: Qaysi so'z ko'p ma'noli emas? || kvadrat || og'iz || til || bel || kvadrat — atama.
+M: "Bel" so'zi qaysi birikmada ko'chma ma'noda? || tog' beli || odamning beli || belini bog'ladi || beli og'riydi || Tog' beli — metafora.
+M: "Til" so'zi qaysi birikmada ko'chma ma'noda? || qo'ng'iroq tili || bolaning tili || tilini chiqardi || tili og'riydi || Shakl o'xshashligi.
+M: Ma'no ko'chish usullari nechta asosiy turga bo'linadi (ushbu mavzuda)? || 4 ta || 2 ta || 3 ta || 5 ta || Metafora, metonimiya, sinekdoxa, vazifadoshlik.
+O: Tilning lug'at tarkibini o'rganuvchi bo'lim? || leksikologiya || Leksikologiya.
+O: O'xshashlik asosida ma'no ko'chishi nima deyiladi? || metafora || Metafora.
+O: Aloqadorlik asosida ma'no ko'chishi nima deyiladi? || metonimiya || Metonimiya.
+O: Qism va butun munosabati asosida ko'chish nima deyiladi? || sinekdoxa || Sinekdoxa.
+O: Vazifa o'xshashligi asosida ko'chish nima deyiladi? || vazifadoshlik || Vazifadoshlik.
+O: So'zning dastlabki, asosiy ma'nosi qanday ataladi? (ikki so'z) || bosh ma'no; o'z ma'no || Bosh ma'no.
+O: Bir nechta bog'liq ma'noga ega so'z qanday ataladi? (ikki so'z) || ko'p ma'noli; ko'p ma'noli so'z; polisemantik || Ko'p ma'noli.
+O: "Navoiyni o'qidim" gapidagi usulni yozing. || metonimiya || Muallif o'rniga asar.
+O: "Choynakning tumshug'i" dagi usulni yozing. || metafora || O'xshashlik.
+O: "Uyda besh jon bor" dagi usulni yozing. || sinekdoxa || Qism — butun.
+O: "Samolyot qanoti" dagi usulni yozing. || vazifadoshlik || Vazifa.
+O: "Zal qarsak chaldi" dagi usulni yozing. || metonimiya || Joy — odamlar.
+O: "Sovuq gap" birikmasida "sovuq" qaysi ma'noda? || ko'chma; ko'chma ma'no || Ko'chma.
+O: "Sovuq havo" birikmasida "sovuq" qaysi ma'noda? || bosh; bosh ma'no; o'z ma'no || Bosh.
+O: Atamalar odatda bir ma'nolimi yoki ko'p ma'noli? || bir ma'noli || Atamalar bir ma'noli.
+O: Shakli bir xil, ma'nolari bog'liq bo'lmagan so'zlar qanday ataladi? || omonim; omonimlar || Omonimlar.
+O: "Tosh yurak" birikmasidagi usulni yozing. || metafora || O'xshashlik.
+O: "Bir kosa ichdi" gapidagi usulni yozing. || metonimiya || Idish — ichidagi.
+O: "Qo'li gul" iborasidagi usulni yozing. || sinekdoxa || Qism — shaxs.
+O: So'zning narsa-hodisani atash ma'nosi qanday ataladi? (ikki so'z) || leksik ma'no || Leksik ma'no.

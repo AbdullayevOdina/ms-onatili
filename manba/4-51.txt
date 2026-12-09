@@ -1,0 +1,71 @@
+@id 4-51
+@goal Artur Konan Doylning “Malla sochlilar uyushmasi” (“Mallalar uyushmasi”) hikoyasi: Sherlok Xolmsning deduktiv usuli, jinoyat rejasi va fosh etilishi, detektiv janr xususiyatlarini o'rganish.
+@fakt Konan Doyl Sherlok Xolms obrazini o'z ustozi — kuzatuvchanligi bilan mashhur shifokor **Jozef Bell**dan ilhomlanib yaratgan.
+## 1. Asar haqida
+**“Malla sochlilar uyushmasi”** (tarjimada “**Mallalar uyushmasi**”) — shotland yozuvchisi **Artur Konan Doyl**ning (1859–1930) **detektiv hikoyasi** (**1891**). U **Sherlok Xolms** haqidagi “**Sherlok Xolmsning sarguzashtlari**” to'plamiga kiradi. Hikoya **doktor Uotson** tilidan beriladi.
+**Detektiv janr**: jinoyat sirini **mantiq** va **kuzatuv** bilan ochish. Xolmsning usuli — **deduksiya**: mayda **dalillar**dan aniq **xulosa** chiqarish.
+## 2. Jebez Uilsonning g'alati ishi
+Xolmsga **sochlari olovrang-malla**, semiz, **lombard** (garov do'koni) egasi **Jebez Uilson** murojaat qiladi. Xolms uni birinchi ko'rishdayoq: “**bir vaqtlar jismoniy mehnat qilgan, nos iskaydi, frank-mason, Xitoyda bo'lgan, so'nggi oylarda ko'p yozgan**” deb aniqlaydi.
+Uilsonning yordamchisi **Vinsent Spolding** — **yarim maosh**ga ishlashga rozi bo'lgan epchil yigit; bo'sh vaqtida **suratkashlik** qilib, tez-tez **yerto'la**ga tushib ketadi. U xo'jayiniga gazetadagi e'lonni ko'rsatadi: amerikalik millioner **Iyezekiya Xopkins** vasiyatiga ko'ra **Mallalar uyushmasi**ga sochi **yorqin malla** kishi **haftasiga to'rt funt** maosh bilan ishga olinadi. Idora — **Flit-strit**da, rahbari **Dunkan Ross**.
+Uilson ishga qabul qilinadi: har kuni **soat 10 dan 2 gacha** idoradan **chiqmasdan** “**Britaniya qomusi**”ni **ko'chirib yozadi** (A harfidan boshlab). Sakkiz hafta o'tib eshikda yozuv paydo bo'ladi: “**Mallalar uyushmasi 1890-yil 9-oktyabrda tarqatib yuborildi.**”
+## 3. Xolmsning tergovi
+Xolms masalani “**uch marta trubka chekkuncha**” yechiladigan masala deb ataydi. U Uilsonning do'koni joylashgan **Seks-Koburg skveri**ga borib, **trotuarni tayoq bilan taqillatadi** va Spoldingning **shimining tizzalari** ifloslangani (yer qazigan)ni ko'radi. Burilishda **bank bo'limi**ni ko'rib, hammasini tushunadi: “uyushma” — Uilsonni kunduzi **do'kondan chetlatish** uchun o'ylab topilgan **hiyla**; Spolding esa **yerto'ladan bankka tunnel** qazigan.
+Kechasi Xolms, Uotson, Skotlend-Yarddan **Piter Jons** va bank raisi **Merriuezer** bank **omborida** pistirma qo'yadi; omborda **Fransiya bankidan** olingan **o'ttiz ming napoleondor** (oltin tanga) saqlanmoqda. Yerdan chiqqan **Spolding** — aslida mashhur jinoyatchi **Jon Kley** (bobosi **gersog**, **Iton va Oksford**da o'qigan) — qo'lga olinadi (sherigi **Archi**ga “sakra!” deb qichqiradi). Dunkan Ross — uning sherigi.
+## 4. Xulosa
+Xolms Uotsonga: “**Mening butun umrim — kundalik hayotimizning bir xilda diqqinafaslik bilan o'taverishiga chap berishga harakat qilishdan iborat.**” Uilson esa “haftasiga to'rt funtdan mahrum bo'ldim” deb ranjiydi; Xolms: “siz **o'ttiz funtcha** orttirdingiz va **A harfi** haqida chuqur bilim oldingiz” deydi.
+G'oya va badiiyat: **aql va kuzatuvchanlik** jinoyatdan ustun; **ochko'zlik** (oson pul) va **ishonuvchanlik** odamni aldanishga olib boradi. Janr belgilari: **sir — tergov — yechim**, **hikoyachi-hamroh** (Uotson), kutilmagan **yakun**.
+E: Hikoya muallifi? || Artur Konan Doyl. || Konan Doyl
+E: Detektiv kim? || Sherlok Xolms. || Sherlok Xolms
+E: Mijoz kim? || Jebez Uilson. || Jebez Uilson
+E: Uilson nimani ko'chiradi? || Britaniya qomusini. || Britaniya qomusi
+E: Spolding aslida kim? || Jon Kley. || Jon Kley
+M: “Malla sochlilar uyushmasi” muallifi kim? || Artur Konan Doyl || Agata Kristi || Edgar Po || Jyul Vern || Shotland yozuvchisi.
+M: Hikoya qaysi janrga mansub? || Detektiv || Fantastika || Tarixiy || Ertak || Sherlok Xolms haqida.
+M: Hikoya kimning tilidan beriladi? || Doktor Uotson || Sherlok Xolms || Jebez Uilson || Jon Kley || Xolmsning hamrohi.
+M: Xolmsning usuli qanday ataladi? || Deduksiya || Intuitsiya || Gipnoz || Tasodif || Mayda dalillardan xulosa.
+M: Xolmsga kim murojaat qiladi? || Jebez Uilson || Merriuezer || Piter Jons || Dunkan Ross || Malla sochli lombard egasi.
+M: Uilsonning kasbi? || Lombard (garov do'koni) egasi || Bankir || Suratkash || Advokat || Kichik lombard.
+M: Xolms Uilson haqida birinchi qarashda nimani aytmaydi? || Uning bankir ekanini || Jismoniy mehnat qilganini || Xitoyda bo'lganini || Ko'p yozganini || Frank-mason, nos iskaydi.
+M: Uilsonning yordamchisi kim? || Vinsent Spolding || Dunkan Ross || Piter Jons || Merriuezer || Yarim maoshga ishlaydi.
+M: Spolding bo'sh vaqtida nima bilan band? || Suratkashlik, yerto'laga tushadi || Kitob o'qish || Skripka chalish || Ov || Plastinkalarni ochiltiradi.
+M: Uyushma qaysi millioner vasiyatiga ko'ra tuzilgan deyiladi? || Iyezekiya Xopkins || Dunkan Ross || Jon Kley || Merriuezer || Amerikalik millioner.
+M: Uyushmaga kimlar olinadi? || Sochi yorqin malla kishilar || Qora sochlilar || Faqat yoshlar || Faqat ayollar || Qizg'ish-malla tusdagilar.
+M: Maosh qancha edi? || Haftasiga to'rt funt || Oyiga bir funt || Kuniga o'n funt || Yiliga yuz funt || To'rt funt sterling.
+M: Uyushma idorasi qayerda edi? || Flit-stritda || Beyker-stritda || Seks-Koburg skverida || Skotlend-Yardda || Pops-kort.
+M: Uyushma rahbari kim? || Dunkan Ross || Jon Kley || Uilson || Xolms || Idorada Uilsonni kutib oladi.
+M: Uilson idorada qanday ish qiladi? || “Britaniya qomusi”ni ko'chiradi || Xat yozadi || Hisob yuritadi || Kitob sotadi || A harfidan boshlab.
+M: Uilson qaysi shartga amal qilishi kerak edi? || Ish vaqtida idoradan chiqmaslik || Soch bo'yash || Uylanmaslik || Gapirmaslik || Aks holda ishdan mahrum.
+M: Uyushma qachon tarqatiladi? || 1890-yil 9-oktyabrda || 1891-yil 1-yanvarda || 1890-yil 27-aprelda || 1889-yil 9-oktyabrda || Eshikdagi karton yozuv.
+M: Xolms masalani qanday baholaydi? || “Uch marta trubka chekkuncha” yechiladigan masala || “Oddiy masala” || “Yechib bo'lmaydi” || “Bolalar o'yini” || Uzoq o'ylab trubka chekadi.
+M: Xolms skverda trotuarni nima qiladi? || Tayoq bilan taqillatadi || O'lchaydi || Suratga oladi || Supuradi || Yer ostida bo'shliqni tekshiradi.
+M: Xolms Spoldingning nimasiga e'tibor beradi? || Shimining tizzalariga || Sochiga || Qo'llariga || Poyafzaliga || Yer qazigani izlari.
+M: Uyushmaning asl maqsadi nima edi? || Uilsonni kunduzi do'kondan chetlatish || Uilsonga yordam berish || Malla sochlilarni birlashtirish || Qomusni nashr qilish || Tunnel qazish uchun.
+M: Jinoyatchilar qayerga tunnel qazigan? || Bank omboriga || Muzeyga || Qamoqxonaga || Saroyga || Yerto'ladan bankka.
+M: Bank omborida nima saqlanardi? || Fransiya bankidan olingan o'ttiz ming napoleondor || Qimmatbaho rasmlar || Hujjatlar || Qurol || Oltin tangalar.
+M: Bank raisi kim? || Merriuezer || Piter Jons || Dunkan Ross || Uilson || Pistirmada qatnashadi.
+M: Skotlend-Yard xodimi kim? || Piter Jons || Merriuezer || Uotson || Kley || Politsiya agenti.
+M: Spolding aslida kim edi? || Mashhur jinoyatchi Jon Kley || Uilsonning o'g'li || Bank xodimi || Politsiyachi || Bobosi gersog.
+M: Jon Kley qayerlarda o'qigan? || Iton va Oksfordda || Kembrijda || Edinburgda || Hech qayerda || Aristokrat jinoyatchi.
+M: Uilson oxirida nimadan noliydi? || Haftasiga to'rt funtdan mahrum bo'lganidan || Do'koni yonganidan || Sochi oqarganidan || Spoldingning ketganidan || Xolms unga kinoya qiladi.
+M: Hikoyaning g'oyasi? || Aql va kuzatuvchanlik jinoyatdan ustun || Boylik eng muhim || Tasodif hamma narsani hal qiladi || Politsiya hamma narsani biladi || Ochko'zlik aldanishga olib boradi.
+M: Detektiv janrning asosiy tuzilishi? || Sir — tergov — yechim || Tug'ilish — o'lim || Muhabbat — ayriliq || Sayohat — qaytish || Kutilmagan yakun.
+O: Hikoya muallifining ismi va familiyasini yozing. || Artur Konan Doyl; Konan Doyl || Artur Konan Doyl.
+O: Detektivning ismi va familiyasi? || Sherlok Xolms; Xolms || Sherlok Xolms.
+O: Hikoyachi doktorning familiyasi? || Uotson || Uotson.
+O: Mijozning familiyasi? || Uilson; Jebez Uilson || Jebez Uilson.
+O: Uilsonning kasbi (do'kon turi)? || lombard || Lombard.
+O: Yordamchining taxallusi? || Vinsent Spolding; Spolding || Vinsent Spolding.
+O: Yordamchining asl ismi? || Jon Kley; Kley || Jon Kley.
+O: Uyushma rahbari? || Dunkan Ross || Dunkan Ross.
+O: Vasiyat qoldirgan millioner familiyasi? || Xopkins; Iyezekiya Xopkins || Iyezekiya Xopkins.
+O: Haftalik maosh: necha funt? (raqamda) || 4; to'rt || 4.
+O: Uilson ko'chirib yozgan kitob? (ikki so'z) || Britaniya qomusi; qomus || “Britaniya qomusi”.
+O: Uyushma tarqatilgan yil? || 1890 || 1890.
+O: Uyushma idorasi joylashgan ko'cha? || Flit-strit || Flit-strit.
+O: Bank raisi familiyasi? || Merriuezer || Merriuezer.
+O: Skotlend-Yard agenti? || Piter Jons; Jons || Piter Jons.
+O: Xolms Spoldingning shimidagi qaysi joyga qaraydi? || tizza; tizzalari || Tizzalariga.
+O: Jinoyatchilar qazigan yo'l? || tunnel; lahm || Tunnel.
+O: Bank omboridagi oltin tangalar nomi? || napoleondor || Napoleondor.
+O: Xolmsning usuli qanday ataladi? || deduksiya; deduktiv || Deduksiya.
+O: Hikoya janri? || detektiv || Detektiv.

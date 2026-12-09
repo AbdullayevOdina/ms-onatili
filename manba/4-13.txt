@@ -1,0 +1,67 @@
+@id 4-13
+@goal “Qiyomat”ning 1-qismi (1–66 bet, I–VI boblar): Akbara va Toshchaynarning Mo'yinqumdagi hayoti, sayg'oq qirg'ini, Avdiy Kallistratovning o'tmishi, seminariyadan haydalishi va nasha choparlari orasiga kirishini o'rganish.
+@fakt Avdiy ismi qadimiy: u **Injil**da tilga olingan; Aytmatov o'z qahramonini **Pskov** tomonlik dyakonning o'g'li qilib tasvirlagan.
+## 1. Bo'rilar: Akbara va Toshchaynar
+Roman qishki **Issiqko'l** tog'larida boshlanadi: **Uzun Chot** darasi uzra **Ola Mo'ngu** muz dovoniga uchayotgan **vertolyot** gumburidan bo'g'oz **Akbara** qo'rqib titraydi; uning juftini **Toshchaynar** deyishadi — tishlari xanjardek o'tkir. Bu bo'rilarni yollari oqish-ko'kish bo'lgani uchun **oqyol** deb atashardi.
+Keyin hikoya o'tmishga qaytadi: bo'rilar ilgari **Mo'yinqum** cho'lida yashab, **sayg'oq** ovlashgan. Yozuvchi: “**O, odamlar, odamlar — odamxudolar!**” Bir kuni sayg'oqlar **vertolyot** va mashinalar bilan **qirg'in** qilinadi; bo'rilar ham shu girdobga tushadi, Akbara bolalaridan ayriladi. Bu “**oxir zamon sukunati**”ga o'xshatiladi.
+## 2. Ober-Kandalov
+Ovchilar boshlig'i **Ober-Kandalov** — ilgari **jarima batalyoni**ning **katta leytenanti**, unvonidan mahrum bo'lgan. U o'zini “**Ober**” deb chaqirtiradi. Uning to'dasi Avdiyni qo'l-oyog'ini bog'lab **“MAZ”** mashinasi ustiga tashlab qo'yadi.
+## 3. Avdiyning o'tmishi
+**Avdiy Kallistratov** — beva **dyakon** **Kallistratov**ning o'g'li; opasi **Varvara** (undan 3 yosh katta) **Leningrad**da o'qiydi — “cherkov xodimining qizi” deb pedinstitutga olinmagan. Avdiy **diniy seminariya**ga kiradi, lekin **“Xudo-Zamondosh”** degan bid'at fikri uchun **ota Koordinator** uni ogohlantiradi va u **kufroniy fikr** uchun haydaladi. Avdiy **viloyat komsomol gazetasi**ning shtatdan tashqari xodimi bo'ladi.
+## 4. Nasha choparlari orasida
+Tarix o'qituvchisi **Viktor Nikiforovich Gorodetskiy** (Avdiyni “**ota Avdiy**” deb chaqiradi) unga nashavandlik haqida aytib beradi. Avdiy **Qozon vokzali**da **Utyug** laqabli hammolni topadi. Nasha **may** oyidan gullaydi. Poyezdda u **Petruxa** va o'smir **Lyonka** bilan **Mo'yinqum** va **Chu** cho'llariga yo'l oladi; sardor — sirli “**O'zi**”. Uchrashuv — **330-kilometr**da. Ishdan oldin Petruxa: “**Sotsang — tirik qolmaysan**”, deydi. Avdiy Petruxa bilan **Xudo bormi-yo'qmi** haqida bahslashadi; Jalpoq-Soz bekatidagi **Inga Fyodorovna**ga xat yozadi.
+E: Akbaraning jufti kim? || Toshchaynar. || Toshchaynar
+E: Bo'rilar avval qaysi cho'lda yashagan? || Mo'yinqum cho'lida. || Mo'yinqum
+E: Avdiy qayerdan haydalgan? || Diniy seminariyadan. || seminariya
+E: Avdiy qaysi bid'at fikrni ilgari surgan? || “Xudo-Zamondosh”. || Xudo-Zamondosh
+E: Ober-Kandalov ilgari kim bo'lgan? || Jarima batalyonining katta leytenanti. || katta leytenant
+M: Roman qaysi tog'larda boshlanadi? || Issiqko'l tog'larida || Pomir tog'larida || Tyanshanning Farg'ona tomonida || Kavkazda || Qish, Issiqko'l tog'lari.
+M: Akbarani nima qo'rqitadi? || vertolyot gumburi || ovchilar o'qi || qor ko'chkisi || bo'ri galasi || Ola Mo'ngu dovoniga uchayotgan vertolyot.
+M: Vertolyot qaysi dovonga uchadi? || Ola Mo'ngu || Uzun Chot || Jalpoq-Soz || Mo'yinqum || Ola Mo'ngu muz dovoni.
+M: Romanning boshida Akbara qanday holatda? || bo'g'oz || yarador || yolg'iz || qari || Ichida bolalar.
+M: Toshchaynarning nomi nima bilan bog'liq? || tishlari xanjardek o'tkirligi || rangi || tezligi || ovozi || Har narsani g'ajib tashlaydi.
+M: Bu bo'rilar nega “oqyol” deyilgan? || yollari oqish-ko'kish bo'lgani uchun || tog'da yashagani uchun || oppoq bo'lgani uchun || oq qorda tug'ilgani uchun || Ular mahalliy bo'rilardan yirikroq.
+M: Bo'rilar avval qaysi hayvonni ovlagan? || sayg'oq || qo'y || ot || tuya || Mo'yinqum sayg'oqlari.
+M: “O, odamlar, odamlar — ...!” || odamxudolar || bo'rilar || qotillar || bechoralar || Muallif xitobi.
+M: Sayg'oqlar qanday qirg'in qilinadi? || vertolyot va mashinalar yordamida || o'q-yoy bilan || tuzoq bilan || zahar bilan || Rejali qirg'in.
+M: Qirg'in sahnasi nimaga o'xshatiladi? || oxir zamon sukunatiga || bayramga || to'yga || bo'ronga || Sayg'oqlarning ovozi chiqmaydi.
+M: Ober-Kandalov ilgari kim bo'lgan? || jarima batalyonining katta leytenanti || general || militsioner || ovchi || Unvonidan mahrum qilingan.
+M: Ober-Kandalov o'zini qanday chaqirtiradi? || Ober || Kandal || Komandir || Xo'jayin || “Ober” — katta degan ma'noda.
+M: Avdiyni bog'lab qaysi mashina ustiga tashlashadi? || MAZ || Volga || Jiguli || KamAZ || “MAZ”ning tepasida.
+M: Avdiyning otasi kim? || dyakon || professor || ovchi || militsioner || Beva dyakon Kallistratov.
+M: Avdiy qaysi tomonlik? || Pskov || Moskva || Leningrad || Kiyev || Pskov tomonlardan.
+M: Avdiyning opasi kim? || Varvara || Inga || Tatyana || Olga || Undan 3 yosh katta.
+M: Varvara qayerda o'qiydi? || Leningradda || Moskvada || Pskovda || Kiyevda || Pedinstitutga olinmagan.
+M: Varvarani nega pedinstitutga olishmaydi? || cherkov xodimining qizi bo'lgani uchun || baholari past bo'lgani uchun || kasal bo'lgani uchun || yoshi o'tgani uchun || Diniy oila — kamsitish.
+M: Avdiy qanday fikr uchun haydaladi? || Xudo-Zamondosh || Xudo yo'q || ateizm || inqilob || Bid'at deb topiladi.
+M: Seminariyada Avdiyni ogohlantirgan ruhoniy? || ota Koordinator || ota Pavel || ota Kallistratov || Gorodetskiy || “Sabrsizlik shayton ishi, chirog'im.”
+M: Avdiy qayerda ishlaydi? || viloyat komsomol gazetasida || seminariyada || maktabda || zavodda || Shtatdan tashqari xodim.
+M: Avdiyni “ota Avdiy” deb chaqirgan tarix o'qituvchisi? || Gorodetskiy || Petruxa || Grishan || Ober || Viktor Nikiforovich Gorodetskiy.
+M: Avdiy Utyugni qayerda topadi? || Qozon vokzalida || Jalpoq-Soz bekatida || Mo'yinqumda || Leningradda || Hammol Utyug.
+M: Nasha qachondan gullaydi? || may oyidan || martdan || avgustdan || oktyabrdan || Shundan terim boshlanadi.
+M: Avdiyning yo'ldoshi bo'lgan o'smir? || Lyonka || Petruxa || Grishan || Utyug || Yosh, lekin bangi.
+M: Choparlarning sirli sardori qanday ataladi? || O'zi || Ober || Xo'jayin || Ota || Hamma uning nomini aytishdan qo'rqadi.
+M: Uchrashuv qayerda bo'ladi? || 330-kilometrda || Jalpoq-Sozda || Moskvada || Chu bekatida || Chu temir yo'lidagi joy.
+M: Petruxa Avdiyni nima bilan ogohlantiradi? || “Sotsang — tirik qolmaysan” || “Pul ber” || “Qoch” || “Xudoga ishon” || Orqaga qaytish yo'q.
+M: Avdiy Petruxa bilan qaysi mavzuda bahslashadi? || Xudo bormi-yo'qmi || pul || sevgi || futbol || “Bir kishi uchun bor, bir kishi uchun yo'q.”
+M: Avdiy xat yozib turgan ayol? || Inga Fyodorovna || Varvara || Gorodetskaya || Lyonkaning onasi || Jalpoq-Soz bekatiga.
+O: Akbaraning jufti? || Toshchaynar || Tishlari o'tkir.
+O: Roman boshida bo'rilar yashaydigan ko'l atrofidagi tog'lar? || Issiqko'l || Qish.
+O: Vertolyot uchgan muz dovoni? || Ola Mo'ngu || Uzun Chot darasi uzra.
+O: Bo'rilar ovlaydigan cho'l hayvoni? || sayg'oq; sayg'oqlar || Mo'yinqum.
+O: Sayg'oqlar yashaydigan cho'l? || Mo'yinqum || Qirg'iziston-Qozog'iston.
+O: Muallif xitobi: “O, odamlar — ...!” || odamxudolar || Kinoya.
+O: Ovchilar boshlig'i? || Ober-Kandalov; Ober || Sobiq ofitser.
+O: Ober-Kandalov xizmat qilgan batalyon? || jarima batalyoni; jarima || Katta leytenant.
+O: Avdiyning familiyasi? || Kallistratov || Avdiy Kallistratov.
+O: Avdiyning otasi qanday ruhoniy? || dyakon || Beva.
+O: Avdiyning opasi? || Varvara || Leningradda.
+O: Avdiy o'qigan diniy o'quv yurti? || seminariya; diniy seminariya || Haydalgan.
+O: Avdiyning bid'at g'oyasi? || Xudo-Zamondosh || Ota Koordinator.
+O: Avdiyni ogohlantirgan ruhoniy unvoni: ota ... || Koordinator || Ota Koordinator.
+O: Avdiy ishlaydigan gazeta? || komsomol gazetasi; viloyat komsomol gazetasi || Shtatdan tashqari.
+O: Tarix o'qituvchisining familiyasi? || Gorodetskiy || Viktor Nikiforovich.
+O: Qozon vokzalidagi hammolning laqabi? || Utyug; Utya || Choparlar bilan bog'laydi.
+O: Avdiyning yosh hamrohi? || Lyonka || O'smir.
+O: Choparlarning sardori? || O'zi || Sirli shaxs.
+O: Uchrashuv joyi necha kilometrda? || 330 || 330-kilometr.

@@ -1,0 +1,79 @@
+@id 41
+@goal Bog'langan qo'shma gapni, uning qismlarini bog'lovchi vositalarni (biriktiruv, zidlov, ayiruv, inkor bog'lovchilari va yuklama-bog'lovchilar) va undagi tinish belgilarini bilish.
+## 1. Qo'shma gap va uning turlari
+**Qo'shma gap** — ikki va undan ortiq sodda gapning ma'no, ohang va grammatik jihatdan birikuvi: **Quyosh chiqdi, havo isidi.**
+Qismlarning bog'lanishiga ko'ra: **bog'langan** (teng bog'lovchi bilan), **ergash gapli** (tobe), **bog'lovchisiz** qo'shma gap.
+## 2. Bog'langan qo'shma gap
+**Bog'langan qo'shma gap** — qismlari **teng huquqli** bo'lib, **teng bog'lovchilar** yordamida bog'lanadi.
+**Biriktiruv**: **va, hamda, -u (-yu), -da**: **Qo'ng'iroq chalindi va o'quvchilar sinfga kirdi.** — bir paytda yoki ketma-ket voqealar.
+**Zidlov**: **ammo, lekin, biroq, balki, holbuki**: **Bahor keldi, lekin havo hali sovuq.**
+**Ayiruv**: **yoki, yo... yo, goh... goh, dam... dam, ba'zan... ba'zan**: **Goh yomg'ir yog'adi, goh quyosh chiqadi.**
+**Inkor**: **na... na**: **Na shamol esadi, na yomg'ir yog'adi.**
+## 3. Yuklama-bog'lovchilar
+**-u (-yu), -da, -ku, ham** kabi yuklamalar ham qismlarni bog'lashi mumkin: **Qo'ng'iroq chalindi-yu, hamma sinfga kirdi. U keldi-da, gap boshlandi.**
+## 4. Tinish belgilari
+**Zidlov** bog'lovchisi oldidan **vergul**: **..., ammo ...**.
+**Va, hamda** oldidan odatda vergul **qo'yilmaydi**: **Qo'ng'iroq chalindi va dars boshlandi.**
+**Takroriy** bog'lovchilarda (goh... goh, na... na) ikkinchi qism oldidan **vergul**: **Goh kuladi, goh yig'laydi.**
+**-u (-yu), -da** yuklama-bog'lovchidan keyin **vergul**: **Keldi-yu, ketdi.**
+## 5. Ma'no munosabatlari
+**Paytdoshlik** (bir vaqtda): **Shamol esdi va daraxtlar chayqaldi.** **Ketma-ketlik**: **U kirdi-yu, hamma o'rnidan turdi.**
+**Zidlik**: **U ko'p o'qidi, biroq imtihondan o'ta olmadi.** **Navbatlashuv**: **Goh qor yog'adi, goh yomg'ir.**
+## 6. Sodda gapdan farqlash
+Qo'shma gapda **ikki kesim** (ikki grammatik asos) bor. Uyushiq kesimli sodda gapda ega bitta: **U keldi va o'tirdi** — sodda gap (uyushiq kesim). **U keldi va men o'tirdim** — qo'shma gap.
+E: "Bahor keldi, lekin havo sovuq" qanday qo'shma gap? || Zidlov bog'lovchisi bilan bog'langan qo'shma gap. || bog'langan
+E: "Goh yomg'ir yog'adi, goh quyosh chiqadi" qaysi bog'lovchi? || Ayiruv (goh... goh). || ayiruv
+E: "U keldi va o'tirdi" sodda yoki qo'shma? || Bitta ega, uyushiq kesim — sodda gap. || sodda
+E: "Keldi-yu, ketdi" gapida qaysi vosita bog'lagan? || Yuklama-bog'lovchi -yu. || -yu
+E: "Qo'ng'iroq chalindi va dars boshlandi" — "va" dan oldin vergul kerakmi? || Yo'q. || yo'q
+E: "Na shamol esadi, na yomg'ir yog'adi" qaysi bog'lovchi? || Inkor (na... na). || inkor
+M: Ikki va undan ortiq sodda gapdan iborat gap? || qo'shma gap || sodda gap || yoyiq gap || to'liqsiz gap || Ikki asos.
+M: Qismlari teng bog'lovchi bilan bog'langan qo'shma gap? || bog'langan qo'shma gap || ergash gapli qo'shma gap || bog'lovchisiz qo'shma gap || sodda gap || Teng huquqli.
+M: Qaysi gap bog'langan qo'shma gap? || Kun isidi, ammo shamol tinmadi. || Kun isigani uchun cho'mildik. || Kun isidi: yoz keldi. || Kun isib ketdi. || Zidlov.
+M: Qaysi gap sodda gap? || U kitobni oldi va o'qidi. || U kitobni oldi va men o'qidim. || U keldi, men ketdim. || Kitob olindi, lekin o'qilmadi. || Bitta ega.
+M: Qaysi bog'lovchi biriktiruv? || hamda || lekin || yoki || na... na || Biriktiradi.
+M: Qaysi bog'lovchi zidlov? || holbuki || hamda || goh... goh || va || Zidlik.
+M: Qaysi bog'lovchi ayiruv? || dam... dam || ammo || va || biroq || Navbatlashuv.
+M: "Na u keldi, na bu" qanday bog'lovchi bilan? || inkor || zidlov || ayiruv || biriktiruv || Na... na.
+M: Zidlov bog'lovchisi oldidan qaysi belgi qo'yiladi? || vergul || nuqta || ikki nuqta || tire || ..., ammo ...
+M: Qaysi gapda tinish belgisi to'g'ri? || Yoz keldi, ammo havo salqin. || Yoz keldi ammo havo salqin. || Yoz keldi, ammo, havo salqin. || Yoz keldi: ammo havo salqin. || Ammo oldidan vergul.
+M: Qaysi gapda tinish belgisi to'g'ri? || Goh kuladi, goh yig'laydi. || Goh kuladi goh yig'laydi. || Goh, kuladi, goh, yig'laydi. || Goh kuladi; goh yig'laydi. || Takroriy bog'lovchi.
+M: Qaysi gapda tinish belgisi to'g'ri? || Qo'ng'iroq chalindi va dars boshlandi. || Qo'ng'iroq chalindi, va dars boshlandi. || Qo'ng'iroq chalindi va, dars boshlandi. || Qo'ng'iroq, chalindi va dars boshlandi. || Va oldidan vergul yo'q.
+M: "U kirdi-yu, hamma o'rnidan turdi" gapida qanday ma'no? || ketma-ketlik || zidlik || navbatlashuv || inkor || Birin-ketin.
+M: "Shamol esdi va daraxtlar chayqaldi" gapida qanday ma'no? || paytdoshlik / ketma-ketlik || zidlik || inkor || navbatlashuv || Biriktiruv.
+M: "U ko'p o'qidi, biroq imtihondan o'tmadi" gapida qanday ma'no? || zidlik || paytdoshlik || navbatlashuv || shart || Biroq.
+M: Qaysi vosita yuklama-bog'lovchi? || -yu || lekin || chunki || agar || Keldi-yu.
+M: Qo'shma gapning nechta asosiy turi bor? || 3 || 2 || 4 || 5 || Bog'langan, ergash gapli, bog'lovchisiz.
+M: Qaysi gap qo'shma gap? || Men keldim, sen ketding. || Men kelib ketdim. || Men keldim va ketdim. || Men kelgach ketdim. || Ikki ega, ikki kesim.
+M: Qaysi gapda biriktiruv bog'lovchisi bor? || Kech kirdi va chiroqlar yondi. || Kech kirdi, ammo chiroq yonmadi. || Yo kech kiradi, yo tong otadi. || Na kech kirdi, na tong otdi. || Va.
+M: Qaysi gapda ayiruv bog'lovchisi bor? || Yo sen kelasan, yo men boraman. || Sen kelding va men bordim. || Sen kelding, lekin men bormadim. || Na sen kelding, na men bordim. || Yo... yo.
+M: Qaysi gapda inkor bog'lovchisi bor? || Na qor yog'di, na shamol esdi. || Qor yog'di va shamol esdi. || Qor yog'di, lekin shamol esmadi. || Goh qor yog'di, goh shamol esdi. || Na... na.
+M: "Bahor keldi, lekin havo sovuq" gapida nechta grammatik asos? || 2 || 1 || 3 || 0 || Bahor keldi; havo sovuq.
+M: "Bola kuldi-da, yugurib ketdi" gapi qanday? || sodda gap (bitta ega) || bog'langan qo'shma gap || ergash gapli || bog'lovchisiz || Uyushiq kesim.
+M: "-u (-yu)" yuklama-bog'lovchisidan keyin qaysi belgi qo'yiladi? || vergul || nuqta || tire || ikki nuqta || Keldi-yu, ...
+M: Bog'langan qo'shma gap qismlari qanday munosabatda? || teng huquqli || biri hokim, biri tobe || izohlovchi || ko'chirma || Teng.
+M: "Hamda" bog'lovchisidan oldin vergul qo'yiladimi? || odatda yo'q || doim || faqat ko'plikda || ikki tomondan || Biriktiruv.
+M: Qaysi gapda "va" uyushiq bo'laklarni bog'lagan? || Ali va Vali keldi. || Ali keldi va Vali ketdi. || Kun isidi va qor eridi. || Tong otdi va qushlar sayradi. || Sodda gap.
+M: "Balki" qanday bog'lovchi? || zidlov || biriktiruv || ayiruv || inkor || Balki ... emas.
+M: "Dam yomg'ir yog'adi, dam quyosh chiqadi" gapida qanday ma'no? || navbatlashuv || zidlik || paytdoshlik || sabab || Dam... dam.
+M: Qaysi gap bog'langan qo'shma gap emas? || Yomg'ir yog'gani uchun uyda qoldik. || Yomg'ir yog'di, ammo biz chiqdik. || Yomg'ir yog'di va yerlar namlandi. || Goh yomg'ir yog'adi, goh qor. || Ergash gapli.
+O: Ikki va undan ortiq sodda gapdan tuzilgan gap? || qo'shma gap; qo'shma || Qo'shma gap.
+O: Qismlari teng bog'lovchilar bilan bog'langan qo'shma gap? || bog'langan qo'shma gap; bog'langan || Bog'langan qo'shma gap.
+O: Zidlov bog'lovchilaridan birini yozing. || ammo; lekin; biroq; balki; holbuki || Ammo, lekin, biroq.
+O: Biriktiruv bog'lovchilaridan birini yozing. || va; hamda; -u; -yu; u; yu || Va, hamda.
+O: Ayiruv bog'lovchilaridan birini yozing. || yoki; yo; goh; dam; ba'zan; yoxud; goh... goh; yo... yo || Yoki, goh... goh.
+O: Inkor bog'lovchisini yozing. || na... na; na na; na || Na... na.
+O: Zidlov bog'lovchisi oldidan qaysi belgi qo'yiladi? || vergul || Vergul.
+O: "Va" bog'lovchisi oldidan odatda vergul qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "U keldi va o'tirdi" sodda yoki qo'shma gap? || sodda; sodda gap || Sodda.
+O: "U keldi va men o'tirdim" sodda yoki qo'shma gap? || qo'shma; qo'shma gap || Qo'shma.
+O: "Bahor keldi, lekin havo sovuq" gapida nechta grammatik asos bor? || 2; ikki; ikkita || Ikkita.
+O: "Goh kuladi, goh yig'laydi" gapida qanday ma'no munosabati bor? || navbatlashuv; ayiruv || Navbatlashuv.
+O: "U ko'p o'qidi, biroq o'tolmadi" gapida qanday ma'no munosabati bor? || zidlik; zidlov || Zidlik.
+O: Bog'langan qo'shma gap qismlari qanday munosabatda: teng yoki tobe? || teng || Teng.
+O: "Keldi-yu, ketdi" gapidagi yuklama-bog'lovchini yozing. || yu; -yu || -yu.
+O: Takroriy bog'lovchilarda vergul qaysi qism oldidan qo'yiladi: birinchi yoki ikkinchi? || ikkinchi || Ikkinchi.
+O: Qo'shma gapning nechta asosiy turi bor? || 3; uch; uchta || Uchta.
+O: Qo'shma gapda nechtadan kam bo'lmagan grammatik asos bo'ladi? || 2; ikki; ikkita || Ikkita.
+O: "Kech kirdi va chiroqlar yondi" gapidagi bog'lovchini yozing. || va || Va.
+O: "Yo sen kelasan, yo men boraman" gapidagi bog'lovchi turi? || ayiruv || Ayiruv.

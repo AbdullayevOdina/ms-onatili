@@ -1,0 +1,68 @@
+@id 4-27
+@goal “Graf Monte Kristo”ning 2-qismi (244–497 bet, Ikkinchi qism): kontrabandachilar, Monte Kristo xazinasi, abbat Buzoni va Kadruss, Morrelni qutqarish, Franz va “Sindbod dengizchi”, Rim qaroqchilari va karnavalni o'rganish.
+@fakt Monte Kristo oroli haqiqatda **Tirren dengizi**da mavjud; Dyuma u yerdan suzib o'tgan va nomini yoqtirib qolgani uchun romanga qo'ygan.
+## 1. Kontrabandachilar va xazina
+Dantesni **genuyalik** kontrabandachilar kemasi “**Yosh Ameliya**” olib ketadi; u matros **Jakopo** bilan do'stlashadi. **Monte Kristo oroli**ga yetganda Dantes **yiqilib yaralangan**dek ko'rinib, orolda yolg'iz qoladi. **G'or**da Spada **xazinasi**ni topadi. Jakopoga “**Livorno**da amakimdan meros oldim” deydi va unga kema sovg'a qiladi.
+## 2. Abbat Buzoni va Kadruss
+Dantes **abbat Buzoni** qiyofasida **Gar ko'prigi** yonidagi qovoqxonaga — **Kadruss** va xotini **Karkonta** oldiga keladi. Kadruss hikoya qiladi: Dantesning otasi **ochlikdan** o'lgan, **Mersedes Fernan**ga tekkan, **Danglar** boyib **bankir** bo'lgan, Fernan urushda boyib **graf de Morser** bo'lgan. Buzoni Kadrussga **olmos** beradi; Karkonta: “**Qalbaki emasmikan?**” deydi.
+## 3. Morrelni qutqarish
+**“Tomson va French”** firmasining **ingliz** vakili **qamoqxona ro'yxati**ni ko'rib, Dantes va Fariya ishini o'qiydi; u Morrelning **qarz qog'ozlari**ni sotib oladi. Morrel xonavayron: kemalari cho'kkan. **5-sentyabr**da u **o'zini otmoqchi** bo'ladi; qizi **Jyuli** “**Sindbod dengizchi**” imzoli xat bo'yicha **hamyon** topadi — ichida to'langan veksel va **olmos** (sep uchun). Portga yangi “**Fir'avn**” kirib keladi.
+## 4. Franz va Sindbod
+Yillar o'tib, yosh baron **Franz d'Epine** Monte Kristo oroliga **echki ovi**ga boradi. Ko'zi bog'langan holda u yer ostidagi **saroyga** — “**Sindbod dengizchi**” mehmonxonasiga kiradi; xizmatkor soqov **Ali**. Sindbod unga “**gashish**” beradi — **“Ming bir kecha”**dek tush. Ertalab hamma narsa g'oyib bo'ladi.
+## 5. Rim: qaroqchilar va karnaval
+**Rim**da Franz do'sti **Alber de Morser** bilan **karnaval**ga keladi. Ular mashhur qaroqchi **Luiji Vampa** haqida eshitadi (Vampa, Teresa, **Karmela** va **Karlini** hikoyasi). **Koliziy**da Franz Sindbodni taniydi — u endi **graf Monte Kristo**. Graf ularni **Pyatsa del Popolo**dagi **qatl**ni (**mazzolata**) ko'rishga taklif qiladi: **Peppino** afv etiladi, ikkinchi mahkum o'ldiriladi. Karnavalda Alber **Vampa**ga **asir tushadi**; graf uni **San-Sebastyano g'orlari**dan qutqaradi. Minnatdor Alber grafni **Parij**ga taklif qiladi.
+E: Dantesni olib ketgan kema? || “Yosh Ameliya”. || Yosh Ameliya
+E: Dantes qanday qiyofada Kadrussga keladi? || Abbat Buzoni. || Buzoni
+E: Morrelni qutqargan xat imzosi? || “Sindbod dengizchi”. || Sindbod
+E: Rimdagi mashhur qaroqchi? || Luiji Vampa. || Vampa
+E: Albertni qaroqchilardan kim qutqaradi? || Graf Monte Kristo. || graf
+M: Dantesni dengizdan olgan kemachilar kimlar? || genuyalik kontrabandachilar || ingliz harbiylari || baliqchilar || qaroqchilar || “Yosh Ameliya”.
+M: Dantesning matros do'sti? || Jakopo || Peppino || Ali || Kadruss || Sodiq do'st.
+M: Dantes orolda yolg'iz qolish uchun nima qiladi? || yiqilib yaralangandek ko'rinadi || qochadi || kasalman deydi || uxlab qoladi || Hiyla.
+M: Xazina qayerda topiladi? || g'orda || qal'ada || kemada || cherkovda || Orol g'ori.
+M: Dantes Jakopoga boylikni qanday tushuntiradi? || Livornoda amakisidan meros || qimorda yutgan || Napoleon bergan || o'g'irlagan || Yolg'on sabab.
+M: Abbat Buzoni kim? || Dantesning niqobi || Fariyaning ukasi || Vilforning otasi || Kadrussning do'sti || Qiyofa.
+M: Kadruss qayerda yashaydi? || Gar ko'prigi yonidagi qovoqxonada || Parijda || Marsel portida || Rimda || Qovoqxonachi.
+M: Kadrussning xotini? || Karkonta || Mersedes || Jyuli || Gayde || Karkonta.
+M: Kadruss Mersedes haqida nima deydi? || Fernanga turmushga chiqqan || vafot etgan || rohiba bo'lgan || Dantesni kutmoqda || Xiyonat.
+M: Danglar kim bo'lgan? || bankir || kapitan || prokuror || general || Boyib ketgan.
+M: Fernanning yangi unvoni? || graf de Morser || baron || markiz || gersog || Urushda boyigan.
+M: Buzoni Kadrussga nima beradi? || olmos || kema || uy || xat || Qimmatbaho tosh.
+M: Karkonta olmos haqida nima deydi? || “Qalbaki emasmikan?” || “Juda chiroyli” || “Bizga kerak emas” || “Sotamiz” || Shubha.
+M: Morrelni qutqarishda Dantes qaysi firma nomidan ish ko'radi? || Tomson va French || Danglar banki || Lloyd || Rotshild || Ingliz vakil.
+M: Ingliz vakil Marselda nimani ko'radi? || qamoqxona ro'yxatini || kema jurnalini || bank hisobini || sud hukmini || Dantes va Fariya ishi.
+M: Morrel qachon o'zini otmoqchi bo'ladi? || 5-sentyabr || 1-yanvar || 14-iyul || 24-fevral || Qarz muddati.
+M: Morrelning qizi? || Jyuli || Valentina || Gayde || Mersedes || Hamyonni topadi.
+M: Hamyonda nima bor? || to'langan veksel va olmos || pul va xat || qurol || Dantesning surati || Sep uchun olmos.
+M: Morrel portda qanday quvonchli voqeani ko'radi? || yangi “Fir'avn” kirib keladi || Dantes qaytadi || qarzlar kechiriladi || o'g'li keladi || Yangi kema.
+M: Franz Monte Kristo oroliga nima uchun boradi? || echki oviga || xazina izlab || qochib || savdo uchun || Ov.
+M: Franz saroyga qanday kiradi? || ko'zi bog'langan holda || ochiq eshikdan || dengiz orqali || yashirincha || Sirli tartib.
+M: Sindbodning soqov xizmatkori? || Ali || Jakopo || Bertuchcho || Peppino || Nubiyalik.
+M: Sindbod Franzga nima beradi? || gashish || oltin || qilich || xarita || “Ming bir kecha”dek tush.
+M: Franz Rimga kim bilan keladi? || Alber de Morser || Maksimilian || Danglar || Kadruss || Do'st.
+M: Rim qaroqchisining ismi? || Luiji Vampa || Peppino || Karlini || Jakopo || Mashhur ataman.
+M: Franz grafni qayerda taniydi? || Koliziyda || cherkovda || portda || mehmonxonada || Tungi Koliziy.
+M: Qatl qayerda bo'ladi? || Pyatsa del Popoloda || Koliziyda || Vatikanda || portda || Maydon.
+M: Qatlda kim afv etiladi? || Peppino || Andrea || Vampa || Karlini || Afv.
+M: Karnavalda Alber bilan nima bo'ladi? || Vampaga asir tushadi || uylanadi || duelga chiqadi || kasal bo'ladi || Tuzoq.
+M: Graf Alberni qayerdan qutqaradi? || San-Sebastyano g'orlaridan || If qal'asidan || Koliziydan || kemadan || Katakombalar.
+O: Kontrabandachilar kemasi? || Yosh Ameliya || Genuyalik.
+O: Dantesning matros do'sti? || Jakopo || Sodiq.
+O: Dantes qiyofaga kirgan abbat? || Buzoni || Niqob.
+O: Kadruss qovoqxonasi qaysi ko'prik yonida? || Gar; Gar ko'prigi || Qovoqxona.
+O: Kadrussning xotini? || Karkonta || Shubhali.
+O: Buzoni bergan tosh? || olmos || Qimmatbaho.
+O: Fernanning graflik unvoni? || Morser; de Morser || Graf.
+O: Morrel qutqarilgan sana? || 5-sentyabr; 5 sentyabr || Qarz muddati.
+O: Morrelning qizi? || Jyuli || Hamyon.
+O: Xat imzosi? || Sindbod dengizchi; Sindbod || Taxallus.
+O: Franz orolda nima ovlaydi? || echki || Ov.
+O: Sindbod mehmoniga bergan modda? || gashish || Tush.
+O: Sindbodning soqov xizmatkori? || Ali || Nubiyalik.
+O: Franzning do'sti? || Alber || Alber de Morser.
+O: Rim qaroqchisi? || Vampa; Luiji Vampa || Ataman.
+O: Franz grafni taniydigan qadimiy bino? || Koliziy || Rim.
+O: Qatl turi (italyancha)? || mazzolata || Pyatsa del Popolo.
+O: Qatlda afv etilgan? || Peppino || Qaroqchi.
+O: Alber qutqarilgan g'orlar? || San-Sebastyano || Katakombalar.
+O: Alber grafni qayerga taklif qiladi? || Parij || Uchinchi qism.

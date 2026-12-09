@@ -1,0 +1,70 @@
+@id 4-20
+@goal “Zamonamiz qahramoni”ning 2-qismi (69–173 bet): “Knyajna Meri” va “Fatalist” qissalari — Pechorinning kundaligi, Grushnitskiy bilan duel, Vera va Meri taqdiri, taqdir haqidagi bahs orqali qahramon ruhiyatini o'rganish.
+@fakt “Knyajna Meri” — romanning eng katta qissasi; Lermontovning o'zi ham **1841-yilda** Pyatigorsk yonida **duel**da halok bo'lgan.
+## 1. Pyatigorsk “suv jamiyati”
+“**Knyajna Meri**” kundalik shaklida yozilgan (**11-may**dan boshlanadi). Pechorin **Pyatigorsk**ga — **shifobaxsh suvlar**ga keladi. Bu yerda u yarador **yunker** **Grushnitskiy**ni uchratadi: u ataylab **qalin askar shineli** kiyib yuradi, “**roman qahramoni**” bo'lishni orzu qiladi. **Doktor Verner** — aqlli, kinoyali shifokor; uni “**Mefistofel**” deyishadi.
+Grushnitskiy knyajna **Meri Ligovskaya**ga oshiq. Pechorin zerikkanidan Merini **o'ziga oshiq qilish**ga qaror qiladi.
+## 2. Vera
+Pyatigorskda Pechorinning eski muhabbati **Vera** paydo bo'ladi — u **turmushga chiqqan**, kasalmand. Vera: “**Men sening quling...**” deydi. Pechorin bilan uchrashish uchun Vera Ligovskiylar uyiga yaqin turadi; Pechorin Merining mehmonxonasiga Vera sababli ham boradi.
+## 3. Bal, fitna va duel
+**Bal**da Pechorin Merini mast zobit haqoratidan qutqaradi. Meri unga ko'ngil qo'yadi, lekin Pechorin: “**Men sizni sevmayman**” deydi. Ranjigan Grushnitskiy va **dragun kapitani** fitna tuzadi: **duel**da faqat Grushnitskiyning to'pponchasi **o'qlanadi**. Verner buni bilib Pechorinni ogohlantiradi.
+Duel **qoya chekkasi**da, **olti qadam** masofada bo'ladi. Grushnitskiy o'q uzib Pechorinning **tizzasini** sal tirnaydi. Pechorin o'z to'pponchasini **qayta o'qlatadi** va Grushnitskiydan kechirim so'rashni taklif qiladi. Grushnitskiy: “**Meni oting! Men o'zimni nafrat qilaman, sizdan esa nafratlanaman**”. Pechorin uni otadi — u **jarga** qulaydi.
+## 4. Yakun: Vera va Meri
+Vera eriga hammasini aytib, **shaharni tark** etadi va Pechoringa xat qoldiradi. Pechorin uning ortidan otni choptiradi — **ot halok bo'ladi**, u yerda yig'laydi. Merining onasi Pechoringa qizini taklif qiladi, Pechorin Meriga: “**Men sizning ustingizdan kuldim**” deydi. Pechorin jazo sifatida **N. qal'asi**ga — Maksim Maksimich xizmat qiladigan joyga yuboriladi.
+## 5. “Fatalist”
+Kazak **stanitsa**sida ofitserlar **taqdir** bormi-yo'qmi deb bahslashadi. **Serb** ofitser **Vulich** Pechorin bilan **garov** o'ynaydi: o'ziga to'pponcha tirab tepkini bosadi — o'q **chiqmaydi**; keyin osilgan **furajka**ga otganda o'q otiladi. Pechorin uning yuzida “**o'lim muhri**”ni ko'rgan edi. O'sha kechasi Vulichni **mast kazak** **qilich** bilan chopib o'ldiradi: so'nggi so'zi — “**U haq!**”. Pechorin derazadan kirib qotilni **qo'lga oladi**. Maksim Maksimich bu voqeani **to'pponcha ishonchsizligi** bilan izohlaydi.
+E: Pechorin qaysi shaharda suvga keladi? || Pyatigorskda. || Pyatigorsk
+E: Grushnitskiy kimga oshiq? || Knyajna Meri Ligovskayaga. || Meri
+E: Doktor Vernerni qanday laqab bilan atashadi? || Mefistofel. || Mefistofel
+E: Duelda kim halok bo'ladi? || Grushnitskiy. || Grushnitskiy
+E: “Fatalist”da garov o'ynagan ofitser? || Vulich. || Vulich
+M: “Knyajna Meri” qanday shaklda yozilgan? || kundalik || maktub || dialog || she'r || Pechorin jurnali.
+M: Pechorin qaysi kurort shaharga keladi? || Pyatigorsk || Taman || Tiflis || Vladikavkaz || Shifobaxsh suvlar.
+M: Grushnitskiy kim? || yarador yunker || general || doktor || kontrabandachi || Pechorinning tanishi.
+M: Grushnitskiy nima uchun askar shineli kiyadi? || o'zini qiziqarli ko'rsatish uchun || sovuqdan || buyruq bilan || pul yo'qligidan || Roman qahramoni bo'lish orzusi.
+M: Doktor Vernerning laqabi? || Mefistofel || Faust || Undina || Demon || Kinoyali shifokor.
+M: Knyajnaning familiyasi? || Ligovskaya || Kazbich || Vulich || Grushnitskaya || Meri Ligovskaya.
+M: Pechorin Merini nega o'ziga oshiq qiladi? || zerikkanidan || sevgani uchun || boyligi uchun || Vera buyrug'i bilan || O'yin.
+M: Vera kim? || Pechorinning eski muhabbati || Merining singlisi || Vernerning xotini || Belaning dugonasi || Turmushga chiqqan ayol.
+M: Vera Pechoringa qanday deydi? || “Men sening quling” || “Men seni unutdim” || “Ketgin” || “Sen qotilsan” || Fidoyi muhabbat.
+M: Balda Pechorin Merini nimadan qutqaradi? || mast zobit haqoratidan || yong'indan || otdan yiqilishdan || suvdan || Meri ko'ngil qo'yadi.
+M: Pechorin Meriga oxirida nima deydi? || “Men sizni sevmayman” || “Uylanaman” || “Kechiring” || “Kuting” || Rad etish.
+M: Grushnitskiy bilan fitna tuzgan kim? || dragun kapitani || Verner || Vulich || Maksim Maksimich || Duel fitnasi.
+M: Fitna mohiyati? || faqat Grushnitskiyning to'pponchasi o'qlanadi || Pechorin zaharlanadi || Meri o'g'irlanadi || Vera qamaladi || Yolg'on duel.
+M: Fitnani Pechoringa kim aytadi? || doktor Verner || Vera || Meri || Grushnitskiy || Ogohlantirish.
+M: Duel qayerda bo'ladi? || qoya chekkasida || ko'chada || qal'ada || bog'da || Jar ustida.
+M: Duel masofasi? || olti qadam || o'n qadam || yigirma qadam || uch qadam || Xavfli masofa.
+M: Grushnitskiyning o'qi qayerga tegadi? || Pechorinning tizzasini tirnaydi || yuragiga || qo'liga || hech qayerga || Yengil jarohat.
+M: Pechorin duelda nima talab qiladi? || o'z to'pponchasini qayta o'qlashni || duelni to'xtatishni || pul || Merini || Halollik.
+M: Grushnitskiyning so'nggi so'zi? || “Meni oting!” || “Kechiring!” || “Yashasin!” || “Meri!” || Nafrat.
+M: Grushnitskiy qayerga qulaydi? || jarga || daryoga || otdan || qorga || Halokat.
+M: Duel xabaridan keyin Vera nima qiladi? || eriga aytib shaharni tark etadi || Pechoringa tegadi || o'zini o'ldiradi || Meriga aytadi || Xat qoldiradi.
+M: Pechorin Vera ortidan quvganda nima bo'ladi? || ot halok bo'ladi || Verani topadi || yo'ldan adashadi || qamaladi || U yig'laydi.
+M: Duel uchun Pechorin qayerga yuboriladi? || N. qal'asiga || Forsga || Peterburgga || Tamanga || Bela voqeasi o'sha yerda.
+M: “Fatalist” voqeasi qayerda? || kazak stanitsasida || Pyatigorskda || Tamanda || Tiflisda || Ofitserlar davrasi.
+M: Vulich qaysi millatdan? || serb || rus || gruzin || polyak || Serb ofitser.
+M: Bahs mavzusi? || taqdir bormi-yo'qmi || sevgi || pul || urush || Fatalizm.
+M: Vulich o'ziga otganda nima bo'ladi? || o'q chiqmaydi || yaralanadi || halok bo'ladi || to'pponcha yo'qoladi || Taqdir.
+M: Pechorin Vulichning yuzida nimani ko'radi? || o'lim muhrini || quvonchni || qo'rquvni || g'azabni || Bashorat.
+M: Vulich qanday halok bo'ladi? || mast kazak qilich bilan chopadi || duelda || otdan yiqilib || kasallikdan || O'sha kechasi.
+M: Pechorin qotilni qanday qo'lga oladi? || derazadan kirib || o'q otib || aldab || qochib ketgan || Jasorat.
+O: Kurort shahar? || Pyatigorsk || Suvlar.
+O: Yarador yunker? || Grushnitskiy || Duel.
+O: Doktor? || Verner || Mefistofel.
+O: Knyajna? || Meri; Meri Ligovskaya || Ligovskaya.
+O: Pechorinning eski muhabbati? || Vera || Turmushli.
+O: Vernerning laqabi? || Mefistofel || Kinoya.
+O: Fitnachi kapitan qaysi qo'shindan? || dragun || Dragun kapitani.
+O: Duel masofasi necha qadam? || olti; 6 || Qoya ustida.
+O: Duelda halok bo'lgan? || Grushnitskiy || Jarga qulaydi.
+O: Grushnitskiy o'qi Pechorinning qayeriga tegadi? || tizza; tizzasi || Yengil.
+O: Pechorin Vera ortidan quvganda kim halok bo'ladi? || ot || Pechorin yig'laydi.
+O: Duel uchun jazo — qayerga surgun? || qal'a; N. qal'asi || Maksim Maksimich.
+O: Taqdir haqidagi qissa? || Fatalist || Oxirgi qissa.
+O: Garov o'ynagan ofitser? || Vulich || Serb.
+O: Vulich qaysi millat vakili? || serb || Ofitser.
+O: Vulich o'ziga nima bilan otadi? || to'pponcha || O'q chiqmaydi.
+O: Vulichni o'ldirgan kim? || mast kazak; kazak || Qilich bilan.
+O: Vulichning so'nggi so'zi: “U ...!” || haq || Pechorin bashorati.
+O: Pechorin Vulich yuzida nimani ko'radi? || o'lim muhri; o'lim || Bashorat.
+O: Kazak stanitsasi qaysi qissada? || Fatalist || Oxirgi.

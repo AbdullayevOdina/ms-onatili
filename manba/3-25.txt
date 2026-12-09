@@ -1,0 +1,76 @@
+@id 3-25
+@goal Taqriz tushunchasi, kitob haqida taqrizning tuzilishi (asar haqida ma'lumot, mazmun, tahlil, baho, tavsiya), unga xos iboralar va annotatsiyadan farqini o'rganish.
+## 1. Taqriz nima?
+**Taqriz** — kitob, film, spektakl yoki boshqa asar haqida yozilgan **baholovchi** fikr. Taqrizda asar **tahlil qilinadi**, uning yutuq va kamchiliklari aytiladi, o'quvchiga **tavsiya** beriladi.
+Taqriz yozuvchi **taqrizchi** deyiladi.
+## 2. Taqrizning tuzilishi
+1) **Kirish — asar haqida ma'lumot**: muallif, nomi, janri, nashr yili: **Xudoyberdi To'xtaboyevning “Sariq devni minib” romani...**
+2) **Qisqacha mazmun**: asar nima haqida (oxirini oshkor qilmasdan).
+3) **Tahlil**: qahramonlar, g'oya, til va uslub, sizga ta'sir qilgan o'rinlar.
+4) **Baho**: yutuq va kamchiliklar, **o'z fikrini dalillash**.
+5) **Xulosa va tavsiya**: kimlarga o'qish tavsiya etiladi.
+## 3. Taqrizga xos iboralar
+**Asar menga ... bilan yoqdi. Muallif ... ni mohirona tasvirlagan. Fikrimcha, ... Asarning eng ta'sirli o'rni ... Ushbu kitobni ... ga tavsiya qilaman.**
+## 4. Taqriz va annotatsiya
+**Annotatsiya** — kitob haqida **qisqa ma'lumot** (mazmuni va kimga mo'ljallangani), odatda kitob boshida yoki muqovasida beriladi, **baho bermaydi**.
+**Taqriz** esa **kengroq**, **tahlil va baho** beradi, muallifning shaxsiy fikri bor.
+## 5. Yaxshi taqriz talablari
+**Xolislik** (adolatli baho), **dalil** (asardan misol), **mantiqiy izchillik** (kirish — asosiy qism — xulosa), **savodxonlik**. Asar nomi **qo'shtirnoq**da yoziladi: **“O'tkan kunlar” romani**.
+## 6. Esda tuting
+Taqriz = **ma'lumot + mazmun + tahlil + baho + tavsiya**. Fikringizni doim asardan misol bilan asoslang.
+E: Kitob haqidagi baholovchi fikr qanday ataladi? || Taqriz. || taqriz
+E: Taqriz yozuvchi kim deyiladi? || Taqrizchi. || taqrizchi
+E: Taqrizning oxirgi qismi? || Xulosa va tavsiya. || tavsiya
+E: Annotatsiya baho beradimi? || Yo'q. || yo'q
+E: Asar nomi qanday yoziladi? || Qo'shtirnoqda. || qo'shtirnoq
+E: Taqrizda fikr nima bilan asoslanadi? || Asardan misol (dalil) bilan. || dalil
+M: Taqriz nima? || asar haqida baholovchi fikr || asarning to'liq matni || kitob ro'yxati || e'lon turi || Baho.
+M: Taqriz yozuvchi kim? || taqrizchi || muallif || noshir || muharrir || Taqrizchi.
+M: Taqrizning birinchi qismida nima beriladi? || asar haqida ma'lumot || tavsiya || baho || kamchiliklar || Kirish.
+M: Taqrizning oxirgi qismi? || xulosa va tavsiya || qisqacha mazmun || muallif haqida ma'lumot || nashr yili || Tavsiya.
+M: Taqrizda asar haqida qanday ma'lumot beriladi? || muallif, nomi, janri || faqat narxi || faqat sahifalar soni || muqova rangi || Asosiy ma'lumot.
+M: Qisqacha mazmunda nimaga e'tibor berish kerak? || oxirini oshkor qilmaslikka || hamma voqeani to'liq aytishga || faqat oxirini aytishga || mazmunni yozmaslikka || Qiziqishni saqlash.
+M: Taqrizning tahlil qismida nima bo'ladi? || qahramonlar, g'oya, til || narx va do'kon || muqova o'lchami || nashriyot manzili || Tahlil.
+M: Yaxshi taqrizning talabi? || xolislik va dalil || faqat maqtov || faqat tanqid || dalilsiz fikr || Adolat.
+M: Taqrizda fikr nima bilan asoslanadi? || asardan misol bilan || taxmin bilan || boshqalar gapi bilan || hech narsa bilan || Dalil.
+M: Annotatsiya nima? || kitob haqida qisqa ma'lumot || keng tahlil || baholovchi maqola || she'r || Qisqa.
+M: Annotatsiya va taqrizning farqi? || annotatsiya baho bermaydi, taqriz baholaydi || ikkalasi bir xil || annotatsiya uzunroq || taqriz baho bermaydi || Baho.
+M: Annotatsiya odatda qayerda beriladi? || kitob boshida yoki muqovasida || gazetada maqola sifatida || kitob oxirida tahlil sifatida || hech qayerda || Muqova.
+M: Taqrizga xos ibora? || Ushbu kitobni tengdoshlarimga tavsiya qilaman. || Sizdan ruxsat so'rayman. || Ma'lum qilamiz. || Tug'ilgan kuningiz bilan! || Tavsiya.
+M: Taqrizga xos ibora? || Muallif qahramon kechinmalarini mohirona tasvirlagan. || Tanlov 5-mayda o'tadi. || Ariza qabul qilindi. || Qalaysan, oshna? || Baho.
+M: Qaysi gap taqrizning tahlil qismiga mos? || Asarning eng ta'sirli o'rni — bobo va nevara suhbati. || Kitob 2020-yilda nashr etilgan. || Kitob 200 sahifa. || Kitob do'konda bor. || Tahlil.
+M: Qaysi gap taqrizning kirish qismiga mos? || Xudoyberdi To'xtaboyevning “Sariq devni minib” romani bolalar uchun yozilgan. || Barchaga tavsiya qilaman. || Eng ta'sirli o'rni... || Fikrimcha, asar ibratli. || Ma'lumot.
+M: Asar nomi taqrizda qanday yoziladi? || qo'shtirnoqda, bosh harf bilan || qavsda || kichik harf bilan || tire bilan || “Nom”.
+M: Qaysi yozuv to'g'ri? || “Sariq devni minib” romani || “Sariq devni minib romani” || Sariq devni minib romani || “sariq devni minib” romani || Turdosh so'z tashqarida.
+M: Taqriz qaysi uslubga yaqin? || publitsistik || so'zlashuv || rasmiy hujjat || ilmiy formula || Fikr va baho.
+M: Taqrizda kamchiliklar aytiladimi? || ha, xolis baho uchun || yo'q, faqat maqtov || faqat kamchilik || hech narsa aytilmaydi || Xolislik.
+M: Taqrizning to'g'ri tartibi? || ma'lumot, mazmun, tahlil, baho, tavsiya || tavsiya, baho, ma'lumot, mazmun || mazmun, tavsiya, ma'lumot || baho, ma'lumot, tahlil || Tartib.
+M: "Fikrimcha" so'zi taqrizda nimani bildiradi? || shaxsiy fikrni || rasmiy buyruqni || ilmiy ta'rifni || e'lonni || Kirish so'z.
+M: Qaysi narsa haqida taqriz yozish mumkin? || kitob, film, spektakl || faqat ariza || faqat e'lon || faqat lug'at so'zi || Asar.
+M: Taqrizda "xolislik" nima? || adolatli, xolis baho || faqat maqtash || faqat tanqid || baho bermaslik || Adolat.
+M: Qaysi gap taqrizning xulosa qismiga mos? || Ushbu kitobni sarguzasht sevuvchilarga tavsiya qilaman. || Asar 1968-yilda yozilgan. || Qahramon Hoshimjon edi. || Muallif mashhur yozuvchi. || Tavsiya.
+M: Taqrizda mazmun qanday beriladi? || qisqacha || so'zma-so'z to'liq || umuman berilmaydi || faqat oxiri || Qisqa.
+M: Yaxshi taqrizning tuzilishi? || kirish — asosiy qism — xulosa || faqat xulosa || faqat kirish || tartibsiz || Izchillik.
+M: Taqrizchi asar haqida nimani aytishi kerak? || yutuq va kamchiliklarini || faqat narxini || faqat muqovasini || hech narsani || Baho.
+M: Qaysi so'z taqriz bilan bog'liq emas? || ariza || tahlil || baho || tavsiya || Rasmiy hujjat.
+M: Taqriz kimga yordam beradi? || o'quvchiga kitob tanlashda || faqat muallifga pul topishda || do'kon sotuvchisiga || hech kimga || Tavsiya.
+O: Asar haqida baholovchi fikr qanday ataladi? || taqriz || Taqriz.
+O: Taqriz yozuvchi qanday ataladi? || taqrizchi || Taqrizchi.
+O: Kitob haqida baho bermaydigan qisqa ma'lumot qanday ataladi? || annotatsiya || Annotatsiya.
+O: Taqrizning birinchi qismida asar haqida nima beriladi? (bir so'z) || ma'lumot || Ma'lumot.
+O: Taqrizning oxirgi qismida nima beriladi? (bir so'z) || tavsiya; xulosa || Tavsiya.
+O: Taqrizda fikr nima bilan asoslanadi? (bir so'z) || dalil; misol || Dalil.
+O: Asar nomi taqrizda qanday belgi ichida yoziladi? || qo'shtirnoq || Qo'shtirnoq.
+O: Qisqacha mazmunda asarning qaysi qismini oshkor qilmaslik kerak? || oxirini; oxiri; yakunini || Oxirini.
+O: Adolatli, xolis baho qanday ataladi? || xolislik; holislik || Xolislik.
+O: Taqrizda asar haqida qanday ma'lumot beriladi? (bittasini yozing) || muallif; nomi; janri; nashr yili; nom || Masalan, muallif.
+O: "Ushbu kitobni tengdoshlarimga ... qilaman." Bo'sh o'rinni to'ldiring. || tavsiya || tavsiya.
+O: "Muallif qahramonni ... tasvirlagan." Bo'sh o'ringa baho so'zini yozing. || mohirona; ustalik bilan; jonli; ishonarli || mohirona.
+O: Taqrizda shaxsiy fikrni bildiruvchi kirish so'zni yozing. || fikrimcha; menimcha; nazarimda || fikrimcha.
+O: Taqrizda faqat maqtov bo'lishi kerakmi? (ha/yo'q) || yo'q || Yo'q.
+O: Taqriz yana nima haqida yozilishi mumkin? (kitobdan tashqari bittasini yozing) || film; spektakl; kino; konsert || Masalan, film.
+O: Taqrizning tahlil qismida nima tahlil qilinadi? (bittasini yozing) || qahramonlar; g'oya; til; uslub; voqealar || Masalan, qahramonlar.
+O: Taqriz nechta asosiy qismdan iborat? (raqamda) || 5; besh || 5.
+O: Taqriz qaysi uslubga yaqin? || publitsistik || Publitsistik.
+O: Annotatsiya odatda qayerda beriladi? (bir so'z) || muqovada; muqova; boshida; kitob boshida || Muqovada.
+O: Yaxshi taqrizning uch qismi: kirish, asosiy qism va ... || xulosa || Xulosa.

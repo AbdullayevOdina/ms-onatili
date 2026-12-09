@@ -1,0 +1,79 @@
+@id 32
+@goal Olmoshning ma'no turlarini — kishilik, o'zlik, ko'rsatish, so'roq, belgilash, bo'lishsizlik, gumon olmoshlari — farqlash, ularning turlanishi va imlosini bilish.
+## 1. Olmosh haqida
+**Olmosh** — ot, sifat, son, ravish o'rnida qo'llanib, ularga ishora qiladi: **men, bu, kim, hamma, hech kim, allakim**.
+Olmosh o'zi almashtirgan turkumning so'rog'iga javob beradi va gapda shu turkum vazifasini bajaradi.
+## 2. Kishilik va o'zlik olmoshlari
+**Kishilik olmoshlari**: **men, sen, u; biz, siz, ular**. Turlanishi: **meni, menga, mendan, mening**; **unga, undan, uni** (**u + ga → unga**).
+**Siz** — hurmat ma'nosida birlikda ham qo'llanadi. **Sizlar** — ko'plik.
+**O'zlik olmoshi**: **o'z** — egalik qo'shimchasi bilan: **o'zim, o'zing, o'zi, o'zimiz**: **O'zim bajardim**.
+## 3. Ko'rsatish va so'roq olmoshlari
+**Ko'rsatish olmoshlari**: **bu, shu, u, o'sha, ana, mana, ushbu, mazkur, ana shu**: **bu kitob, shu yerda**.
+**So'roq olmoshlari**: **kim? nima? qanday? qaysi? qancha? nechta? qayer? qachon? nega?**
+So'roq olmoshlari gap oxirida so'roq belgisini talab qiladi: **Kim keldi?**
+## 4. Belgilash, bo'lishsizlik, gumon olmoshlari
+**Belgilash olmoshlari**: **hamma, har kim, har nima, barcha, butun, bari, har qaysi** — umumlashtirish: **Hamma keldi**.
+**Bo'lishsizlik olmoshlari**: **hech kim, hech nima, hech qanday, hech qaysi** — inkor bilan: **Hech kim kelmadi**.
+**Gumon olmoshlari**: **allakim, allanima, allaqanday, kimdir, nimadir, qandaydir, birov, ba'zi**: **Kimdir eshikni taqillatdi**.
+## 5. Olmoshlar imlosi
+**Har, hech** bilan birikkanlar **ajratib** yoziladi: **har kim, har bir, hech kim, hech qachon, hech narsa**.
+**Alla-** qo'shib yoziladi: **allakim, allanarsa, allaqachon**. **-dir** qo'shib: **kimdir, nimadir, qandaydir**.
+**Bu, shu, u** + kelishik: **bunga, shunga, unga** (n orttiriladi), **bundan, shundan, undan**, **buni, shuni, uni**.
+## 6. Esse uchun eslatma
+Esseda bir otni qayta-qayta takrorlamaslik uchun olmoshdan foydalaning, lekin olmosh kimga ishora qilayotgani aniq bo'lsin: **Ali va Vali keldi. U kitob oldi** — "u" noaniq.
+E: "Men" qanday olmosh? || Kishilik olmoshi (I shaxs birlik). || kishilik
+E: "O'zim bajardim" gapidagi "o'zim" qanday olmosh? || O'zlik olmoshi. || o'zlik
+E: "U" olmoshiga jo'nalish kelishigini qo'shing. || n orttiriladi: unga. || unga
+E: "Hech kim kelmadi" gapidagi olmosh turi? || Bo'lishsizlik olmoshi. || bo'lishsizlik
+E: "Kimdir" qanday olmosh? || Gumon olmoshi. || gumon
+E: "Hamma keldi" gapidagi olmosh turi? || Belgilash olmoshi. || belgilash
+M: Boshqa turkumlar o'rnida qo'llanadigan turkum? || olmosh || ravish || son || sifat || Men, bu, kim.
+M: Qaysi qatorda faqat kishilik olmoshlari? || men, sen, u, biz, siz, ular || bu, shu, o'sha || kim, nima, qaysi || hamma, barcha, har kim || Shaxs.
+M: Qaysi so'z o'zlik olmoshi? || o'zing || sening || shuning || kimning || O'z + egalik.
+M: Qaysi so'z ko'rsatish olmoshi? || mazkur || kimdir || barcha || hech kim || Ko'rsatish.
+M: Qaysi so'z so'roq olmoshi? || qaysi || ushbu || barcha || allakim || So'roq.
+M: Qaysi so'z belgilash olmoshi? || barcha || birov || kim || o'sha || Umumlashtirish.
+M: Qaysi so'z bo'lishsizlik olmoshi? || hech nima || har nima || allanima || nimadir || Inkor.
+M: Qaysi so'z gumon olmoshi? || allaqanday || hech qanday || har qanday || qanday || Noaniqlik.
+M: "U" olmoshining jo'nalish kelishigidagi shakli? || unga || uga || uninga || unka || n orttiriladi.
+M: "Bu" olmoshining chiqish kelishigidagi shakli? || bundan || budan || buning || bunda || n orttiriladi.
+M: Qaysi olmosh to'g'ri yozilgan? || har kim || harkim || har-kim || harki m || Ajratib.
+M: Qaysi olmosh to'g'ri yozilgan? || allakim || alla kim || alla-kim || allakimm || Qo'shib.
+M: Qaysi olmosh to'g'ri yozilgan? || nimadir || nima dir || nima-dir || nimadirr || Qo'shib.
+M: Qaysi olmosh to'g'ri yozilgan? || hech narsa || hechnarsa || hech-narsa || hechnar-sa || Ajratib.
+M: "Siz" olmoshi birlikda qanday ma'no beradi? || hurmat || ko'plik || kesatiq || kichraytirish || Hurmat shakli.
+M: "Kimdir eshikni taqillatdi" gapida "kimdir" qanday olmosh? || gumon || so'roq || belgilash || ko'rsatish || Noma'lum shaxs.
+M: "Hech qanday" qanday olmosh? || bo'lishsizlik || belgilash || gumon || so'roq || Hech + qanday.
+M: "Butun xalq" birikmasida "butun" qanday olmosh? || belgilash || ko'rsatish || gumon || so'roq || Umumlashtiradi.
+M: "Mening" olmoshi qaysi kelishikda? || qaratqich || tushum || jo'nalish || bosh || -ning.
+M: "Meni" olmoshi qaysi kelishikda? || tushum || qaratqich || o'rin || chiqish || -ni.
+M: "Shu" olmoshining jo'nalish kelishigidagi shakli? || shunga || shuga || shuninga || shu-ga || n orttiriladi.
+M: "Qanday" so'roq olmoshi qaysi turkum o'rnida keladi? || sifat || ot || son || fe'l || Belgi so'raydi.
+M: "Nechta" so'roq olmoshi qaysi turkum o'rnida keladi? || son || sifat || ot || ravish || Miqdor so'raydi.
+M: "Kim" so'roq olmoshi qaysi turkum o'rnida keladi? || ot || sifat || son || ravish || Shaxs so'raydi.
+M: "Qachon" so'roq olmoshi qaysi turkum o'rnida keladi? || ravish || ot || sifat || son || Payt so'raydi.
+M: Qaysi gapda belgilash olmoshi bor? || Har bir o'quvchi keldi || Hech kim kelmadi || Kimdir keldi || Kim keldi? || Har bir.
+M: Qaysi gapda gumon olmoshi bor? || Birov eshikni ochdi || Hamma eshikni ochdi || Hech kim ochmadi || Kim ochdi? || Birov.
+M: Qaysi gapda olmosh noaniq ishora qilib, mazmunni chalkashtiradi? || Ali va Vali keldi. U kitob oldi || Ali keldi. U kitob oldi || Men keldim || Biz bordik || Kimga ishora noaniq.
+M: "Ana shu" qanday olmosh? || ko'rsatish || so'roq || belgilash || gumon || Ko'rsatish.
+M: "O'zimiz" olmoshidagi egalik qo'shimchasi? || -imiz || -miz || -iz || -z || O'z + -imiz.
+O: Ot, sifat, son o'rnida qo'llanadigan turkum? || olmosh || Olmosh.
+O: "Men, sen, u" qanday olmoshlar? || kishilik; kishilik olmoshlari || Kishilik.
+O: "O'z" olmoshi qanday olmosh? || o'zlik; o'zlik olmoshi || O'zlik.
+O: "Bu, shu, o'sha" qanday olmoshlar? || ko'rsatish; ko'rsatish olmoshlari || Ko'rsatish.
+O: "Kim, nima, qaysi" qanday olmoshlar? || so'roq; so'roq olmoshlari || So'roq.
+O: "Hamma, barcha, har kim" qanday olmoshlar? || belgilash; belgilash olmoshlari || Belgilash.
+O: "Hech kim, hech nima" qanday olmoshlar? || bo'lishsizlik; bo'lishsizlik olmoshlari || Bo'lishsizlik.
+O: "Allakim, kimdir" qanday olmoshlar? || gumon; gumon olmoshlari || Gumon.
+O: "U" olmoshini jo'nalish kelishigida yozing. || unga || Unga.
+O: "Bu" olmoshini chiqish kelishigida yozing. || bundan || Bundan.
+O: "Shu" olmoshini jo'nalish kelishigida yozing. || shunga || Shunga.
+O: "Men" olmoshini qaratqich kelishigida yozing. || mening || Mening.
+O: "Har" va "kim" so'zlarini to'g'ri yozing. || har kim || Har kim.
+O: "Alla" va "kim" qismlarini to'g'ri yozing. || allakim || Allakim.
+O: "Kim" so'roq olmoshiga -dir qo'shib gumon olmoshi yasang. || kimdir || Kimdir.
+O: "O'z" olmoshiga I shaxs birlik egalik qo'shing. || o'zim || O'zim.
+O: Hurmat ma'nosida birlikda qo'llanadigan kishilik olmoshi? || siz || Siz.
+O: "Qanday" so'roq olmoshi qaysi turkum o'rnida keladi? || sifat || Sifat.
+O: "Nechta" so'roq olmoshi qaysi turkum o'rnida keladi? || son || Son.
+O: "Birov" qanday olmosh? || gumon; gumon olmoshi || Gumon.

@@ -1,0 +1,80 @@
+@id 23
+@goal Fe'l mayllari (buyruq-istak, xabar, shart), zamonlari (o'tgan, hozirgi, kelasi) va shaxs-son qo'shimchalarini aniqlash va to'g'ri qo'llash.
+## 1. Fe'l mayllari
+**Mayl** — harakatning voqelikka munosabatini so'zlovchi nuqtayi nazaridan bildiruvchi shakl. O'zbek tilida asosan uchta mayl: **buyruq-istak, xabar (ijro), shart**.
+**Buyruq-istak mayli**: buyruq, iltimos, istak: **-ay (-y), -ayin; –; -ing, -gin; -sin; -aylik; -ingiz; -sinlar**: **boray, bor, borsin, boraylik, boring, borsinlar**.
+**Shart mayli**: **-sa** + shaxs-son: **borsam, borsang, borsa, borsak, borsangiz, borsalar**. Shart, istak, afsus ma'nolarini bildiradi: **Kelsang edi**.
+**Xabar mayli**: harakatni xabar qiladi va zamon bilan bog'liq: **bordi, boryapti, boradi**.
+## 2. O'tgan zamon
+**Yaqin o'tgan zamon**: **-di**: **o'qidi, keldik** — harakat yaqinda bajarilgan, so'zlovchi guvoh.
+**Uzoq o'tgan zamon**: **-gan**: **o'qigan, kelganmiz** — ancha oldin. **O'tgan zamon hikoya**: **-ib** + shaxs: **o'qibdi, kelibman** — so'zlovchi guvoh emas, eshitgan.
+**O'tgan zamon davom**: **-r edi, -yotgan edi**: **o'qir edi, yozayotgan edi**.
+## 3. Hozirgi va kelasi zamon
+**Hozirgi zamon davom fe'li**: **-yap, -yotib, -moqda**: **o'qiyapti, yozmoqda** — harakat ayni paytda davom etmoqda.
+**Hozirgi-kelasi zamon**: **-a (-y)** + shaxs: **o'qiydi, boraman** — doimiy yoki kelasi harakat.
+**Kelasi zamon gumon**: **-r (-ar)**: **borar, kelarman** — taxmin. **Kelasi zamon maqsad**: **-moqchi**: **o'qimoqchiman**.
+## 4. Shaxs-son qo'shimchalari
+I tur (**-di** dan keyin): **-m, -ng, –, -k, -ngiz, -lar**: **bordim, bording, bordi, bordik, bordingiz, bordilar**.
+II tur: **-man, -san, –, -miz, -siz, -lar**: **boraman, borasan, boradi, boramiz, borasiz, boradilar**.
+Shaxs-son qo'shimchasi fe'lni ega bilan **moslashtiradi**: **Men bordim**, **Biz bordik**.
+## 5. Zamonlarni to'g'ri qo'llash
+Matnda bir zamondan boshqasiga asossiz o'tmaslik kerak. Hikoya o'tgan zamonda boshlansa, shu zamonda davom etadi.
+**-moqda** ko'proq rasmiy va kitobiy uslubga xos: **Ishlar davom etmoqda**. So'zlashuvda **-yapti**: **ishlayapti**.
+## 6. Esse uchun eslatma
+Esseda fikrni **hozirgi-kelasi zamon** (**ta'kidlaydi, ko'rsatadi**) yoki **o'tgan zamon** (**ta'kidlagan**) da izchil yuritish kerak. Shaxs-son mosligi buzilishi grammatik xato sanaladi: **Biz bordim** — xato.
+E: "Borsam" qaysi maylda? || -sa — shart mayli. || shart
+E: "Borsin" qaysi maylda? || -sin — buyruq-istak mayli. || buyruq-istak
+E: "Kelibdi" qaysi zamonda? || -ib — o'tgan zamon hikoya (guvoh emas). || o'tgan zamon hikoya
+E: "O'qiyapti" qaysi zamonda? || -yap — hozirgi zamon davom. || hozirgi zamon
+E: "Bordik" so'zidagi shaxs-son qo'shimchasi? || -k — I shaxs ko'plik. || -k
+E: "O'qimoqchiman" qaysi zamon? || -moqchi — kelasi zamon maqsad. || kelasi zamon maqsad
+M: Harakatning voqelikka munosabatini bildiruvchi fe'l shakli? || mayl || nisbat || zamon || sifatdosh || Buyruq, xabar, shart.
+M: Shart mayli qo'shimchasi? || -sa || -sin || -di || -gan || Borsa.
+M: Qaysi fe'l buyruq-istak maylida? || boraylik || borsak || bordik || boramiz || -aylik.
+M: Qaysi fe'l shart maylida? || kelsangiz || kelingiz || keldingiz || kelasiz || -sa.
+M: Qaysi fe'l xabar maylida? || boryapti || borsin || borsa || boraylik || Xabar qiladi.
+M: Yaqin o'tgan zamon qo'shimchasi? || -di || -gan || -ib || -yap || O'qidi.
+M: "Kelgan" qaysi zamon shakli? || uzoq o'tgan zamon || yaqin o'tgan zamon || hozirgi zamon || kelasi zamon || -gan.
+M: So'zlovchi guvoh bo'lmagan, eshitgan harakat qaysi zamonda? || o'tgan zamon hikoya (-ib) || yaqin o'tgan (-di) || hozirgi zamon || kelasi zamon || Kelibdi.
+M: "O'qir edi" qaysi zamon? || o'tgan zamon davom || hozirgi zamon || kelasi zamon gumon || yaqin o'tgan || -r edi.
+M: "Yozmoqda" qaysi zamon? || hozirgi zamon davom || kelasi zamon || o'tgan zamon || shart mayli || -moqda.
+M: "Boraman" qaysi zamon? || hozirgi-kelasi zamon || yaqin o'tgan || uzoq o'tgan || o'tgan zamon hikoya || -a + -man.
+M: "Borar" qaysi zamon? || kelasi zamon gumon || hozirgi zamon || o'tgan zamon || shart || Taxmin.
+M: "O'qimoqchi" qaysi zamon? || kelasi zamon maqsad || hozirgi zamon || o'tgan zamon || buyruq || -moqchi.
+M: "Bording" so'zidagi shaxs-son? || II shaxs birlik || I shaxs birlik || III shaxs || II shaxs ko'plik || -ng.
+M: "Bordingiz" so'zidagi shaxs-son? || II shaxs ko'plik (hurmat) || I shaxs ko'plik || III shaxs ko'plik || II shaxs birlik || -ngiz.
+M: "Boramiz" so'zidagi shaxs-son? || I shaxs ko'plik || II shaxs ko'plik || III shaxs ko'plik || I shaxs birlik || -miz.
+M: Qaysi gapda shaxs-son mosligi to'g'ri? || Biz maktabga bordik || Biz maktabga bordim || Men maktabga bordik || Sen maktabga bordim || Biz — -k.
+M: Qaysi gapda shaxs-son mosligi buzilgan? || Ular kitob o'qidim || Men kitob o'qidim || Sen kitob o'qiding || U kitob o'qidi || Ular — III shaxs.
+M: Qaysi qatorda faqat buyruq-istak mayli shakllari? || boray, bor, borsin, boraylik || borsam, borsang, borsa || bordim, bording, bordi || boraman, borasan, boradi || Buyruq-istak.
+M: Qaysi qatorda faqat shart mayli? || borsam, borsang, borsak || bordim, bording, bordik || boray, bor, borsin || boryapman, boryapsan || -sa.
+M: "Kelsang edi" qanday ma'no bildiradi? || istak || buyruq || xabar || inkor || Shart mayli + edi.
+M: "-yap" qo'shimchasi qaysi zamonni bildiradi? || hozirgi zamon davom || o'tgan zamon || kelasi zamon || shart || Ayni paytda.
+M: Rasmiy uslubga xos hozirgi zamon qo'shimchasi? || -moqda || -yap || -di || -ib || Ishlar davom etmoqda.
+M: "Yozibman" qaysi zamon? || o'tgan zamon hikoya || hozirgi zamon || yaqin o'tgan || kelasi zamon || -ib + -man.
+M: "Kel" (buyruq) qaysi shaxsda? || II shaxs birlik || I shaxs birlik || III shaxs || I shaxs ko'plik || Qo'shimchasiz.
+M: "Borsinlar" qaysi shaxsda? || III shaxs ko'plik || II shaxs ko'plik || I shaxs ko'plik || III shaxs birlik || -sin + -lar.
+M: "Boray" qaysi shaxsda? || I shaxs birlik || II shaxs birlik || III shaxs birlik || I shaxs ko'plik || -ay.
+M: "Yozayotgan edi" qaysi zamon? || o'tgan zamon davom || hozirgi zamon || kelasi zamon || o'tgan zamon hikoya || -yotgan edi.
+M: Shaxs-son qo'shimchasi fe'lni qaysi bo'lak bilan moslashtiradi? || ega || to'ldiruvchi || hol || aniqlovchi || Men bordim.
+M: Hikoya o'tgan zamonda boshlansa, qanday davom etadi? || o'tgan zamonda izchil || hozirgi zamonga o'tadi || kelasi zamonda || farqi yo'q || Zamon izchilligi.
+O: Shart mayli qo'shimchasini yozing. || sa; -sa || -sa.
+O: Yaqin o'tgan zamon qo'shimchasini yozing. || di; -di || -di.
+O: Uzoq o'tgan zamon qo'shimchasini yozing. || gan; -gan || -gan.
+O: Hozirgi zamon davom fe'lining so'zlashuvdagi qo'shimchasini yozing. || yap; -yap || -yap.
+O: Kelasi zamon maqsad qo'shimchasini yozing. || moqchi; -moqchi || -moqchi.
+O: "Bor" fe'lini shart maylida, I shaxs birlikda yozing. || borsam || Borsam.
+O: "Bor" fe'lini buyruq-istak maylida, I shaxs ko'plikda yozing. || boraylik || Boraylik.
+O: "Bor" fe'lini buyruq-istak maylida, III shaxs birlikda yozing. || borsin || Borsin.
+O: "O'qi" fe'lini yaqin o'tgan zamon, I shaxs ko'plikda yozing. || o'qidik || O'qidik.
+O: "Kel" fe'lini o'tgan zamon hikoya, III shaxsda yozing. || kelibdi || Kelibdi.
+O: "Yoz" fe'lini hozirgi zamon davom, III shaxsda (-yap) yozing. || yozyapti || Yozyapti.
+O: "Bor" fe'lini hozirgi-kelasi zamon, I shaxs birlikda yozing. || boraman || Boraman.
+O: "O'qi" fe'lini kelasi zamon maqsad, I shaxs birlikda yozing. || o'qimoqchiman || O'qimoqchiman.
+O: "Bordim" so'zidagi shaxs-son qo'shimchasini yozing. || m; -m || -m.
+O: "Borasiz" so'zidagi shaxs-son qo'shimchasini yozing. || siz; -siz || -siz.
+O: Fe'lning nechta asosiy mayli bor? || 3; uch || Uchta.
+O: So'zlovchi guvoh bo'lmagan o'tgan zamon qanday ataladi? || o'tgan zamon hikoya; hikoya || O'tgan zamon hikoya.
+O: "Biz bordim" gapini to'g'rilab yozing. || Biz bordik; biz bordik || Biz bordik.
+O: "Kelsang edi" qaysi maylda? || shart; shart mayli || Shart mayli.
+O: "Borsin" qaysi maylda? || buyruq-istak; buyruq-istak mayli; buyruq || Buyruq-istak.

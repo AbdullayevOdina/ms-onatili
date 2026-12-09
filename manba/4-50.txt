@@ -1,0 +1,70 @@
+@id 4-50
+@goal Anton Chexovning “Semiz va ozg'in” (“Semiz va oriq”) hikoyasi: ikki do'st uchrashuvi, mansab oldida qullarcha ta'zim, detal va kinoya, Chexov satirasi va g'oyasini o'rganish.
+@fakt Chexovning mashhur so'zi: “**Qisqalik — iste'dodning singlisi**”. “Semiz va ozg'in” bir necha sahifada butun bir jamiyat illatini ko'rsatadi.
+## 1. Asar haqida
+**“Semiz va ozg'in”** (tarjimada “**Semiz va oriq**”) — rus yozuvchisi **Anton Pavlovich Chexov**ning (1860–1904) **yumoristik-satirik hikoyasi** (**1883**). O'zbekchaga **Abdulla Qahhor** tarjima qilgan.
+Hikoya juda **qisqa**: bir sahna, bir uchrashuv. Chexovning “**Qisqalik — iste'dodning singlisi**” degan qoidasi shu hikoyada yaqqol ko'rinadi.
+## 2. Uchrashuv
+**Nikolayev temir yo'li vokzali**da ikki **oshna** uchrashib qoladi: biri **semiz**, biri **oriq**. Semiz hozirgina vokzalda ovqat yegan — **yog'liq labi pishgan olchaday** yaltiraydi; undan **xeres vinosi** va **“flerd oranj”** atirining hidi keladi. Oriq vagondan tushgan, **chemodan, tugun, karton**lar ko'targan; undan **vetchina va qahva** hidi keladi; orqasida **cho'ziq yuzli xotini** va **novcha gimnazist o'g'li**.
+— “**Porfiriy!**” — “**Misha!**” Do'stlar **uch marta** o'pishib, ko'zlariga yosh oladi. Oriq samimiy **maqtanadi**: xotini **Luiza Vantsenbax**, **lyuteran**; o'g'li **Nafanail**, **uchinchi klass**da o'qiydi. Gimnaziyada birga o'qishgan: semizni **hukumat kitobini papiros bilan kuydirgani** uchun **Gerostrat**, oriqni **chaqimchiligi** uchun **Efialt** deb kalaka qilishardi.
+## 3. Burilish
+Oriq: “**Ikki yildan beri kollejskiy asessorman, Stanislav oldim**”; maoshi kam, xotini **musiqa darsi** beradi, o'zi yog'ochdan **portsigar** yasab **bir so'mdan** sotadi. “**Statskiy sovetnik bo'lgandirsan?**” — Semiz: “**Yo'q, azizim, yuqoriroqdan kelaver. Men tayniy sovetnik bo'lib qoldim... Ikkita Yulduzim bor.**”
+Shu zahoti oriqning **rangi oqaradi**, so'ng yuzi “**kuydirgan kalladay irjayadi**”; u **qo'nishib, bukchayadi** — hatto **chemodan va kartonlari ham burishib qolganday** bo'ladi; xotinining cho'ziq yuzi yana **cho'ziladi**, Nafanail **g'oz turib** mundir tugmalarini soladi. “**Janobi oliylari... Ko'p yaxshi!..**” deb **xushomad** qiladi.
+Semiz: “**Qo'ysangchi! Birga ko'rpa tepishib katta bo'lgan odamlarmiz!**” — ammo oriqning **mutelik** alomatlari uning **ensasini qotiradi**; u o'girilib xayrlashadi. Oriq **xitoychasiga “hi-hi”**laydi, xotin iljayadi, Nafanail shapkasini tushirib yuboradi. “**Uchchovi ham o'zida yo'q xursand edi.**” (**kinoya**)
+## 4. G'oya va badiiyat
+G'oya: **mansabparastlik** va **qullarcha ta'zim** (chin) inson **sha'nini** va **do'stlikni** yo'qqa chiqaradi; Chexov **“qul ruhiyati”**ni masxara qiladi. **Antiteza** (semiz — oriq), **detal** (hidlar, burishgan chemodan), **portret**, **kinoyali yakun** — hikoyaning asosiy vositalari.
+E: Hikoya muallifi? || Anton Chexov. || Chexov
+E: Tarjimon? || Abdulla Qahhor. || Abdulla Qahhor
+E: Semizning ismi? || Misha. || Misha
+E: Oriqning ismi? || Porfiriy. || Porfiriy
+E: Semizning mansabi? || Tayniy sovetnik. || tayniy sovetnik
+M: “Semiz va ozg'in” hikoyasining muallifi kim? || Anton Chexov || Lev Tolstoy || Nikolay Gogol || Mixail Lermontov || A. P. Chexov.
+M: Hikoyani o'zbekchaga kim tarjima qilgan? || Abdulla Qahhor || G'afur G'ulom || Oybek || Asil Rashidov || Abdulla Qahhor tarjimasi.
+M: Hikoya qachon yozilgan? || 1883-yilda || 1903-yilda || 1863-yilda || 1840-yilda || 1883.
+M: Ikki do'st qayerda uchrashadi? || Nikolayev temir yo'li vokzalida || Teatrda || Bozorda || Gimnaziyada || Vokzalda.
+M: Semizdan qanday hid kelardi? || Xeres vinosi va “flerd oranj” atiri || Vetchina va qahva || Tamaki || Non || Boylik belgisi.
+M: Oriqdan qanday hid kelardi? || Vetchina va qahva || Xeres vinosi || Atir || Gul || Yo'l ovqati.
+M: Semizning labi nimaga o'xshatiladi? || Pishgan olchaga || Olmaga || Gulga || Shakarga || Yog'liq lab.
+M: Semizning ismi? || Misha || Porfiriy || Nafanail || Ivan || Mixail.
+M: Oriqning ismi? || Porfiriy || Misha || Nafanail || Pyotr || Porfiriy.
+M: Do'stlar necha marta o'pishadi? || Uch marta || Bir marta || Besh marta || Ikki marta || Og'iz-burun o'pishadi.
+M: Oriqning xotini ismi? || Luiza Vantsenbax || Meri || Gretel || Vera || Lyuteran mazhabida.
+M: Oriqning xotini qaysi mazhabda? || Lyuteran || Katolik || Pravoslav || Musulmon || Lyuteran.
+M: Oriqning o'g'li ismi? || Nafanail || Misha || Porfiriy || Gerostrat || Uchinchi klass gimnazisti.
+M: Semizni gimnaziyada nima deb kalaka qilishardi? || Gerostrat || Efialt || Napoleon || Don Kixot || Hukumat kitobini kuydirgani uchun.
+M: Oriqni nima deb kalaka qilishardi? || Efialt || Gerostrat || Pechorin || Faust || Chaqimchiligi uchun.
+M: Oriqning mansabi? || Kollejskiy asessor || Tayniy sovetnik || Statskiy sovetnik || General || Ikki yildan beri.
+M: Oriq qaysi orden olgan? || Stanislav || Ikkita Yulduz || Lenin ordeni || Georgiy || Stanislav ordeni.
+M: Oriq qo'shimcha tirikchilik uchun nima yasaydi? || Yog'ochdan portsigar || Kavush || Qo'g'irchoq || Stul || Bittasi bir so'm.
+M: Oriqning xotini nima bilan shug'ullanadi? || Musiqa darsi beradi || Kir yuvadi || Tikuvchilik || Savdo || Muzika darsi.
+M: Semizning mansabi qanday? || Tayniy sovetnik || Kollejskiy asessor || Statskiy sovetnik || Gubernator || “Yuqoriroqdan kelaver.”
+M: Semiz qanday nishonlarga ega? || Ikkita Yulduz || Stanislav || Medal || Hech narsa || Yuqori martaba belgisi.
+M: Semizning mansabini eshitgan oriq qanday o'zgaradi? || Rangi oqarib, qo'nishib, bukchayadi || Xursand bo'lib quchoqlaydi || Hasad qilib ketadi || Kuladi || Mutelik alomatlari.
+M: “Chemodani, tuguni va kartonlari ham burishib qolganday” — bu qanday vosita? || Mubolag'ali badiiy detal || Ritorik so'roq || Tazod || Takror || Mutelikni kuchaytiradi.
+M: Oriq semizga qanday murojaat qila boshlaydi? || “Janobi oliylari” || “Do'stim” || “Misha” || “Aka” || Xushomad.
+M: Semiz nega xayrlashib ketadi? || Oriqning mutelik alomatlari ensasini qotiradi || Poyezdi ketayotgan edi || Oriq uni haqorat qildi || Xotini chaqirdi || Do'stlik yo'qoldi.
+M: Hikoya yakunidagi “Uchchovi ham o'zida yo'q xursand edi” — qanday ohang? || Kinoya || Samimiy maqtov || Fojia || Pafos || Qullarcha quvonch.
+M: Hikoyaning asosiy g'oyasi? || Mansab oldida qullarcha ta'zim sha'nni va do'stlikni yo'qotadi || Do'stlik abadiy || Boylik baxt || Bilim kuch || Qul ruhiyati masxarasi.
+M: Hikoya qurilishidagi asosiy usul? || Antiteza (semiz — oriq) || Retrospeksiya || Ong oqimi || Xatlar || Zidlash.
+M: Chexovning mashhur qoidasi? || “Qisqalik — iste'dodning singlisi” || “Bilim — kuch” || “Vaqt — oltin” || “Kitob — do'st” || Hikoya juda ixcham.
+M: Chexovning yana bir hikoyasi? || “Xameleon” || “Evrilish” || “Oq sukunat” || “Anor” || “Xameleon”, “Garov”.
+O: Hikoya muallifining familiyasini yozing. || Chexov; Anton Chexov || Chexov.
+O: Tarjimon? || Abdulla Qahhor; Qahhor || Abdulla Qahhor.
+O: Semizning ismi? || Misha || Misha.
+O: Oriqning ismi? || Porfiriy || Porfiriy.
+O: Oriqning xotini ismi? || Luiza || Luiza.
+O: Oriqning o'g'li ismi? || Nafanail || Nafanail.
+O: Semizning gimnaziyadagi laqabi? || Gerostrat || Gerostrat.
+O: Oriqning gimnaziyadagi laqabi? || Efialt || Efialt.
+O: Oriqning mansabi? (ikki so'z) || kollejskiy asessor || Kollejskiy asessor.
+O: Semizning mansabi? (ikki so'z) || tayniy sovetnik; maxfiy maslahatchi || Tayniy sovetnik.
+O: Oriq olgan orden? || Stanislav || Stanislav.
+O: Semizning nechta Yulduzi bor? (raqamda) || 2; ikki; ikkita || 2.
+O: Oriq yasab sotadigan buyum? || portsigar || Portsigar.
+O: Bitta portsigar narxi? (ikki so'z) || bir so'm; 1 so'm || Bir so'm.
+O: Uchrashuv joyi? || vokzal; Nikolayev vokzali || Vokzal.
+O: Oriqning xotini qaysi mazhabda? || lyuteran || Lyuteran.
+O: Semizdan kelgan vino hidi? || xeres || Xeres.
+O: Oriq semizga qanday murojaat qiladi? (ikki so'z) || janobi oliylari || “Janobi oliylari”.
+O: Hikoya yozilgan yil? || 1883 || 1883.
+O: Hikoyada qoralangan illat? (bir so'z) || xushomad; mutelik; laganbardorlik; mansabparastlik || Mutelik, xushomad.

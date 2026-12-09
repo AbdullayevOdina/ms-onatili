@@ -1,0 +1,77 @@
+@id 3-06
+@goal Sifatning ma'nosi, qanday? qaysi? so'roqlari, sifatning ma'no guruhlari (rang, maza, shakl, hajm, xususiyat) va gapda otga bog'lanishini o'rganish.
+## 1. Sifat nima?
+**Sifat** — shaxs, narsa va joyning **belgisini** bildiruvchi so'z turkumi: **mohir rassom, yoqimli musiqa, qadimiy Buxoro**.
+Sifat **qanday?** va **qaysi?** so'roqlariga javob beradi: **qanday olma? — qizil olma; qaysi shahar? — qadimiy shahar**.
+## 2. Sifatning ma'no guruhlari
+**Rang-tus**: **oq, qora, qizil, yashil, ko'kish**.
+**Maza-ta'm**: **shirin, achchiq, nordon, sho'r, taxir**.
+**Shakl-ko'rinish**: **yumaloq, uzun, egri, tekis, keng**.
+**Hajm-o'lchov**: **katta, kichik, og'ir, yengil, baland, past**.
+**Xususiyat (xarakter)**: **mehribon, dangasa, mehnatsevar, aqlli, sabrli**.
+**Hid**: **xushbo'y, badbo'y**. **Vaqt va joy belgisi**: **kuzgi, ertalabki, tog'li, qishloqdagi**.
+## 3. Sifat gapda
+Sifat odatda **otdan oldin** kelib, uning belgisini bildiradi: **katta uy, aqlli bola**. Bunda u **aniqlovchi** bo'ladi.
+Sifat **kesim** ham bo'lishi mumkin: **Bu olma shirin. Kun issiq.**
+Sifat ot bilan birikkanda **o'zgarmaydi**: **qizil olmalar** (qizillar olmalar emas).
+## 4. Sifat va boshqa turkumlar
+**Ot** narsani nomlaydi (**kim? nima?**): **olma**. **Sifat** belgini bildiradi (**qanday?**): **qizil**. **Fe'l** harakatni bildiradi (**nima qildi?**): **qizardi**.
+Bir xil o'zakdan turli turkumdagi so'zlar yasaladi: **aql** (ot) — **aqlli** (sifat); **yashil** (sifat) — **yashillik** (ot).
+## 5. Esda tuting
+Belgini topish uchun otga **qanday?** yoki **qaysi?** savolini bering. Javob bo'lgan so'z — sifat.
+E: "Mohir rassom" birikmasida sifatni toping. || Qanday rassom? — mohir. || mohir
+E: "Nordon" so'zi qaysi ma'no guruhiga kiradi? || Maza-ta'm. || maza-ta'm
+E: "Bu olma shirin" gapida sifat qaysi bo'lak? || Kesim. || kesim
+E: "Kuzgi" so'zi qanday belgini bildiradi? || Vaqt belgisini. || vaqt
+E: "Aql" so'zidan sifat yasang. || aql + li = aqlli. || aqlli
+E: "Qanday?" so'rog'iga javob beruvchi turkum? || Sifat. || sifat
+M: Sifat nimani bildiradi? || belgini || harakatni || narsa nomini || miqdorni || Belgi.
+M: Sifat qaysi so'roqlarga javob beradi? || qanday? qaysi? || kim? nima? || nima qildi? || nechta? || Belgi so'rog'i.
+M: "Yoqimli musiqa" birikmasidagi sifat? || yoqimli || musiqa || ikkalasi ham || hech biri || Qanday musiqa?
+M: "Qadimiy Buxoro" birikmasidagi sifat? || qadimiy || Buxoro || ikkalasi ham || hech biri || Qanday Buxoro?
+M: Qaysi so'z rang-tus bildiradi? || yashil || shirin || yumaloq || mehribon || Rang.
+M: Qaysi so'z maza-ta'm bildiradi? || achchiq || qora || uzun || aqlli || Ta'm.
+M: Qaysi so'z shakl bildiradi? || yumaloq || nordon || oq || sabrli || Shakl.
+M: Qaysi so'z hajm-o'lchov bildiradi? || og'ir || shirin || ko'kish || dangasa || O'lchov.
+M: Qaysi so'z xususiyat (xarakter) bildiradi? || mehnatsevar || sho'r || egri || baland || Odam xarakteri.
+M: Qaysi so'z hid bildiradi? || xushbo'y || taxir || tekis || kichik || Hid.
+M: Qaysi so'z vaqt belgisini bildiradi? || ertalabki || tog'li || qizil || katta || -gi/-ki.
+M: Qaysi so'z joy belgisini bildiradi? || tog'li || kuzgi || shirin || oq || Joy.
+M: Qaysi qatorda faqat sifatlar bor? || oq, shirin, katta || oq, olma, katta || yugurdi, shirin, katta || kitob, daftar, ruchka || Hammasi belgi.
+M: Qaysi qatorda sifat yo'q? || kitob, yugurdi, men || qizil, kitob, men || yaxshi, yugurdi, men || kitob, baland, men || Ot, fe'l, olmosh.
+M: "Kun issiq" gapida sifat qaysi bo'lak? || kesim || ega || aniqlovchi || to'ldiruvchi || Kun qanday?
+M: "Aqlli bola keldi" gapida sifat qaysi bo'lak? || aniqlovchi || ega || kesim || hol || Otni aniqlaydi.
+M: Sifat odatda ot bilan qanday joylashadi? || otdan oldin || otdan keyin || otdan uzoqda || gap oxirida || Katta uy.
+M: Qaysi birikma to'g'ri? || qizil olmalar || qizillar olmalar || qizillar olma || qizilda olmalar || Sifat o'zgarmaydi.
+M: "Qanday kitob?" savoliga javob bo'ladigan so'z? || qiziqarli || o'qidi || kitobni || men || Sifat.
+M: "Qaysi ko'cha?" savoliga javob bo'ladigan so'z? || keng || yurdi || ko'chada || u || Sifat.
+M: "Qizardi" so'zi qaysi turkum? || fe'l || sifat || ot || ravish || Nima qildi?
+M: "Yashillik" so'zi qaysi turkum? || ot || sifat || fe'l || son || Nima?
+M: "Aqlli" so'zi qaysi turkum? || sifat || ot || fe'l || olmosh || Qanday?
+M: Qaysi so'z sifat emas? || bahor || bahorgi || bahordagi || iliq || Bahor — ot.
+M: Qaysi so'z sifat? || dangasa || dangasalik || dangasalarcha || dangasalandi || Qanday?
+M: "Sho'r suv" birikmasida sifat qaysi ma'noni bildiradi? || maza || rang || shakl || hajm || Ta'm.
+M: "Baland tog'" birikmasida sifat qaysi ma'noni bildiradi? || o'lchov || maza || hid || rang || Hajm-o'lchov.
+M: "Ko'kish osmon" birikmasida sifat qaysi ma'noni bildiradi? || rang || maza || xarakter || vaqt || Rang-tus.
+M: "Mehribon ona" birikmasida sifat qaysi ma'noni bildiradi? || xususiyat || rang || shakl || hid || Xarakter.
+M: Qaysi gapda sifat kesim bo'lib kelgan? || Bu yo'l tekis. || Tekis yo'l ketdi. || Yo'l tugadi. || Yo'lda yurdik. || Yo'l qanday?
+O: Belgini bildiruvchi so'z turkumi nima deb ataladi? || sifat || Sifat.
+O: Sifat qaysi so'roqqa javob beradi? (bittasini yozing) || qanday; qaysi; qanday?; qaysi? || Qanday?/qaysi?
+O: "Mohir rassom" birikmasidagi sifatni yozing. || mohir || Mohir.
+O: "Shirin olma" birikmasidagi sifatni yozing. || shirin || Shirin.
+O: "Qadimiy Buxoro" birikmasidagi sifatni yozing. || qadimiy || Qadimiy.
+O: "Nordon" so'zi qaysi ma'no guruhiga kiradi? (bir so'z) || maza; ta'm; maza-ta'm || Maza-ta'm.
+O: "Yashil" so'zi qaysi ma'no guruhiga kiradi? (bir so'z) || rang; rang-tus || Rang.
+O: "Yumaloq" so'zi qaysi ma'no guruhiga kiradi? (bir so'z) || shakl; shakl-ko'rinish || Shakl.
+O: "Aql" so'ziga -li qo'shib sifat yasang. || aqlli || aqlli.
+O: "Tog'" so'ziga -li qo'shib sifat yasang. || tog'li || tog'li.
+O: "Kuz" so'ziga -gi qo'shib sifat yasang. || kuzgi || kuzgi.
+O: "Kun issiq" gapida sifat qaysi gap bo'lagi? || kesim || Kesim.
+O: "Aqlli bola keldi" gapida "aqlli" qaysi gap bo'lagi? || aniqlovchi || Aniqlovchi.
+O: "Qizil" sifatidan yasalgan fe'lni yozing (nima qildi?). || qizardi; qizarmoq || qizil → qizardi (l tushadi).
+O: "Yashil" sifatiga -lik qo'shib ot yasang. || yashillik || yashillik.
+O: "Xushbo'y gul" birikmasidagi sifatni yozing. || xushbo'y || Xushbo'y.
+O: "Mehnatsevar o'quvchi" birikmasidagi sifatni yozing. || mehnatsevar || Mehnatsevar.
+O: "Keng ko'cha" birikmasida aniqlanmish (ot) qaysi? || ko'cha || Ko'cha.
+O: "Qizillar olmalar" birikmasini to'g'ri yozing. || qizil olmalar || Sifat o'zgarmaydi.
+O: "Bu yo'l tekis" gapidagi sifatni yozing. || tekis || Tekis.

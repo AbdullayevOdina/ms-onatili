@@ -1,0 +1,74 @@
+@id 2-08
+@goal Bo'lishli va bo'lishsiz fe'llarni farqlash, bo'lishsizlik qo'shimchasi -ma ning qo'llanishi va yozilishi, -ma qo'shimchasini boshqa -ma lardan ajratish.
+## 1. Bo'lishli fe'l
+**Bo'lishli fe'l** — harakatning **bajarilganini** yoki bajarilishini bildiradi: **keldi, o'qiyapti, yozadi, bor**.
+## 2. Bo'lishsiz fe'l
+**Bo'lishsiz fe'l** — harakatning **bajarilmaganini** bildiradi. U **-ma** qo'shimchasi bilan yasaladi: **kelmadi, o'qimayapti, yozmaydi, borma**.
+**-ma** fe'l o'zagidan keyin, boshqa qo'shimchalardan oldin qo'shiladi: **kel + ma + di = kelmadi**.
+## 3. Talaffuz va imlo
+**-ma** dan keyin **-y** kelganda **a** saqlanib yoziladi: **bormaydi** ("bormidi" emas), **kelmayapti**.
+**-may, -masdan** shakllari ham bo'lishsizlik bildiradi: **kelmay qoldi, gapirmasdan chiqdi**.
+## 4. Boshqa inkor vositalari
+Inkorni **emas** va **yo'q** so'zlari ham ifodalaydi: **Bu ish oson emas. Uyda hech kim yo'q. Kelgani yo'q.**
+## 5. -ma ning boshqa vazifasi
+**-ma** har doim bo'lishsizlik emas: **yozma ish** (yozma — sifat), **qatlama, bo'yama** (ot) — bu yerda **-ma** yangi so'z yasagan.
+Farqlash: so'z harakatni inkor qilsa (yozmadi, yozma!) — bo'lishsizlik; predmet yoki belgi nomi bo'lsa — yasovchi.
+## 6. Qo'llashda e'tibor bering
+Bir gapda ikki inkorni ishlatmang: **Hech kim kelmadi** to'g'ri (hech + -ma odatiy); lekin **kelmadi emas** — noto'g'ri.
+Bo'lishsiz buyruq: **Yugurma! Shovqin qilmang.** — hurmat shaklida **-mang, -manglar**.
+E: "Keldi" fe'lini bo'lishsiz qiling. || kel + ma + di. || kelmadi
+E: Bo'lishsizlik qo'shimchasi qaysi? || -ma. || -ma
+E: "Yozma ish" birikmasidagi -ma bo'lishsizlikmi? || Yo'q, sifat yasagan. || yo'q
+E: "Bormaydi" qanday yoziladi? || -ma dan keyin a saqlanadi. || bormaydi
+E: "Bu ish oson emas" gapida inkor nima bilan? || emas so'zi bilan. || emas
+E: "Shovqin qil" ni hurmat bilan bo'lishsiz buyruq qiling. || -mang. || shovqin qilmang
+M: Harakatning bajarilganini bildiruvchi fe'l? || bo'lishli || bo'lishsiz || ko'makchi || yasama || Bo'lishli.
+M: Harakatning bajarilmaganini bildiruvchi fe'l? || bo'lishsiz || bo'lishli || o'timli || qo'shma || Bo'lishsiz.
+M: Bo'lishsizlik qo'shimchasi? || -ma || -la || -mi || -moq || -ma.
+M: Qaysi fe'l bo'lishsiz? || o'qimadi || o'qidi || o'qiydi || o'qiyapti || -ma.
+M: Qaysi fe'l bo'lishli? || yozyapti || yozmayapti || yozmadi || yozmaydi || -ma yo'q.
+M: "Keldi" ning bo'lishsiz shakli? || kelmadi || kelmidi || kelmaydi || kelmay || kel + ma + di.
+M: "Boradi" ning bo'lishsiz shakli? || bormaydi || bormidi || borimaydi || bormadi || Hozirgi-kelasi.
+M: Qaysi so'z to'g'ri yozilgan? || kelmayapti || kelmiyapti || kelmayapdi || kelmeyapti || -ma + -yap.
+M: Qaysi so'z to'g'ri yozilgan? || o'qimaydi || o'qimidi || o'qimeydi || o'qimayti || -ma + -y.
+M: -ma qo'shimchasi qayerga qo'shiladi? || fe'l o'zagidan keyin || so'z boshiga || oxirgi qo'shimchadan keyin || otga || kel + ma + di.
+M: Qaysi so'zda -ma bo'lishsizlik qo'shimchasi emas? || yozma (ish) || yozmadi || yozma! (buyruq) || yozmaydi || Sifat.
+M: Qaysi so'zda -ma bo'lishsizlik qo'shimchasi emas? || qatlama || qatlamadi || o'ylamadi || so'ramadi || Ot.
+M: Qaysi so'z inkor ma'nosida qo'llanadi? || emas || ham || va || juda || Emas.
+M: "Uyda hech kim yo'q" gapida inkorni qaysi so'z ifodalagan? || yo'q || uyda || hech || kim || Yo'q.
+M: Qaysi shakl bo'lishsizlik bildiradi? || kelmasdan || kelib || kelgan || kelsa || -masdan.
+M: Qaysi shakl bo'lishsizlik bildiradi? || gapirmay || gapirib || gapirgan || gapirsa || -may.
+M: Hurmat bilan bo'lishsiz buyruq? || yugurmang || yugurma || yugurmadi || yugurmaydi || -mang.
+M: Qaysi gap to'g'ri tuzilgan? || Hech kim kelmadi. || Hech kim keldi emas. || Hech kim kelmadi emas. || Hech kim kelmagan emas yo'q. || Ikki inkor yo'q.
+M: "Bu ish oson" gapini inkor qiling. || Bu ish oson emas. || Bu ish osonma. || Bu ish oson yo'qmi. || Bu ish osonmas emas. || Emas.
+M: "Kitob bor" gapini inkor qiling. || Kitob yo'q. || Kitob bormas. || Kitob borma. || Kitob emas. || Yo'q.
+M: "Yozmadi" so'zida nechta qo'shimcha bor? || 2 (-ma, -di) || 1 || 3 || 0 || yoz + ma + di.
+M: "Yugurma!" qanday shakl? || bo'lishsiz buyruq || bo'lishli buyruq || o'tgan zamon || so'roq || -ma.
+M: Qaysi gapda bo'lishsiz fe'l bor? || Ukam darsga kechikmadi. || Ukam darsga keldi. || Ukam darsga kelyapti. || Ukam darsga keladi. || -ma.
+M: Qaysi gapda inkor "emas" bilan ifodalangan? || U shifokor emas. || U kelmadi. || Uyda hech kim yo'q. || U kelmasdan ketdi. || Emas.
+M: "O'qiyapti" ning bo'lishsiz shakli? || o'qimayapti || o'qimiyapti || o'qimadi || o'qimaydi || -ma + -yap.
+M: Bo'lishsiz fe'l harakat haqida nima bildiradi? || bajarilmaganini || bajarilganini || davom etayotganini || boshlanishini || Inkor.
+M: "Gapirma" ning hurmat shakli? || gapirmang || gapirmadi || gapirmaydi || gapirmas || -mang.
+M: Qaysi so'z bo'lishli? || chiqdi || chiqmadi || chiqmay || chiqmasdan || Bajarildi.
+M: "Bo'yama" so'zidagi -ma qanday? || ot yasagan || bo'lishsizlik || kelishik || ko'plik || Bo'yama — ot.
+M: "Yozma javob" birikmasidagi "yozma" qaysi turkum? || sifat || fe'l || ot || son || Qanday javob?
+O: Bo'lishsizlik qo'shimchasini yozing. || ma; -ma || -ma.
+O: "Keldi" fe'lini bo'lishsiz qilib yozing. || kelmadi || Kelmadi.
+O: "Boradi" fe'lini bo'lishsiz qilib yozing. || bormaydi || Bormaydi.
+O: "O'qiyapti" fe'lini bo'lishsiz qilib yozing. || o'qimayapti || O'qimayapti.
+O: "Yozdi" fe'lini bo'lishsiz qilib yozing. || yozmadi || Yozmadi.
+O: "Yugur" buyrug'ini bo'lishsiz qilib yozing. || yugurma || Yugurma.
+O: "Gapiring" buyrug'ini bo'lishsiz qilib yozing. || gapirmang || Gapirmang.
+O: Harakat bajarilganini bildiruvchi fe'l qanday ataladi? || bo'lishli; bo'lishli fe'l || Bo'lishli.
+O: Harakat bajarilmaganini bildiruvchi fe'l qanday ataladi? || bo'lishsiz; bo'lishsiz fe'l || Bo'lishsiz.
+O: "Bu ish oson" gapini "emas" bilan inkor qiling. || Bu ish oson emas.; Bu ish oson emas; bu ish oson emas || Bu ish oson emas.
+O: "Kitob bor" gapini inkor qiling. || Kitob yo'q.; Kitob yo'q; kitob yo'q || Kitob yo'q.
+O: "Yozma ish" birikmasidagi -ma bo'lishsizlikmi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "Gapir" fe'lidan -masdan shaklini yozing. || gapirmasdan || Gapirmasdan.
+O: "Kel" fe'lidan -may shaklini yozing. || kelmay || Kelmay.
+O: "Yozmadi" so'zining o'zagini yozing. || yoz || Yoz.
+O: Inkor ma'nosidagi ikki so'zdan birini yozing (-ma dan tashqari). || emas; yo'q || Emas, yo'q.
+O: "Ukam kechikmadi" gapidagi bo'lishsiz fe'lni yozing. || kechikmadi || Kechikmadi.
+O: "Chiqdi" fe'lini bo'lishsiz qilib yozing. || chiqmadi || Chiqmadi.
+O: "O'qiydi" fe'lini bo'lishsiz qilib yozing. || o'qimaydi || O'qimaydi.
+O: "Shovqin qil" buyrug'ini hurmat bilan bo'lishsiz yozing. || shovqin qilmang || Shovqin qilmang.

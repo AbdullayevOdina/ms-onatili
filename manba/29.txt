@@ -1,0 +1,78 @@
+@id 29
+@goal Sifatning ma'no turlari (asliy va nisbiy), daraja shakllari (oddiy, qiyosiy, orttirma, ozaytirma), sifat yasalishi va otlashishini bilish.
+## 1. Sifat haqida
+**Sifat** — predmetning belgisini bildiradi: **qanday? qanaqa? qaysi?** — **qizil olma, aqlli bola, yog'och qoshiq**.
+Gapda asosan **sifatlovchi aniqlovchi** va **kesim** (**Bola aqlli**) bo'ladi.
+## 2. Sifatning ma'no turlari
+**Asliy sifat** — belgini bevosita bildiradi, daraja oladi: rang (**oq, qizil**), shakl (**yumaloq, uzun**), maza (**shirin, achchiq**), xarakter (**mehribon, dangasa**), hajm (**katta, kichik**).
+**Nisbiy sifat** — belgini boshqa predmetga munosabat orqali bildiradi, odatda daraja olmaydi: **kumush uzuk, bahorgi kun, qishki kiyim, kechagi gap, maktabdagi bola**.
+Nisbiy sifatlar ko'pincha **-gi, -ki, -dagi, -iy, -viy** bilan yasaladi: **kuzgi, qishki, ilmiy, tarixiy, kimyoviy**.
+## 3. Sifat darajalari
+**Oddiy daraja**: **baland** (belgi odatdagidek).
+**Qiyosiy daraja**: **-roq** — **balandroq** (boshqasiga nisbatan). **Orttirma daraja**: **eng, juda, g'oyat, nihoyatda, qip-, yam-** — **eng baland, juda chiroyli, qip-qizil, yam-yashil, oppoq**.
+**Ozaytirma daraja**: **-ish, -imtir, -mtil, och** — **ko'kish, sarg'ish, qizg'ish, ko'kimtir, och sariq**.
+## 4. Sifat yasalishi
+Qo'shimchalar: **-li** (aqlli), **-siz** (aqlsiz), **-dor** (obro'dor), **-chan** (ishchan), **-kor** (g'ayratkor), **-iy** (ilmiy), **-gi/-ki** (bahorgi, kechki), **-simon** (odamsimon), **-q** (qo'rqoq), **-chil** (do'stchil).
+Prefikslar: **be-** (beodob), **no-** (nodon), **ba-** (baquvvat), **ser-** (sergap), **bo-** (boodob).
+Qo'shma sifat: **ishyoqmas, sofdil, tosh yurak** — ba'zilari qo'shib, ba'zilari ajratib yoziladi: **to'q qizil, och ko'k**.
+## 5. Sifatning otlashishi
+Sifat otdan oldin kelmay, predmet ma'nosini olsa — **otlashadi** va ot kabi turlanadi: **Yaxshilarga ergashing**, **Kattalarni hurmat qil**.
+## 6. Imlo eslatmalari
+**-roq** qo'shilganda tovush o'zgarmaydi: **ko'kroq**, **yuksakroq**. **-ish** qo'shilganda **g'/q** tovushlari: **qizil → qizg'ish** (qizilish emas), **sariq → sarg'ish**, **oq → oqish**, **ko'k → ko'kish**.
+Rang ma'nosidagi qo'shma sifatlar ajratib yoziladi: **to'q yashil, och pushti**.
+E: "Kumush uzuk" birikmasida "kumush" qanday sifat? || Material orqali munosabat — nisbiy sifat. || nisbiy
+E: "Balandroq" qaysi darajada? || -roq — qiyosiy daraja. || qiyosiy
+E: "Eng aqlli" qaysi darajada? || eng — orttirma daraja. || orttirma
+E: "Qizg'ish" qaysi darajada? || -ish — ozaytirma daraja. || ozaytirma
+E: "Kattalarni hurmat qil" gapida "kattalar" qanday so'z? || Otlashgan sifat. || otlashgan sifat
+E: "Sariq" so'ziga -ish qo'shing. || q → g': sarg'ish. || sarg'ish
+M: Predmet belgisini bildiruvchi turkum? || sifat || ravish || ot || son || Qanday?
+M: Qaysi so'z asliy sifat? || shirin || kumush (uzuk) || bahorgi || kechagi || Bevosita belgi.
+M: Qaysi so'z nisbiy sifat? || qishki || qizil || katta || mehribon || Munosabat orqali.
+M: Qaysi qatorda faqat asliy sifatlar? || oq, uzun, shirin, aqlli || qishki, ilmiy, kechagi || kumush, yog'och, tilla || bahorgi, kuzgi, tarixiy || Daraja oladi.
+M: Qiyosiy daraja qo'shimchasi? || -roq || -ish || -imtir || -li || Balandroq.
+M: Qaysi so'z orttirma darajada? || qip-qizil || qizg'ish || qizilroq || qizil || Belgi kuchaytirilgan.
+M: Qaysi so'z ozaytirma darajada? || ko'kimtir || ko'kroq || ko'm-ko'k || eng ko'k || -imtir.
+M: Qaysi so'z oddiy darajada? || baland || balandroq || eng baland || juda baland || Odatdagi belgi.
+M: "Eng" so'zi qaysi darajani hosil qiladi? || orttirma || qiyosiy || ozaytirma || oddiy || Eng go'zal.
+M: "Oppoq" qaysi darajada? || orttirma || ozaytirma || qiyosiy || oddiy || Qisman takror.
+M: "Ilmiy" so'zidagi sifat yasovchi? || -iy || -miy || -y || -lmiy || ilm + -iy.
+M: "Ishchan" so'zidagi sifat yasovchi? || -chan || -an || -shchan || -n || ish + -chan.
+M: "Sergap" so'zidagi sifat yasovchi? || ser- || -gap || se- || -p || Prefiks.
+M: "Nodon" so'zidagi prefiks? || no- || -don || nod- || n- || no- + don.
+M: "Odamsimon" so'zidagi sifat yasovchi? || -simon || -mon || -on || -imon || O'xshashlik.
+M: Qaysi so'z -siz bilan yasalgan sifat? || aqlsiz || aqlli || aqldor || aqliy || -siz.
+M: "Qizil" so'ziga -ish qo'shilgan to'g'ri shakl? || qizg'ish || qizilish || qizlish || qiziqish || Tovush o'zgarishi.
+M: "Sariq" so'ziga -ish qo'shilgan to'g'ri shakl? || sarg'ish || sariqish || sarqish || sarig'ish || q → g'.
+M: Qaysi gapda sifat otlashgan? || Yaxshilarga ergash || Yaxshi bola keldi || Bola yaxshi || Yaxshi o'qidi || Kimlarga?
+M: Sifat gapda asosan qanday bo'lak bo'ladi? || sifatlovchi aniqlovchi || to'ldiruvchi || ega || undalma || Qizil olma.
+M: Qaysi gapda sifat kesim vazifasida? || Bu olma shirin || Shirin olma yedim || Shirinni yoqtiraman || Shirin gapirdi || Olma qanday?
+M: Qaysi qo'shma sifat to'g'ri yozilgan? || to'q yashil || to'qyashil || to'q-yashil || to'q yashi'l || Rang — ajratib.
+M: "Bahorgi" so'zidagi sifat yasovchi? || -gi || -i || -orgi || -rgi || bahor + -gi.
+M: "Kechki" so'zidagi sifat yasovchi? || -ki || -gi || -i || -chki || kech + -ki.
+M: Qaysi so'z daraja olmaydi? || tarixiy || qizil || shirin || baland || Nisbiy sifat.
+M: "Qo'rqoq" so'zidagi sifat yasovchi? || -oq || -q || -qoq || -roq || qo'rq + -oq.
+M: "Juda chiroyli" birikmasi qaysi darajada? || orttirma || qiyosiy || ozaytirma || oddiy || Juda — kuchaytiruvchi.
+M: "Och sariq" qaysi darajada? || ozaytirma || orttirma || qiyosiy || oddiy || Och — kuchsizlantirish.
+M: "Baquvvat" so'zidagi prefiks? || ba- || baq- || -at || quvvat || ba- + quvvat.
+M: Qaysi so'z sifat emas? || tez (yurdi) || tez (poyezd) || shirin (olma) || aqlli (bola) || Fe'lga bog'langan — ravish.
+O: Predmet belgisini bildiruvchi turkum? || sifat || Sifat.
+O: Belgini bevosita bildiruvchi, daraja oladigan sifat? || asliy; asliy sifat || Asliy sifat.
+O: Belgini munosabat orqali bildiruvchi sifat? || nisbiy; nisbiy sifat || Nisbiy sifat.
+O: Qiyosiy daraja qo'shimchasini yozing. || roq; -roq || -roq.
+O: "Baland" so'zini qiyosiy darajada yozing. || balandroq || Balandroq.
+O: "Qizil" so'zini ozaytirma darajada (-ish) yozing. || qizg'ish || Qizg'ish.
+O: "Sariq" so'zini ozaytirma darajada (-ish) yozing. || sarg'ish || Sarg'ish.
+O: "Ko'k" so'zini -imtir bilan ozaytirma darajada yozing. || ko'kimtir || Ko'kimtir.
+O: "Qizil" so'zini qisman takror bilan orttirma darajada yozing. || qip-qizil || Qip-qizil.
+O: "Oq" so'zini orttirma darajada (qisman takror) yozing. || oppoq || Oppoq.
+O: "Aql" so'zidan -li bilan sifat yasang. || aqlli || Aqlli.
+O: "Ilm" so'zidan -iy bilan sifat yasang. || ilmiy || Ilmiy.
+O: "Ish" so'zidan -chan bilan sifat yasang. || ishchan || Ishchan.
+O: "Qish" so'zidan -ki bilan sifat yasang. || qishki || Qishki.
+O: "Bahor" so'zidan -gi bilan sifat yasang. || bahorgi || Bahorgi.
+O: "Gap" so'zidan ser- bilan sifat yasang. || sergap || Sergap.
+O: "Eng baland" qaysi darajada? || orttirma; orttirma daraja || Orttirma.
+O: "Kumush uzuk" birikmasidagi "kumush" asliy yoki nisbiy sifat? || nisbiy || Nisbiy.
+O: "Kattalarni hurmat qil" gapida "kattalar" qaysi turkum vazifasida? || ot || Ot.
+O: Sifatning nechta darajasi bor? || 4; to'rt; to'rtta || To'rtta.

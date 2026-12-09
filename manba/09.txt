@@ -1,0 +1,86 @@
+@id 09
+@goal Bosh harf bilan yoziladigan so'zlar (atoqli otlar, joy, tashkilot, asar, hujjat nomlari, gap boshi) va so'zni satrdan satrga ko'chirish qoidalarini bilish.
+## 1. Gap boshi va murojaat
+Gap, she'r misrasi (an'anaga ko'ra) va ko'chirma gap **bosh harf** bilan boshlanadi.
+Hurmat ma'nosida yozma murojaatlarda **Siz, Sizning** bosh harf bilan yozilishi mumkin (rasmiy xatlarda).
+## 2. Atoqli otlar
+Kishi ismi, familiyasi, otasining ismi, taxallusi: **Abdulla Qodiriy, Zulfiya, Alisher Navoiy**.
+Hayvonlarga qo'yilgan nomlar: **Olapar, Boychibor**.
+Geografik nomlar: **Toshkent, Amudaryo, Pomir, Orol dengizi** (turdosh qismi — **dengizi, ko'li, tog'i** — kichik harf bilan).
+Ko'p so'zli joy nomlarida har bir so'z bosh harf bilan: **O'rta Osiyo, Ko'hna Urganch**; lekin **Qizilqum, Mirzaobod** — bir so'z.
+## 3. Tashkilot, davlat, hujjat nomlari
+Davlat va xalqaro tashkilot nomlarida har bir so'z bosh harf bilan: **O'zbekiston Respublikasi, Birlashgan Millatlar Tashkiloti**.
+Vazirlik, idora va korxona nomlarida faqat **birinchi so'z** bosh harf bilan: **Xalq ta'limi vazirligi, Toshkent davlat universiteti**.
+Asar, gazeta, jurnal nomlari qo'shtirnoq ichida, birinchi so'zi bosh harf bilan: **"O'tkan kunlar", "Yoshlik" jurnali**.
+Muhim sana va bayram nomlarida birinchi so'z: **Mustaqillik kuni, Navro'z bayrami, Xotira va qadrlash kuni**.
+Oliy unvon va mansablar rasmiy hujjatda bosh harf bilan yozilishi mumkin: **O'zbekiston Respublikasi Prezidenti**.
+## 4. Qisqartmalar
+Bosh harflardan tuzilgan qisqartmalar katta harflar bilan: **BMT, AQSH, O'zR, MDH**.
+Bo'g'in qisqartmalarida har bo'lakning boshi bosh harf: **SamDU, ToshDTU, O'zMU**.
+Qisqartmaga qo'shimcha qo'shib yoziladi: **BMTning, AQSHda**.
+## 5. Kichik harf bilan yoziladiganlar
+Turdosh otlar: **kitob, daryo, shahar**; xalq, millat nomlari: **o'zbek, rus, qozoq**; til nomlari: **o'zbek tili, ingliz tili**.
+Oy va hafta kunlari: **yanvar, dushanba**. Kasb, unvon (gap boshida bo'lmasa): **professor, akademik**.
+Atoqli otdan yasalgan sifatlar: **navoiyona**; xalq o'yinlari nomi: **chillak, oq terakmi-ko'k terak**.
+## 6. So'zni satrdan satrga ko'chirish
+So'z **bo'g'inlab** ko'chiriladi: **mak-tab, o'quv-chi**.
+Bir harf satrda qoldirilmaydi va keyingi satrga yolg'iz o'tkazilmaydi: **a-ka** tarzida bo'linmaydi.
+**ng** bo'linmaydi: **si-ngil, de-ngiz**. Yangi alifboda **ş, ç, ö, ğ** bitta harf bo'lgani uchun ular ham bo'linmaydi.
+Qisqartmalar (**BMT**), raqamli yozuvlar (**7-sinf, 1991-yil**), ism-sharifning bosh harflari (**A. Qodiriy**), o'lchov birligi bilan raqam (**5 kg**) bo'linmaydi.
+Tutuq belgisi oldingi bo'g'inda qoladi: **ma'-no, san'-at**.
+E: "toshkent" so'zini to'g'ri yozing. || Shahar nomi — atoqli ot, bosh harf bilan. || Toshkent
+E: "orol dengizi" qanday yoziladi? || Atoqli qismi bosh harf, turdosh qismi kichik harf: Orol dengizi. || Orol dengizi
+E: "toshkent davlat universiteti" qanday yoziladi? || Idora nomida faqat birinchi so'z bosh harf bilan. || Toshkent davlat universiteti
+E: "birlashgan millatlar tashkiloti" qanday yoziladi? || Xalqaro tashkilot — har bir so'z bosh harf bilan. || Birlashgan Millatlar Tashkiloti
+E: "O'zbek" so'zi gap o'rtasida qanday yoziladi? || Millat nomi — kichik harf. || o'zbek
+E: "San'at" so'zini bo'g'inlab ko'chiring. || Tutuq oldingi bo'g'inda qoladi. || san'-at
+M: Qaysi so'z bosh harf bilan yoziladi? || Amudaryo || daryo || shahar || o'zbek || Geografik nom — atoqli ot.
+M: Qaysi so'z kichik harf bilan yoziladi (gap o'rtasida)? || dushanba || Navro'z || Toshkent || Zulfiya || Hafta kunlari kichik harf bilan.
+M: Qaysi yozuv to'g'ri? || Orol dengizi || Orol Dengizi || orol dengizi || Oroldengizi || Turdosh qismi kichik harf.
+M: Qaysi yozuv to'g'ri? || O'zbekiston Respublikasi || O'zbekiston respublikasi || o'zbekiston Respublikasi || O'zbekistonrespublikasi || Davlat nomi: har so'z bosh harf.
+M: Qaysi yozuv to'g'ri? || Xalq ta'limi vazirligi || Xalq Ta'limi Vazirligi || xalq ta'limi vazirligi || Xalq ta'limi Vazirligi || Vazirlik: faqat birinchi so'z.
+M: Qaysi yozuv to'g'ri? || Birlashgan Millatlar Tashkiloti || Birlashgan millatlar tashkiloti || birlashgan Millatlar Tashkiloti || Birlashgan Millatlar tashkiloti || Xalqaro tashkilot: har so'z.
+M: Qaysi yozuv to'g'ri? || "O'tkan kunlar" romani || "O'tkan Kunlar" romani || O'tkan kunlar romani || "o'tkan kunlar" romani || Qo'shtirnoq, birinchi so'z bosh harf.
+M: Qaysi yozuv to'g'ri? || Mustaqillik kuni || Mustaqillik Kuni || mustaqillik kuni || mustaqillik Kuni || Bayram: birinchi so'z.
+M: Qaysi yozuv to'g'ri? || O'rta Osiyo || O'rta osiyo || o'rta Osiyo || O'rtaosiyo || Har bir so'z bosh harf.
+M: Qaysi yozuv to'g'ri? || ingliz tili || Ingliz tili || Ingliz Tili || inglizTili || Til nomlari kichik harf.
+M: Qaysi yozuv to'g'ri? || BMTning || BMT ning || BMT-ning || bmtning || Qisqartmaga qo'shimcha qo'shib.
+M: Qaysi yozuv to'g'ri? || SamDU || SAMDU || Samdu || samDU || Bo'g'in qisqartmasi: SamDU.
+M: Qaysi yozuv to'g'ri? || AQSH || Aqsh || A.Q.SH. || aqsh || Bosh harf qisqartmasi — hammasi katta.
+M: Qaysi so'z bosh harf bilan yozilishi xato? || O'zbek (gap o'rtasida) || Navoiy || Qizilqum || Pomir || Millat nomi kichik harf bilan.
+M: Hayvonga qo'yilgan nom qanday yoziladi? || bosh harf bilan || kichik harf bilan || qo'shtirnoqda || katta harflar bilan || Olapar, Boychibor.
+M: Oy nomlari qanday yoziladi? || kichik harf bilan || bosh harf bilan || qo'shtirnoqda || hammasi katta harf || yanvar, fevral.
+M: Qaysi so'z to'g'ri bo'g'inlab ko'chirilgan? || mak-tab || ma-ktab || makt-ab || m-aktab || Bo'g'in chegarasi: mak-tab.
+M: Qaysi so'zni ko'chirib bo'lmaydi? || ona || maktab || daftar || o'quvchi || o-na: satrda bitta harf qoladi.
+M: Qaysi yozuvni satrdan satrga bo'lib ko'chirish mumkin emas? || 1991-yil || bolalar || kitoblar || daraxtlar || Raqamli yozuv bo'linmaydi.
+M: "Singil" so'zi qanday ko'chiriladi? || si-ngil || sin-gil || sing-il || s-ingil || ng bo'linmaydi.
+M: "Ma'no" so'zi qanday ko'chiriladi? || ma'-no || ma-'no || m-a'no || man-o || Tutuq oldingi bo'g'inda qoladi.
+M: Qaysi yozuv bo'lib ko'chirilmaydi? || A. Qodiriy || Abdulla || Qodiriy || yozuvchi || Bosh harf familiyadan ajratilmaydi.
+M: Asar nomi qanday yoziladi? || qo'shtirnoqda, birinchi so'z bosh harf bilan || qo'shtirnoqsiz, kichik harf bilan || har so'z bosh harf bilan || katta harflar bilan || "Kecha va kunduz".
+M: Qaysi qatorda hammasi to'g'ri? || Toshkent, dushanba, o'zbek || toshkent, dushanba, o'zbek || Toshkent, Dushanba, o'zbek || Toshkent, dushanba, O'zbek || Shahar — bosh, kun va millat — kichik.
+M: Qaysi yozuv to'g'ri? || Navro'z bayrami || Navro'z Bayrami || navro'z bayrami || navro'z Bayrami || Bayram nomining birinchi so'zi.
+M: Qaysi yozuv to'g'ri? || Qizilqum || Qizil qum || Qizil Qum || qizilqum || Bir so'zli joy nomi.
+M: "Professor" so'zi gap o'rtasida qanday yoziladi? || kichik harf bilan || bosh harf bilan || qo'shtirnoqda || qisqartirib || Unvon kichik harf bilan.
+M: Gazeta nomi qanday yoziladi? || "Ma'rifat" gazetasi || Ma'rifat gazetasi || "ma'rifat" gazetasi || "Ma'rifat" Gazetasi || Qo'shtirnoq, birinchi so'z bosh harf.
+M: Xalq o'yini nomi qanday yoziladi? || chillak || "Chillak" || Chillak || CHILLAK || Xalq o'yinlari kichik harf, qo'shtirnoqsiz.
+M: Qaysi gap to'g'ri? || Yangi alifboda ş harfini bo'lib ko'chirib bo'lmaydi. || ng ni bo'lib ko'chirish mumkin. || Qisqartmalar bo'g'inlab ko'chiriladi. || Bir harfni satrda qoldirish mumkin. || ş — bitta harf.
+O: "samarqand" so'zini to'g'ri yozing. || Samarqand || Shahar nomi.
+O: "orol dengizi" ni to'g'ri yozing. || Orol dengizi || Turdosh qism kichik harf.
+O: "o'rta osiyo" ni to'g'ri yozing. || O'rta Osiyo || Har so'z bosh harf.
+O: "navro'z bayrami" ni to'g'ri yozing. || Navro'z bayrami || Birinchi so'z bosh harf.
+O: "mustaqillik kuni" ni to'g'ri yozing. || Mustaqillik kuni || Birinchi so'z.
+O: "xalq ta'limi vazirligi" ni to'g'ri yozing. || Xalq ta'limi vazirligi || Birinchi so'z.
+O: "Dushanba" so'zini gap o'rtasida qanday yozamiz? || dushanba || Kichik harf.
+O: "O'zbek" millat nomi gap o'rtasida qanday yoziladi? || o'zbek || Kichik harf.
+O: "Ingliz tili" gap o'rtasida qanday yoziladi? || ingliz tili || Kichik harf.
+O: "bmt" qisqartmasini to'g'ri yozing. || BMT || Katta harflar.
+O: "BMT + ning" ni yozing. || BMTning || Qo'shib.
+O: "Maktab" so'zini ko'chirish uchun bo'g'inlarga ajrating. || mak-tab || Bo'g'inlab.
+O: "Singil" so'zi qanday ko'chiriladi? || si-ngil || ng bo'linmaydi.
+O: "Ma'no" so'zi qanday ko'chiriladi? || ma'-no || Tutuq oldingi bo'g'inda.
+O: "qizilqum" ni to'g'ri yozing. || Qizilqum || Joy nomi.
+O: Hafta kunlari qanday harf bilan yoziladi: kichik yoki bosh? || kichik || dushanba, seshanba.
+O: Asar nomlari qanday belgi ichida yoziladi? || qo'shtirnoq || "O'tkan kunlar".
+O: "toshkent davlat universiteti" ni to'g'ri yozing. || Toshkent davlat universiteti || Birinchi so'z.
+O: "o'zbekiston respublikasi" ni to'g'ri yozing. || O'zbekiston Respublikasi || Har so'z.
+O: "olapar" (it nomi) ni to'g'ri yozing. || Olapar || Hayvon nomi.

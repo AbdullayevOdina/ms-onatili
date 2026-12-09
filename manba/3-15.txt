@@ -1,0 +1,75 @@
+@id 3-15
+@goal Olmoshning vazifasi, kishilik, so'roq, ko'rsatish, o'zlik, belgilash, bo'lishsizlik va gumon olmoshlarini farqlash hamda olmoshlar imlosini o'rganish.
+## 1. Olmosh nima?
+**Olmosh** boshqa so'z yoki gap **o'rnida** almashib keladi, unga **ishora** qiladi: **Alisherning orzulari juda ko'p. U kelajakda fazogir bo'lmoqchi.** (u — Alisher o'rnida). **Niyatimiz shu: dunyoda tinchlik bo'lsin.** (shu — butun gapga ishora).
+Olmosh takrorni oldini oladi: **To'lqin musiqaga qiziqadi. U san'atkor bo'lmoqchi.**
+## 2. Olmosh turlari
+**Kishilik**: **men, sen, u, biz, siz, ular** — shaxslarga ishora qiladi.
+**So'roq**: **kim? nima? qachon? qayer? qaysi? qanday? nega? qancha?**
+**Ko'rsatish**: **bu, shu, o'sha, u, ana, mana**.
+**O'zlik**: **o'z** (o'zim, o'zing, o'zi).
+**Belgilash**: **hamma, barcha, har kim, har narsa**.
+**Bo'lishsizlik**: **hech kim, hech nima, hech qachon**.
+**Gumon**: **kimdir, nimadir, allakim, allanima**.
+## 3. Olmoshlar imlosi
+**men, sen** + **-ning** → **mening, sening** (bitta n). **men + ni = meni, sen + ni = seni**.
+**u, bu, shu** ga kelishik qo'shilganda **n** orttiriladi: **unga, uni, uning; bunga, buni; shunga, shuni**.
+**hech** va **har** ajratib yoziladi: **hech kim, hech narsa, har kim, har qanday**. **alla-** va **-dir** qo'shib yoziladi: **allakim, kimdir, nimadir**.
+## 4. Esda tuting
+Olmoshning qaysi so'z o'rnida kelganini toping: shunda gap ma'nosi aniq bo'ladi. **Hech, har** — alohida; **alla-, -dir** — qo'shib.
+E: "U kelajakda fazogir bo'lmoqchi" — "u" qaysi olmosh? || Kishilik olmoshi. || kishilik
+E: "Qachon?" qaysi olmosh? || So'roq olmoshi. || so'roq
+E: "Bu" ga -ga qo'shing. || bunga || bunga
+E: "Men" ga -ning qo'shing. || mening || mening
+E: "Hech kim" qanday yoziladi? || Ajratib. || ajratib
+E: "Kim" ga -dir qo'shing. || kimdir (qo'shib) || kimdir
+M: Olmosh nima vazifani bajaradi? || boshqa so'z o'rnida keladi || belgini bildiradi || harakatni bildiradi || miqdorni bildiradi || Ishora.
+M: Qaysi so'z kishilik olmoshi? || biz || bu || kim || hamma || Shaxs.
+M: Qaysi so'z so'roq olmoshi? || qachon || men || shu || o'z || So'roq.
+M: Qaysi so'z ko'rsatish olmoshi? || o'sha || siz || nega || hech kim || Ishora.
+M: Qaysi so'z o'zlik olmoshi? || o'zim || ular || qayer || barcha || o'z.
+M: Qaysi so'z belgilash olmoshi? || barcha || sen || qanday || kimdir || Hamma.
+M: Qaysi so'z bo'lishsizlik olmoshi? || hech kim || har kim || kimdir || kim || hech.
+M: Qaysi so'z gumon olmoshi? || allakim || hech kim || har kim || hamma || alla-.
+M: Qaysi qatorda faqat kishilik olmoshlari bor? || men, sen, ular || men, bu, ular || kim, sen, ular || men, sen, hamma || Shaxs.
+M: Qaysi qatorda faqat so'roq olmoshlari bor? || kim, nima, nega || kim, shu, nega || men, nima, nega || kim, nima, hamma || So'roq.
+M: "Alisher keldi. U xursand edi." — "u" kimga ishora? || Alisherga || o'quvchiga || gapga || hech kimga || O'rnida.
+M: "Niyatimiz shu: tinchlik bo'lsin." — "shu" nimaga ishora? || butun gapga || bitta so'zga || shaxsga || joyga || Gapga.
+M: Qaysi yozuv to'g'ri? || mening || menning || meninng || menig || Bitta n.
+M: Qaysi yozuv to'g'ri? || sening || senning || senig || seninng || Bitta n.
+M: Qaysi yozuv to'g'ri? || unga || uga || unnga || u ga || n orttiriladi.
+M: Qaysi yozuv to'g'ri? || bunga || buga || bu-ga || bunnga || n orttiriladi.
+M: Qaysi yozuv to'g'ri? || shuni || shuni-ni || shuu || shunni || n orttiriladi.
+M: Qaysi yozuv to'g'ri? || meni || menni || mening-ni || men ni || Bitta n.
+M: Qaysi yozuv to'g'ri? || hech kim || hechkim || hech-kim || xech kim || Ajratib.
+M: Qaysi yozuv to'g'ri? || har kim || harkim || har-kim || xar kim || Ajratib.
+M: Qaysi yozuv to'g'ri? || kimdir || kim dir || kim-dir || kimdr || Qo'shib.
+M: Qaysi yozuv to'g'ri? || allakim || alla kim || alla-kim || alakim || Qo'shib.
+M: Qaysi yozuv to'g'ri? || hech qachon || hechqachon || hech-qachon || hech qachoon || Ajratib.
+M: Qaysi gapda gumon olmoshi bor? || Kimdir eshikni taqillatdi. || Hech kim kelmadi. || Hamma keldi. || Kim keldi? || -dir.
+M: Qaysi gapda bo'lishsizlik olmoshi bor? || Hech kim javob bermadi. || Kimdir javob berdi. || Hamma javob berdi. || Kim javob berdi? || hech.
+M: Qaysi gapda so'roq olmoshi bor? || Nega kechikding? || Men kechikdim. || U kechikdi. || Hamma kechikdi. || So'roq.
+M: Qaysi gapda o'zlik olmoshi bor? || Buni o'zim qildim. || Buni men qildim. || Buni u qildi. || Buni hamma qildi. || o'z.
+M: "U" so'zi qaysi turlarga kirishi mumkin? || kishilik va ko'rsatish || so'roq va gumon || o'zlik va belgilash || faqat so'roq || U keldi / u uy.
+M: Qaysi juftlikda ikkala so'z ham olmosh? || biz, qayer || biz, kitob || qayer, yaxshi || yugurdi, biz || Olmosh.
+M: Takrorni oldini olish uchun qaysi turkum ishlatiladi? || olmosh || sifat || son || fe'l || Olmosh.
+O: Boshqa so'z o'rnida keladigan so'z turkumi qanday ataladi? || olmosh || Olmosh.
+O: Bitta kishilik olmoshini yozing. || men; sen; u; biz; siz; ular || Masalan, men.
+O: Bitta so'roq olmoshini yozing. || kim; nima; qachon; qayer; qaysi; qanday; nega; qancha || Masalan, kim.
+O: Bitta ko'rsatish olmoshini yozing. || bu; shu; o'sha; u; ana; mana || Masalan, bu.
+O: "Men" olmoshiga -ning qo'shib yozing. || mening || mening.
+O: "Sen" olmoshiga -ning qo'shib yozing. || sening || sening.
+O: "Men" olmoshiga -ni qo'shib yozing. || meni || meni.
+O: "U" olmoshiga -ga qo'shib yozing. || unga || unga.
+O: "Bu" olmoshiga -ga qo'shib yozing. || bunga || bunga.
+O: "Shu" olmoshiga -ni qo'shib yozing. || shuni || shuni.
+O: "U" olmoshiga -ning qo'shib yozing. || uning || uning.
+O: "Kim" ga -dir qo'shib gumon olmoshi yasang. || kimdir || kimdir.
+O: "Nima" ga -dir qo'shib gumon olmoshi yasang. || nimadir || nimadir.
+O: "Hechkim" ni to'g'ri yozing. || hech kim || hech kim.
+O: "Har narsa" qaysi turdagi olmosh? || belgilash || Belgilash.
+O: "Hech kim" qaysi turdagi olmosh? || bo'lishsizlik || Bo'lishsizlik.
+O: "O'zim" qaysi turdagi olmosh? || o'zlik || O'zlik.
+O: "Allakim" qaysi turdagi olmosh? || gumon || Gumon.
+O: "Alisher keldi. U xursand edi." gapidagi olmoshni yozing. || u; U || U.
+O: "Qayer?" qaysi turdagi olmosh? || so'roq || So'roq.

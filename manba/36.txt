@@ -1,0 +1,78 @@
+@id 36
+@goal So'z birikmasini, uning tobe va hokim qismlarini, birikmaning turlarini (otli, fe'lli), tobe aloqa usullarini (moslashuv, boshqaruv, bitishuv) aniqlash.
+## 1. So'z birikmasi nima?
+**So'z birikmasi** — ikki yoki undan ortiq mustaqil so'zning ma'no va grammatik jihatdan **tobe** bog'lanishi: **qizil olma, kitobni o'qimoq, tez yugurmoq**.
+Birikmada **hokim so'z** (asosiy) va **tobe so'z** (unga ergashgan) bo'ladi: **qizil olma** — hokim: olma, tobe: qizil. So'roq hokimdan tobega beriladi: **qanday olma? — qizil**.
+## 2. So'z birikmasi bo'lmaydiganlar
+**Ega + kesim** — gap, birikma emas: **Bola keldi**.
+**Uyushiq bo'laklar** (teng aloqa): **ota va ona**. **Mustaqil so'z + yordamchi so'z**: **sen bilan, kitob uchun**.
+**Qo'shma so'z, ibora**, **ko'makchi fe'lli** shakllar (**o'qib chiqdi**) — bitta so'z birligi sifatida qaraladi.
+## 3. Hokim so'zga ko'ra turlari
+**Otli birikma** — hokim so'z ot (yoki otlashgan so'z, sifat, son, ravish): **qizil olma, maktab hovlisi, beshta kitob, juda chiroyli**.
+**Fe'lli birikma** — hokim so'z fe'l (yoki sifatdosh, ravishdosh, harakat nomi): **xat yozmoq, tez yugurdi, uyga bordi, kitob o'qish**.
+## 4. Tobe aloqa usullari
+**Moslashuv** — tobe so'z hokimga **shaxs-sonda** moslashadi: **mening kitobim**, **sening kitobing**, **uning kitobi** (qaratqich + egalik).
+**Boshqaruv** — hokim so'z tobeni ma'lum **kelishik** yoki **ko'makchi**da bo'lishni talab qiladi: **kitobni o'qidi, uyga bordi, qalam bilan yozdi**.
+**Bitishuv** — tobe so'z hech qanday qo'shimchasiz, faqat **tartib va ohang** bilan bog'lanadi: **qizil olma, tez yugurdi, besh kitob, o'qigan bola**.
+## 5. Birikmani tahlil qilish tartibi
+1) Hokim va tobe so'zni aniqlang. 2) Hokim so'zning turkumiga ko'ra turini (otli/fe'lli) belgilang. 3) Aloqa usulini toping.
+Misol: **ukamning daftari** — hokim: daftari (ot) → otli; aloqa: moslashuv (-ning + -i).
+## 6. Ko'p tarkibli birikmalar
+Bir hokimga bir nechta tobe so'z bog'lanishi mumkin: **kecha kitobni tez o'qidi** — o'qidi hokim; kecha, kitobni, tez — tobe.
+Testda "nechta so'z birikmasi bor" deyilsa, har bir **tobe–hokim jufti** alohida sanaladi; ega va kesim orasidagi bog'lanish sanalmaydi.
+E: "Qizil olma" birikmasining hokim so'zi? || Olma (qanday olma?). || olma
+E: "Kitobni o'qidi" birikmasida qanday aloqa? || Hokim tushum kelishigini talab qiladi — boshqaruv. || boshqaruv
+E: "Mening kitobim" birikmasida qanday aloqa? || Shaxs-sonda moslashadi — moslashuv. || moslashuv
+E: "Tez yugurdi" birikmasida qanday aloqa? || Qo'shimchasiz — bitishuv. || bitishuv
+E: "Bola keldi" so'z birikmasimi? || Ega + kesim — gap, birikma emas. || yo'q
+E: "Xat yozmoq" qanday birikma? || Hokim fe'l — fe'lli birikma. || fe'lli
+M: Mustaqil so'zlarning tobe bog'lanishi nima? || so'z birikmasi || gap || qo'shma so'z || ibora || Qizil olma.
+M: So'z birikmasida so'roq qayerdan beriladi? || hokimdan tobega || tobedan hokimga || egadan kesimga || farqi yo'q || Qanday olma?
+M: Qaysi biri so'z birikmasi? || shirin olma || Olma pishdi || olma va nok || olma uchun || Tobe aloqa.
+M: Qaysi biri so'z birikmasi emas? || Quyosh chiqdi || issiq kun || maktabga bormoq || tez gapirmoq || Ega + kesim.
+M: Qaysi biri so'z birikmasi emas? || ota va ona || ota mehri || otaning so'zi || otaga aytdi || Teng aloqa.
+M: "Maktab hovlisi" birikmasining hokim so'zi? || hovlisi || maktab || ikkalasi || hech biri || Qanday hovli?
+M: "Uyga bordi" birikmasining tobe so'zi? || uyga || bordi || ikkalasi || hech biri || Qayerga bordi?
+M: Qaysi birikma otli? || beshta kitob || kitob o'qidi || kitobni oldi || tez o'qidi || Hokim — ot.
+M: Qaysi birikma fe'lli? || darsga kechikdi || chiroyli gul || kitob muqovasi || oq ko'ylak || Hokim — fe'l.
+M: Tobe so'zning hokimga shaxs-sonda moslashuvi? || moslashuv || boshqaruv || bitishuv || teng aloqa || Mening kitobim.
+M: Hokim so'zning tobeni ma'lum kelishikda talab qilishi? || boshqaruv || moslashuv || bitishuv || uyushiqlik || Kitobni o'qidi.
+M: Tobe so'zning qo'shimchasiz, tartib bilan bog'lanishi? || bitishuv || moslashuv || boshqaruv || teng aloqa || Qizil olma.
+M: "Sening daftaring" birikmasida aloqa usuli? || moslashuv || boshqaruv || bitishuv || teng aloqa || -ning + -ing.
+M: "Qalam bilan yozdi" birikmasida aloqa usuli? || boshqaruv (ko'makchili) || moslashuv || bitishuv || teng aloqa || Ko'makchi orqali.
+M: "O'qigan bola" birikmasida aloqa usuli? || bitishuv || boshqaruv || moslashuv || teng aloqa || Sifatdosh qo'shimchasiz.
+M: "Besh kitob" birikmasida aloqa usuli? || bitishuv || boshqaruv || moslashuv || teng aloqa || Son + ot.
+M: "Shahardan qaytdi" birikmasida aloqa usuli? || boshqaruv || moslashuv || bitishuv || teng aloqa || -dan talab qilingan.
+M: "Ukamning daftari" birikmasi turi va aloqasi? || otli, moslashuv || fe'lli, boshqaruv || otli, bitishuv || fe'lli, moslashuv || Ot hokim, -ning + -i.
+M: "Kitob o'qish" birikmasi qanday? || fe'lli (harakat nomi hokim) || otli || teng bog'lanish || qo'shma so'z || Harakat nomi — fe'l shakli.
+M: "Juda chiroyli" birikmasining hokim so'zi? || chiroyli || juda || ikkalasi || hech biri || Qanchalik chiroyli?
+M: Qaysi biri so'z birikmasi hisoblanmaydi? || sen bilan || sening kitobing || senga aytdi || seni ko'rdi || Mustaqil + yordamchi.
+M: Qaysi biri so'z birikmasi hisoblanmaydi? || o'qib chiqdi || kitobni o'qidi || tez o'qidi || ko'p o'qidi || Ko'makchi fe'lli shakl.
+M: "Kecha kitobni tez o'qidi" gapida nechta so'z birikmasi bor? || 3 || 2 || 1 || 4 || kecha o'qidi, kitobni o'qidi, tez o'qidi.
+M: "Kitobni o'qidi" birikmasida tobe so'z qaysi kelishikda? || tushum || qaratqich || jo'nalish || bosh || -ni.
+M: Moslashuvda qaysi qo'shimchalar qatnashadi? || qaratqich va egalik || tushum va ko'plik || o'rin va chiqish || faqat ko'plik || -ning + -i.
+M: Bitishuvda tobe so'z qanday bog'lanadi? || tartib va ohang bilan || kelishik bilan || egalik bilan || ko'makchi bilan || Qo'shimchasiz.
+M: "Oq ko'ylak" birikmasida tobe so'z qaysi turkum? || sifat || ot || fe'l || ravish || Qanday ko'ylak?
+M: "Do'stimga yozdi" birikmasida aloqa usuli? || boshqaruv || moslashuv || bitishuv || teng aloqa || Jo'nalish talab qilingan.
+M: Qaysi birikmada bitishuv yo'q? || uyning eshigi || katta uy || ikki uy || o'sha uy || Moslashuv.
+M: Qaysi birikmada boshqaruv bor? || maktabda o'qiydi || yaxshi o'qiydi || ko'p o'qiydi || hozir o'qiydi || O'rin kelishigi.
+O: Mustaqil so'zlarning tobe bog'lanishi nima deyiladi? || so'z birikmasi; birikma || So'z birikmasi.
+O: So'z birikmasidagi asosiy so'z qanday ataladi? || hokim; hokim so'z || Hokim so'z.
+O: Hokimga ergashgan so'z qanday ataladi? || tobe; tobe so'z || Tobe so'z.
+O: "Qizil olma" birikmasining hokim so'zini yozing. || olma || Olma.
+O: "Uyga bordi" birikmasining tobe so'zini yozing. || uyga || Uyga.
+O: Hokim so'zi ot bo'lgan birikma qanday ataladi? || otli; otli birikma || Otli birikma.
+O: Hokim so'zi fe'l bo'lgan birikma qanday ataladi? || fe'lli; fe'lli birikma || Fe'lli birikma.
+O: "Mening kitobim" birikmasida qanday aloqa usuli bor? || moslashuv || Moslashuv.
+O: "Kitobni o'qidi" birikmasida qanday aloqa usuli bor? || boshqaruv || Boshqaruv.
+O: "Tez yugurdi" birikmasida qanday aloqa usuli bor? || bitishuv || Bitishuv.
+O: Tobe aloqaning nechta usuli bor? || 3; uch; uchta || Uchta.
+O: "Bola keldi" so'z birikmasimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "Ota va ona" qanday aloqa: teng yoki tobe? || teng || Teng.
+O: "Maktab hovlisi" birikmasining hokim so'zini yozing. || hovlisi; hovli || Hovlisi.
+O: "Qalam bilan yozdi" birikmasida aloqa usuli? || boshqaruv || Boshqaruv.
+O: "Besh kitob" birikmasida aloqa usuli? || bitishuv || Bitishuv.
+O: "Ukamning daftari" birikmasida aloqa usuli? || moslashuv || Moslashuv.
+O: "Kitob o'qish" birikmasi otli yoki fe'lli? || fe'lli || Fe'lli.
+O: "Beshta kitob" birikmasi otli yoki fe'lli? || otli || Otli.
+O: "Kecha kitobni tez o'qidi" gapida nechta so'z birikmasi bor? || 3; uch; uchta || Uchta.

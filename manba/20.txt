@@ -1,0 +1,82 @@
+@id 20
+@goal So'z turkumlarini — mustaqil (ot, sifat, son, olmosh, fe'l, ravish), yordamchi (ko'makchi, bog'lovchi, yuklama) va alohida guruh (undov, taqlid, modal so'zlar) — farqlash, har birining so'rog'i va vazifasini bilish.
+## 1. So'z turkumlari tasnifi
+So'zlar lug'aviy ma'nosi, grammatik belgilari va gapdagi vazifasiga ko'ra **so'z turkumlari**ga bo'linadi.
+**Mustaqil so'zlar** — lug'aviy ma'noga ega, so'roqqa javob beradi, gap bo'lagi bo'ladi: **ot, sifat, son, olmosh, fe'l, ravish**.
+**Yordamchi so'zlar** — mustaqil lug'aviy ma'nosi yo'q, gap bo'lagi bo'lmaydi: **ko'makchi, bog'lovchi, yuklama**.
+**Alohida guruh**: **undov, taqlid, modal so'zlar** — so'roqqa javob bermaydi, gap bo'lagi bo'lmaydi (taqlid otlashsa bo'lagi bo'ladi).
+## 2. Mustaqil so'zlar va so'roqlari
+**Ot** — predmet: **kim? nima? qayer?** (**o'quvchi, kitob, Samarqand**).
+**Sifat** — belgi: **qanday? qanaqa? qaysi?** (**yaxshi, qizil, aqlli**). **Son** — miqdor, tartib: **nechta? qancha? nechanchi?** (**besh, beshinchi**).
+**Olmosh** — boshqa turkum o'rnida qo'llanadi: **men, bu, kim, hamma, hech kim**. **Fe'l** — harakat-holat: **nima qildi? nima qilyapti?** (**yozdi, o'qiyapti**).
+**Ravish** — harakat belgisi: **qanday? qachon? qayerda? qancha?** (**tez, kecha, yuqorida, ko'p**).
+## 3. Yordamchi so'zlar
+**Ko'makchi** — so'zlarni bog'lab, munosabat bildiradi: **bilan, uchun, kabi, sari, orqali, haqida, tomon, sayin**: **do'stim bilan, vatan uchun**.
+**Bog'lovchi** — gap bo'laklari yoki gaplarni bog'laydi: **va, hamda, ammo, lekin, biroq, yoki, chunki, agar, go'yo, -u (-yu)**.
+**Yuklama** — so'z yoki gapga qo'shimcha ma'no (so'roq, kuchaytirish, ta'kid, inkor) beradi: **-mi, -chi, -a, -ya, faqat, hatto, axir, -gina, -oq (-yoq), -ku, -da**.
+## 4. Alohida guruh so'zlar
+**Undov** — his-hayajon, buyruq-xitobni bildiradi: **oh, voy, ura, ofarin, ey, beh-beh**.
+**Taqlid so'zlar** — tovush yoki holat-ko'rinishga taqlid: **taq-tuq, miyov, g'ing, yalt-yult, lip-lip**.
+**Modal so'zlar** — so'zlovchining fikrga munosabati: **albatta, ehtimol, shekilli, chamasi, darhaqiqat, afsuski, balki**. Gapda ko'pincha **kirish so'z** bo'lib, vergul bilan ajratiladi.
+## 5. Turkumlararo o'tish
+Bir so'z gapdagi vazifasiga ko'ra turli turkumda kelishi mumkin: **Oq** ko'ylak (sifat) — **Oqni** qoradan ajrat (ot). **Tez** yur (ravish) — **tez** poyezd (sifat).
+**Uchun**: ko'makchi (**sen uchun**) yoki bog'lovchi vazifasida (**kech qolgani uchun...** — sabab). **Bilan**: ko'makchi (**qalam bilan yozdi**) yoki bog'lovchi (**Ahmad bilan Vali** — teng bog'lovchi).
+## 6. Testlar uchun maslahat
+Avval **so'roq** bering: javob bersa — mustaqil, bermasa — yordamchi yoki alohida guruh.
+"Qaysi qatorda faqat ko'makchilar" kabi savollarda har bir so'zni tekshiring: **va, ammo** — bog'lovchi; **bilan, uchun** — ko'makchi; **faqat, hatto** — yuklama.
+E: "Tez yugurdi" gapida "tez" qaysi turkum? || Harakat belgisi — ravish. || ravish
+E: "Tez poyezd keldi" gapida "tez" qaysi turkum? || Predmet belgisi — sifat. || sifat
+E: "Sen uchun keldim" gapida "uchun" qaysi turkum? || Ko'makchi. || ko'makchi
+E: "Albatta, kelaman" gapida "albatta" qaysi turkum? || Modal so'z (kirish so'z). || modal so'z
+E: "Miyov" qanday so'z? || Tovushga taqlid — taqlid so'z. || taqlid
+E: "Hatto u ham keldi" gapida "hatto" qaysi turkum? || Kuchaytiruvchi yuklama. || yuklama
+M: Qaysi qatorda faqat mustaqil so'z turkumlari? || ot, sifat, son, fe'l || ot, ko'makchi, fe'l, undov || bog'lovchi, yuklama, ko'makchi || undov, taqlid, modal || Lug'aviy ma'noli.
+M: Qaysi qatorda faqat yordamchi so'zlar? || ko'makchi, bog'lovchi, yuklama || ot, sifat, son || undov, taqlid, modal || fe'l, ravish, olmosh || Gap bo'lagi bo'lmaydi.
+M: Predmetni bildiruvchi turkum? || ot || sifat || ravish || fe'l || Kim? nima?
+M: Predmet belgisini bildiruvchi turkum? || sifat || ravish || ot || son || Qanday? qaysi?
+M: Harakat belgisini bildiruvchi turkum? || ravish || sifat || ot || olmosh || Qanday? qachon? (fe'lga).
+M: Boshqa turkum o'rnida qo'llanadigan turkum? || olmosh || son || ravish || undov || Men, bu, kim.
+M: Qaysi so'z ko'makchi? || haqida || ammo || hatto || albatta || Ko'makchi.
+M: Qaysi so'z bog'lovchi? || lekin || bilan (qalam bilan) || uchun (sen uchun) || orqali || Zidlov bog'lovchisi.
+M: Qaysi so'z yuklama? || faqat || chunki || haqida || ehtimol || Ta'kid-chegaralov.
+M: Qaysi so'z undov? || ofarin || albatta || taq-tuq || chunki || His-hayajon.
+M: Qaysi so'z taqlid so'z? || yalt-yult || ehtimol || hatto || ura || Ko'rinishga taqlid.
+M: Qaysi so'z modal so'z? || shekilli || hamda || orqali || miyov || Munosabat bildiradi.
+M: Qaysi qatorda faqat ko'makchilar? || bilan, uchun, kabi, sari || va, ammo, lekin, yoki || faqat, hatto, -mi, -chi || oh, voy, ura, ey || Ko'makchilar.
+M: Qaysi qatorda faqat bog'lovchilar? || va, ammo, chunki, yoki || bilan, uchun, haqida, sari || albatta, ehtimol, balki || -mi, -chi, -gina, axir || Bog'lovchilar.
+M: Qaysi qatorda faqat yuklamalar? || -mi, -chi, faqat, hatto || va, lekin, yoki, ammo || oh, voy, ofarin, ey || bilan, kabi, sari, orqali || Yuklamalar.
+M: Modal so'zlar gapda ko'pincha qanday vazifada keladi? || kirish so'z || ega || kesim || to'ldiruvchi || Vergul bilan ajratiladi.
+M: "Kecha keldi" gapida "kecha" qaysi turkum? || ravish || ot || sifat || olmosh || Qachon? — payt ravishi.
+M: "Beshinchi" so'zi qaysi turkum? || son || sifat || ot || ravish || Tartib son.
+M: "Hamma keldi" gapida "hamma" qaysi turkum? || olmosh || son || ot || ravish || Belgilash olmoshi.
+M: "Oqni qoradan ajrat" gapida "oq" qaysi turkumda qo'llangan? || ot || sifat || ravish || fe'l || Otlashgan.
+M: Qaysi gapda "bilan" bog'lovchi vazifasida? || Ahmad bilan Vali keldi || Qalam bilan yozdi || Do'sti bilan gaplashdi || Mehr bilan qaradi || Teng bog'laydi.
+M: Qaysi gapda "uchun" ko'makchi? || Sen uchun keldim || Kech qolgani uchun kirmadi || Charchagani uchun uxladi || Ishlagani uchun maqtashdi || Atash.
+M: So'roqqa javob bermaydigan, gap bo'lagi bo'lmaydigan turkum? || bog'lovchi || ot || fe'l || son || Yordamchi.
+M: "Ura!" qaysi turkum? || undov || taqlid || modal || yuklama || Xitob.
+M: Qaysi so'z fe'l? || o'qiyapti || o'qish || o'quvchi || o'qishli || Nima qilyapti?
+M: Qaysi so'z ravish? || yuqorida || yuqori || yuqoriga || yuqorilik || Qayerda? — o'rin ravishi.
+M: "Afsuski, u kelmadi" gapida "afsuski" qaysi turkum? || modal so'z || undov || ravish || bog'lovchi || Afsus munosabati.
+M: Qaysi so'z ot? || Samarqand || samarali || samimiy || sekin || Atoqli ot.
+M: Alohida guruh so'zlari qaysilar? || undov, taqlid, modal || ko'makchi, bog'lovchi, yuklama || ot, sifat, son || fe'l, ravish, olmosh || Uchtasi.
+M: "Mushuk miyov dedi" gapidagi "miyov" qaysi turkum? || taqlid so'z || undov || ot || fe'l || Tovushga taqlid.
+O: Lug'aviy ma'noga ega, so'roqqa javob beruvchi so'zlar qanday ataladi? || mustaqil; mustaqil so'zlar || Mustaqil so'zlar.
+O: Ko'makchi, bog'lovchi, yuklama qanday so'zlar guruhi? || yordamchi; yordamchi so'zlar || Yordamchi so'zlar.
+O: Predmetni bildirib, kim? nima? so'roqlariga javob beruvchi turkum? || ot || Ot.
+O: Predmet belgisini bildiruvchi turkum? || sifat || Sifat.
+O: Harakat belgisini bildiruvchi turkum? || ravish || Ravish.
+O: Harakat-holatni bildiruvchi turkum? || fe'l || Fe'l.
+O: Boshqa turkumlar o'rnida qo'llanadigan turkum? || olmosh || Olmosh.
+O: Miqdor va tartibni bildiruvchi turkum? || son || Son.
+O: "Sen uchun keldim" gapida "uchun" qaysi turkum? || ko'makchi || Ko'makchi.
+O: "Lekin" so'zi qaysi turkum? || bog'lovchi || Bog'lovchi.
+O: "Hatto" so'zi qaysi turkum? || yuklama || Yuklama.
+O: "Ofarin" so'zi qaysi turkum? || undov || Undov.
+O: "Taq-tuq" qanday so'z? || taqlid; taqlid so'z || Taqlid so'z.
+O: "Albatta" qanday so'z? || modal; modal so'z || Modal so'z.
+O: Modal so'zlar gapda ko'pincha qanday vazifada keladi? || kirish so'z; kirish || Kirish so'z.
+O: "Tez yugurdi" gapida "tez" qaysi turkum? || ravish || Ravish.
+O: "Tez poyezd" birikmasida "tez" qaysi turkum? || sifat || Sifat.
+O: "Hamma" so'zi qaysi turkum? || olmosh || Olmosh.
+O: "Kecha keldi" gapida "kecha" qaysi turkum? || ravish || Ravish.
+O: Undov, taqlid va modal so'zlar qanday guruh hisoblanadi? || alohida guruh; alohida || Alohida guruh.

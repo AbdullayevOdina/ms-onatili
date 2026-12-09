@@ -1,0 +1,78 @@
+@id 2-01
+@goal O'zbek alifbosidagi harflar soni va tartibi, unli va undosh harflar, bosh va kichik harflar, harf va tovush farqi hamda yangi alifbodagi harflar bilan tanishish.
+## 1. Alifbo nima?
+**Alifbo** — harflarning ma'lum tartibda joylashgan tizimi. Alifbo so'zi arabcha **alif** va **bo** harflari nomidan olingan.
+**Harf** — tovushning yozuvdagi belgisi. **Tovush** — biz eshitadigan va talaffuz qiladigan birlik. Harfni ko'ramiz va yozamiz, tovushni eshitamiz va aytamiz.
+## 2. Unli va undosh harflar
+O'zbek tilida **6 ta unli**: **a, o, o', e, i, u**. Unlilar ovozdan iborat, bo'g'in hosil qiladi.
+Qolgan harflar **undosh**: **b, d, f, g, h, j, k, l, m, n, p, q, r, s, t, v, x, y, z, g'** va **sh, ch, ng**.
+So'zda nechta unli bo'lsa, shuncha **bo'g'in** bo'ladi: **ki-tob** (2), **mak-tab-lar** (3).
+## 3. Yangi alifbo harflari
+Yangi tahrirdagi alifboda ba'zi tovushlar **bitta harf** bilan yoziladi: **[[o']]** o'rniga **Ö ö**, **[[g']]** o'rniga **Ğ ğ**, **[[sh]]** o'rniga **Ş ş**, **[[ch]]** o'rniga **Ç ç**.
+Masalan: [[o'quvchi]] → **o'quvchi**, [[shahar]] → **shahar**, [[choy]] → **choy**. **ng** birikmasi va **tutuq belgisi** (ma'no, she'r) saqlanadi.
+Platformamizdagi barcha matnlar yangi alifboda ko'rsatiladi; javob yozganda eski yozuv ham qabul qilinadi.
+## 4. Bosh va kichik harflar
+Har bir harfning **bosh (katta)** va **kichik** shakli bor: **A a, B b, Ö ö**.
+Bosh harf bilan yoziladi: **gap boshi**, **kishi ismlari** (Aziz, Lola), **joy nomlari** (Toshkent, Chirchiq), **hayvon laqablari** (Olapar).
+## 5. Alifbo tartibi va uning foydasi
+Lug'atlarda, ro'yxatlarda so'zlar **alifbo tartibida** joylashadi. Shuning uchun alifbo tartibini bilish so'zni tez topishga yordam beradi.
+Alifbo tartibida joylashtirishda birinchi harfga, u bir xil bo'lsa ikkinchi harfga qaraladi: **olma, olov, orzu**.
+## 6. Tutuq belgisi
+**Tutuq belgisi** (ʼ) unlidan keyin tovushni cho'zish yoki ajratib aytish uchun yoziladi: **ma'no, she'r, ta'lim, mas'ul**.
+Tutuq belgisi tushib qolsa, so'z ma'nosi o'zgarishi mumkin: **sher** (hayvon) — **she'r** (nazm).
+E: "Kitob" so'zida nechta bo'g'in bor? || Ikki unli (i, o) — ikki bo'g'in: ki-tob. || 2
+E: O'zbek tilida nechta unli bor? || a, o, o', e, i, u. || 6
+E: [[Shahar]] so'zining birinchi tovushi yangi alifboda qaysi harf? || Ş. || Ş
+E: "Sher" va "she'r" farqi nimada? || Tutuq belgisi ma'noni o'zgartiradi. || tutuq belgisi
+E: "Olov, olma, orzu" ni alifbo tartibida yozing. || Ikkinchi harfga qaraymiz: l, l, r; uchinchi: m, o. || olma, olov, orzu
+E: Qaysi so'z bosh harf bilan yoziladi: shahar yoki Toshkent? || Joy nomi — Toshkent. || Toshkent
+M: Harflarning ma'lum tartibda joylashgan tizimi nima? || alifbo || lug'at || bo'g'in || so'z || Alifbo.
+M: Tovushning yozuvdagi belgisi nima? || harf || bo'g'in || so'z || gap || Harf.
+M: O'zbek tilida nechta unli bor? || 6 || 5 || 7 || 8 || a, o, o', e, i, u.
+M: Qaysi harf unli? || u || b || k || sh || Unli.
+M: Qaysi harf undosh? || r || a || e || o' || Undosh.
+M: Qaysi qatorda faqat unlilar berilgan? || a, e, i, u || a, b, c, d || o, p, q, r || k, l, m, n || Unlilar.
+M: "Maktablar" so'zida nechta bo'g'in bor? || 3 || 2 || 4 || 5 || Mak-tab-lar.
+M: "Daftar" so'zida nechta bo'g'in bor? || 2 || 1 || 3 || 4 || Daf-tar.
+M: Yangi alifboda [[o']] o'rniga qaysi harf yoziladi? || Ö || Ğ || Ç || Ş || Ö.
+M: Yangi alifboda [[g']] o'rniga qaysi harf yoziladi? || Ğ || Ö || Ş || Ç || Ğ.
+M: Yangi alifboda [[sh]] o'rniga qaysi harf yoziladi? || Ş || Ç || Ğ || Ö || Ş.
+M: Yangi alifboda [[ch]] o'rniga qaysi harf yoziladi? || Ç || Ş || Ğ || Ö || Ç.
+M: Yangi alifboda qaysi birikma saqlanadi? || ng || [[sh]] || [[ch]] || [[g']] || ng.
+M: Qaysi so'z bosh harf bilan yoziladi? || Samarqand || daryo || kitob || shahar || Joy nomi.
+M: Qaysi so'z bosh harf bilan yoziladi? || Olapar || it || mushuk || qushcha || Hayvon laqabi.
+M: Gap qaysi harf bilan boshlanadi? || bosh harf || kichik harf || unli harf || undosh harf || Bosh harf.
+M: Qaysi so'zda tutuq belgisi bor? || ma'no || mano || manno || mana || Ma'no.
+M: "Sher" va "she'r" so'zlarini nima farqlaydi? || tutuq belgisi || bosh harf || bo'g'in soni || unli soni || Tutuq.
+M: Lug'atda so'zlar qanday tartibda joylashadi? || alifbo tartibida || uzunligiga qarab || ma'nosiga qarab || tasodifan || Alifbo tartibi.
+M: Qaysi qator alifbo tartibida? || anor, bodom, olma || olma, anor, bodom || bodom, anor, olma || olma, bodom, anor || a, b, o.
+M: Qaysi qator alifbo tartibida? || olma, olov, orzu || olov, olma, orzu || orzu, olma, olov || olma, orzu, olov || Ikkinchi, uchinchi harfga qarang.
+M: Harfni biz nima qilamiz? || ko'ramiz va yozamiz || eshitamiz || faqat aytamiz || hidlaymiz || Tovush esa eshitiladi.
+M: Tovushni biz nima qilamiz? || eshitamiz va aytamiz || faqat yozamiz || faqat ko'ramiz || o'chiramiz || Tovush.
+M: So'zda bo'g'inlar soni nimaga teng? || unlilar soniga || undoshlar soniga || harflar soniga || so'zlar soniga || Unli bo'g'in hosil qiladi.
+M: "Alifbo" so'zi qaysi harflar nomidan olingan? || alif va bo || a va b || alfa va beta || o va u || Arabcha.
+M: Qaysi so'zda 3 ta bo'g'in bor? || o'quvchi || non || kitob || gul || O'-quv-chi.
+M: Qaysi so'zda 1 ta bo'g'in bor? || non || olma || bola || daraxt || Bir unli.
+M: Qaysi so'z to'g'ri yozilgan? || ta'lim || talim || ta'liym || tallim || Tutuq bilan.
+M: Kishi ismi qanday yoziladi? || bosh harf bilan || kichik harf bilan || qo'shtirnoqda || chiziqcha bilan || Aziz.
+M: Qaysi harf unli emas? || q || o' || i || e || Undosh.
+O: Harflarning tartibli tizimi nima deyiladi? || alifbo || Alifbo.
+O: O'zbek tilida nechta unli bor? || 6; olti; oltita || Oltita.
+O: Unlilarni yozing (vergul bilan). || a, o, o', e, i, u; a o o' e i u || a, o, o', e, i, u.
+O: "Kitob" so'zida nechta bo'g'in bor? || 2; ikki; ikkita || Ikkita.
+O: "Maktablar" so'zida nechta bo'g'in bor? || 3; uch; uchta || Uchta.
+O: "O'quvchi" so'zini bo'g'inga ajrating (chiziqcha bilan). || o'-quv-chi || O'-quv-chi.
+O: Yangi alifboda [[o']] o'rniga qaysi harf yoziladi? || ö || Ö.
+O: Yangi alifboda [[g']] o'rniga qaysi harf yoziladi? || ğ || Ğ.
+O: Yangi alifboda [[sh]] o'rniga qaysi harf yoziladi? || ş || Ş.
+O: Yangi alifboda [[ch]] o'rniga qaysi harf yoziladi? || ç || Ç.
+O: Gap qanday harf bilan boshlanadi: bosh yoki kichik? || bosh || Bosh.
+O: "Ma'no" so'zidagi ' belgisi nima deyiladi? || tutuq belgisi; tutuq || Tutuq belgisi.
+O: "Olov, olma, orzu" so'zlarini alifbo tartibida yozing (vergul bilan). || olma, olov, orzu || Olma, olov, orzu.
+O: Tovushning yozuvdagi belgisi nima? || harf || Harf.
+O: "Non" so'zida nechta bo'g'in bor? || 1; bir; bitta || Bitta.
+O: Bo'g'in hosil qiluvchi tovushlar qanday ataladi? || unli; unlilar || Unlilar.
+O: Lug'atda so'zlar qanday tartibda joylashadi? || alifbo; alifbo tartibida || Alifbo tartibida.
+O: Yangi alifboda saqlanadigan harf birikmasini yozing. || ng || ng.
+O: "Sher" so'ziga tutuq belgisi qo'shilsa qanday so'z hosil bo'ladi? || she'r || She'r.
+O: "Toshkent" so'zi nima uchun bosh harf bilan yoziladi? || joy nomi; atoqli ot; shahar nomi || Joy nomi.

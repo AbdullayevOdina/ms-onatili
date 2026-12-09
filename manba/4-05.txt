@@ -1,0 +1,72 @@
+@id 4-05
+@goal “Kecha va kunduz”ning 2-qismi (X–XX boblar, 111–265 bet): Miryoqubning shahardagi sarguzashtlari va Maryam, mingboshi xonadonidagi kundoshlik, Poshshaxonning kuchala bilan qilgan jinoyati, Zebining sudi, Razzoq so'fining isyoni va asar g'oyasini o'rganish.
+@fakt Romandagi sud sahnasida hukmnomani tilmoch “to'rt og'izgina” qilib tarjima qiladi — mustamlaka sudida xalq tilini bilmaydigan hakamlar oddiy o'zbek qizining taqdirini hal qiladi.
+## 1. Miryoqub va Maryam (X–XII boblar)
+Mingboshi Zebining tutqanog'ini “**qizning nozi**” deb o'ylaydi, ammo **besh kun** har oqshom “kelinchakning tutqalog'i tutib qoldi” degan xabar chiqadi. Mahkama ishlari va hatto **muhr** **Hakimjon** qo'liga o'tadi.
+**Miryoqub** shaharda mingboshining ishlari bilan yuradi: **noyib to'ra** xonadoni, **xonim** bilan ichkilikli bazm, tergov va **sud**. Pul uni ko'p balolardan qutqaradi. U **Poshshaxon** bilan ham **nomashru** aloqada: “Bu foniy dunyoda **mashru yo'l** bilan bitadigan biror narsa bormi o'zi?” deydi.
+Miryoqub **rus ayoli Maryam (Mariya)**ga oshiq bo'ladi va u bilan **poyezd**da, **birinchi klass** vagonda yo'lga chiqadi. Maryamning **kundaligi** beriladi: u **Jakob** degan kishini sinab, uning **chekini** yirtib tashlaydi. Yo'lda Miryoqub **jadid domla** so'zlaridan ta'sirlanadi: “**Odamlarning ko'zini ochsam**”, deydi; Maryam masalasini **Moskvada** hal qilmoqchi bo'ladi.
+## 2. Mingboshi xonadoni (XIII–XVII boblar)
+**Sultonxon** — kichik xotin — kundosh kelishidan g'azablanib, onasiga “**Men chiqaman mingboshidan!**” deydi; keyin mirza **Hakimjon** bilan yashirin aloqaga kiradi. Poshshaxon esa yillar davomida “badbashara kuyov”ning yuzini to'yib ko'rmagan.
+Mingboshi shahardan “**dastur**” olib qaytadi va o'z yigitlariga yana **yetti yigit** — **mirshab** qo'shadi: **aminlar ikkitadan**, **ellikboshilar bittadan** odam beradi. U **Qumariq** qishlog'iga borib domla-imomni yo'qlatadi. Muallif fikri: “**Xotinni quldan battar xo'rlovchi muhitda xotin chor-nochor hiylaning ustozi bo'ladi.**”
+Mingboshining fe'li o'nglanib, **Zebi** uyiga kiradi, **dutor** chertib ko'radi. Qishning qorli kechasida mingboshi **aroq** ichadi. Poshshaxon mingboshining merosidan umidvor, ammo **Miryoqub o'ris xotin bilan ketib qolganini** eshitib alamga to'ladi.
+## 3. Jinoyat va sud (XVIII–XIX boblar)
+**Noyib to'ra** mingboshiga: “**Akbarali**, endi seni **himoya qilolmayman**”, deydi — ikki boy **advokat**ga ariza yozdirib, **hokim to'ra**ga bergan. O'sha kechasi **Poshshaxon** Zebini yo'qotish uchun tayyorlagan **kuchala** zahridan **mingboshi o'ladi**. Muallif: Poshshaxon — “**o'q otib mo'ljalga tegizolmagan**” ayol.
+Kundoshlik jinoyati **harbiy sud**da ko'riladi. Zebi “**Shuncha nomahramning oldida yuzimni ochamanmi?**” deb yuzini ochishdan bosh tortadi. **Tilmoch** hukmni qisqa tarjima qiladi: “**Zebinisa** Razzoq so'fi qizi... **yetti yil Sibir** qilindingiz.” Tilmochning o'zi: “**Bezobrazie!**” (“sharmandalik!”) deydi.
+## 4. Razzoq so'fining isyoni va g'oya (XX bob)
+Qizining baxti kuyganini ko'rgan **Razzoq so'fi** bozorda o'ziga-o'zi gapirib yuradi: “**Men olaman ham, beraman ham, u kishi faqat olishni biladilar!**” Ertasi muridlar **eshonni xonaqoda o'lik** holda topishadi — soqoli yulingan, tomog'ida barmoq izlari; **so'fidan darak yo'q**. **Qurvonbibi** esa **jinni** bo'lib qoladi.
+G'oya: **mustamlaka zulmi**, **chirigan tartiblar**, **mutaassiblik**, **ko'pxotinlik** va **ayolning huquqsizligi** — “**kecha**” (zulmat); undan “**kunduz**” — **uyg'onish va ma'rifat**ga chiqish orzusi.
+E: Zebining tutqanog'ini mingboshi nima deb o'ylaydi? || “Qizning nozi” deb. || Qizning nozi
+E: Miryoqub kim bilan poyezdda ketadi? || Rus ayoli Maryam (Mariya) bilan. || Maryam
+E: Mingboshi nimadan o'ladi? || Poshshaxon tayyorlagan kuchala zahridan. || Kuchaladan
+E: Zebiga qanday hukm chiqariladi? || Yetti yil Sibirga surgun. || 7 yil Sibir
+E: Romanning oxirida eshon bilan nima bo'ladi? || Xonaqoda o'ldirilgan holda topiladi. || O'ldiriladi
+M: Mingboshi Zebining tutqanog'ini dastlab nima deb biladi? || qizning nozi || og'ir kasallik || jodu || eshon duosi || “Qizning nozi” deb, tez o'tadi deb o'ylaydi.
+M: Tutqanoq necha kun ketma-ket davom etadi? || besh || ikki || o'n || qirq || “Besh kungacha har oqshom bir xilda sovuq xabar chiqib turdi.”
+M: Mingboshining muhri kimning qo'liga o'tadi? || Hakimjonning || Miryoqubning || Poshshaxonning || Zebining || To'yga ikki kun qolganda muhr Hakimjon kissasiga tushgan.
+M: Miryoqub Poshshaxon bilan qanday aloqada? || nomashru (yashirin) aloqada || qarindosh || dushman || hech tanimaydi || U Poshshaxonga “nomashru er” bo'lib qolgan.
+M: Miryoqub qaysi ayolga oshiq bo'ladi? || rus ayoli Maryamga || Zebiga || Sultonxonga || Enaxonga || Maryam (Mariya).
+M: Miryoqub Maryam bilan nimada sayohat qiladi? || poyezdning birinchi klass vagonida || aravada || otda || kemada || Birinchi klass vagonida.
+M: Maryam kundaligida kimni sinaydi? || Jakobni || Miryoqubni || Zunnunni || Hakimjonni || Jakobni sinab, chekini yirtadi.
+M: Miryoqub kimning so'zlaridan ta'sirlanib “odamlarning ko'zini ochsam” deydi? || jadid domlaning || eshonning || mingboshining || noyib to'raning || Jadidning so'zlari uni qo'zg'atadi.
+M: Miryoqub Maryam masalasini qayerda hal qilmoqchi? || Moskvada || Toshkentda || Qrimda || Buxoroda || “Maryam masalasini Moskvada hal qilishga to'g'ri keladi.”
+M: “Men chiqaman mingboshidan!” degan kim? || Sultonxon || Poshshaxon || Xadichaxon || Zebi || Kundosh kelishini eshitgan Sultonxon.
+M: Sultonxon kim bilan yashirin aloqaga kiradi? || Hakimjon bilan || Miryoqub bilan || O'lmasjon bilan || Xolmat bilan || Mirza Hakimjon bilan.
+M: Mingboshi shahardan qaytgach nechta yangi yigit — mirshab oladi? || yetti || uch || o'n || yigirma || “Mening uch yigitimga yana yetti yigit qo'shildi.”
+M: Mirshablar qanday taqsimlanadi? || aminlar ikkitadan, ellikboshilar bittadan beradi || hammasini shahar beradi || ixtiyoriy keladi || eshon tanlaydi || Aminlar ikkitadan, ellikboshilar bittadan.
+M: Mingboshi qaysi qishloqqa borib domla-imomni yo'qlatadi? || Qumariq || Marg'ilon || Chimyon || Shohimardon || Qumariq qishlog'iga.
+M: Muallif fikricha, xo'rlangan muhitda xotin nimaning ustozi bo'ladi? || hiylaning || ilmning || san'atning || savdoning || “Xotin chor-nochor hiylaning ustozi bo'ladi.”
+M: Mingboshi Zebi uyida qaysi cholg'uni chertib ko'radi? || dutorni || doirani || tanburni || nayni || Dutor chiqmaydi: “Shop-shalopga o'rgangan qo'l dutorga yararmidi?”
+M: Poshshaxon Miryoqub haqida nima eshitadi? || o'ris xotin bilan ketib qolganini || uylanganini || qamalganini || o'lganini || “Bir o'ris xotin bilan allaqayoqqa ketgan emish.”
+M: Noyib to'ra mingboshiga nima deydi? || endi seni himoya qilolmayman || seni mukofotlayman || hokim qilaman || shaharga ko'chir || Ikki boy advokat orqali ariza bergan.
+M: Mingboshiga qarshi ariza kimga beriladi? || hokim to'raga || eshonga || Miryoqubga || qoziga || Arizani to'ppa-to'g'ri hokim to'raga tutishadi.
+M: Mingboshi nimadan o'ladi? || kuchala zahridan || jangda || yiqilib || kasallikdan || Poshshaxon tayyorlagan kuchala.
+M: Kuchalani kim tayyorlagan? || Poshshaxon || Zebi || Sultonxon || Xadichaxon || Poshshaxon Zebini yo'qotmoqchi bo'lgan.
+M: Muallif Poshshaxonni qanday ta'riflaydi? || o'q otib mo'ljalga tegizolmagan ayol || mehribon kundosh || aybsiz qurbon || dono ayol || Uning maqsadi Zebi edi, o'q mingboshiga tegdi.
+M: Ish qanday sudda ko'riladi? || harbiy sudda || qozixonada || eshon huzurida || bo'lis mahkamasida || Harbiy sudning hukmi.
+M: Sudda Zebi nimadan bosh tortadi? || nomahramlar oldida yuzini ochishdan || gapirishdan || qasam ichishdan || tilmochdan || “Shuncha nomahramning oldida yuzimni ochamanmi?”
+M: Hukmni kim Zebiga tushuntiradi? || tilmoch || sud raisi || Hakimjon || Razzoq so'fi || Tilmoch “to'rt og'izgina” qilib eshittiradi.
+M: Zebiga chiqarilgan hukm qanday? || yetti yil Sibirga surgun || o'lim jazosi || oqlanish || bir yil qamoq || “Yetti yil Sibir qilindingiz.”
+M: “Men olaman ham, beraman ham, u kishi faqat olishni biladilar!” degan kim? || Razzoq so'fi || Miryoqub || mingboshi || Hakimjon || Bozorda o'ziga-o'zi gapirgan so'fi.
+M: Romanning oxirida eshon qanday topiladi? || xonaqoda o'ldirilgan holda || qochib ketgan || kasal yotgan || masjidda va'z aytayotgan || Soqollari yulingan, tomog'ida barmoq izlari bor.
+M: Qurvonbibining taqdiri nima bo'ladi? || jinni bo'lib qoladi || Sibirga ketadi || o'ladi || boy bo'ladi || “Qurvonbibi jinni bo'lib...”
+M: Roman nomidagi “kecha” ramzi nimani bildiradi? || zulm va jaholat davrini || tunni || dam olishni || bayramni || Kecha — zulmat, kunduz — uyg'onish.
+O: Mingboshi tutqanoqni nima deb o'ylaydi? (ikki so'z) || qizning nozi; noz || “Qizning nozi”.
+O: Muhr kimning qo'liga o'tadi? || Hakimjon || Hakimjon.
+O: Miryoqub oshiq bo'lgan rus ayolining ismi. || Maryam; Mariya || Maryam (Mariya).
+O: Maryam kundaligida sinagan erkak kim? || Jakob || Jakob.
+O: Miryoqub Maryam masalasini qaysi shaharda hal qilmoqchi? || Moskva || Moskva.
+O: Mingboshidan ajralmoqchi bo'lgan kichik xotin kim? || Sultonxon || Sultonxon.
+O: Mingboshi nechta yangi mirshab oladi? (raqamda) || 7; yetti || 7.
+O: Mingboshi borgan qishloq nomi. || Qumariq || Qumariq.
+O: Mingboshi Zebi uyida qaysi cholg'uni chertadi? || dutor || Dutor.
+O: Mingboshini himoya qilolmasligini aytgan amaldor kim? (ikki so'z) || noyib to'ra; noyib || Noyib to'ra.
+O: Mingboshining o'limiga sabab bo'lgan zahar. || kuchala || Kuchala.
+O: Zaharni tayyorlagan kundosh kim? || Poshshaxon || Poshshaxon.
+O: Zebi qanday sudda hukm qilinadi? (ikki so'z) || harbiy sud; harbiy || Harbiy sud.
+O: Hukmni Zebiga kim tarjima qiladi? || tilmoch || Tilmoch.
+O: Zebi necha yil surgunga hukm qilinadi? (raqamda) || 7; yetti || 7.
+O: Zebi qayerga surgun qilinadi? || Sibir; Sibirga || Sibir.
+O: Zebining to'liq ismi hukmnomada qanday? || Zebinisa || Zebinisa.
+O: Xonaqoda o'lik topilgan kim? || eshon || Eshon.
+O: Romanning oxirida jinni bo'lib qolgan ona kim? || Qurvonbibi || Qurvonbibi.
+O: Roman nomidagi zulmatni anglatuvchi so'z. || kecha || “Kecha”.

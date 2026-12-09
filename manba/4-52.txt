@@ -1,0 +1,72 @@
+@id 4-52
+@goal Frans Kafkaning “Evrilish” hikoyasi: Gregor Zamzaning hasharotga aylanishi, oila munosabatlarining o'zgarishi, begonalashuv va absurd g'oyasi, ramziy-modernistik uslubni o'rganish.
+@fakt Kafka noshirga kitob muqovasida **hasharotni hech qachon chizmaslikni** so'rab xat yozgan.
+## 1. Asar haqida
+**“Evrilish”** (nemischa “Die Verwandlung”, ruschada “Prevrashcheniye”) — avstriyalik (Praga) yozuvchi **Frans Kafka**ning (1883–1924) eng mashhur **hikoyasi** (qissasi), **1915-yil**da nashr etilgan. O'zbekchaga **ruschadan M. Solih** tarjima qilgan.
+Asar **uch qism**dan iborat. U **modernizm** va **absurd** adabiyotining durdonasi: **aql bovar qilmas** hodisa **oddiy, xotirjam, maishiy** tilda hikoya qilinadi.
+Mashhur birinchi jumla: “**Bir kuni ertalab behalovat uyqudan uyg'ongan Gregor Zamza o'zining bahaybat hasharotga aylanib qolganini ko'rdi.**”
+## 2. Gregor va oila
+**Gregor Zamza** — **kommivoyajer** (savdo agenti, gazmol namunalari bilan yuradi). U **otasining qarzi**ni uzish uchun yoqtirmagan ishida ishlab, **butun oilani boqadi**: **otasi**, **onasi** (nafas qisishi bor), **singlisi Greta** (o'n yetti yoshli, **skripka** chaladi; Gregor uni **konservatoriya**ga yubormoqchi edi).
+Evrilgan kuni Gregorni o'ylaydigan birinchi narsa — **poyezddan kechikib qolgani** va **ishdan haydalish**. Idoradan **boshqaruvchi** keladi; Gregor eshikni ochganda uni ko'rib dahshatga tushib **qochadi**. Otasi Gregorni **tayoq** bilan xonaga **haydaydi**.
+## 3. Oilaning o'zgarishi
+Avval **Greta** akasiga **ovqat** olib kiradi, xonani yig'ishtiradi; Gregor endi **chirigan, eski ovqat**ni yoqtiradi, **devor va shiftda o'rmalaydi**. Ona va Greta xonadagi **mebelni olib chiqmoqchi** bo'lganda Gregor devordagi **portret**ni (mo'yna kiygan xonim) **quchoqlab** himoya qiladi.
+Otasi qaytadan **ishga kiradi**, **formali kiyim**da yuradi; u Gregorga **olma** otadi — bir olma uning **yelkasiga botib** qoladi va **chiriydi**. Oila **xizmatkor kampir**ni yollaydi, uyga uch nafar **ijarachi** kiradi.
+Bir oqshom Greta ijarachilarga **skripka** chaladi; musiqadan sehrlangan Gregor xonadan **chiqib** keladi. Ijarachilar janjal ko'tarib, **ijara haqini to'lamay** ketishga tahdid qiladi. Greta: “**Bundan qutulishimiz kerak... bu Gregor emas!**” deydi.
+## 4. Yakun va g'oya
+O'sha kechasi Gregor oilasini **mehr va muhabbat** bilan eslab, **tong oldidan jon beradi**. Xizmatkor kampir “**o'ldi**” deb xabar beradi va murdani **o'zi tashlab** yuboradi. Oila **yengil nafas** oladi: ular ishdan ruxsat olib, **tramvayda shahar tashqarisiga** sayrga chiqadi; ota-ona qizlari **Greta** chiroyli **qiz** bo'lib yetilganini, unga **munosib er** topish vaqti kelganini anglaydi.
+G'oya: inson jamiyatda va hatto **oilada** faqat **foydali** bo'lgani uchun qadrlanadi; foydasi tugagach u **begonalashadi**; **yolg'izlik**, **tushunilmaslik**, inson qadrining **yo'qolishi**. Hasharotga aylanish — insonning **ichki holati**, **yolg'izlik** va **ezilganlik** ramzi.
+E: Asar muallifi? || Frans Kafka. || Kafka
+E: Bosh qahramon? || Gregor Zamza. || Gregor Zamza
+E: Gregor nimaga aylanadi? || Bahaybat hasharotga. || hasharot
+E: Singlisi? || Greta. || Greta
+E: Gregorning kasbi? || Kommivoyajer. || kommivoyajer
+M: “Evrilish” asarining muallifi kim? || Frans Kafka || Tomas Mann || Gyote || Alber Kamyu || Praga yozuvchisi.
+M: Asar qachon nashr etilgan? || 1915-yilda || 1815-yilda || 1945-yilda || 1905-yilda || 1915.
+M: Asar qaysi adabiy yo'nalishga mansub? || Modernizm (absurd) || Klassitsizm || Romantizm || Sentimentalizm || Aql bovar qilmas voqea oddiy tilda.
+M: Asarni o'zbekchaga kim tarjima qilgan? || M. Solih || Asil Rashidov || Abdulla Qahhor || Gulnoz Mo'minova || Ruschadan M. Solih tarjimasi.
+M: Asar nechta qismdan iborat? || Uchta || Beshta || Ikkita || O'nta || Uch qism.
+M: Bosh qahramon kim? || Gregor Zamza || Jozef K. || Gregor Pechorin || Grushnitskiy || Gregor Zamza.
+M: Gregor bir kuni ertalab nimaga aylanib qoladi? || Bahaybat hasharotga || Qushga || Toshga || Baliqqa || Birinchi jumlada aytiladi.
+M: Gregorning kasbi? || Kommivoyajer (savdo agenti) || Shifokor || O'qituvchi || Muhandis || Gazmol namunalari bilan yuradi.
+M: Gregor nega yoqtirmagan ishida ishlaydi? || Otasining qarzini uzish va oilani boqish uchun || Boylik uchun || Sayohat uchun || Majburan || Butun oila unga suyangan.
+M: Evrilgan kuni Gregor birinchi navbatda nimani o'ylaydi? || Poyezddan kechikkanini, ishini || O'z tanasini || Shifokorni || Qochishni || Ishdan haydalish xavotiri.
+M: Gregorning singlisi ismi? || Greta || Gretel || Meri || Vera || Greta.
+M: Greta qaysi cholg'uni chaladi? || Skripka || Pianino || Gitara || Nay || Gregor uni konservatoriyaga yubormoqchi edi.
+M: Gregor singlisini qayerga o'qishga yubormoqchi edi? || Konservatoriyaga || Universitetga || Gimnaziyaga || Chet elga || Skripka o'qishi.
+M: Idoradan kim keladi? || Boshqaruvchi || Doktor || Politsiya || Ijarachi || Gregor kechikkani uchun.
+M: Gregorni ko'rgan boshqaruvchi nima qiladi? || Dahshatga tushib qochadi || Kuladi || Yordam beradi || Suratga oladi || Zinadan qochadi.
+M: Avvaliga Gregorga kim ovqat olib kiradi? || Greta || Onasi || Otasi || Ijarachilar || Singlisi.
+M: Gregor endi qanday ovqatni yoqtiradi? || Chirigan, eski ovqatni || Yangi sutni || Shirinlikni || Hech narsa yemaydi || Hasharotga xos ta'm.
+M: Gregor xonadagi qaysi narsani himoya qilib quchoqlaydi? || Devordagi portretni || Stolni || Divanni || Deraza pardasini || Mo'yna kiygan xonim surati.
+M: Otasi Gregorga nima otadi? || Olma || Tosh || Kitob || Pichoq || Olma yelkasiga botib qoladi.
+M: Gregorning yelkasiga botgan olma bilan nima bo'ladi? || Chiriydi, Gregorni zaiflashtiradi || Tushib ketadi || Greta olib tashlaydi || Gul ochadi || Hech kim olib tashlamaydi.
+M: Pul topish uchun oila uyga kimlarni kiritadi? || Uch ijarachini || Qarindoshlarni || Talabalarni || Shifokorni || Ijarachilar.
+M: Oila kimni xizmatga yollaydi? || Xizmatkor kampirni || Oshpazni || Bog'bonni || Haydovchini || Kampir Gregordan qo'rqmaydi.
+M: Gregor nima sababdan xonadan chiqib keladi? || Gretaning skripka chalishidan sehrlanib || Och qolib || Qochish uchun || Otasini chaqirib || Musiqaga intilish.
+M: Ijarachilar Gregorni ko'rib nima qiladi? || Ijara haqini to'lamay ketishga tahdid qiladi || Qochib ketadi || Politsiya chaqiradi || Suratga oladi || Janjal ko'taradi.
+M: Greta oxirida nima deydi? || “Bundan qutulishimiz kerak, bu Gregor emas” || “Uni davolaymiz” || “Men uni sevaman” || “Shifokor chaqiring” || Singlining sovuq hukmi.
+M: Gregor qanday vafot etadi? || Tong oldidan, oilasini mehr bilan eslab || Otasi o'ldiradi || Derazadan yiqiladi || Ijarachilar o'ldiradi || Yolg'iz jon beradi.
+M: Gregor o'limidan keyin oila nima qiladi? || Yengil nafas olib, tramvayda sayrga chiqadi || Motam tutadi || Uyni sotadi || Ko'chib ketadi || Ishdan ruxsat oladi.
+M: Yakunda ota-ona Greta haqida nimani anglaydi? || U yetilgan qiz, unga er topish vaqti kelgan || U kasal || U ketib qoladi || U ishlamaydi || Yangi hayot ramzi.
+M: Asarning asosiy g'oyasi? || Inson foydasi tugagach oilada ham begonalashadi || Mehnat baxt keltiradi || Oila doim sodiq || Hasharotlar xavfli || Yolg'izlik va tushunilmaslik.
+M: Hasharotga aylanish ramziy ma'noda nima? || Insonning ichki yolg'izligi va ezilganligi || Sehrgarlik || Tush ko'rish || Kasallik || Absurd holat ramzi.
+O: Asar muallifining ismi va familiyasini yozing. || Frans Kafka; Kafka || Frans Kafka.
+O: Asar nashr etilgan yil? || 1915 || 1915.
+O: Bosh qahramonning ismi? || Gregor || Gregor.
+O: Bosh qahramonning familiyasi? || Zamza || Zamza.
+O: Gregor nimaga aylanadi? (bir so'z) || hasharot; hasharotga || Hasharot.
+O: Gregorning kasbi? || kommivoyajer; savdo agenti || Kommivoyajer.
+O: Singlisining ismi? || Greta || Greta.
+O: Greta chaladigan cholg'u? || skripka || Skripka.
+O: Gregor singlisini qayerda o'qitmoqchi edi? || konservatoriya; konservatoriyada || Konservatoriya.
+O: Otasi Gregorga otgan meva? || olma || Olma.
+O: Uyga kiritilgan ijarachilar soni? (raqamda) || 3; uch || 3.
+O: Idoradan kelgan kishi? || boshqaruvchi; boshliq || Boshqaruvchi.
+O: Gregor himoya qilgan narsa? || portret; surat || Portret.
+O: Oila yollagan xizmatkor? (ikki so'z) || xizmatkor kampir; kampir || Xizmatkor kampir.
+O: Gregor o'limidan keyin oila nimada sayrga chiqadi? || tramvay; tramvayda || Tramvayda.
+O: Asar nechta qismdan iborat? (raqamda) || 3; uch || 3.
+O: Tarjimon familiyasi? || Solih; M. Solih || M. Solih.
+O: Asar qaysi adabiy yo'nalishga mansub? || modernizm; absurd || Modernizm.
+O: Gregor kimning qarzini uzish uchun ishlardi? || otasining; ota; otasi || Otasining.
+O: Asarning asosiy muammosi (bir so'z)? || begonalashuv; yolg'izlik || Begonalashuv.

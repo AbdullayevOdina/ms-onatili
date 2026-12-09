@@ -1,0 +1,80 @@
+@id 13
+@goal O'zbek tili lug'at tarkibining qatlamlarini (o'z va o'zlashgan), o'zlashma so'zlarning manbalarini, eskirgan (tarixiy so'z, arxaizm) va yangi so'zlarni (neologizm) farqlash.
+## 1. Lug'at tarkibi qatlamlari
+O'zbek tili lug'at tarkibi kelib chiqishiga ko'ra ikki qatlamdan iborat: **o'z qatlam** va **o'zlashgan qatlam**.
+**O'z qatlam** — umumturkiy va o'zbekcha so'zlar: **ota, ona, bosh, ko'z, suv, tosh, yer, qo'l, bir, ikki, kel, bor**. Ular asosan qarindoshlik, tana a'zolari, sonlar, oddiy harakat nomlari.
+O'z qatlamda ham yangi so'zlar yasaladi: **ishchi, bilimdon, o'quvchi**.
+## 2. O'zlashgan qatlam: arabcha va forscha so'zlar
+**Arab tilidan**: asosan din, fan, ma'rifat bilan bog'liq: **kitob, maktab, ilm, adabiyot, qalam, inson, millat, davlat, she'r, tarix, ma'no, iqtisod**. Belgilari: tutuq belgisi (**ma'no, ta'lim**), **-at, -iyat** qo'shimchalari (**adabiyot, madaniyat**).
+**Fors-tojik tilidan**: **do'st, dushman, non, gul, bahor, shahar, daraxt, oyna, go'sht, hafta, rang**. Belgilari: **-kor, -zor, -xona, -dor, be-, no-, ba-** kabi qo'shimchalar (**paxtakor, gulzor, choyxona, bilimdon, benuqson, nodon**).
+## 3. Rus va boshqa tillar orqali o'zlashganlar
+**Rus tili va u orqali Yevropa tillaridan**: **stol, stul, poyezd, avtobus, telefon, kompyuter, teatr, fabrika, demokratiya, sport, radio**.
+Belgilari: so'z boshida undoshlar qatori (**stol, sport, traktor**), **ts, -tsiya, -izm** (**revolyutsiya, realizm**), **f, v** ning ko'pligi.
+**Mo'g'ul tilidan**: **qurultoy, cherik, navkar**. **Xitoy tilidan**: **choy**.
+## 4. Eskirgan so'zlar
+**Tarixiy so'zlar (istorizmlar)** — narsa yoki tushunchaning o'zi yo'qolgani uchun eskirgan: **qozi, mirshab, amir, beklarbegi, sovut, dubulg'a, chorig'** (eski kiyim/kasb/mansab nomlari).
+**Arxaizmlar** — narsa saqlangan, lekin uning nomi boshqa so'z bilan almashgan: **bitik** (kitob), **ulus** (xalq), **yov** (dushman), **sitora** (yulduz), **oshno** (do'st).
+Eskirgan so'zlar badiiy va tarixiy asarlarda davr ruhini berish uchun qo'llanadi.
+## 5. Yangi so'zlar (neologizmlar)
+Yangi narsa va tushunchalarni ifodalash uchun paydo bo'lgan so'zlar **neologizm** deyiladi: **internet, smartfon, onlayn, brifing, klaster, vaksina** (yangi paytida), **muzqaymoq** (qachonlardir), **tadbirkor, homiy, bandlik**.
+Neologizm umumxalq tiliga singib ketgach, yangi so'z bo'lmay qoladi: **samolyot, televizor** bir paytlar yangi edi.
+Muallif yaratgan, faqat bir asarda qo'llangan so'zlar **individual (muallif) neologizmlari** deyiladi.
+## 6. Faol va nofaol qatlam
+Kundalik nutqda keng qo'llanadigan so'zlar — **faol (aktiv) qatlam**: **non, suv, maktab**.
+Kam ishlatiladigan eskirgan va yangi so'zlar — **nofaol (passiv) qatlam**.
+E: "Kitob" so'zi qaysi tildan o'zlashgan? || Arab tilidan: ilm-ma'rifatga oid so'z. || arab tili
+E: "Gulzor" so'zi qaysi tilga xos qo'shimcha bilan yasalgan? || -zor — fors-tojik qo'shimchasi. || fors-tojik
+E: "Mirshab" qanday so'z? || Tushunchaning o'zi yo'qolgan — tarixiy so'z. || tarixiy so'z (istorizm)
+E: "Ulus" (xalq) qanday so'z? || Tushuncha bor, nomi almashgan — arxaizm. || arxaizm
+E: "Smartfon" qanday so'z? || Yangi tushuncha nomi — neologizm. || neologizm
+E: "Ko'z" qaysi qatlamga mansub? || Tana a'zosi nomi — o'z qatlam. || o'z qatlam
+M: Qaysi so'z o'z qatlamga mansub? || ko'z || kitob || stol || daraxt || Tana a'zosi — umumturkiy.
+M: Qaysi so'z arab tilidan o'zlashgan? || maktab || non || stol || choy || Maktab — arabcha.
+M: Qaysi so'z fors-tojik tilidan o'zlashgan? || daraxt || kitob || ota || telefon || Daraxt — forscha.
+M: Qaysi so'z rus tili orqali o'zlashgan? || poyezd || ilm || gul || ko'z || Poyezd — ruscha orqali.
+M: Qaysi so'z xitoy tilidan o'zlashgan? || choy || non || stol || kitob || Choy — xitoycha.
+M: Qaysi qo'shimcha fors-tojik tiliga xos? || -zor || -chi || -lik || -li || gulzor, toshzor.
+M: Tutuq belgisi ko'pincha qaysi tildan o'zlashgan so'zlarda uchraydi? || arab || rus || mo'g'ul || xitoy || ma'no, ta'lim — arabcha.
+M: So'z boshida undoshlar qatori qaysi qatlamga xos? || rus-baynalmilal || o'z qatlam || arab || fors || stol, sport, traktor.
+M: Qaysi so'z tarixiy so'z (istorizm)? || qozi || kitob || non || telefon || Mansab yo'qolgan.
+M: Qaysi so'z arxaizm? || bitik || telefon || maktab || non || bitik — kitob ma'nosida eskirgan nom.
+M: Tarixiy so'z va arxaizmning farqi? || tarixiy so'zda tushuncha yo'qolgan, arxaizmda nomi almashgan || farqi yo'q || arxaizm yangi so'z || tarixiy so'z o'zlashma || Asosiy farq shu.
+M: Qaysi so'z neologizm? || onlayn || qozi || bitik || ulus || Yangi tushuncha nomi.
+M: "Sovut" (jangchi kiyimi) qanday so'z? || tarixiy so'z || arxaizm || neologizm || sheva so'zi || Narsaning o'zi yo'qolgan.
+M: "Yov" (dushman) qanday so'z? || arxaizm || neologizm || tarixiy so'z || atama || Nom almashgan.
+M: "Sitora" (yulduz) qanday so'z? || arxaizm || neologizm || tarixiy so'z || jargon || Eskirgan nom.
+M: Qaysi qatordagi so'zlar o'z qatlamga mansub? || ota, ona, bosh || kitob, maktab, ilm || stol, stul, poyezd || gul, bahor, do'st || Umumturkiy so'zlar.
+M: Qaysi qatordagi so'zlar arabcha? || ilm, adabiyot, millat || non, gul, do'st || stol, radio, sport || bosh, ko'z, qo'l || Arab tilidan.
+M: Qaysi qatordagi so'zlar forscha? || do'st, bahor, rang || ilm, kitob, millat || stol, sport, teatr || ota, suv, tosh || Fors-tojik tilidan.
+M: Qaysi qatordagi so'zlar rus-baynalmilal? || teatr, fabrika, sport || gul, non, oyna || ilm, tarix, inson || ko'z, bosh, qo'l || Rus tili orqali.
+M: "Qurultoy" so'zi qaysi tildan? || mo'g'ul || arab || fors || rus || Mo'g'ulcha.
+M: Neologizm qachon yangi so'z bo'lmay qoladi? || umumxalq tiliga singib ketgach || lug'atga kirmasa || eskirsa || boshqa tilga o'tsa || samolyot — endi yangi emas.
+M: Muallif tomonidan yaratilgan so'zlar qanday ataladi? || individual neologizmlar || arxaizmlar || tarixiy so'zlar || dialektizmlar || Muallif neologizmlari.
+M: Eskirgan so'zlar badiiy asarda nima uchun qo'llanadi? || davr ruhini berish uchun || nutqni soddalashtirish uchun || xato sifatida || atama sifatida || Tarixiy kolorit.
+M: Kundalik nutqda keng qo'llanadigan so'zlar qatlami? || faol (aktiv) || nofaol (passiv) || eskirgan || sheva || Faol qatlam.
+M: Qaysi so'z -xona qo'shimchasi bilan yasalgan? || choyxona || choynak || choyshab || choychi || -xona — forscha.
+M: "Paxtakor" so'zidagi -kor qaysi tilga xos? || fors-tojik || arab || rus || mo'g'ul || -kor forscha.
+M: "Madaniyat" so'zidagi -iyat qaysi tilga xos? || arab || fors || rus || turkiy || -iyat arabcha.
+M: "Realizm" so'zi qaysi qatlamga mansub? || rus-baynalmilal || arab || fors || o'z qatlam || -izm — baynalmilal.
+M: Qaysi so'z o'zlashma emas? || qo'l || shahar || millat || avtobus || qo'l — o'z qatlam.
+M: Qaysi gap to'g'ri? || O'z qatlamda ham yangi so'zlar yasaladi. || O'zlashma so'zlar faqat ruscha. || Arxaizm — yangi so'z. || Tarixiy so'zlar hozirgi narsalarni bildiradi. || ishchi, o'quvchi.
+O: Narsaning o'zi yo'qolgani uchun eskirgan so'zlar qanday ataladi? (ikki so'z) || tarixiy so'zlar; tarixiy so'z; istorizm; istorizmlar || Tarixiy so'zlar.
+O: Narsa saqlanib, nomi almashgan eskirgan so'zlar qanday ataladi? || arxaizmlar; arxaizm || Arxaizmlar.
+O: Yangi paydo bo'lgan so'zlar qanday ataladi? || neologizmlar; neologizm || Neologizmlar.
+O: "Kitob" so'zi qaysi tildan o'zlashgan? || arab; arab tili; arabcha || Arabcha.
+O: "Daraxt" so'zi qaysi tildan o'zlashgan? || fors; fors-tojik; forscha; fors tili || Forscha.
+O: "Choy" so'zi qaysi tildan o'zlashgan? || xitoy; xitoycha; xitoy tili || Xitoycha.
+O: "Qurultoy" so'zi qaysi tildan o'zlashgan? || mo'g'ul; mo'g'ulcha; mo'g'ul tili || Mo'g'ulcha.
+O: "Bitik" arxaizmining hozirgi ma'nodoshini yozing. || kitob; yozuv || bitik — kitob.
+O: "Ulus" arxaizmining hozirgi ma'nodoshini yozing. || xalq || Ulus — xalq.
+O: "Yov" arxaizmining hozirgi ma'nodoshini yozing. || dushman || Yov — dushman.
+O: "Sitora" so'zining hozirgi ma'nodoshini yozing. || yulduz || Sitora — yulduz.
+O: "Gulzor" so'zidagi forscha qo'shimchani yozing. || -zor; zor || -zor.
+O: "Choyxona" so'zidagi forscha qo'shimchani yozing. || -xona; xona || -xona.
+O: "Qozi", "mirshab" kabi so'zlar qaysi guruhga kiradi? (ikki so'z) || tarixiy so'zlar; tarixiy so'z || Tarixiy so'zlar.
+O: Lug'at tarkibining ikki qatlamidan biri — o'z qatlam; ikkinchisi? || o'zlashgan; o'zlashgan qatlam || O'zlashgan qatlam.
+O: "Ota, ona, ko'z" qaysi qatlamga mansub? || o'z qatlam; o'z || O'z qatlam.
+O: "Onlayn" so'zi qanday so'z? || neologizm || Yangi so'z.
+O: Kundalik nutqda kam qo'llanadigan so'zlar qatlami? || nofaol; passiv; nofaol qatlam || Nofaol qatlam.
+O: "Paxtakor" so'zidagi qo'shimchani yozing. || -kor; kor || -kor.
+O: "Madaniyat" so'zidagi arabcha qo'shimchani yozing. || -iyat; iyat; -at || -iyat.

@@ -1,0 +1,76 @@
+@id 5-14
+@goal Mumtoz o'zbek adabiyoti: ilk yodgorliklar (Yusuf Xos Hojib, Mahmud Koshg'ariy, Ahmad Yassaviy), Lutfiy, Alisher Navoiy, Zahiriddin Muhammad Bobur, Mashrab, Nodira, Uvaysiy, Ogahiy, Gulxaniy, Muqimiy, Furqat ijodi haqida asosiy ma'lumotlar.
+@fakt Navoiy **“Muhokamat ul-lug'atayn”** (1499) asarida turkiy tilning boyligini fors tili bilan qiyoslab isbotlagan.
+## 1. Ilk yodgorliklar (XI–XII asrlar)
+**Yusuf Xos Hojib** — **“Qutadg'u bilig”** (“Saodatga yo'llovchi bilim”, 1069-yil), pand-nasihat dostoni.
+**Mahmud Koshg'ariy** — **“Devonu lug'otit turk”** — turkiy so'zlar lug'ati, xalq maqol va qo'shiqlari namunalari.
+**Ahmad Yassaviy** — **“Hikmatlar”** (Devoni hikmat), tasavvufiy she'rlar. **Ahmad Yugnakiy** — **“Hibat ul-haqoyiq”**.
+## 2. Lutfiy (XIV–XV asrlar)
+**Lutfiy** — **“Gul va Navro'z”** dostoni, ajoyib **tuyuq** va g'azallar muallifi. Navoiy uni “**malik ul-kalom**” (so'z mulkining sultoni) deb ulug'lagan.
+## 3. Alisher Navoiy (1441–1501)
+**Hirot**da tug'ilgan. Turkiy she'rlarida **Navoiy**, forsiylarida **Foniy** taxallusini qo'llagan.
+**“Xamsa”** (besh doston): **“Hayrat ul-abror”, “Farhod va Shirin”, “Layli va Majnun”, “Sab'ai sayyor”, “Saddi Iskandariy”**.
+**“Xazoyin ul-maoniy”** — to'rt devon: **“G'aroyib us-sig'ar”, “Navodir ush-shabob”, “Badoe' ul-vasat”, “Favoyid ul-kibar”**.
+**“Muhokamat ul-lug'atayn”** (1499) — turkiy tilni fors tili bilan qiyoslab, uning boyligini isbotlagan. **“Mahbub ul-qulub”** — axloqiy-ta'limiy asar. **“Lison ut-tayr”** — ramziy doston. **“Mezon ul-avzon”** — aruz haqida.
+## 4. Zahiriddin Muhammad Bobur (1483–1530)
+**Andijon**da tug'ilgan, **Hindiston**da **Boburiylar** sulolasiga asos solgan. **“Boburnoma”** — tarixiy-memuar asar; lirik devoni, **ruboiylari** mashhur; **“Muxtasar”** — aruz haqida; **“Mubayyin”** — fiqhga oid she'riy asar.
+## 5. XVII–XIX asrlar
+**Boborahim Mashrab** — erkin fikrli shoir, “Devonai Mashrab”. **Nodira** (Komila taxallusi bilan ham) — Qo'qon shoirasi. **Uvaysiy** — shoira. **Ogahiy** — Xorazm shoiri, tarixchi, tarjimon. **Gulxaniy** — **“Zarbulmasal”** (masallar). **Muqimiy** — hajviy she'rlar (“Tanobchilar”). **Furqat** — ma'rifatparvar shoir.
+## 6. Esda tuting
+Navoiy — “Xamsa”, “Muhokamat ul-lug'atayn”; Bobur — “Boburnoma”; Yusuf Xos Hojib — “Qutadg'u bilig”; Koshg'ariy — “Devonu lug'otit turk”; Yassaviy — “Hikmatlar”; Gulxaniy — “Zarbulmasal”.
+E: “Xamsa” muallifi? || Alisher Navoiy. || Navoiy
+E: “Boburnoma” muallifi? || Bobur. || Bobur
+E: “Qutadg'u bilig” muallifi? || Yusuf Xos Hojib. || Yusuf Xos Hojib
+E: Navoiyning forsiy taxallusi? || Foniy. || Foniy
+E: “Xamsa”da nechta doston bor? || 5 || 5
+E: “Zarbulmasal” muallifi? || Gulxaniy. || Gulxaniy
+M: Alisher Navoiy qachon yashagan? || 1441–1501 || 1483–1530 || 1370–1405 || 1878–1938 || XV asr.
+M: Navoiy qayerda tug'ilgan? || Hirot || Andijon || Samarqand || Buxoro || Hirot.
+M: Navoiyning forsiy she'rlardagi taxallusi? || Foniy || Navoiy || Lutfiy || Bobur || Foniy.
+M: “Xamsa” nechta dostondan iborat? || 5 || 4 || 3 || 7 || Xamsa — beshlik.
+M: “Xamsa”ning birinchi dostoni? || “Hayrat ul-abror” || “Farhod va Shirin” || “Saddi Iskandariy” || “Lison ut-tayr” || Birinchi.
+M: Qaysi doston “Xamsa”ga kirmaydi? || “Lison ut-tayr” || “Layli va Majnun” || “Sab'ai sayyor” || “Farhod va Shirin” || Alohida.
+M: Navoiyning to'rt devoni umumiy nomi? || “Xazoyin ul-maoniy” || “Xamsa” || “Mahbub ul-qulub” || “Boburnoma” || Devonlar.
+M: Turkiy tilni fors tili bilan qiyoslagan asar? || “Muhokamat ul-lug'atayn” || “Mahbub ul-qulub” || “Mezon ul-avzon” || “Hayrat ul-abror” || 1499.
+M: Navoiyning axloqiy-ta'limiy nasriy asari? || “Mahbub ul-qulub” || “Farhod va Shirin” || “Saddi Iskandariy” || “Muxtasar” || Qalblar suyuklisi.
+M: Bobur qachon yashagan? || 1483–1530 || 1441–1501 || 1501–1560 || 1370–1405 || XV–XVI.
+M: Bobur qayerda tug'ilgan? || Andijon || Hirot || Qo'qon || Xiva || Andijon.
+M: Bobur qaysi davlatga asos solgan? || Hindistonda Boburiylar sulolasi || Temuriylar davlati || Qo'qon xonligi || Xiva xonligi || Hindiston.
+M: “Boburnoma” qanday asar? || tarixiy-memuar || doston || g'azallar devoni || masallar to'plami || Xotiralar.
+M: “Qutadg'u bilig” muallifi? || Yusuf Xos Hojib || Mahmud Koshg'ariy || Ahmad Yassaviy || Alisher Navoiy || 1069.
+M: “Qutadg'u bilig” qachon yozilgan? || 1069-yil || 1499-yil || 1530-yil || 1922-yil || XI asr.
+M: “Devonu lug'otit turk” muallifi? || Mahmud Koshg'ariy || Yusuf Xos Hojib || Ahmad Yugnakiy || Bobur || Lug'at.
+M: “Hikmatlar” muallifi? || Ahmad Yassaviy || Ahmad Yugnakiy || Lutfiy || Mashrab || Tasavvuf.
+M: “Hibat ul-haqoyiq” muallifi? || Ahmad Yugnakiy || Ahmad Yassaviy || Yusuf Xos Hojib || Gulxaniy || Yugnakiy.
+M: “Gul va Navro'z” dostoni muallifi? || Lutfiy || Navoiy || Bobur || Ogahiy || Lutfiy.
+M: Navoiy Lutfiyni qanday atagan? || malik ul-kalom || shoir ul-shuaro || sohibqiron || ustozi avval || So'z sultoni.
+M: Tuyuqlari bilan mashhur shoir? || Lutfiy || Gulxaniy || Muqimiy || Ogahiy || Tuyuq.
+M: “Zarbulmasal” muallifi? || Gulxaniy || Muqimiy || Furqat || Nodira || Masal.
+M: Hajviy she'rlari bilan mashhur, “Tanobchilar” muallifi? || Muqimiy || Furqat || Mashrab || Bobur || Hajv.
+M: Xorazmlik shoir, tarixchi va tarjimon? || Ogahiy || Uvaysiy || Nodira || Lutfiy || Xorazm.
+M: Qo'qonlik shoira, Komila taxallusi bilan ham yozgan? || Nodira || Uvaysiy || Zulfiya || Halima Xudoyberdiyeva || Qo'qon.
+M: Erkin fikrli, devona nomini olgan shoir? || Boborahim Mashrab || Navoiy || Bobur || Ogahiy || Mashrab.
+M: Boburning aruz haqidagi risolasi? || “Muxtasar” || “Mezon ul-avzon” || “Boburnoma” || “Mubayyin” || Aruz.
+M: Navoiyning aruz haqidagi asari? || “Mezon ul-avzon” || “Muxtasar” || “Lison ut-tayr” || “Mahbub ul-qulub” || Vazn.
+M: “Muhokamat ul-lug'atayn” qachon yozilgan? || 1499-yil || 1069-yil || 1441-yil || 1530-yil || Navoiy umrining oxirlarida.
+M: Ma'rifatparvar shoir, “Furqat” taxallusi bilan yozgan? || Zokirjon Furqat || Muqimiy || Gulxaniy || Ogahiy || Furqat.
+O: “Xamsa” muallifini yozing. || Navoiy; Alisher Navoiy; navoiy || Navoiy.
+O: “Xamsa” nechta dostondan iborat? (raqamda) || 5; besh || 5.
+O: Navoiyning forsiy taxallusini yozing. || Foniy; foniy || Foniy.
+O: Navoiy tug'ilgan shaharni yozing. || Hirot; hirot || Hirot.
+O: Navoiy tug'ilgan yilni yozing. || 1441 || 1441.
+O: Bobur tug'ilgan shaharni yozing. || Andijon; andijon || Andijon.
+O: Boburning tarixiy-memuar asari nomini yozing (qo'shtirnoqsiz). || Boburnoma; boburnoma || “Boburnoma”.
+O: “Qutadg'u bilig” muallifini yozing. || Yusuf Xos Hojib; yusuf xos hojib || Yusuf Xos Hojib.
+O: “Devonu lug'otit turk” muallifining ismini yozing. || Mahmud Koshg'ariy; mahmud koshg'ariy; Koshg'ariy; koshg'ariy || Mahmud Koshg'ariy.
+O: “Hikmatlar” muallifini yozing. || Ahmad Yassaviy; Yassaviy; ahmad yassaviy; yassaviy || Ahmad Yassaviy.
+O: “Zarbulmasal” muallifining taxallusini yozing. || Gulxaniy; gulxaniy || Gulxaniy.
+O: “Gul va Navro'z” muallifining taxallusini yozing. || Lutfiy; lutfiy || Lutfiy.
+O: “Xamsa”ning ikkinchi dostoni nomini yozing (qo'shtirnoqsiz). || Farhod va Shirin; farhod va shirin || “Farhod va Shirin”.
+O: Turkiy va fors tillarini qiyoslagan Navoiy asari nomini yozing (qo'shtirnoqsiz). || Muhokamat ul-lug'atayn; muhokamat ul-lug'atayn || “Muhokamat ul-lug'atayn”.
+O: Navoiyning to'rt devoni umumiy nomini yozing (qo'shtirnoqsiz). || Xazoyin ul-maoniy; xazoyin ul-maoniy || “Xazoyin ul-maoniy”.
+O: Bobur Hindistonda qaysi sulolaga asos solgan? || Boburiylar; boburiylar || Boburiylar.
+O: “Qutadg'u bilig” qaysi yilda yozilgan? (raqamda) || 1069 || 1069.
+O: Hajviy “Tanobchilar” she'ri muallifini yozing. || Muqimiy; muqimiy || Muqimiy.
+O: Xorazmlik shoir va tarjimon taxallusini yozing. || Ogahiy; ogahiy || Ogahiy.
+O: Navoiy vafot etgan yilni yozing. || 1501 || 1501.

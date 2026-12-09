@@ -1,0 +1,79 @@
+@id 25
+@goal Ko'makchi fe'llarni (ko'rsatkich fe'llarni), ularning yetakchi fe'l bilan birikib beradigan ma'nolarini hamda to'liqsiz fe'l (edi, ekan, emish, esa, emas) shakllarini bilish.
+## 1. Yetakchi va ko'makchi fe'l
+**Ko'makchi fe'l** — o'z lug'aviy ma'nosini qisman yoki to'liq yo'qotib, **yetakchi fe'lga** qo'shimcha ma'no beruvchi fe'l: **o'qib chiqdi, yozib qo'ydi, kulib yubordi**.
+Yetakchi fe'l odatda **-b (-ib), -a (-y), -gani** ravishdosh shaklida keladi, ko'makchi fe'l esa grammatik qo'shimchalarni oladi.
+Bunday birikma **ko'makchi fe'lli so'z qo'shilmasi** deyiladi va ajratib yoziladi.
+## 2. Asosiy ko'makchi fe'llar va ma'nolari
+**chiq**: harakatning to'liq bajarilishi — **o'qib chiqdi**. **bo'l**: tugallanganlik — **yozib bo'ldi**. **ol**: o'zi uchun, imkoniyat — **yozib oldi, o'qiy oldi**.
+**ber**: boshqa uchun — **ochib berdi**. **qo'y**: harakat natijasi saqlanishi — **yozib qo'ydi**. **qol**: kutilmaganlik, qolib ketish — **uxlab qoldi**.
+**yubor**: tez, kutilmagan — **kulib yubordi**. **ket**: harakatning to'liq, tez yakuni — **qo'rqib ketdi**. **tashla**: keskinlik — **yirtib tashladi**.
+**ko'r**: sinash — **yozib ko'rdi**. **tur, yur, yot, o'tir**: davomiylik — **yozib turibdi, ishlab yuribdi, o'qib o'tiribdi**. **boshla**: harakat boshlanishi — **yoza boshladi**.
+## 3. Ko'makchi fe'lning mustaqil qo'llanishi
+Ayni fe'l mustaqil ham, ko'makchi ham bo'lishi mumkin: **Uydan chiqdi** (mustaqil — harakat), **Kitobni o'qib chiqdi** (ko'makchi — tugallanganlik).
+Farqlash: ko'makchi fe'lni olib tashlasak, asosiy ma'no saqlanadi (**o'qib chiqdi → o'qidi**).
+## 4. To'liqsiz fe'l
+**To'liqsiz fe'l** — **e-** asosidan iborat, mustaqil qo'llanmaydi; faqat **edi, ekan, emish, esa** shakllarida keladi.
+**edi** — o'tgan zamon: **talaba edi, o'qir edi**. **ekan** — keyin bilib qolish, eshitganlik: **u shoir ekan**. **emish** — eshitilgan, gumonli xabar: **kelarmish**. **esa** — shart yoki qiyos: **sen esa...**.
+**emas** — inkor ma'nosidagi to'liqsiz fe'l (bo'lishsizlik): **Bu men emas**. Bu shakllar qo'shib ham yozilishi mumkin: **talabaydi, kelganmish** (og'zaki).
+## 5. To'liqsiz fe'lning vazifasi
+To'liqsiz fe'l ot kesimga zamon va modal ma'no qo'shadi: **U o'qituvchi** (hozir) — **U o'qituvchi edi** (o'tgan).
+Fe'l kesim bilan murakkab zamon shakllarini hosil qiladi: **o'qigan edi, o'qiyotgan ekan, o'qir emish**.
+## 6. Esse va matn uchun
+Ko'makchi fe'llar nutqqa nozik ma'no tuslari beradi. Esseda ularni o'rinli qo'llash so'z boyligini ko'rsatadi: **anglab yetdi, tushunib oldi, his qila boshladi**.
+E: "O'qib chiqdi" birikmasida "chiqdi" qanday fe'l? || Tugallanganlik ma'nosini beradi — ko'makchi fe'l. || ko'makchi
+E: "Uydan chiqdi" gapida "chiqdi" qanday fe'l? || O'z ma'nosida — mustaqil fe'l. || mustaqil
+E: "Kulib yubordi" birikmasi qanday ma'no beradi? || Kutilmagan, tez harakat. || kutilmaganlik
+E: "Yoza boshladi" birikmasi qanday ma'no beradi? || Harakat boshlanishi. || boshlanish
+E: "U shoir ekan" gapida "ekan" nimani bildiradi? || Keyin bilib qolish — to'liqsiz fe'l. || to'liqsiz fe'l
+E: "U talaba edi" gapida "edi" qanday ma'no beradi? || O'tgan zamon. || o'tgan zamon
+M: Lug'aviy ma'nosini qisman yo'qotib, yetakchi fe'lga ma'no qo'shuvchi fe'l? || ko'makchi fe'l || to'liqsiz fe'l || mustaqil fe'l || juft fe'l || O'qib chiqdi.
+M: Ko'makchi fe'lli birikmada yetakchi fe'l odatda qaysi shaklda? || ravishdosh || sifatdosh || harakat nomi || buyruq || -b, -a.
+M: Qaysi birikmada ko'makchi fe'l bor? || yozib qo'ydi || yozuv yozdi || yozish oson || yozgan xat || -ib + qo'y.
+M: Qaysi gapda "chiqdi" ko'makchi fe'l? || Kitobni o'qib chiqdi || Uydan chiqdi || Quyosh chiqdi || Tog'ga chiqdi || Tugallanganlik.
+M: Qaysi gapda "qoldi" mustaqil fe'l? || U uyda qoldi || U uxlab qoldi || Hayron bo'lib qoldi || Kechikib qoldi || O'z ma'nosi.
+M: "Yozib bo'ldi" birikmasi qanday ma'no beradi? || tugallanganlik || boshlanish || davomiylik || sinash || Tamom qildi.
+M: "Yozib ko'rdi" birikmasi qanday ma'no beradi? || sinash || davomiylik || tugallanganlik || kutilmaganlik || Sinab ko'rdi.
+M: "Ishlab yuribdi" birikmasi qanday ma'no beradi? || davomiylik || boshlanish || sinash || tugallanganlik || Davom etyapti.
+M: "Ochib berdi" birikmasi qanday ma'no beradi? || boshqa shaxs uchun || o'zi uchun || boshlanish || kutilmaganlik || ber — boshqa uchun.
+M: "Yozib oldi" birikmasi qanday ma'no beradi? || o'zi uchun || boshqa uchun || davomiylik || boshlanish || ol — o'zi uchun.
+M: "Yirtib tashladi" birikmasi qanday ma'no beradi? || keskinlik || sinash || davomiylik || boshlanish || Tashla.
+M: "Uxlab qoldi" birikmasi qanday ma'no beradi? || kutilmaganlik || boshlanish || sinash || boshqa uchun || Qol.
+M: Ko'makchi fe'lli birikma qanday yoziladi? || ajratib || qo'shib || chiziqcha bilan || qo'shtirnoqda || O'qib chiqdi.
+M: Qaysi biri to'liqsiz fe'l shakli? || ekan || chiqdi || qo'ydi || boshladi || e- asosi.
+M: Qaysi qatorda faqat to'liqsiz fe'l shakllari? || edi, ekan, emish, esa || chiq, qo'y, ol, ber || bo'l, qol, ket, tur || -gan, -ib, -sh || To'liqsiz fe'l.
+M: Eshitilgan, gumonli xabarni bildiruvchi to'liqsiz fe'l? || emish || edi || esa || ekan || Kelarmish.
+M: O'tgan zamonni bildiruvchi to'liqsiz fe'l? || edi || emish || esa || ekan || Talaba edi.
+M: "Bu men emas" gapida "emas" qanday ma'no beradi? || inkor || o'tgan zamon || shart || eshitganlik || Bo'lishsizlik.
+M: "U o'qituvchi edi" gapida "edi" ot kesimga nima qo'shgan? || o'tgan zamon ma'nosi || ko'plik || egalik || kelishik || Zamon.
+M: "O'qigan edi" qanday zamon shakli? || murakkab o'tgan zamon || hozirgi zamon || kelasi zamon || buyruq || -gan + edi.
+M: Ko'makchi fe'lni olib tashlasak, asosiy ma'no saqlanadimi? || ha || yo'q || faqat ba'zida || hech qachon || O'qib chiqdi → o'qidi.
+M: "Yoza boshladi" birikmasida yetakchi fe'l qaysi shaklda? || -a ravishdosh || -ib ravishdosh || -gan sifatdosh || -sh harakat nomi || Yoza.
+M: Qaysi birikma harakat davomiyligini bildiradi? || o'qib o'tiribdi || o'qib chiqdi || o'qib bo'ldi || o'qib ko'rdi || O'tir — davomiylik.
+M: "Qo'rqib ketdi" birikmasida "ketdi" qanday fe'l? || ko'makchi fe'l || mustaqil fe'l || to'liqsiz fe'l || juft fe'l || Harakat to'liqligi.
+M: "Sen esa qolding" gapida "esa" qanday ma'no beradi? || qiyos (zidlash) || o'tgan zamon || eshitganlik || inkor || Qiyoslash.
+M: Qaysi gapda "berdi" ko'makchi fe'l? || Darsni tushuntirib berdi || Kitobni do'stiga berdi || Javob berdi || Sovg'a berdi || Boshqa uchun.
+M: Qaysi gapda "ekan" bilib qolishni bildiradi? || U yaxshi rassom ekan || U rassom edi || U rassom emas || U rassom emish || Keyin bildi.
+M: "Kitobni o'qib bo'ldi" gapida nechta fe'l bor? || 2 (yetakchi va ko'makchi) || 1 || 3 || 0 || O'qib + bo'ldi.
+M: Qaysi gapda ko'makchi fe'l yo'q? || U maktabga bordi || U o'qib chiqdi || U kulib yubordi || U yozib qo'ydi || Sodda fe'l.
+M: "Anglab yetdi" birikmasi qanday ma'no beradi? || to'liq tushunish || boshlanish || sinash || davomiylik || Esse uchun boy ifoda.
+O: Yetakchi fe'lga qo'shimcha ma'no beruvchi fe'l qanday ataladi? || ko'makchi fe'l; ko'makchi || Ko'makchi fe'l.
+O: Faqat edi, ekan, emish, esa shakllarida keladigan fe'l? || to'liqsiz fe'l; to'liqsiz || To'liqsiz fe'l.
+O: To'liqsiz fe'lning asosi qanday? || e; e- || e-.
+O: "O'qib chiqdi" birikmasidagi ko'makchi fe'lni yozing. || chiqdi; chiq || Chiqdi.
+O: "Yozib qo'ydi" birikmasidagi yetakchi fe'lni yozing. || yozib; yoz || Yozib.
+O: Harakat boshlanishini bildiruvchi ko'makchi fe'lni yozing. || boshla; boshlamoq; boshladi || Boshla.
+O: Sinash ma'nosini bildiruvchi ko'makchi fe'lni yozing. || ko'r; ko'rmoq; ko'rdi || Ko'r.
+O: Boshqa shaxs uchun bajarilish ma'nosini bildiruvchi ko'makchi fe'l? || ber; bermoq; berdi || Ber.
+O: O'zi uchun bajarilish ma'nosini bildiruvchi ko'makchi fe'l? || ol; olmoq; oldi || Ol.
+O: Eshitilgan, gumonli xabarni bildiruvchi to'liqsiz fe'l shakli? || emish || Emish.
+O: O'tgan zamonni bildiruvchi to'liqsiz fe'l shakli? || edi || Edi.
+O: Keyin bilib qolishni bildiruvchi to'liqsiz fe'l shakli? || ekan || Ekan.
+O: Inkor ma'nosidagi to'liqsiz fe'l? || emas || Emas.
+O: Ko'makchi fe'lli birikma qanday yoziladi? || ajratib || Ajratib.
+O: "Uydan chiqdi" gapidagi "chiqdi" mustaqil yoki ko'makchi? || mustaqil; mustaqil fe'l || Mustaqil.
+O: "Kulib yubordi" birikmasidagi ko'makchi fe'lni yozing. || yubordi; yubor || Yubordi.
+O: "Yoza boshladi" birikmasidagi yetakchi fe'l qaysi qo'shimchali ravishdosh? || a; -a || -a.
+O: "Uxlab qoldi" birikmasi qanday ma'no beradi? || kutilmaganlik; kutilmagan; beixtiyor || Kutilmaganlik.
+O: "U talaba" gapini o'tgan zamonga o'tkazing. || U talaba edi; u talaba edi; U talabaydi || U talaba edi.
+O: Davomiylikni bildiruvchi ko'makchi fe'llardan birini yozing. || tur; yur; yot; o'tir || Tur, yur, yot, o'tir.

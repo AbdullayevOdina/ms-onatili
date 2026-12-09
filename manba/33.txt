@@ -1,0 +1,79 @@
+@id 33
+@goal Ko'makchilarni — sof va vazifadosh (ot va ravishdan o'tgan) ko'makchilarni —, ular boshqaradigan kelishiklarni va ma'nolarini bilish, ko'makchini mustaqil so'zdan farqlash.
+## 1. Ko'makchi haqida
+**Ko'makchi** — mustaqil so'zdan keyin kelib, uni boshqa so'zga bog'lovchi, turli munosabatlarni (vosita, maqsad, o'xshatish, payt, yo'nalish, sabab) bildiruvchi yordamchi so'z: **qalam bilan, vatan uchun, sen kabi**.
+Ko'makchi gap bo'lagi bo'lmaydi; o'zi bog'langan so'z bilan birga **bitta bo'lak** bo'ladi: **qalam bilan** — hol yoki to'ldiruvchi.
+## 2. Sof ko'makchilar
+Faqat ko'makchi vazifasida qo'llanadi: **bilan, uchun, kabi, singari, sari, sayin, orqali, bo'ylab, uzra, qadar, tomon, ko'ra, binoan, qarab, beri, bo'lak, boshqa**.
+**Bosh kelishikdagi** so'zdan keyin: **bilan, uchun, kabi, singari, orqali, bo'ylab** — **do'st bilan**. Olmoshlarda **qaratqich**: **men uchun, sen bilan** (**mening uchun** — eskirgan).
+**Jo'nalish kelishigidan** keyin: **qadar, ko'ra, binoan, qarab, tomon, qarshi** — **kechgacha** / **kechga qadar**, **qoidaga ko'ra**.
+**Chiqish kelishigidan** keyin: **beri, keyin, so'ng, oldin, avval, tashqari, boshqa** — **kechadan beri, darsdan keyin**.
+## 3. Vazifadosh ko'makchilar
+Ot yoki ravishdan o'tgan, egalik va kelishik qo'shimchasi bilan qo'llanadi: **ust, ost, old, orqa, ich, yon, tag, o'rta, haqida, to'g'risida, tufayli, sababli, orqasidan**.
+Misollar: **stol ustida, uy oldida, kitob haqida, yomg'ir tufayli, sen to'g'ringda**.
+## 4. Ko'makchilar ma'nolari
+**Vosita**: **qalam bilan, telefon orqali**. **Maqsad**: **vatan uchun**. **O'xshatish**: **bulbul kabi, sherday**.
+**Payt**: **kechgacha, ertalabdan beri, darsdan keyin**. **Yo'nalish**: **uy tomon, shahar sari**. **Sabab**: **kasalligi tufayli, shuning uchun**.
+**Birgalik**: **do'sti bilan**. **Mavzu**: **vatan haqida, kitob to'g'risida**.
+## 5. Ko'makchi va mustaqil so'z farqi
+**Old**: **Uyning oldi** (ot) — **Uy oldida turdi** (vazifadosh ko'makchi). **Keyin**: **Keyin keldi** (ravish) — **Darsdan keyin keldi** (ko'makchi).
+**Bilan**: ko'makchi (**qalam bilan**) yoki teng bog'lovchi (**Ali bilan Vali**).
+## 6. Imlo eslatmalari
+Ko'makchilar alohida yoziladi: **sen bilan, vatan uchun**. **-dek, -day, -gacha** esa qo'shimcha — qo'shib: **toshdek, kechgacha**.
+**Bilan, uchun** ning qisqa shakli **-la, -chun** (she'riyatda): **sen-la, sen-chun**.
+E: "Qalam bilan yozdi" gapida "bilan" qanday so'z? || Vosita ma'nosidagi sof ko'makchi. || ko'makchi
+E: "Kitob haqida" birikmasida "haqida" qanday ko'makchi? || Vazifadosh ko'makchi (mavzu). || vazifadosh
+E: "Kechadan beri" birikmasida "beri" qaysi kelishikni boshqaradi? || Chiqish (-dan). || chiqish
+E: "Qoidaga ko'ra" birikmasida "ko'ra" qaysi kelishikni boshqaradi? || Jo'nalish (-ga). || jo'nalish
+E: "Ali bilan Vali keldi" gapida "bilan" qanday so'z? || Teng bog'lovchi. || bog'lovchi
+E: "Yomg'ir tufayli" birikmasi qanday ma'no beradi? || Sabab. || sabab
+M: So'zlarni bog'lab, munosabat bildiruvchi yordamchi so'z? || ko'makchi || bog'lovchi || yuklama || modal so'z || Qalam bilan.
+M: Ko'makchi gap bo'lagi bo'ladimi? || o'zi bo'lmaydi, so'z bilan birga bir bo'lak || alohida bo'lak bo'ladi || doim ega bo'ladi || doim kesim bo'ladi || Qalam bilan — hol.
+M: Qaysi so'z sof ko'makchi? || singari || ost || old || ich || Faqat ko'makchi.
+M: Qaysi so'z vazifadosh ko'makchi? || haqida || bilan || uchun || kabi || Ot asosli.
+M: Qaysi qatorda faqat sof ko'makchilar? || bilan, uchun, kabi, sari || ust, ost, old, orqa || va, ammo, lekin || -mi, -chi, faqat || Sof.
+M: Qaysi qatorda faqat vazifadosh ko'makchilar? || ust, ost, old, haqida || bilan, uchun, kabi || sari, sayin, orqali || va, hamda, yoki || Ot va ravishdan o'tgan.
+M: "Beri" ko'makchisi qaysi kelishikni boshqaradi? || chiqish || jo'nalish || bosh || o'rin || Kechadan beri.
+M: "Qadar" ko'makchisi qaysi kelishikni boshqaradi? || jo'nalish || chiqish || bosh || tushum || Kechga qadar.
+M: "Keyin" ko'makchisi qaysi kelishikni boshqaradi? || chiqish || jo'nalish || bosh || qaratqich || Darsdan keyin.
+M: "Ko'ra" ko'makchisi qaysi kelishikni boshqaradi? || jo'nalish || chiqish || bosh || o'rin || Qoidaga ko'ra.
+M: "Vatan uchun" birikmasida "uchun" qanday ma'no beradi? || maqsad || vosita || payt || o'xshatish || Nima uchun?
+M: "Bulbul kabi sayradi" gapida "kabi" qanday ma'no beradi? || o'xshatish || vosita || sabab || payt || O'xshatish.
+M: "Telefon orqali gaplashdi" gapida "orqali" qanday ma'no beradi? || vosita || maqsad || payt || yo'nalish || Nima orqali?
+M: "Uy tomon yurdi" gapida "tomon" qanday ma'no beradi? || yo'nalish || payt || sabab || o'xshatish || Qayerga?
+M: "Kasalligi tufayli kelmadi" gapida "tufayli" qanday ma'no beradi? || sabab || maqsad || vosita || payt || Nega?
+M: Qaysi gapda "keyin" ko'makchi? || Darsdan keyin keldi || Keyin keldi || Keyin gaplashamiz || U keyin ketdi || Chiqish kelishigi bilan.
+M: Qaysi gapda "old" vazifadosh ko'makchi? || Uy oldida turdi || Uyning oldi keng || Oldi-berdi qildi || Old tomonga qara || Joy munosabati.
+M: Qaysi gapda "bilan" ko'makchi? || Qalam bilan yozdi || Ali bilan Vali keldi || Ota bilan ona keldi || Olma bilan nok oldi || Vosita.
+M: Olmosh bilan "uchun" qanday qo'llanadi? || men uchun || mening uchun || menga uchun || mendan uchun || Hozirgi me'yor.
+M: Qaysi birikma to'g'ri yozilgan? || sen bilan || senbilan || sen-bilan || senbi lan || Ko'makchi alohida.
+M: Qaysi so'zda -dek qo'shimcha (ko'makchi emas)? || toshdek || tosh kabi || tosh singari || tosh bilan || Qo'shib yoziladi.
+M: "Stol ustida" birikmasida "ustida" tarkibi? || ust + egalik + o'rin kelishigi || sof ko'makchi || bog'lovchi || yuklama || Vazifadosh.
+M: "Vatan haqida" birikmasi qanday ma'no beradi? || mavzu || vosita || payt || yo'nalish || Nima haqida?
+M: "Ertalabdan beri" birikmasi qanday ma'no beradi? || payt || o'rin || vosita || sabab || Qachondan?
+M: Qaysi so'z ko'makchi emas? || lekin || bilan || uchun || orqali || Bog'lovchi.
+M: "Do'sti bilan keldi" gapida "bilan" qanday ma'no beradi? || birgalik || vosita || maqsad || payt || Kim bilan?
+M: Qaysi so'z jo'nalish kelishigini boshqaradi? || binoan || beri || keyin || tashqari || Qoidaga binoan.
+M: Qaysi so'z chiqish kelishigini boshqaradi? || tashqari || qadar || ko'ra || tomon || Bundan tashqari.
+M: "Sen-la" shaklidagi "-la" qaysi ko'makchining qisqa shakli? || bilan || uchun || kabi || sari || She'riyatda.
+M: "Shahar sari" birikmasida "sari" qanday ma'no beradi? || yo'nalish || sabab || o'xshatish || vosita || Tomon.
+O: So'zlarni bog'lab munosabat bildiruvchi yordamchi so'z? || ko'makchi || Ko'makchi.
+O: Faqat ko'makchi vazifasida keladigan ko'makchilar qanday ataladi? || sof; sof ko'makchilar || Sof ko'makchilar.
+O: Ot yoki ravishdan o'tgan ko'makchilar qanday ataladi? || vazifadosh; vazifadosh ko'makchilar || Vazifadosh ko'makchilar.
+O: "Beri" ko'makchisi qaysi kelishikni talab qiladi? || chiqish; chiqish kelishigi || Chiqish.
+O: "Ko'ra" ko'makchisi qaysi kelishikni talab qiladi? || jo'nalish; jo'nalish kelishigi || Jo'nalish.
+O: "Qalam ... yozdi" gapidagi bo'sh joyga vosita ko'makchisini yozing. || bilan; orqali || Bilan.
+O: "Vatan uchun" birikmasida "uchun" qanday ma'no bildiradi? || maqsad || Maqsad.
+O: "Bulbul kabi" birikmasida "kabi" qanday ma'no bildiradi? || o'xshatish; qiyos || O'xshatish.
+O: "Yomg'ir tufayli" birikmasida "tufayli" qanday ma'no bildiradi? || sabab || Sabab.
+O: "Kitob haqida" birikmasidagi ko'makchini yozing. || haqida || Haqida.
+O: "Darsdan keyin" birikmasidagi ko'makchi qaysi kelishikdagi so'zdan keyin kelgan? || chiqish || Chiqish.
+O: "Men" olmoshi bilan "uchun" ko'makchisini to'g'ri yozing. || men uchun || Men uchun.
+O: "Sen" va "bilan" so'zlarini to'g'ri yozing. || sen bilan || Sen bilan.
+O: Ko'makchi gapda alohida bo'lak bo'ladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: "Uy tomon" birikmasida "tomon" qanday ma'no bildiradi? || yo'nalish || Yo'nalish.
+O: "Telefon orqali" birikmasida "orqali" qanday ma'no bildiradi? || vosita || Vosita.
+O: "Stol ustida" birikmasidagi vazifadosh ko'makchini yozing. || ustida || Ustida.
+O: "Ali bilan Vali keldi" gapida "bilan" qaysi turkum vazifasida? || bog'lovchi || Bog'lovchi.
+O: "Qoidaga binoan" birikmasidagi ko'makchini yozing. || binoan || Binoan.
+O: "Bundan tashqari" birikmasidagi ko'makchi qaysi kelishikni boshqaradi? || chiqish || Chiqish.

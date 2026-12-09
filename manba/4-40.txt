@@ -1,0 +1,71 @@
+@id 4-40
+@goal G'afur G'ulomning “Mening o'g'rigina bolam” hikoyasi: buvi va o'g'ri suhbati, 1917-yil og'ir zamon manzarasi, insoniylik va mehr, yumor va xalqona tilni o'rganish.
+@fakt G'afur G'ulom mashhur **“Shum bola”** qissasining ham muallifi.
+## 1. Asar haqida
+**“Mening o'g'rigina bolam”** — **G'afur G'ulom**ning (1903–1966) **hikoyasi**; sarlavha ostida “**(Voqeiy hikoya)**” deb yozilgan — muallif bolaligida ko'rgan-eshitgan voqea. Hikoya **birinchi shaxs** tilidan — **yetim bola** (muallifning o'zi) xotirasi sifatida beriladi.
+Voqea **1917-yil kuzi**da kechadi: “**o'n yettinchi yilning ko'klamida**” onasi vafot etgan, otasi ancha oldin o'lgan; **to'rt yetim** (bitta o'g'il, uchta qiz) qolgan. Ularga **katta onalari — Roqiyabibi** qaraydi; bolalar uni erkalab “**qora buvi**” deyishadi. U **saksondan oshgan**, **noskash** kampir.
+## 2. Syujet
+Sentabr oxiri, salqin kecha. Hammalari **ayvonda** uxlab yotishadi. **Uch xo'roz o'tgandan keyin**, **yetti qaroqchi yulduzi** tik kelganda bola uyg'onib ketadi: buvisi **tomdagi o'g'ri** bilan gaplashmoqda. O'g'ri amakivachchalar tomidan kelib, buvining ro'parasida **aksa urib** yuborgan ekan.
+Buvi: “**O'g'rigina bolam, hoy o'g'rigina bolam... kasbing nozik, tumov-pumovingni yozib chiqsang bo'lmaydimi**” — deb uni kesatadi. O'g'ri ham yonboshlab, ikkovi **dardlashib** ketadi. Bola esa “**Bizning uyga o'g'ri keldi**” deb o'rtoqlariga **maqtanish**ni o'ylaydi — **yumor**.
+## 3. Suhbat mazmuni
+Buvi yetimlarning kelajagini o'ylab **olti oydan beri uxlamasligini** aytadi: “**Zamon qattiq, o'g'rigina bolam!**” O'g'ri ham dardini to'kadi: uning **ikki bolasi, xotini, kampir onasi** bor; o'zi **kavushdo'z kosibning o'g'li**, lekin charm, mix yo'q, hunar **kasod**; “**Kerinska poshsho**” bo'lsa ham **urush to'xtamagan**.
+Buvi unga boylarning — chitfurush **Karim qori**, pudratchi **Odilxo'jaboy**, ko'nchi **Matyoqubboy**ning tomini teshishni “maslahat” beradi. O'g'ri: boylarning **paxsasi sakkiz qavat**, itlari, **gorodovoy**i bor. U **Orif sassiq**ning otxonasidan **to'rt tovuq, bitta xo'roz** o'marganini, tovuqlarga **suv purkab** (yomg'ir deb o'ylashadi) tutishini aytadi; ellikboshi **Rahmonxo'ja**ga xo'roz bergani, bultur **sakson uch so'm** pora berib “**rabochiy**”ga ketishdan qolganini so'zlaydi.
+## 4. Yakun va g'oya
+Buvi o'g'ridan **yong'oq to'nka**dan o'tin yorib berishni so'raydi, choyga taklif qiladi. O'g'ri: “**Kun yorishsa, meni tanib qolasiz... andisham bor, uyalaman.**” Buvi unga **yarim pudlik qozon**ni olib ketishni taklif qiladi — o'g'ri olmaydi: “**Yana katta oilalar jam bo'ladi... To'ylarida o'ynab-kulib xizmat qilaylik.**” Xayrlashuv: “**Kelib tur.**” — “**Xo'p, ona, xo'p...**”
+Hikoya so'nggi jumlasi: “**Men o'sha o'g'ri kishini tanir edim. Haligacha hech kimga kimligini aytgan emasman.**”
+G'oya: og'ir zamon halol kosibni o'g'rilikka majbur qilgan, lekin uning qalbida **andisha, insof, mehr** saqlangan; **qashshoqlar bir-birining dardini tushunadi**. Hikoyada **xalqona til**, maqollar (“**Turib yeganga turumtog' chidamas**”), samimiy **yumor** va **ijtimoiy tanqid** uyg'un.
+E: Hikoya muallifi? || G'afur G'ulom. || G'afur G'ulom
+E: Hikoya qanday izohlangan? || Voqeiy hikoya. || voqeiy hikoya
+E: Buvining ismi? || Roqiyabibi. || Roqiyabibi
+E: O'g'ri o'zini qanday sezdirib qo'yadi? || Aksa urib. || aksa
+E: Voqea yili? || 1917. || 1917
+M: “Mening o'g'rigina bolam” hikoyasining muallifi kim? || G'afur G'ulom || Abdulla Qahhor || Oybek || Hamid Olimjon || G'afur G'ulom.
+M: Sarlavha ostidagi izoh qanday? || “Voqeiy hikoya” || “O'tmishdan” || “Ertak” || “Masal” || Muallif ko'rgan voqea.
+M: Hikoya kimning tilidan beriladi? || Yetim bola (muallif)ning || O'g'rining || Buvining || Ellikboshining || Birinchi shaxsda.
+M: Voqea qaysi yili kechadi? || 1917-yil || 1905-yil || 1941-yil || 1930-yil || “O'n yettinchi yil”.
+M: Bolalarning onasi qachon vafot etgan? || 1917-yil ko'klamida || Ancha oldin || Urushda || Hikoya oxirida || Otasi esa ancha oldin o'lgan.
+M: Uyda nechta yetim bor? || To'rtta || Ikkita || Beshta || Uchta || Bitta o'g'il, uchta qiz.
+M: Yetimlarga kim qarab turadi? || Katta onalari Roqiyabibi || Tog'alari || Amakivachchalar || Qo'shnilar || Onasining onasi.
+M: Bolalar buvini erkalab nima deyishadi? || “Qora buvi” || “Oq buvi” || “Katta ona” || “Ona chumchuq” || “Qora buvi”.
+M: Buvi necha yoshda? || Saksondan oshgan || Oltmishda || Yuz yoshda || Ellikda || Noskash kampir.
+M: Voqea qaysi faslda kechadi? || Kuzda (sentabr oxiri) || Qishda || Bahorda || Yozda || Ilk kuz oqshomi.
+M: Bola qachon uyg'onadi? || Uch xo'roz o'tgandan keyin || Tushda || Kechqurun || Quyosh chiqqanda || Yetti qaroqchi yulduzi tik kelganda.
+M: O'g'ri o'zini qanday sezdiradi? || Aksa urib yuboradi || Yiqiladi || Yo'taladi || It huradi || Buvining to'g'risida aksa uradi.
+M: Bola o'g'ri kelganidan qanday xulosa qiladi? || O'rtoqlariga maqtanishni o'ylaydi || Qo'rqib yig'laydi || Qo'shnilarni chaqiradi || Qochadi || “Bizning uyga o'g'ri keldi!” — yumor.
+M: Buvi o'g'riga birinchi bo'lib nima deydi? || Tumovini yozib chiqishni maslahat beradi || Ketishni buyuradi || Qo'shnilarni chaqiradi || So'kadi || “Kasbing nozik...”
+M: Buvi nima uchun olti oydan beri uxlamaydi? || Yetimlarning kelajagini o'ylab || Kasal bo'lgani uchun || O'g'ridan qo'rqib || Qarz uchun || “Zamon qattiq!”
+M: O'g'rining asli kasbi? || Kavushdo'z kosibning o'g'li || Savdogar || Mulla || Askar || Ota kasbi kavushdo'zlik.
+M: O'g'ri nega hunarini qilmaydi? || Charm, mix yo'q, hunar kasod || Erinchoq || Kasal || Ustasi yo'q || Masalliqning o'zi kavushdan qimmat.
+M: O'g'rining oilasi? || Ikki bolasi, xotini, kampir onasi || Yolg'iz || O'nta bolasi || Faqat onasi || Shularni boqishi kerak.
+M: Buvi o'g'riga kimlarning tomini teshishni “maslahat” beradi? || Boylarning || Qo'shnilarning || Ellikboshining || Mullaning || Karim qori, Odilxo'jaboy, Matyoqubboy.
+M: O'g'ri boylarga nega bormaydi? || Paxsasi baland, itlari, gorodovoyi bor || Ularni hurmat qiladi || Boylar qarindoshi || Uzoqda yashaydi || “Jonimdan kechibmanmi?”
+M: O'g'ri kimning otxonasidan tovuq o'margan? || Orif sassiqning || Karim qorining || Rahmonxo'janing || Odilxo'jaboyning || To'rt tovuq, bitta xo'roz.
+M: O'g'ri tovuqlarni qanday “aldaydi”? || Og'zidagi suvni purkaydi, ular yomg'ir deb o'ylaydi || Don sepadi || Qo'shiq aytadi || Chiroq yoqadi || “Tovuqday ahmoq jonivor yo'q.”
+M: Ellikboshi kim? || Rahmonxo'ja || Orif sassiq || Karim qori || Matyoqubboy || O'g'ri unga xo'roz bergan.
+M: O'g'ri bultur qancha pora bergan? || Sakson uch so'm || Yuz so'm || O'n tanga || Bir qop un || “Rabochiy”ga ketishdan qolish uchun.
+M: Buvi o'g'ridan qanday yordam so'raydi? || Yong'oq to'nkadan o'tin yorib berishni || Suv tashishni || Tomni tuzatishni || Pul berishni || Qumg'on qo'yish uchun.
+M: O'g'ri nega choyga qolmaydi? || Kun yorishsa tanib qolishadi, uyaladi || Shoshyapti || Choy ichmaydi || Buvi haydaydi || “Andisham bor.”
+M: Buvi o'g'riga nimani olib ketishni taklif qiladi? || Yarim pudlik qozonni || Gilamni || Sandiqni || Tovuqni || Katta qozon.
+M: O'g'ri qozonni nega olmaydi? || Yetimlarning to'ylarida xizmat qilishni niyat qiladi || Og'ir || Eski || Kerak emas || “Yana katta oilalar jam bo'ladi.”
+M: Hikoyaning so'nggi jumlasi mazmuni? || Bola o'g'rini tanigan, lekin hech kimga aytmagan || O'g'ri qamalgan || Buvi o'g'rini fosh qilgan || O'g'ri qaytib kelmagan || Sir saqlangan.
+M: Hikoyaning asosiy g'oyasi qaysi? || Og'ir zamonda ham insoniylik, andisha va mehr saqlanadi || O'g'rilik yaxshi kasb || Boylar mehribon || Yetimlarga hech kim qaramaydi || Qashshoqlar bir-birini tushunadi.
+O: Hikoya muallifining ismi va familiyasini yozing. || G'afur G'ulom; G'ulom || G'afur G'ulom.
+O: Sarlavha ostidagi izoh? (ikki so'z) || voqeiy hikoya || “Voqeiy hikoya”.
+O: Buvining ismi? || Roqiyabibi || Roqiyabibi.
+O: Bolalar buvini nima deb atashadi? (ikki so'z) || qora buvi || “Qora buvi”.
+O: Voqea yili? (raqamda) || 1917 || 1917.
+O: Uydagi yetimlar soni? (raqamda) || 4; to'rt; to'rtta || 4.
+O: O'g'ri o'zini nima qilib sezdirib qo'yadi? || aksa urdi; aksa || Aksa uradi.
+O: O'g'rining ota kasbi? || kavushdo'z; kavushdo'zlik || Kavushdo'zlik.
+O: O'g'ri tovuq o'margan otxona egasi? || Orif sassiq; Orif || Orif sassiq.
+O: Ellikboshining ismi? || Rahmonxo'ja || Rahmonxo'ja.
+O: O'g'ri ellikboshiga bergan pora: necha so'm? (raqamda) || 83; sakson uch || 83.
+O: O'g'ri tovuqlarga nima purkaydi? || suv || Suv.
+O: Buvi taklif qilgan qozon necha pudlik? (so'z bilan) || yarim; yarim pudlik || Yarim pudlik.
+O: Buvi o'g'ridan nimani yorib berishni so'raydi? (ikki so'z) || yong'oq to'nka; to'nka || Yong'oq to'nka.
+O: Chitfurush boyning ismi? || Karim qori || Karim qori.
+O: Pudratchi boy? || Odilxo'jaboy || Odilxo'jaboy.
+O: O'g'ri nega choyga qolmaydi? (bir so'z: unda nima bor) || andisha; uyat || Andishasi bor.
+O: Buvining doimiy gapi: “Zamon ..., o'g'rigina bolam!” || qattiq || Qattiq.
+O: Buvi qanday odati bor kampir? || noskash; nos chekadi || Noskash.
+O: Bola o'g'rini taniganmi? (ha/yo'q) || ha || Ha — lekin hech kimga aytmagan.

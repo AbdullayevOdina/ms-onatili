@@ -1,0 +1,76 @@
+@id 2-20
+@goal Iqtibos (sitata) va epigrafning vazifasi va yozilishini, taqdimot (prezentatsiya) tayyorlash va og'zaki taqdim etish qoidalarini o'rganish.
+## 1. Iqtibos
+**Iqtibos** (sitata) — boshqa muallifning so'zini **aynan, o'zgartirmasdan** keltirish. U fikrni **dalillash** va **bezash** uchun ishlatiladi.
+Iqtibos **qo'shtirnoq** ichida yoziladi va **muallifi** ko'rsatiladi: **Alisher Navoiy aytganidek: "Odamiy ersang, demagil odami, Onikim yo'q xalq g'amidin g'ami."**
+Iqtibosni o'zgartirish yoki noto'g'ri muallifga nisbat berish **xato** hisoblanadi.
+## 2. Iqtibosni gapga kiritish
+Muallif so'zidan keyin: **Navoiy yozadi: "..."** (ikki nuqta). Gap tarkibida: **Navoiy "..." deb yozgan.** Iqtibos qismini tushirsangiz — **ko'p nuqta**: **"... xalq g'amidin g'ami."**
+## 3. Epigraf
+**Epigraf** — asar yoki bob boshida keladigan, asar g'oyasiga ishora qiluvchi qisqa parcha (she'r, maqol, hikmatli so'z).
+Epigraf sahifaning **o'ng tomoniga** yoziladi, ostida **muallif** ko'rsatiladi; odatda qo'shtirnoqsiz yoziladi.
+Masalan, Vatan haqidagi inshoga epigraf: **Vatanni sevmoq iymondandir.** (hadis)
+## 4. Taqdimot (prezentatsiya)
+**Taqdimot** — biror mavzuni tinglovchilarga **slaydlar** yordamida tushuntirish.
+Tuzilishi: **sarlavha slaydi** (mavzu, ism) → **reja** → **asosiy slaydlar** (har birida bitta fikr) → **xulosa** → **manbalar**.
+## 5. Yaxshi slayd qoidalari
+Slaydda **kam matn**, ko'proq **rasm, sxema, jadval** bo'lsin. Har slaydda 3–5 qisqa band. Shrift yirik, ranglar ko'zni charchatmasin.
+Matnni slayddan **o'qib bermang** — o'z so'zingiz bilan tushuntiring. Imlo xatolari bo'lmasin.
+## 6. Og'zaki taqdim etish
+Tinglovchilar bilan **ko'z aloqasi** qiling, **aniq va ravon** gapiring, belgilangan **vaqtga** rioya qiling. Oxirida savollarga tayyor bo'ling va tinglovchilarga **rahmat** ayting.
+E: Iqtibos nima? || Boshqa muallif so'zini aynan keltirish. || aynan keltirish
+E: Iqtibos qanday belgi ichida yoziladi? || Qo'shtirnoq. || qo'shtirnoq
+E: Epigraf qayerda joylashadi? || Asar yoki bob boshida, o'ng tomonda. || asar boshida
+E: Iqtibosning bir qismi tushirilsa qanday belgi qo'yiladi? || Ko'p nuqta. || ...
+E: Taqdimot qaysi slayd bilan boshlanadi? || Sarlavha slaydi. || sarlavha slaydi
+E: Slaydda matn qanday bo'lishi kerak? || Kam, qisqa; ko'proq rasm va sxema. || kam
+M: Boshqa muallif so'zini aynan keltirish? || iqtibos || epigraf || reja || xulosa || Sitata.
+M: Iqtibos qanday belgi ichida yoziladi? || qo'shtirnoq || qavs || tire || vergul || "..."
+M: Iqtibos keltirganda nimani ko'rsatish shart? || muallifini || sanani || rangini || shriftni || Manba.
+M: Iqtibosni o'zgartirib keltirish? || xato || to'g'ri || ixtiyoriy || tavsiya etiladi || Aynan bo'lishi kerak.
+M: Asar boshida keladigan, g'oyaga ishora qiluvchi parcha? || epigraf || iqtibos || xulosa || sarlavha || Epigraf.
+M: Epigraf sahifaning qaysi tomoniga yoziladi? || o'ng || chap || o'rta || pastki || O'ng tomonda.
+M: Epigraf ostida nima ko'rsatiladi? || muallif || sana || sahifa raqami || narx || Muallif.
+M: "Navoiy yozadi: ..." — muallif so'zidan keyin qanday belgi? || ikki nuqta || vergul || tire || nuqta || Ikki nuqta.
+M: Iqtibosning bir qismi tushirilganini qaysi belgi bildiradi? || ko'p nuqta || nuqta || vergul || tire || ...
+M: Iqtibos nima uchun ishlatiladi? || fikrni dalillash va bezash uchun || matnni uzaytirish uchun || xato qilish uchun || hech nima uchun || Dalil.
+M: Slaydlar yordamida mavzuni tushuntirish? || taqdimot || insho || bayon || diktant || Prezentatsiya.
+M: Taqdimotning birinchi slaydi? || sarlavha slaydi || xulosa || manbalar || savollar || Mavzu va ism.
+M: Taqdimotning oxirgi slaydlari? || xulosa va manbalar || sarlavha || reja || birinchi fikr || Yakun.
+M: Har bir slaydda nechta asosiy fikr bo'lgani ma'qul? || bitta || o'nta || yo'q || hammasi bir slaydda || Bitta fikr.
+M: Slaydda nima ko'proq bo'lishi kerak? || rasm, sxema, jadval || uzun matn || ko'p ranglar || mayda shrift || Ko'rgazmalilik.
+M: Slaydda nechta qisqa band tavsiya etiladi? || 3–5 || 15–20 || 1 ta ham emas || 30 || Qisqa.
+M: Taqdimotda slayd matnini qanday qilish kerak? || o'z so'zingiz bilan tushuntirish || so'zma-so'z o'qib berish || indamaslik || tinglovchilarga o'qitish || Ravon nutq.
+M: Taqdimotda tinglovchilar bilan nima qilish kerak? || ko'z aloqasi || orqa o'girib turish || pichirlash || shoshib gapirish || Aloqa.
+M: Taqdimot oxirida nima qilinadi? || savollarga javob beriladi, rahmat aytiladi || indamay ketiladi || slaydlar o'chiriladi || yangi mavzu boshlanadi || Odob.
+M: Qaysi biri taqdimotga xos xato? || slaydda juda ko'p matn || yirik shrift || rasm bor || reja bor || Ko'p matn.
+M: Qaysi gapda iqtibos to'g'ri keltirilgan? || Navoiy yozadi: "Odamiy ersang, demagil odami..." || Navoiy yozadi Odamiy ersang demagil odami || Navoiy yozadi, odamiy ersang... || "Navoiy" yozadi: Odamiy ersang || Qo'shtirnoq va ikki nuqta.
+M: Epigraf odatda qanday yoziladi? || qo'shtirnoqsiz, ostida muallif || qavs ichida || chiziqcha bilan || sarlavha sifatida || Qo'shtirnoqsiz.
+M: Vatan haqidagi inshoga qaysi epigraf mos? || Vatanni sevmoq iymondandir. || Non — rizq. || Qish keldi. || Kuz — fasllar sultoni. || Mavzuga mos.
+M: Taqdimotda vaqtga rioya qilish? || shart || keraksiz || ixtiyoriy || noto'g'ri || Belgilangan vaqt.
+M: Taqdimot rejasi qayerda beriladi? || boshida (sarlavhadan keyin) || oxirida || o'rtasida || berilmaydi || Reja.
+M: Manbalar slaydida nima yoziladi? || foydalanilgan kitob va saytlar || tinglovchilar ismi || rasm || xulosa || Manba.
+M: Iqtibos keltirishda muallifni noto'g'ri ko'rsatish? || xato || yaxshi || farqi yo'q || tavsiya etiladi || Aniqlik.
+M: Qaysi so'z "iqtibos" ning ma'nodoshi? || sitata || epigraf || slayd || reja || Sitata.
+M: Taqdimot slaydlarida shrift qanday bo'lishi kerak? || yirik, o'qishli || juda mayda || turli-tuman || qizil va ko'k aralash || O'qishli.
+M: Taqdimot nima bilan yakunlanadi? || xulosa va minnatdorchilik bilan || yangi mavzu bilan || uzun iqtibos bilan || reja bilan || Yakun.
+O: Boshqa muallif so'zini aynan keltirish nima deyiladi? || iqtibos; sitata || Iqtibos.
+O: Iqtibos qaysi belgi ichida yoziladi? || qo'shtirnoq || Qo'shtirnoq.
+O: Asar boshidagi g'oyaga ishora qiluvchi parcha? || epigraf || Epigraf.
+O: Epigraf sahifaning qaysi tomonida yoziladi? || o'ng; o'ng tomonda || O'ng.
+O: Iqtibos qismi tushirilsa qaysi belgi qo'yiladi? || ko'p nuqta; ... || Ko'p nuqta.
+O: Muallif so'zidan keyin iqtibos kelsa qaysi belgi qo'yiladi? || ikki nuqta || Ikki nuqta.
+O: Slaydlar yordamida mavzuni tushuntirish nima deyiladi? || taqdimot; prezentatsiya || Taqdimot.
+O: Taqdimotning birinchi slaydi qanday ataladi? || sarlavha slaydi; sarlavha; titul || Sarlavha slaydi.
+O: Iqtibosda albatta nima ko'rsatiladi? || muallif; muallifi; manba || Muallif.
+O: Epigraf ostida nima yoziladi? || muallif; muallifi || Muallif.
+O: Har slaydda nechta asosiy fikr bo'lishi ma'qul? || bitta; bir; 1 || Bitta.
+O: Slaydda matn ko'p bo'lishi kerakmi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Taqdimotda tinglovchilar bilan qanday aloqa qilish kerak? || ko'z aloqasi; ko'z || Ko'z aloqasi.
+O: Taqdimotning oxirgi slaydida nima beriladi? || manbalar; xulosa; foydalanilgan adabiyotlar || Manbalar.
+O: "Iqtibos" so'zining ma'nodoshi? || sitata || Sitata.
+O: Taqdimot oxirida tinglovchilarga nima deyiladi? || rahmat; tashakkur || Rahmat.
+O: Iqtibosni o'zgartirib keltirish mumkinmi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Taqdimot rejasi qaysi slayddan keyin beriladi? || sarlavha; sarlavha slaydi || Sarlavha slaydi.
+O: Epigraf odatda qo'shtirnoqda yoziladimi (ha yoki yo'q)? || yo'q || Yo'q.
+O: Slaydda matn o'rniga nimalardan ko'proq foydalanish kerak? (birini yozing) || rasm; sxema; jadval; diagramma || Rasm.

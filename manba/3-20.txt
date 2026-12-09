@@ -1,0 +1,73 @@
+@id 3-20
+@goal Iboralar (frazeologik birikmalar)ning belgilari, ma'nosi, sinonim va antonim iboralar hamda ularni nutqda o'rinli qo'llashni o'rganish.
+## 1. Ibora nima?
+**Ibora** (frazeologik birikma) — ikki yoki undan ortiq so'zdan tuzilib, **bir butun ko'chma ma'no** bildiradigan, tayyor holda qo'llanadigan birikma: **qo'li ochiq** (saxiy), **tepa sochi tikka bo'ldi** (qattiq g'azablandi), **og'zi qulog'ida** (juda xursand).
+## 2. Iboraning belgilari
+1) Ma'nosi **ko'chma** va **yaxlit**: alohida so'zlar ma'nosidan kelib chiqmaydi.
+2) Tarkibi **barqaror**: so'zlarini almashtirib bo'lmaydi (**qo'li ochiq** — "qo'li yechiq" emas).
+3) Ko'pincha **bitta so'zga** teng: **ko'z ochib yumguncha** = tez; **tarvuzi qo'ltig'idan tushdi** = hafsalasi pir bo'ldi.
+## 3. Mashhur iboralar
+**Boshi osmonga yetdi** — juda xursand bo'ldi. **Qulog'iga quyib oldi** — yaxshi esda saqladi. **Ko'ngli tog'dek ko'tarildi** — quvondi. **Yuragi yorildi** — qattiq qo'rqdi. **Ilon yog'ini yalagan** — juda ayyor. **Og'zidan bol tomadi** — shirinsuxan. **Ko'zi to'rt bo'ldi** — intiqib kutdi. **Qosh qo'yaman deb ko'z chiqardi** — yaxshilik qilaman deb ishni buzdi. **Tili bir qarich** — gapga chechan, beadab. **Burnini osmonga ko'tardi** — kekkaydi.
+## 4. Sinonim va antonim iboralar
+**Sinonim**: **og'zi qulog'ida — boshi osmonga yetdi** (xursand). **Ko'z ochib yumguncha — qo'l uzatguncha** (tez).
+**Antonim**: **qo'li ochiq** (saxiy) — **qo'li qisiq** (xasis). **Ko'ngli tog'dek ko'tarildi** — **ko'ngli cho'kdi**.
+## 5. Iboraning gapdagi o'rni
+Ibora gapda **bitta bo'lak** vazifasini bajaradi: **Ukam [og'zi qulog'ida] keldi.** — hol. Iboralar nutqni **obrazli, ta'sirchan** qiladi. Ularning ma'nosi **frazeologik lug'at**da beriladi.
+## 6. Esda tuting
+Ibora so'zma-so'z tushunilmaydi: **ko'zi to'rt bo'ldi** — ko'zi ko'paygani emas, intiqib kutgani.
+E: "Qo'li ochiq" ma'nosi? || saxiy || saxiy
+E: "Og'zi qulog'ida" ma'nosi? || juda xursand || xursand
+E: "Ko'zi to'rt bo'ldi" ma'nosi? || intiqib kutdi || intiqib kutdi
+E: "Qo'li ochiq" ning antonim iborasi? || qo'li qisiq || qo'li qisiq
+E: "Ko'z ochib yumguncha" bir so'z bilan? || tez || tez
+E: Ibora ma'nosi qaysi lug'atda beriladi? || Frazeologik lug'at. || frazeologik
+M: Ibora nima? || ko'chma ma'noli barqaror birikma || ikki so'zli har qanday birikma || maqol || sinonim so'z || Yaxlit ma'no.
+M: Iboraning asosiy belgisi? || ma'nosi yaxlit va ko'chma || so'zlarini almashtirish mumkin || faqat bir so'zdan iborat || ma'nosi so'zma-so'z || Barqaror.
+M: "Qo'li ochiq" iborasining ma'nosi? || saxiy || xasis || dangasa || mehnatkash || Saxiy.
+M: "Qo'li qisiq" iborasining ma'nosi? || xasis || saxiy || kuchli || epchil || Xasis.
+M: "Og'zi qulog'ida" iborasining ma'nosi? || juda xursand || juda xafa || och || charchagan || Xursand.
+M: "Tepa sochi tikka bo'ldi" iborasining ma'nosi? || qattiq g'azablandi || juda quvondi || qo'rqdi || uxladi || G'azab.
+M: "Tarvuzi qo'ltig'idan tushdi" iborasining ma'nosi? || hafsalasi pir bo'ldi || xursand bo'ldi || boyib ketdi || charchadi || Umidi puchga chiqdi.
+M: "Ko'z ochib yumguncha" iborasining ma'nosi? || juda tez || juda sekin || uzoq vaqt || hech qachon || Tez.
+M: "Qulog'iga quyib oldi" iborasining ma'nosi? || yaxshi esda saqladi || eshitmadi || unutdi || qichqirdi || Eslab qoldi.
+M: "Yuragi yorildi" iborasining ma'nosi? || qattiq qo'rqdi || quvondi || kasal bo'ldi || sevindi || Qo'rquv.
+M: "Ilon yog'ini yalagan" iborasining ma'nosi? || juda ayyor || juda sodda || juda kuchli || juda och || Ayyor.
+M: "Og'zidan bol tomadi" iborasining ma'nosi? || shirinsuxan || ochko'z || jim || kamgap || Shirin gap.
+M: "Ko'zi to'rt bo'ldi" iborasining ma'nosi? || intiqib kutdi || ko'zi og'ridi || ko'rmadi || uxlab qoldi || Kutish.
+M: "Burnini osmonga ko'tardi" iborasining ma'nosi? || kekkaydi || yiqildi || hidladi || kasal bo'ldi || Kibr.
+M: "Qosh qo'yaman deb ko'z chiqardi" iborasining ma'nosi? || yaxshilik qilaman deb ishni buzdi || ishni bajardi || chiroyli bo'ldi || ko'zi og'ridi || Buzdi.
+M: "Boshi osmonga yetdi" ga sinonim ibora? || og'zi qulog'ida || yuragi yorildi || ko'ngli cho'kdi || tarvuzi qo'ltig'idan tushdi || Xursand.
+M: "Qo'li ochiq" ga antonim ibora? || qo'li qisiq || og'zi qulog'ida || ko'zi to'rt bo'ldi || boshi osmonga yetdi || Xasis.
+M: "Ko'ngli tog'dek ko'tarildi" ga antonim ibora? || ko'ngli cho'kdi || boshi osmonga yetdi || og'zi qulog'ida || qo'li ochiq || Zid.
+M: Qaysi birikma ibora? || qo'li ochiq || ochiq eshik || katta uy || yangi kitob || Ko'chma.
+M: Qaysi birikma ibora emas? || qizil olma || og'zi qulog'ida || ko'zi to'rt bo'ldi || qo'li ochiq || Erkin birikma.
+M: Iboraning tarkibidagi so'zlarni almashtirish mumkinmi? || yo'q, tarkibi barqaror || ha, istalgancha || faqat birinchisini || faqat oxirgisini || Barqaror.
+M: Ibora gapda nechta bo'lak vazifasini bajaradi? || bitta || ikkita || uchta || har so'zi alohida || Yaxlit.
+M: Ibora ma'nosi qaysi lug'atda beriladi? || frazeologik lug'at || imlo lug'ati || orfoepik lug'at || tarjima lug'ati || Frazeologik.
+M: "Ukam og'zi qulog'ida keldi" gapida ibora? || og'zi qulog'ida || ukam keldi || ukam || keldi || Xursand.
+M: Iboralar nutqqa nima beradi? || obrazlilik, ta'sirchanlik || rasmiylik || quruqlik || noaniqlik || Ta'sirchan.
+M: "Tili bir qarich" iborasining ma'nosi? || gapga chechan, beadab || kamgap || tili og'riydi || ko'p tilni biladi || Ko'chma.
+M: "Ko'z ochib yumguncha" ga sinonim ibora? || qo'l uzatguncha || ko'zi to'rt bo'ldi || og'zi qulog'ida || qo'li ochiq || Tez.
+M: Qaysi gapda ibora bor? || Uni ko'rib boshi osmonga yetdi. || Uni ko'rib xursand bo'ldi. || Uni ko'rdi. || U keldi. || Ko'chma.
+M: Qaysi gapda ibora bor? || Gapimni qulog'iga quyib oldi. || Gapimni eshitdi. || Gapimni yozdi. || Gapimni aytdi. || Ibora.
+M: "Qo'li ochiq" iborasini "qo'li yechiq" deyish mumkinmi? || yo'q || ha || ba'zan || faqat she'rda || Barqaror.
+O: Ko'chma ma'noli barqaror birikma qanday ataladi? || ibora; frazeologik birikma; frazeologizm || Ibora.
+O: "Qo'li ochiq" iborasining ma'nosini bir so'z bilan yozing. || saxiy || saxiy.
+O: "Qo'li qisiq" iborasining ma'nosini bir so'z bilan yozing. || xasis || xasis.
+O: "Ko'z ochib yumguncha" iborasining ma'nosini bir so'z bilan yozing. || tez; juda tez || tez.
+O: "Ilon yog'ini yalagan" iborasining ma'nosini bir so'z bilan yozing. || ayyor; juda ayyor || ayyor.
+O: "Og'zidan bol tomadi" iborasining ma'nosini bir so'z bilan yozing. || shirinsuxan; shirinso'z || shirinsuxan.
+O: "Burnini osmonga ko'tardi" iborasining ma'nosini bir so'z bilan yozing. || kekkaydi; kibrlandi; maqtandi || kekkaydi.
+O: "Yuragi yorildi" iborasining ma'nosini ikki so'z bilan yozing. || qattiq qo'rqdi; juda qo'rqdi; qo'rqdi || qattiq qo'rqdi.
+O: "Qo'li ochiq" iborasining antonimini yozing. || qo'li qisiq || qo'li qisiq.
+O: "Ko'ngli tog'dek ko'tarildi" ning antonim iborasini yozing. || ko'ngli cho'kdi || ko'ngli cho'kdi.
+O: "Og'zi qulog'ida" ga sinonim iborani yozing. || boshi osmonga yetdi; ko'ngli tog'dek ko'tarildi || boshi osmonga yetdi.
+O: "Ukam og'zi qulog'ida keldi" gapidagi iborani yozing. || og'zi qulog'ida || og'zi qulog'ida.
+O: Ibora ma'nosi qaysi lug'atda beriladi? (bir so'z) || frazeologik || Frazeologik lug'at.
+O: Ibora gapda nechta bo'lak bo'ladi? (raqamda) || 1; bitta; bir || 1.
+O: "Ko'zi to'rt bo'ldi" iborasining ma'nosini ikki so'z bilan yozing. || intiqib kutdi; sabrsizlik bilan kutdi; zoriqib kutdi || intiqib kutdi.
+O: "Tarvuzi qo'ltig'idan tushdi" ma'nosi: hafsalasi ... bo'ldi. Bo'sh o'rinni to'ldiring. || pir || pir.
+O: "Qulog'iga quyib oldi" ma'nosi: yaxshi ... saqladi. Bo'sh o'rinni to'ldiring. || esda; yodda || esda.
+O: "Tepa sochi tikka bo'ldi" ma'nosini bir so'z bilan yozing. || g'azablandi; jahli chiqdi; achchiqlandi || g'azablandi.
+O: Iboraning tarkibi qanday bo'ladi: barqaror yoki erkin? || barqaror || Barqaror.
+O: Iboralar nutqni qanday qiladi? (bir so'z) || obrazli; ta'sirchan; jonli || Obrazli.

@@ -1,0 +1,76 @@
+@id 3-23
+@goal Rasmiy uslubning belgilari, ariza, e'lon va tabriknomaning tuzilishi hamda ularni to'g'ri yozishni o'rganish.
+## 1. Rasmiy uslub
+**Rasmiy uslub** — davlat idoralari, tashkilotlar va kishilar o'rtasidagi **rasmiy munosabat** uslubi: ariza, e'lon, tushuntirish xati, ma'lumotnoma, buyruq, qonun.
+Belgilari: **aniqlik, qisqalik**; **qolip iboralar** (**Sizdan so'rayman, ma'lum qilamiz, ruxsat berishingizni**); his-tuyg'u kam; so'zlashuv va sheva so'zlari **ishlatilmaydi**; murojaat **Siz** bilan.
+## 2. Ariza
+**Ariza** — biror narsani **so'rab** yoziladigan rasmiy hujjat. Qismlari:
+1) **Kimga** (o'ng yuqorida, -ga bilan): **5-maktab direktori A. Karimovga**
+2) **Kimdan** (-dan bilan): **5-“A” sinf o'quvchisi Lola Aliyevadan**
+3) **Hujjat nomi** (o'rtada): **Ariza**
+4) **Matn**: **Sizdan ... ruxsat berishingizni so'rayman.**
+5) **Sana va imzo** (pastda).
+## 3. E'lon
+**E'lon** kishilarni biror tadbir, ish taklifi va boshqalar haqida **xabardor qiladi**. Qismlari: **1) sarlavha; 2) matn (maqsadi, o'tkazilish vaqti, joyi); 3) e'lon beruvchi.**
+E'londa ma'lumot **aniq**: sana, soat, manzil, telefon. Odamlarni jalb qiluvchi jumlalar ham bo'ladi: **Shoshiling! Imkoniyatni boy bermang!**
+## 4. Tabriknoma
+**Tabriknoma** — bayram, tug'ilgan kun, muvaffaqiyat munosabati bilan yoziladigan qutlov. Qismlari: **1) murojaat** (**Aziz ustoz!**); **2) tabrik sababi**; **3) tilaklar**; **4) tabriklovchi va sana**.
+Tabriknoma rasmiy-ko'tarinki ruhda bo'ladi, unda **samimiy tilaklar** beriladi.
+## 5. Esda tuting
+Arizada **kimga — kimdan — Ariza — matn — sana, imzo**. E'londa **nima, qachon, qayerda, kim**. Tabriknomada **murojaat — sabab — tilak — imzo**.
+E: Ariza nima maqsadda yoziladi? || Biror narsani so'rab. || so'rab
+E: Arizada "kimga" qismi qaysi qo'shimcha bilan? || -ga || -ga
+E: Arizada "kimdan" qismi qaysi qo'shimcha bilan? || -dan || -dan
+E: E'lonning qismlari? || Sarlavha, matn, e'lon beruvchi. || sarlavha, matn, e'lon beruvchi
+E: Tabriknoma nimadan boshlanadi? || Murojaatdan: Aziz ustoz! || murojaat
+E: Rasmiy uslubda qanday murojaat qilinadi? || Siz bilan. || Siz
+M: Rasmiy uslub qayerda qo'llanadi? || hujjatlarda, idoralarda || do'stlar suhbatida || she'rda || ertakda || Rasmiy munosabat.
+M: Rasmiy uslubning belgisi? || aniqlik va qolip iboralar || hissiy erkalash || sheva so'zlari || obrazli tasvir || Qolip.
+M: Rasmiy uslubga xos ibora? || ma'lum qilamiz || qalaysan, do'stim || voy-bo'y || jonginam || Qolip.
+M: Rasmiy uslubda qaysi so'zlar ishlatilmaydi? || sheva va so'zlashuv so'zlari || atamalar || qolip iboralar || sana va raqamlar || Me'yor.
+M: Qaysi hujjat biror narsani so'rab yoziladi? || ariza || e'lon || tabriknoma || taqriz || So'rov.
+M: Arizada birinchi (o'ng yuqorida) nima yoziladi? || kimga yozilayotgani || matn || imzo || sana || Kimga.
+M: "5-maktab direktori A. Karimov..." — bo'sh o'ringa qo'shimcha? || -ga || -dan || -ning || -da || Kimga.
+M: "5-“A” sinf o'quvchisi Lola Aliyeva..." — kimdan qismida qo'shimcha? || -dan || -ga || -ni || -da || Kimdan.
+M: Arizada hujjat nomi qayerda yoziladi? || o'rtada || o'ng yuqorida || pastda || chap yuqorida || Ariza.
+M: Arizada sana va imzo qayerda bo'ladi? || pastda || tepada || o'rtada || sarlavhada || Oxirida.
+M: Ariza matniga xos ibora? || Sizdan ... ruxsat berishingizni so'rayman. || Ey, menga ruxsat ber! || Ruxsat bersang-chi. || Qani, ruxsat! || Qolip.
+M: Ariza qismlarining to'g'ri tartibi? || kimga, kimdan, ariza, matn, sana va imzo || ariza, kimga, matn, kimdan || matn, kimga, kimdan, ariza || imzo, ariza, matn, kimga || Tartib.
+M: E'lonning vazifasi? || kishilarni xabardor qilish || biror narsa so'rash || tabriklash || asarni baholash || Xabar.
+M: E'lonning qismlari? || sarlavha, matn, e'lon beruvchi || murojaat, tilak, imzo || kimga, kimdan, imzo || kirish, xulosa || Uch qism.
+M: E'lon matnida nima albatta bo'lishi kerak? || maqsad, vaqt, joy || tilaklar || murojaat || shaxsiy fikr || Aniq.
+M: Qaysi jumla e'londa odamlarni jalb qiladi? || Imkoniyatni boy bermang! || Sizdan so'rayman. || Aziz ustoz! || Ariza. || Jalb.
+M: Tabriknoma qanday munosabat bilan yoziladi? || bayram, tug'ilgan kun, muvaffaqiyat || biror narsa so'rash || ish taklifi || asar tahlili || Qutlov.
+M: Tabriknoma odatda nimadan boshlanadi? || murojaatdan || imzodan || sanadan || "Ariza" so'zidan || Aziz ustoz!
+M: Tabriknomaning qismlari? || murojaat, sabab, tilaklar, imzo va sana || kimga, kimdan, matn || sarlavha, e'lon beruvchi || kirish, tahlil || To'rt qism.
+M: Tabriknomaga xos jumla? || Sizni bayram bilan chin qalbimdan tabriklayman! || Sizdan ruxsat so'rayman. || Tanlov 5-mayda bo'ladi. || Ma'lum qilamiz. || Tabrik.
+M: Rasmiy uslubda kimga qanday murojaat qilinadi? || Siz || sen || jonim || oshna || Hurmat.
+M: Qaysi hujjat rasmiy uslubga kirmaydi? || do'stga xat || ariza || ma'lumotnoma || buyruq || Do'stona.
+M: Qaysi so'z rasmiy uslubga xos emas? || ketvossan || ma'lum qilamiz || ruxsat berishingizni || so'rayman || So'zlashuv.
+M: E'londa "e'lon beruvchi" qismi nimani bildiradi? || kim e'lon qilayotganini || qayerdaligini || qachonligini || nima uchunligini || Tashkilot.
+M: "Tanlov 2024-yil 5-mayda maktab zalida o'tadi" — e'lonning qaysi ma'lumotlari? || vaqt va joy || maqsad va tilak || murojaat || imzo || Qachon, qayerda.
+M: Ariza qanday harf bilan, qayerda yoziladi? || "Ariza" — o'rtada, bosh harf bilan || "ariza" — chapda, kichik harf bilan || "ARIZA" — pastda || yozilmaydi || Nom.
+M: Arizaning matnida nima bo'ladi? || so'rov va sababi || tilaklar || e'lon beruvchi || murojaat ("Aziz do'stim!") || So'rov.
+M: Qaysi hujjatda his-tuyg'u ko'proq? || tabriknoma || ariza || ma'lumotnoma || buyruq || Samimiy tilak.
+M: Qaysi gap arizadan olingan? || Maktab kutubxonasidan kitob olishimga ruxsat berishingizni so'rayman. || Barchani konsertga taklif qilamiz! || Tug'ilgan kuningiz bilan! || Kitob juda qiziqarli ekan. || So'rov.
+M: Qaysi gap e'londan olingan? || Barcha 5-sinf o'quvchilari 10-mayda soat 14:00 da zalga taklif etiladi. || Sizdan ruxsat so'rayman. || Aziz onajon! || Asar menga yoqdi. || Xabar.
+O: Biror narsani so'rab yoziladigan rasmiy hujjat qanday ataladi? || ariza || Ariza.
+O: Kishilarni tadbir haqida xabardor qiladigan matn qanday ataladi? || e'lon || E'lon.
+O: Bayram munosabati bilan yoziladigan qutlov qanday ataladi? || tabriknoma; tabrik || Tabriknoma.
+O: Arizada "kimga" qismi qaysi qo'shimcha bilan yoziladi? || -ga; ga || -ga.
+O: Arizada "kimdan" qismi qaysi qo'shimcha bilan yoziladi? || -dan; dan || -dan.
+O: Arizada hujjat nomi qaysi so'z bilan yoziladi? || Ariza; ariza || Ariza.
+O: Arizaning oxirida nimalar yoziladi? (ikki so'z) || sana va imzo; imzo va sana; sana, imzo || Sana va imzo.
+O: E'lon nechta qismdan iborat? (raqamda) || 3; uch || 3.
+O: E'lonning birinchi qismi nima? || sarlavha || Sarlavha.
+O: E'lonning oxirgi qismi nima? (ikki so'z) || e'lon beruvchi || E'lon beruvchi.
+O: Tabriknoma qaysi qism bilan boshlanadi? || murojaat || Murojaat.
+O: Rasmiy uslubda qaysi olmosh bilan murojaat qilinadi? || Siz; siz || Siz.
+O: "Sizdan ruxsat berishingizni ..." — arizadagi qolip iborani to'ldiring. || so'rayman || so'rayman.
+O: Rasmiy uslubda sheva so'zlari ishlatiladimi? (ha/yo'q) || yo'q || Yo'q.
+O: E'lon matnida bo'lishi kerak bo'lgan ma'lumotlardan birini yozing. || maqsad; vaqt; joy; sana; manzil || Maqsad, vaqt, joy.
+O: "Direktor A. Karimov" so'ziga arizaning "kimga" shaklini bering (familiyani yozing). || Karimovga; karimovga || Karimovga.
+O: "O'quvchi Lola Aliyeva" ning "kimdan" shaklini bering (familiyani yozing). || Aliyevadan; aliyevadan || Aliyevadan.
+O: Bitta rasmiy hujjat nomini yozing. || ariza; e'lon; ma'lumotnoma; buyruq; tushuntirish xati; qaror; ishonchnoma || Masalan, ariza.
+O: Tabriknomada qutlov sababidan keyin nima keladi? || tilaklar; tilak || Tilaklar.
+O: Rasmiy uslubga xos ikki so'zli qolip ibora yozing. || ma'lum qilamiz; sizdan so'rayman; ruxsat berishingizni so'rayman; e'lon qilamiz || Masalan, ma'lum qilamiz.

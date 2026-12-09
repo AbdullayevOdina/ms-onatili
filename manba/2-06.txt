@@ -1,0 +1,73 @@
+@id 2-06
+@goal So'zning bosh (to'g'ri) va ko'chma ma'nolarini farqlash, bir ma'noli va ko'p ma'noli so'zlarni tanish, ko'chma ma'noning nutqdagi o'rnini tushunish.
+## 1. So'zning ma'nosi
+Har bir so'z biror narsa, belgi yoki harakatni bildiradi — bu uning **ma'nosi**: **non** — bug'doy unidan yopiladigan taom.
+So'z ma'nosini **izohli lug'at**dan bilish mumkin.
+## 2. Bir ma'noli va ko'p ma'noli so'zlar
+**Bir ma'noli so'z** — faqat bitta ma'noga ega: **qalam, daftar, kompyuter, fotosintez**.
+**Ko'p ma'noli so'z** — bir necha bog'liq ma'noga ega: **ko'z** — 1) ko'rish a'zosi; 2) buloq ko'zi; 3) uzukning ko'zi; 4) derazaning ko'zi.
+## 3. Bosh (to'g'ri) ma'no
+**Bosh ma'no** — so'zning dastlabki, asosiy ma'nosi, boshqa so'zlarsiz ham tushuniladi: **oltin uzuk** (qimmatbaho metall), **qo'l** (inson a'zosi), **shirin olma** (ta'mi).
+## 4. Ko'chma ma'no
+**Ko'chma ma'no** — o'xshashlik asosida boshqa narsaga ko'chirilgan ma'no: **oltin qo'llar** (mohir), **shirin so'z** (yoqimli), **tosh yurak** (qattiqqo'l), **toshdek qotdi**, **soatning qo'li**.
+Ko'chma ma'no faqat **gap ichida** aniqlanadi: **Achchiq choy** (ta'm) — **achchiq haqiqat** (og'ir, yoqimsiz).
+## 5. Ko'chma ma'noning ahamiyati
+Ko'chma ma'nolar nutqni **obrazli, ta'sirli** qiladi. Ular she'r, hikoya va maqollarda ko'p uchraydi: **Til — dil kaliti.**
+## 6. Farqlash usuli
+So'zni o'z asosiy ma'nosida tushuning: **qo'l** — tana a'zosi. Agar gapda u boshqa narsaga nisbatan o'xshatib ishlatilgan bo'lsa (**soatning qo'li**, **daryoning qo'li**) — ko'chma ma'no.
+E: "Oltin uzuk" va "oltin qo'llar" — "oltin" qaysi ma'nolarda? || Uzukda — bosh ma'no (metall); qo'llarda — ko'chma (mohir). || bosh; ko'chma
+E: "Ko'z" so'zi necha ma'noli? || Ko'p ma'noli: ko'rish a'zosi, buloq ko'zi, uzuk ko'zi. || ko'p ma'noli
+E: "Shirin so'z" birikmasida "shirin" qaysi ma'noda? || Yoqimli — ko'chma ma'no. || ko'chma
+E: "Qalam" so'zi necha ma'noli? || Bir ma'noli. || bir ma'noli
+E: "Achchiq haqiqat" birikmasida "achchiq" qaysi ma'noda? || Og'ir, yoqimsiz — ko'chma. || ko'chma
+E: So'z ma'nosini qaysi lug'atdan bilish mumkin? || Izohli lug'at. || izohli lug'at
+M: Faqat bitta ma'noga ega so'z? || bir ma'noli || ko'p ma'noli || ko'chma ma'noli || ibora || Qalam.
+M: Bir necha bog'liq ma'noga ega so'z? || ko'p ma'noli || bir ma'noli || sinonim || antonim || Ko'z.
+M: So'zning dastlabki, asosiy ma'nosi? || bosh ma'no || ko'chma ma'no || qo'shma ma'no || yangi ma'no || To'g'ri ma'no.
+M: O'xshashlik asosida boshqa narsaga ko'chirilgan ma'no? || ko'chma ma'no || bosh ma'no || to'g'ri ma'no || eski ma'no || Ko'chma.
+M: Qaysi birikmada "oltin" bosh ma'noda? || oltin uzuk || oltin qo'llar || oltin kuz || oltin odam || Metall.
+M: Qaysi birikmada "oltin" ko'chma ma'noda? || oltin qo'llar || oltin uzuk || oltin taqinchoq || oltin tanga || Mohir.
+M: Qaysi birikmada "shirin" bosh ma'noda? || shirin olma || shirin so'z || shirin orzu || shirin bola || Ta'm.
+M: Qaysi birikmada "shirin" ko'chma ma'noda? || shirin so'z || shirin qovun || shirin choy || shirin olma || Yoqimli.
+M: Qaysi birikmada "tosh" ko'chma ma'noda? || tosh yurak || tosh yo'l || tosh devor || katta tosh || Qattiqqo'l.
+M: Qaysi birikmada "qo'l" ko'chma ma'noda? || soatning qo'li || chap qo'l || qo'lni yuvmoq || qo'l barmog'i || O'xshatish.
+M: Qaysi so'z bir ma'noli? || daftar || ko'z || bosh || og'iz || Daftar.
+M: Qaysi so'z ko'p ma'noli? || bosh || qalam || kompyuter || fotosintez || Bosh — a'zo, boshliq, ko'chaning boshi.
+M: "Buloqning ko'zi" birikmasida "ko'z" qaysi ma'noda? || ko'chma || bosh || to'g'ri || hech qaysi || O'xshatish.
+M: "Ko'zim og'riyapti" gapida "ko'z" qaysi ma'noda? || bosh ma'no || ko'chma ma'no || ibora || antonim || A'zo.
+M: Ko'chma ma'no qayerda aniqlanadi? || gap ichida || lug'atning oxirida || sarlavhada || alohida so'zda || Kontekst.
+M: Ko'chma ma'nolar nutqni qanday qiladi? || obrazli, ta'sirli || zerikarli || noaniq || qisqa || Obrazlilik.
+M: "Achchiq choy" birikmasida "achchiq" qaysi ma'noda? || bosh || ko'chma || ibora || inkor || Ta'm.
+M: "Achchiq so'z" birikmasida "achchiq" qaysi ma'noda? || ko'chma || bosh || to'g'ri || hech qaysi || Og'ir so'z.
+M: Qaysi gapda "yurak" ko'chma ma'noda? || Shaharning yuragi — markaz. || Yuragim tez uradi. || Yurak qon haydaydi. || Shifokor yurakni tekshirdi. || Markaz ma'nosida.
+M: "Til — dil kaliti" maqolida "kalit" qaysi ma'noda? || ko'chma || bosh || to'g'ri || lug'aviy || O'xshatish.
+M: Qaysi birikmada "sovuq" ko'chma ma'noda? || sovuq qarash || sovuq suv || sovuq havo || sovuq kun || Befarq.
+M: Qaysi birikmada "issiq" ko'chma ma'noda? || issiq kutib olish || issiq non || issiq choy || issiq kun || Samimiy.
+M: Qaysi birikmada "og'ir" bosh ma'noda? || og'ir yuk || og'ir xabar || og'ir kun || og'ir kayfiyat || Vazn.
+M: "Daryoning qo'li" birikmasida "qo'l" nimani bildiradi? || daryo tarmog'ini || inson qo'lini || ko'prikni || qayiqni || Ko'chma.
+M: So'z ma'nolari qaysi lug'atda izohlanadi? || izohli lug'at || imlo lug'ati || tarjima lug'ati || orfoepik lug'at || Izohli.
+M: "Bosh" so'zining ko'chma ma'nosi qaysi birikmada? || ko'chaning boshi || boshim og'riydi || boshini silading || boshiga do'ppi kiydi || Boshlanish joyi.
+M: "Yumshoq" so'zining ko'chma ma'nosi? || yumshoq tabiat || yumshoq non || yumshoq yostiq || yumshoq qor || Muloyim.
+M: Qaysi gapda barcha so'zlar bosh ma'noda? || Bola olma yedi. || Uning oltin qo'llari bor. || Shirin so'z ilonni inidan chiqarar. || Tosh yurak odam. || To'g'ri ma'no.
+M: "Temir intizom" birikmasida "temir" qaysi ma'noda? || ko'chma (qat'iy) || bosh || to'g'ri || hech qaysi || Qattiq.
+M: "Temir eshik" birikmasida "temir" qaysi ma'noda? || bosh || ko'chma || ibora || antonim || Metall.
+O: Faqat bitta ma'noga ega so'z qanday ataladi? || bir ma'noli; bir ma'noli so'z || Bir ma'noli.
+O: Bir necha bog'liq ma'noga ega so'z qanday ataladi? || ko'p ma'noli; ko'p ma'noli so'z || Ko'p ma'noli.
+O: So'zning asosiy ma'nosi qanday ataladi? || bosh ma'no; bosh; to'g'ri ma'no || Bosh ma'no.
+O: O'xshatish asosida ko'chirilgan ma'no qanday ataladi? || ko'chma ma'no; ko'chma || Ko'chma ma'no.
+O: "Oltin qo'llar" birikmasida "oltin" qanday ma'noda? || ko'chma || Ko'chma.
+O: "Oltin uzuk" birikmasida "oltin" qanday ma'noda? || bosh; to'g'ri || Bosh.
+O: "Shirin so'z" birikmasida "shirin" so'zi nimani bildiradi? || yoqimli; yoqimli so'z; muloyim || Yoqimli.
+O: "Tosh yurak" birikmasida "tosh" so'zi nimani bildiradi? || qattiqqo'l; berahm; shafqatsiz; mehrsiz || Qattiqqo'l.
+O: So'z ma'nolari qaysi lug'atda beriladi? || izohli lug'at; izohli || Izohli lug'at.
+O: "Ko'z" so'zi bir ma'nolimi yoki ko'p ma'noli? || ko'p ma'noli || Ko'p ma'noli.
+O: "Daftar" so'zi bir ma'nolimi yoki ko'p ma'noli? || bir ma'noli || Bir ma'noli.
+O: "Sovuq qarash" birikmasida "sovuq" qanday ma'noda? || ko'chma || Ko'chma.
+O: "Sovuq suv" birikmasida "sovuq" qanday ma'noda? || bosh; to'g'ri || Bosh.
+O: "Soatning qo'li" birikmasida "qo'l" qanday ma'noda? || ko'chma || Ko'chma.
+O: Ko'chma ma'no qayerda aniqlanadi? || gapda; gap ichida; matnda || Gap ichida.
+O: "Achchiq haqiqat" birikmasida "achchiq" qanday ma'noda? || ko'chma || Ko'chma.
+O: "Issiq kutib olish" birikmasida "issiq" so'zi nimani bildiradi? || samimiy; mehribon; iliq || Samimiy.
+O: "Og'ir yuk" birikmasida "og'ir" qanday ma'noda? || bosh; to'g'ri || Bosh.
+O: Ko'chma ma'nolar nutqni qanday qiladi? (bir so'z) || obrazli; ta'sirli; chiroyli || Obrazli.
+O: "Bosh" so'zining ko'chma ma'noli birikmasini yozing (masalan: ko'chaning ...). || ko'chaning boshi; yo'lning boshi; ishning boshi; bosh muharrir || Ko'chaning boshi.

@@ -1,0 +1,76 @@
+@id 5-06
+@goal Syujet va kompozitsiya tushunchalari, syujet unsurlari (ekspozitsiya, tugun, voqealar rivoji, kulminatsiya, yechim), prolog, epilog, epigraf va kompozitsion vositalarni o'rganish.
+@fakt “Syujet” so'zi fransuzcha **sujet** — “mavzu, predmet” so'zidan olingan.
+## 1. Syujet
+**Syujet** — asardagi voqealarning **o'zaro bog'liq, izchil tizimi**: nima bo'ldi, qanday rivojlandi, qanday tugadi.
+**Fabula** — voqealarning **hayotdagi (xronologik) tartibi**; syujetda esa yozuvchi voqealarni o'z maqsadiga ko'ra boshqacha tartibda berishi mumkin (masalan, oxiridan boshlash).
+## 2. Syujet unsurlari
+1) **Ekspozitsiya** — voqea boshlanishidan oldingi holat, qahramonlar, joy va vaqt bilan tanishtirish.
+2) **Tugun** — konfliktni boshlab beruvchi voqea.
+3) **Voqealar rivoji** — konfliktning kuchayib borishi.
+4) **Kulminatsiya** — voqealarning **eng yuqori, keskin nuqtasi**.
+5) **Yechim** — konfliktning hal bo'lishi, voqealar yakuni.
+## 3. Kompozitsiya
+**Kompozitsiya** — asar qismlarining **joylashuvi, tuzilishi**: boblar, qismlar, voqealar tartibi, tasvir va hikoyaning uyg'unligi.
+**Prolog** — asar boshidagi kirish qism (asosiy voqeadan oldingi hodisa). **Epilog** — asar oxirida qahramonlar taqdiri haqida keyingi ma'lumot.
+**Epigraf** — asar yoki bob boshida keltiriladigan **ko'chirma** (maqol, she'r parchasi), asar g'oyasiga ishora qiladi.
+## 4. Kompozitsion vositalar
+**Peyzaj** — tabiat tasviri. **Portret** — qahramonning tashqi ko'rinishi tasviri. **Interyer** — xona, uy ichi tasviri. **Lirik chekinish** — muallifning voqeadan chetga chiqib, o'z his-fikrini bayon qilishi. **Retrospeksiya** — o'tmishga qaytish (eslash).
+## 5. Esda tuting
+Syujet tartibi: **ekspozitsiya → tugun → rivoj → kulminatsiya → yechim**. Kulminatsiya — eng keskin nuqta; prolog — boshida, epilog — oxirida; epigraf — boshdagi ko'chirma.
+E: Voqealarning eng keskin nuqtasi? || Kulminatsiya. || kulminatsiya
+E: Konfliktni boshlab beruvchi voqea? || Tugun. || tugun
+E: Qahramonlar bilan tanishtiruvchi boshlang'ich qism? || Ekspozitsiya. || ekspozitsiya
+E: Asar boshidagi ko'chirma? || Epigraf. || epigraf
+E: Asar qismlarining joylashuvi? || Kompozitsiya. || kompozitsiya
+E: Qahramonning tashqi ko'rinishi tasviri? || Portret. || portret
+M: Asardagi voqealarning izchil tizimi? || syujet || kompozitsiya || epigraf || peyzaj || Voqealar.
+M: Voqealarning hayotdagi xronologik tartibi? || fabula || syujet || kompozitsiya || epilog || Fabula.
+M: Asar qismlarining joylashuvi, tuzilishi? || kompozitsiya || syujet || fabula || konflikt || Tuzilish.
+M: Syujetning birinchi unsuri? || ekspozitsiya || tugun || kulminatsiya || yechim || Tanishtirish.
+M: Konfliktni boshlab beruvchi voqea? || tugun || ekspozitsiya || yechim || epilog || Boshlanish.
+M: Voqealarning eng yuqori, keskin nuqtasi? || kulminatsiya || tugun || yechim || ekspozitsiya || Cho'qqi.
+M: Konfliktning hal bo'lishi? || yechim || tugun || kulminatsiya || ekspozitsiya || Yakun.
+M: Syujet unsurlarining to'g'ri tartibi? || ekspozitsiya, tugun, rivoj, kulminatsiya, yechim || tugun, ekspozitsiya, kulminatsiya, rivoj, yechim || yechim, tugun, rivoj, kulminatsiya, ekspozitsiya || kulminatsiya, tugun, ekspozitsiya, yechim, rivoj || Tartib.
+M: Kulminatsiyadan oldin keladigan unsur? || voqealar rivoji || yechim || epilog || ekspozitsiyadan oldingi prolog || Rivoj.
+M: Asar boshidagi asosiy voqeadan oldingi kirish qismi? || prolog || epilog || yechim || kulminatsiya || Pro — oldin.
+M: Asar oxirida qahramonlar taqdiri haqidagi qo'shimcha qism? || epilog || prolog || epigraf || tugun || Epi — keyin.
+M: Asar yoki bob boshidagi ko'chirma? || epigraf || epilog || prolog || remarka || Ishora.
+M: Tabiat tasviri? || peyzaj || portret || interyer || retrospeksiya || Tabiat.
+M: Qahramonning tashqi ko'rinishi tasviri? || portret || peyzaj || interyer || lirik chekinish || Qiyofa.
+M: Xona, uy ichi tasviri? || interyer || peyzaj || portret || prolog || Ichki.
+M: Muallifning voqeadan chetga chiqib o'z his-fikrini aytishi? || lirik chekinish || retrospeksiya || epilog || dialog || Chekinish.
+M: O'tmishga qaytish, eslash usuli? || retrospeksiya || kulminatsiya || epigraf || peyzaj || Retro.
+M: Qahramonlar, joy va vaqt bilan tanishtiradigan qism? || ekspozitsiya || yechim || kulminatsiya || epilog || Boshlanish.
+M: Syujet va fabula farqi? || syujetda voqealar tartibi muallif maqsadiga ko'ra o'zgarishi mumkin || farqi yo'q || fabula faqat she'rda || syujet faqat dramada || Tartib.
+M: Asar voqea oxiridan boshlansa, qaysi biri o'zgaradi? || syujet tartibi || fabula || qahramon ismi || janr || Syujet.
+M: Maqol yoki she'r parchasi bob boshida keltirilsa? || epigraf || epilog || peyzaj || remarka || Epigraf.
+M: “Kuz bog'larni oltin rangga burkadi” qanday tasvir? || peyzaj || portret || interyer || epilog || Tabiat.
+M: “Uning qora ko'zlari, uzun kiprigi bor edi” qanday tasvir? || portret || peyzaj || interyer || prolog || Qiyofa.
+M: “Xonada eski sandiq va ko'rpachalar turardi” qanday tasvir? || interyer || peyzaj || portret || epilog || Xona.
+M: Kompozitsiya nimani o'rganadi? || asar qanday tuzilganini || faqat qahramon ismini || faqat muallif hayotini || nashr yilini || Tuzilish.
+M: Tugundan keyin keladigan unsur? || voqealar rivoji || ekspozitsiya || prolog || epigraf || Rivoj.
+M: Kulminatsiyadan keyin keladigan unsur? || yechim || tugun || ekspozitsiya || prolog || Yakun.
+M: Qaysi unsur syujet unsuri emas? || peyzaj || tugun || kulminatsiya || yechim || Kompozitsion vosita.
+M: Epilog qayerda joylashadi? || asar oxirida || asar boshida || o'rtasida || sarlavhada || Keyin.
+M: Prolog qayerda joylashadi? || asar boshida || asar oxirida || har bob oxirida || izohda || Oldin.
+O: Asardagi voqealarning izchil tizimi qanday ataladi? || syujet || Syujet.
+O: Asar qismlarining joylashuvi qanday ataladi? || kompozitsiya || Kompozitsiya.
+O: Voqealarning xronologik tartibi qanday ataladi? || fabula || Fabula.
+O: Syujetning birinchi unsuri qanday ataladi? || ekspozitsiya || Ekspozitsiya.
+O: Konfliktni boshlab beruvchi voqea qanday ataladi? || tugun || Tugun.
+O: Voqealarning eng keskin nuqtasi qanday ataladi? || kulminatsiya || Kulminatsiya.
+O: Konfliktning hal bo'lishi qanday ataladi? || yechim || Yechim.
+O: Asar boshidagi kirish qismi qanday ataladi? || prolog || Prolog.
+O: Asar oxiridagi qo'shimcha qism qanday ataladi? || epilog || Epilog.
+O: Bob boshidagi ko'chirma qanday ataladi? || epigraf || Epigraf.
+O: Tabiat tasviri qanday ataladi? || peyzaj || Peyzaj.
+O: Qahramon tashqi qiyofasi tasviri qanday ataladi? || portret || Portret.
+O: Uy ichi tasviri qanday ataladi? || interyer || Interyer.
+O: Muallifning voqeadan chetga chiqib fikr bildirishi qanday ataladi? (ikki so'z) || lirik chekinish || Lirik chekinish.
+O: O'tmishga qaytish usuli qanday ataladi? || retrospeksiya || Retrospeksiya.
+O: Syujetda nechta asosiy unsur bor? (raqamda) || 5; besh || 5.
+O: Kulminatsiyadan keyin qaysi unsur keladi? || yechim || Yechim.
+O: Tugundan oldin qaysi unsur keladi? || ekspozitsiya || Ekspozitsiya.
+O: Tugun va kulminatsiya orasidagi unsur? (ikki so'z) || voqealar rivoji; voqea rivoji || Voqealar rivoji.
+O: Syujet unsurlaridan birini yozing. || ekspozitsiya; tugun; voqealar rivoji; kulminatsiya; yechim || Masalan, tugun.

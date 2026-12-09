@@ -1,0 +1,78 @@
+@id 5-03
+@goal Lirik janrlar va mumtoz she'riy shakllar: g'azal, ruboiy, tuyuq, fard, muxammas, qasida, qit'a, masnaviy — ularning misra soni, qofiyalanish tartibi va belgilarini farqlash.
+@fakt Alisher Navoiyning “Xazoyin ul-maoniy” majmuasidagi to'rt devonda **2600 dan ortiq g'azal** bor.
+## 1. Asosiy tushunchalar
+**Misra** — she'rning bir qatori. **Bayt** — ikki misradan iborat birlik. **Band** — bir necha misradan tuzilgan bo'lak (to'rtlik, beshlik...). **Taxallus** — shoirning adabiy nomi (Navoiy, Bobur, Mashrab).
+## 2. G'azal
+**G'azal** — mumtoz lirikaning eng mashhur janri; asosan **ishq**, go'zallik, hayot haqida. Odatda **5–12 bayt** (ko'pincha 7).
+Birinchi bayt — **matla'**: ikkala misrasi o'zaro qofiyalanadi. Oxirgi bayt — **maqta'**: unda shoirning **taxallusi** keladi.
+Qofiyalanish: **a-a, b-a, v-a, g-a...**
+## 3. Ruboiy, tuyuq, fard
+**Ruboiy** — **4 misrali**, **a-a-b-a** (ba'zan a-a-a-a) qofiyali, falsafiy mazmunli she'r; aruzning **hazaj** bahrida yoziladi. Ustalari: **Umar Xayyom, Bobur**.
+**Tuyuq** — **4 misrali**, **a-a-b-a** qofiyali, qofiyasi **tajnis** (shakldosh so'zlar) asosida quriladigan **turkiy** janr. Ustalari: **Lutfiy, Navoiy**.
+**Fard** — **bir baytdan** (2 misra) iborat, mustaqil to'liq fikr ifodalaydigan she'r.
+## 4. Muxammas va boshqa band shakllari
+**Muxammas** — **5 misrali** bandlardan iborat she'r. Ko'pincha boshqa shoir g'azalining har baytiga **3 misra qo'shib** yoziladi (**taxmis**).
+**Murabba'** — 4 misrali, **musaddas** — 6 misrali bandlardan tuzilgan she'r.
+## 5. Qasida, qit'a, masnaviy
+**Qasida** — biror shaxs, voqea yoki tabiatni **madh etuvchi** yirik she'r (odatda 15–20 baytdan ortiq), g'azal kabi qofiyalanadi.
+**Qit'a** — **matla'siz**, falsafiy-axloqiy she'r: **a-b, v-b, g-b**.
+**Masnaviy** — har bir bayti **o'zaro qofiyalanadigan** shakl: **a-a, b-b, v-v**. Dostonlar shu shaklda yoziladi (“Xamsa”).
+## 6. Esda tuting
+**2 misra** — fard; **4 misra** — ruboiy, tuyuq (tajnis — tuyuq); **5 misrali band** — muxammas; **matla' + maqta'** — g'azal; **aa, bb** — masnaviy.
+E: Ikki misradan iborat birlik? || Bayt. || bayt
+E: G'azalning birinchi bayti? || Matla'. || matla'
+E: Taxallus keladigan bayt? || Maqta'. || maqta'
+E: Qofiyasi tajnisli 4 misrali she'r? || Tuyuq. || tuyuq
+E: Bir baytli she'r? || Fard. || fard
+E: 5 misrali bandlardan iborat she'r? || Muxammas. || muxammas
+M: She'rning bir qatori qanday ataladi? || misra || bayt || band || turoq || Qator.
+M: Ikki misradan iborat birlik? || bayt || band || misra || to'rtlik || Bayt.
+M: G'azalning birinchi bayti qanday ataladi? || matla' || maqta' || radif || raviy || Boshlanma.
+M: G'azalning oxirgi bayti qanday ataladi? || maqta' || matla' || qofiya || fard || Taxallus.
+M: Shoirning adabiy nomi qanday ataladi? || taxallus || radif || laqab || unvon || Navoiy, Bobur.
+M: G'azalning qofiyalanish tartibi? || a-a, b-a, v-a || a-a, b-b, v-v || a-b, a-b || a-b, v-b (matla'siz) || G'azal.
+M: G'azal odatda necha baytdan iborat? || 5–12 || 1 || 2 || 50 dan ortiq || Ko'pincha 7.
+M: Ruboiy necha misradan iborat? || 4 || 2 || 5 || 6 || To'rtlik.
+M: Ruboiyning qofiyalanishi? || a-a-b-a || a-b-a-b || a-a-b-b || a-b-v-g || Ruboiy.
+M: Ruboiy aruzning qaysi bahrida yoziladi? || hazaj || ramal || rajaz || mutaqorib || Hazaj.
+M: Ruboiylari bilan mashhur fors-tojik shoiri? || Umar Xayyom || Firdavsiy || Nizomiy || Jomiy || Xayyom.
+M: Qofiyasi tajnis asosida quriladigan 4 misrali she'r? || tuyuq || ruboiy || fard || qit'a || Turkiy janr.
+M: Tuyuq qaysi adabiyotga xos? || turkiy || arab || yunon || rus || Turkiy.
+M: Tuyuqlari bilan mashhur shoir? || Lutfiy || Umar Xayyom || Firdavsiy || Sa'diy || Lutfiy, Navoiy.
+M: Bir baytdan iborat she'r? || fard || ruboiy || tuyuq || g'azal || 2 misra.
+M: Muxammasning har bir bandi necha misradan iborat? || 5 || 4 || 6 || 3 || Xams — besh.
+M: Boshqa shoir g'azaliga 3 misra qo'shib muxammas yozish? || taxmis || tajnis || tazod || talmeh || Taxmis.
+M: Murabba' necha misrali bandlardan iborat? || 4 || 5 || 6 || 2 || Rub' — to'rt.
+M: Musaddas necha misrali bandlardan iborat? || 6 || 4 || 5 || 3 || Suds — olti.
+M: Madh etuvchi yirik she'r? || qasida || fard || tuyuq || ruboiy || Madh.
+M: Matla'siz, a-b, v-b qofiyali she'r? || qit'a || g'azal || masnaviy || tuyuq || Qit'a.
+M: Har bir bayti o'zaro qofiyalanadigan shakl (a-a, b-b)? || masnaviy || g'azal || qit'a || ruboiy || Dostonlar.
+M: Dostonlar odatda qaysi shaklda yoziladi? || masnaviy || g'azal || ruboiy || tuyuq || a-a, b-b.
+M: Qaysi juftlik to'g'ri? || fard — 2 misra || ruboiy — 5 misra || muxammas — 4 misra || tuyuq — 2 misra || Fard.
+M: Qaysi juftlik to'g'ri? || muxammas — 5 misrali band || musaddas — 4 misrali band || murabba' — 6 misrali band || fard — 4 misra || Muxammas.
+M: G'azalda taxallus qaysi baytda keladi? || maqta'da || matla'da || o'rtada || kelmaydi || Oxirgi bayt.
+M: G'azal asosan qanday mavzuda? || ishq va go'zallik || urush tarixi || ilmiy kashfiyot || hujjat || Lirika.
+M: Ruboiy va tuyuqning umumiy belgisi? || ikkalasi ham 4 misra || ikkalasi ham 5 misra || ikkalasi ham tajnisli || ikkalasi ham doston || To'rtlik.
+M: Ruboiy va tuyuqning farqi? || tuyuq qofiyasi tajnisli || ruboiy 2 misra || tuyuq 6 misra || farqi yo'q || Tajnis.
+M: Matla'da qaysi misralar qofiyalanadi? || ikkala misra || faqat birinchi || faqat ikkinchi || hech biri || a-a.
+O: She'rning bir qatori qanday ataladi? || misra || Misra.
+O: Ikki misradan iborat birlik qanday ataladi? || bayt || Bayt.
+O: G'azalning birinchi bayti qanday ataladi? || matla'; matla; matlaʼ || Matla'.
+O: G'azalning oxirgi bayti qanday ataladi? || maqta'; maqta; maqtaʼ || Maqta'.
+O: Shoirning adabiy nomi qanday ataladi? || taxallus || Taxallus.
+O: Ruboiy necha misradan iborat? (raqamda) || 4; to'rt || 4.
+O: Tuyuq necha misradan iborat? (raqamda) || 4; to'rt || 4.
+O: Fard necha misradan iborat? (raqamda) || 2; ikki || 2.
+O: Muxammas bandi necha misradan iborat? (raqamda) || 5; besh || 5.
+O: Qofiyasi tajnisli 4 misrali turkiy she'r qanday ataladi? || tuyuq || Tuyuq.
+O: Bir baytli mustaqil she'r qanday ataladi? || fard || Fard.
+O: Madh etuvchi yirik she'r qanday ataladi? || qasida || Qasida.
+O: Har bayti o'zaro qofiyalanadigan shakl (a-a, b-b) qanday ataladi? || masnaviy || Masnaviy.
+O: Matla'siz, a-b, v-b qofiyali she'r qanday ataladi? || qit'a || Qit'a.
+O: Ruboiyning qofiyalanish tartibini yozing (harflar bilan, chiziqcha bilan). || a-a-b-a; aaba || a-a-b-a.
+O: Ruboiylari bilan mashhur fors-tojik shoiri kim? || Umar Xayyom; Xayyom; umar xayyom; xayyom || Umar Xayyom.
+O: Tuyuqlari bilan mashhur, Navoiydan oldingi shoir kim? || Lutfiy; lutfiy || Lutfiy.
+O: Boshqa shoir g'azaliga misra qo'shib muxammas yozish qanday ataladi? || taxmis || Taxmis.
+O: Ruboiy aruzning qaysi bahrida yoziladi? || hazaj || Hazaj.
+O: 6 misrali bandlardan iborat she'r qanday ataladi? || musaddas || Musaddas.

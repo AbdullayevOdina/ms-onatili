@@ -1,0 +1,67 @@
+@id 4-30
+@goal “Gulliverning sayohatlari”ning 1-qismi (1–115 bet): Liliputiyaga va Brobdingnegga sayohatlar — mittilar va ulkanlar mamlakati orqali Svift satirasini, inson va jamiyat illatlarini o'rganish.
+@fakt Liliputiyadagi “o'tkir uchchilar” va “to'mtoq uchchilar” urushi — o'sha davr **Angliyadagi diniy-siyosiy nizolar** (katoliklar va protestantlar) ustidan kulgi.
+## 1. Gulliver kim?
+**Lemyuel Gulliver** — **Nottingemshir**da tug'ilgan, **Kembrij** va **Leyden**da o'qigan **kema shifokori**. U dengiz safarlarida bo'lib, sayohat xotiralarini **o'zi hikoya qiladi**.
+## 2. Liliputiya
+**“Antilopa”** kemasi halokatga uchraydi; Gulliver qirg'oqda uyg'onsa — **yuzlab ingichka ip** bilan yerga bog'langan. Liliputlarning bo'yi **olti dyuym**dan oshmaydi. Imperator uni “**Odam-Tog'**” deb ataydi; uning **cho'ntaklari** tintuv qilinadi. Liliputiyada mansab **dor ustida raqs** (arqonda sakrash) orqali olinadi; partiyalar — **baland poshnalilar** va **past poshnalilar**.
+Liliputiya qo'shni **Blefusku** bilan **tuxumni qaysi uchidan sindirish** — “**o'tkir uch**” yoki “**to'mtoq uch**” — uchun urushadi. Gulliver Blefusku **flotini** arqon bilan **sudrab keladi**, ammo uni **qul qilish**ni rad etadi. Saroyda **yong'in**ni “**g'ayrioddiy usul**” bilan o'chiradi. Dushmanlari uni **xoinlikda** ayblaydi, hukm — **ko'r qilish**. Gulliver **Blefusku**ga qochadi, **qayiq** topib vataniga qaytadi.
+## 3. Brobdingneg
+Ikkinchi safarda Gulliver **ulkanlar** mamlakatida qoladi — ular undan **o'n ikki baravar** baland. **Fermer** uni topib, bozorlarda **pulga ko'rsatadi**. Fermerning to'qqiz yashar qizi **Glyumdalklich** uning **enagasi** bo'ladi va uni “**Grildrig**” (mitti) deb ataydi. Gulliver **qirolicha**ga sotiladi. Saroy **mittisi** unga dushmanlik qiladi, **maymun** uni tomga olib chiqadi, **arilar** bilan olishadi.
+## 4. Qirol bilan suhbat
+Gulliver qirolga **Angliya** haqida faxr bilan so'zlaydi. Qirol xulosa qiladi: bunday odamlar — “**yer yuzida sudralib yuruvchi eng zararli mayda hasharotlar**”. Gulliver **porox** sirini taklif qiladi — qirol **dahshat** bilan rad etadi. Oxirida **burgut** Gulliverning **qutisini** dengizga tashlaydi, uni kema qutqaradi.
+E: Gulliverning kasbi? || Kema shifokori. || kema shifokori
+E: Liliputlar bo'yi qancha? || Olti dyuymdan oshmaydi. || olti dyuym
+E: Liliputiya qaysi davlat bilan urushadi? || Blefusku. || Blefusku
+E: Brobdingnegda Gulliverning enagasi? || Glyumdalklich. || Glyumdalklich
+E: Qirol Gulliver taklif qilgan nimani rad etadi? || Porox sirini. || porox
+M: Gulliverning to'liq ismi? || Lemyuel Gulliver || Robinzon Kruzo || Jonatan Svift || Pedro de Mendes || Kema shifokori.
+M: Gulliver qayerda tug'ilgan? || Nottingemshir || London || Dublin || Shotlandiya || Angliya.
+M: Gulliverning kasbi? || kema shifokori || kapitan || savdogar || olim || Shifokor.
+M: Birinchi safardagi kema? || Antilopa || Adventur || Fir'avn || Ameliya || Halokat.
+M: Gulliver qirg'oqda uyg'onganda qanday holatda? || yuzlab iplar bilan bog'langan || yarador || qafasda || suvda || Liliputlar ishi.
+M: Liliputlarning bo'yi? || olti dyuym || bir metr || o'n ikki fut || bir dyuym || Mittilar.
+M: Imperator Gulliverni qanday ataydi? || Odam-Tog' || Grildrig || Yahu || Ulkan || Laqab.
+M: Liliputiyada mansab qanday olinadi? || arqonda raqs bilan || imtihon bilan || meros orqali || saylov bilan || Satira.
+M: Liliputiyadagi partiyalar? || baland va past poshnalilar || oq va qora || o'ng va chap || boy va kambag'al || Poshna balandligi.
+M: Liliputiya va Blefusku urushining sababi? || tuxumni qaysi uchidan sindirish || yer talashish || savdo || qirol qizi || Arzimas sabab.
+M: Gulliver Blefuskuga qarshi nima qiladi? || flotini sudrab keladi || shaharni buzadi || qirolni asir oladi || urushni boshlaydi || Arqon bilan.
+M: Gulliver nimani rad etadi? || Blefuskuni qul qilishni || mukofotni || uylanishni || Liliputiyada qolishni || Adolat.
+M: Gulliver saroydagi yong'inni qanday o'chiradi? || g'ayrioddiy usul bilan || suv tashib || qum sepib || o'chirolmaydi || Imperatritsa ranjiydi.
+M: Gulliverga qanday hukm chiqariladi? || ko'r qilish || o'lim || surgun || qamoq || Xoinlik ayblovi.
+M: Gulliver Liliputiyadan qayerga qochadi? || Blefuskuga || Laputaga || Angliyaga to'g'ri || Brobdingnegga || Qo'shni davlat.
+M: Liliputiya satirasi nimani masxara qiladi? || mayda siyosiy-diniy nizolarni || ilmni || dehqonchilikni || musiqani || Angliya siyosati.
+M: Brobdingnegliklar Gulliverdan necha baravar katta? || o'n ikki || ikki || yuz || besh || Ulkanlar.
+M: Gulliverni kim topadi? || fermer || qirol || baliqchi || bola || Dalada.
+M: Fermer Gulliverni nima qiladi? || pulga ko'rsatadi || boqadi || qo'yib yuboradi || o'ldirmoqchi bo'ladi || Bozorlarda.
+M: Glyumdalklich kim? || fermerning qizi, enaga || qirolicha || mitti || maymun || To'qqiz yashar.
+M: Glyumdalklich Gulliverni qanday ataydi? || Grildrig || Odam-Tog' || Yahu || Lemyuel || “Mitti”.
+M: Gulliver kimga sotiladi? || qirolichaga || qirolga || olimga || savdogarga || Saroy.
+M: Saroyda Gulliverga kim dushmanlik qiladi? || saroy mittisi || qirolicha || Glyumdalklich || qirol || Hasad.
+M: Gulliverni tomga kim olib chiqadi? || maymun || burgut || mitti || bola || Xavfli sarguzasht.
+M: Qirol inglizlar haqida qanday xulosa qiladi? || eng zararli mayda hasharotlar || dono xalq || jasur || boy || Satira cho'qqisi.
+M: Gulliver qirolga nimani taklif qiladi? || porox sirini || kema || oltin || qonun || Qirol dahshatga tushadi.
+M: Qirol poroxni nega rad etadi? || insoniyatga zararli deb || qimmat || foydasiz || tushunmaydi || Insonparvarlik.
+M: Gulliver Brobdingnegdan qanday qutuladi? || burgut qutisini dengizga tashlaydi || qayiqda qochadi || qirol qo'yib yuboradi || suzib ketadi || Kema topadi.
+M: Mittilar va ulkanlar orqali Svift nimani ko'rsatadi? || narsalarning nisbiyligini va inson illatlarini || geografiyani || hayvonlarni || ertak qahramonlarini || Satirik usul.
+M: Romanning muallifi? || Jonatan Svift || Daniel Defo || Valter Skott || Charlz Dikkens || Irland adibi.
+O: Bosh qahramon? || Gulliver; Lemyuel Gulliver || Kema shifokori.
+O: Muallif? || Svift; Jonatan Svift || Irland.
+O: Mittilar mamlakati? || Liliputiya || Birinchi safar.
+O: Liliputlar bo'yi necha dyuym? || olti; 6 || Mitti.
+O: Gulliverning laqabi Liliputiyada? || Odam-Tog' || Imperator bergan.
+O: Liliputiyaning dushmani? || Blefusku || Qo'shni orol.
+O: Urush sababi bo'lgan narsa? || tuxum || Qaysi uchidan.
+O: Gulliver sudrab kelgan narsa? || flot; kemalar || Blefusku floti.
+O: Gulliverga chiqarilgan hukm? || ko'r qilish || Xoinlik.
+O: Ulkanlar mamlakati? || Brobdingneg || Ikkinchi safar.
+O: Gulliverni topgan kishi? || fermer || Dalada.
+O: Fermerning qizi? || Glyumdalklich || Enaga.
+O: Glyumdalklich bergan ism? || Grildrig || Mitti.
+O: Gulliver sotilgan kishi? || qirolicha || Saroy.
+O: Gulliverni tomga olib chiqqan jonivor? || maymun || Sarguzasht.
+O: Qirol rad etgan sir? || porox || Dahshat.
+O: Gulliverning qutisini dengizga tashlagan qush? || burgut || Qutqaruv.
+O: Brobdingnegliklar necha baravar katta? || o'n ikki; 12 || Ulkan.
+O: Liliputiyada mansab olish usuli? || arqonda raqs; arqon ustida raqs; raqs || Satira.
+O: Liliputiyadagi partiyalar nimasi bilan farqlanadi? || poshna; poshnasi || Baland-past.

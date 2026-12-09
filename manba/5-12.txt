@@ -1,0 +1,79 @@
+@id 5-12
+@goal Aruz vazni asoslari: qisqa va cho'ziq hijolar, rukn (afoyil), bahr, taqte' tushunchalari, asosiy bahrlar (hazaj, ramal, rajaz, mutaqorib) va aruzga oid asarlarni o'rganish.
+@fakt Zahiriddin Muhammad Bobur aruz haqida maxsus **“Mufassal”** risolasini yozgan.
+## 1. Aruz nima?
+**Aruz** — misralardagi **qisqa va cho'ziq hijolar**ning muayyan tartibda takrorlanishiga asoslangan vazn. U **arab** she'riyatida paydo bo'lgan, asoschisi — **Xalil ibn Ahmad** (VIII asr). Keyin fors va turkiy she'riyatga o'tgan. Mumtoz o'zbek she'riyati (Navoiy, Bobur, Lutfiy) asosan aruzda.
+## 2. Hijolar
+**Qisqa hijo** (belgisi **V**) — **qisqa unli bilan tugagan ochiq** bo'g'in: **ki-, bo-** kabi.
+**Cho'ziq hijo** (belgisi **—**) — **yopiq** bo'g'in (**kel, dil**) yoki **cho'ziq unli**li ochiq bo'g'in.
+**O'ta cho'ziq hijo** (— V) — cho'ziq unli + undosh yoki ikki undosh bilan tugagan bo'g'in (**dost, yor**).
+## 3. Rukn va bahr
+**Rukn** — qisqa va cho'ziq hijolarning **takrorlanuvchi guruhi** (vazn birligi). Ruknlar shartli so'zlar — **afoyil** bilan nomlanadi: **mafoiylun** (V — — —), **foilotun** (— V — —), **mustaf'ilun** (— — V —), **fa'ulun** (V — —).
+**Bahr** — ruknlarning ma'lum tartibda takrorlanishidan hosil bo'lgan **vazn turi**.
+## 4. Asosiy bahrlar
+**Hazaj** — asosiy rukni **mafoiylun** (V — — —). **Ruboiy** hazajning maxsus shakllarida yoziladi.
+**Ramal** — asosiy rukni **foilotun** (— V — —). **Tuyuq** ko'pincha ramalda.
+**Rajaz** — asosiy rukni **mustaf'ilun** (— — V —).
+**Mutaqorib** — asosiy rukni **fa'ulun** (V — —); dostonlarda (Firdavsiy “Shohnoma”si) ko'p qo'llangan.
+## 5. Taqte'
+**Taqte'** — she'rni **hijolarga ajratib**, qisqa-cho'ziqligini belgilab, ruknlarga bo'lish va bahrini aniqlash.
+## 6. Aruzga oid asarlar
+**Alisher Navoiy — “Mezon ul-avzon”** (vaznlar mezoni). **Zahiriddin Muhammad Bobur — “Muxtasar”** (aruz risolasi).
+## 7. Esda tuting
+Barmoq — **bo'g'inlar soni**; aruz — **qisqa (V) va cho'ziq (—) hijolar tartibi**. Rukn → bahr → taqte'.
+E: Aruz qaysi xalq she'riyatida paydo bo'lgan? || Arab. || arab
+E: Aruz asoschisi? || Xalil ibn Ahmad. || Xalil ibn Ahmad
+E: Hazajning asosiy rukni? || mafoiylun (V — — —). || mafoiylun
+E: She'rni ruknlarga ajratish? || Taqte'. || taqte'
+E: Navoiyning aruz haqidagi asari? || “Mezon ul-avzon”. || Mezon ul-avzon
+E: Qisqa hijo belgisi? || V || V
+M: Qisqa va cho'ziq hijolar tartibiga asoslangan vazn? || aruz || barmoq || sarbast || erkin || Aruz.
+M: Aruz qaysi xalq she'riyatida paydo bo'lgan? || arab || turkiy || rus || yunon || Arab.
+M: Aruz asoschisi? || Xalil ibn Ahmad || Alisher Navoiy || Umar Xayyom || Firdavsiy || VIII asr.
+M: Qisqa hijo belgisi? || V || — || + || = || V.
+M: Cho'ziq hijo belgisi? || — || V || * || + || Chiziq.
+M: Qisqa hijo qanday bo'g'in? || qisqa unli bilan tugagan ochiq bo'g'in || yopiq bo'g'in || ikki undosh bilan tugagan || cho'ziq unlili || Ochiq.
+M: Yopiq bo'g'in aruzda qanday hijo? || cho'ziq || qisqa || hisobga olinmaydi || turoq || —.
+M: Qisqa va cho'ziq hijolarning takrorlanuvchi guruhi? || rukn || bahr || turoq || bayt || Rukn.
+M: Ruknlarning takrorlanishidan hosil bo'lgan vazn turi? || bahr || rukn || hijo || turoq || Bahr.
+M: She'rni ruknlarga ajratib, bahrini aniqlash? || taqte' || tajnis || talmeh || tanosub || Taqte'.
+M: Ruknlarni nomlovchi shartli so'zlar? || afoyil || aflotun || abjad || aruziy || Afoyil.
+M: Hazaj bahrining asosiy rukni? || mafoiylun || foilotun || mustaf'ilun || fa'ulun || V — — —.
+M: Ramal bahrining asosiy rukni? || foilotun || mafoiylun || mustaf'ilun || fa'ulun || — V — —.
+M: Rajaz bahrining asosiy rukni? || mustaf'ilun || foilotun || mafoiylun || fa'ulun || — — V —.
+M: Mutaqorib bahrining asosiy rukni? || fa'ulun || mafoiylun || foilotun || mustaf'ilun || V — —.
+M: “Mafoiylun” ruknining sxemasi? || V — — — || — V — — || — — V — || V — — || Hazaj.
+M: “Foilotun” ruknining sxemasi? || — V — — || V — — — || — — V — || V — — || Ramal.
+M: Ruboiy qaysi bahrda yoziladi? || hazaj || ramal || rajaz || mutaqorib || Hazaj.
+M: Tuyuq ko'pincha qaysi bahrda yoziladi? || ramal || hazaj || rajaz || mutaqorib || Ramal.
+M: Firdavsiyning “Shohnoma”si qaysi bahrda? || mutaqorib || hazaj || ramal || rajaz || Fa'ulun.
+M: Navoiyning aruz haqidagi asari? || “Mezon ul-avzon” || “Mahbub ul-qulub” || “Lison ut-tayr” || “Hayrat ul-abror” || Vaznlar mezoni.
+M: Boburning aruz haqidagi risolasi? || “Muxtasar” || “Boburnoma” || “Mubayyin” || “Devon” || Aruz.
+M: Mumtoz o'zbek she'riyati asosan qaysi vaznda? || aruz || barmoq || sarbast || erkin || Navoiy.
+M: Aruz va barmoqning farqi? || aruzda qisqa-cho'ziqlik, barmoqda bo'g'in soni muhim || farqi yo'q || aruzda bo'g'in soni || barmoqda rukn || Farq.
+M: “Dost”, “yor” kabi bo'g'inlar aruzda qanday hijo? || o'ta cho'ziq || qisqa || hisobga olinmaydi || turoq || — V.
+M: Qaysi biri bahr nomi? || ramal || rukn || taqte' || afoyil || Bahr.
+M: Qaysi biri bahr nomi emas? || turoq || hazaj || rajaz || mutaqorib || Turoq — barmoq.
+M: Taqte' qilishning birinchi bosqichi? || misrani hijolarga ajratish || qofiyani topish || radifni yozish || sarlavha qo'yish || Hijo.
+M: Aruz turkiy she'riyatga qaysi adabiyot orqali o'tgan? || fors || rus || yunon || xitoy || Fors.
+M: Rajaz ruknining sxemasi? || — — V — || V — — — || — V — — || V — — || Mustaf'ilun.
+O: Qisqa va cho'ziq hijolar tartibiga asoslangan vazn qanday ataladi? || aruz || Aruz.
+O: Aruz asoschisining ismini yozing. || Xalil ibn Ahmad; xalil ibn ahmad; Xalil || Xalil ibn Ahmad.
+O: Aruz qaysi xalq she'riyatida paydo bo'lgan? || arab || Arab.
+O: Qisqa hijo qaysi belgi bilan ko'rsatiladi? || V; v || V.
+O: Hijolarning takrorlanuvchi guruhi qanday ataladi? || rukn || Rukn.
+O: Ruknlarning takrorlanishidan hosil bo'lgan vazn turi qanday ataladi? || bahr || Bahr.
+O: She'rni ruknlarga ajratish qanday ataladi? || taqte'; taqte; taqteʼ || Taqte'.
+O: Ruknlarni nomlovchi shartli so'zlar qanday ataladi? || afoyil || Afoyil.
+O: Hazaj bahrining asosiy rukni? || mafoiylun || Mafoiylun.
+O: Ramal bahrining asosiy rukni? || foilotun || Foilotun.
+O: Rajaz bahrining asosiy rukni? || mustaf'ilun || Mustaf'ilun.
+O: Mutaqorib bahrining asosiy rukni? || fa'ulun || Fa'ulun.
+O: Ruboiy qaysi bahrda yoziladi? || hazaj || Hazaj.
+O: Navoiyning aruz haqidagi asari nomini yozing (qo'shtirnoqsiz). || Mezon ul-avzon; mezon ul-avzon || “Mezon ul-avzon”.
+O: Boburning aruz haqidagi risolasi nomini yozing (qo'shtirnoqsiz). || Muxtasar; muxtasar || “Muxtasar”.
+O: Yopiq bo'g'in aruzda qanday hijo hisoblanadi? || cho'ziq || Cho'ziq.
+O: Bitta aruz bahri nomini yozing. || hazaj; ramal; rajaz; mutaqorib; mutadorik; komil; vofir; munsarih; muzore'; xafif; mujtass; sare' || Masalan, ramal.
+O: Tuyuq ko'pincha qaysi bahrda yoziladi? || ramal || Ramal.
+O: Mumtoz o'zbek she'riyati asosan qaysi vaznda yozilgan? || aruz || Aruz.
+O: “Shohnoma” qaysi bahrda yozilgan? || mutaqorib || Mutaqorib.

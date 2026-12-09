@@ -1,0 +1,69 @@
+@id 4-18
+@goal “Asrga tatigulik kun”ning 3-qismi (243–421 bet, IX–XII boblar): Abutolibning o'limi va Zarifa oilasi, Edigeyning iztiroblari, Raymali og'a rivoyati, Kazangapni dafn etishdagi to'siq, “Chambarak” qarori va roman yakunini o'rganish.
+@fakt Roman so'nggida Edigey aytgan “**Sen manqurtsan!**” degan gap Sobitjonga qaratilgan — yozuvchi qadimiy rivoyatni zamonaviy odamga bog'laydi.
+## 1. Abutolibning o'limi
+Qishda Bo'ronlida **qor** tozalanadi — Edigey **Qoranor**ni chanaga qo'shib ishlaydi. Kazangap bekat boshlig'i **Chernov**dan xat olib, “**Abutolibimiz o'libdi**” degan shum xabarni keltiradi. **Dovul** va **Ermak** har poyezdda otasini kutadi: “**Poyezd kelib to'xtadi-yu, otamiz tusha olmay ketib qoldi**”. **Zarifa** qarindoshlariga xat yozadi — javob yo'q. Edigey **Zarifa**ga ko'ngil qo'yadi va iztirob chekadi.
+## 2. Edigeyning xotiralari
+Yoshligida **Orol** bo'yida homilador **Ukkubola** “**oltin mekre**” baliqni ko'rishni xohlaydi — Edigey uni tutish uchun dengizga chiqadi. Kasaba soyuz majlisida bekatdagilar **hind filmi**ni ko'radi. Kuyga kirgan **Qoranor** uyurga qochadi; Edigey uni qaytarish uchun yo'lga chiqadi va **Kospan** uyida mehmon bo'ladi.
+## 3. Raymali og'a rivoyati
+Bekat boshlig'i **Erlepes** **do'mbira** chalib, **Raymali og'a** haqida kuylaydi: **oltmish**dan oshgan **jirov** (oqin) **o'n to'qqiz** yashar **Begimoy**ga oshiq bo'ladi. Uning **axaltekin** zotli oti — **Sarala**. Ukasi **Abdilxon** “**Baraqboy urug'iga isnod**” deb, uni **daraxtga bog'lab** qo'yadi. Raymali og'a: “**Kutma meni Sarbozorda, Begimoy...**” deb kuylaydi.
+Zarifa bolalari bilan Bo'ronlidan **ketib qoladi**. Keyin olim **Afanasiy Ivanovich** xatida Abutolibning **oqlangani** haqida xabar keladi.
+## 4. Dafn va to'siq
+Kazangapning jasadini olib, Edigey **Qoranor**da, ortidan **tirkalma arava** va **“Belorus” ekskavatori**, malla it **Yo'lbars** bilan **Malaqumdichop**dan o'tib **Ona Bayit** tekisligiga keladi. Ammo qabriston **kosmodrom**ning **yopiq zonasi**da qolgan: **soqchi** va **leytenant** ularni o'tkazmaydi. Kazangap boshqa joyga dafn etiladi; Edigey: “**Seni Ona Bayitga dafn etolmaganligimiz uchun biz aybdor emasmiz... Aytadiganimni aytaman ularga!**”
+## 5. “Chambarak” va final
+**Qo'shmarbosh** qarori: Yer atrofida orbitalarni **raketa-robotlar** qo'riqlaydi — **To'qayto'sh**liklar bilan aloqa to'xtatiladi, fazogirlar Yerga qaytarilmaydi; bu “**Chambarak**” tizimi; “**Demiurg**” dasturi to'xtatiladi. Edigey **Sobitjon**ga: “**Sen manqurtsan! Haqiqiy manqurt!**” deydi. Final: raketa uchirilganda osmon **olov**ga to'ladi, Edigey, Qoranor va Yo'lbars dahshatdan qochadi.
+E: Abutolibning o'limi haqida kim xabar keltiradi? || Kazangap. || Kazangap
+E: Raymali og'a kimga oshiq bo'ladi? || Begimoyga. || Begimoy
+E: Raymali og'ani daraxtga kim bog'laydi? || Ukasi Abdilxon. || Abdilxon
+E: Kazangapni Ona Bayitga nega dafn eta olmaydilar? || Qabriston kosmodromning yopiq zonasida qolgan. || yopiq zona
+E: Edigey Sobitjonni nima deb ataydi? || Manqurt. || manqurt
+M: Qor tozalashda Edigey qaysi tuyani ishlatadi? || Qoranor || Oqmoya || Sarala || Yo'lbars || Chanaga qo'shib.
+M: Abutolibning o'limi xabari qaysi bekat boshlig'idan keladi? || Chernov || Abilov || O'span || Erlepes || Xat orqali.
+M: Kazangap qanday xabar keltiradi? || “Abutolibimiz o'libdi” || “Abutolib qaytdi” || “Abutolib oqlandi” || “Abutolib qochdi” || Og'ir musibat.
+M: Dovul va Ermak har poyezdda nimani kutadi? || otasini || onasini || Edigeyni || Qorboboni || “Otamiz tusha olmay ketib qoldi.”
+M: Zarifaning qarindoshlari xatlarga qanday javob beradi? || hech javob bermaydi || pul yuboradi || kelib olib ketadi || telegramma yuboradi || Yolg'izlik.
+M: Edigey kimga ko'ngil qo'yadi? || Zarifaga || Begimoyga || Oyzodaga || Inga || Ichki iztirob.
+M: Homilador Ukkubola qaysi baliqni ko'rishni xohlaydi? || oltin mekre || laqqa || zog'ora || osetr || Kamyob baliq.
+M: Oltin mekre qayerda yashaydi? || Orol dengizi tubida || Issiqko'lda || daryoda || hovuzda || Dengiz tubida.
+M: Kuyga kirgan Qoranor nima qiladi? || uyurga qochadi || o'ladi || bekatda qoladi || Edigeyni tashlab yuboradi || Edigey uni izlaydi.
+M: Raymali og'a haqida kim kuylaydi? || Erlepes || Kospan || Kazangap || Abutolib || Do'mbira bilan.
+M: Raymali og'a kim bo'lgan? || jirov (oqin) || botir || boy || mulla || Mashhur kuychi.
+M: Raymali og'a necha yoshda? || oltmishdan oshgan || o'ttizda || yigirmada || qirqda || Keksa oqin.
+M: Begimoy necha yoshda? || o'n to'qqiz || o'ttiz || o'n besh || yigirma besh || Erkin qiz.
+M: Raymali og'aning oti? || Sarala || Qoranor || Oqmoya || Bo'ron || Axaltekin zot.
+M: Sarala qaysi zotdan? || axaltekin || arab || qozoq || qorabayir || Turkman to'yida tortiq qilingan.
+M: Abdilxon akasining ishini nima deb biladi? || urug'iga isnod || jasorat || to'g'ri ish || kasallik || Baraqboy urug'i.
+M: Abdilxon Raymali og'ani nima qiladi? || daraxtga bog'lab qo'yadi || o'ldiradi || haydaydi || uylantiradi || Jazo.
+M: Raymali og'aning qo'shig'idagi joy nomi? || Sarbozor || Ona Bayit || Bo'ronli || Qumbel || “Kutma meni Sarbozorda, Begimoy...”
+M: Zarifa oxir-oqibat nima qiladi? || bolalari bilan bekatdan ketib qoladi || Edigeyga tegadi || qamaladi || o'ladi || Xayrlashmay ketadi.
+M: Abutolibning oqlangani haqida kim yozadi? || Afanasiy Ivanovich || Chernov || Tansiqboyev || Sobitjon || Olim do'st.
+M: Dafn karvoniga qaysi texnika qo'shiladi? || “Belorus” ekskavatori || kran || vertolyot || avtobus || Go'r qazish uchun.
+M: Karvonga ergashgan itning nomi? || Yo'lbars || Jayson || Bo'ron || Qoplon || Malla it.
+M: Ona Bayitga borishda qaysi joydan o'tiladi? || Malaqumdichop || Qumbel || Orol || Aleut || Soylik.
+M: Ona Bayitga nima uchun kirish mumkin emas? || kosmodromning yopiq zonasi || suv bosgan || qor bosgan || ko'chirilgan || Soqchilar to'xtatadi.
+M: Karvonni kim to'xtatadi? || soqchi va leytenant || militsiya || bekat boshlig'i || Sobitjon || Qo'riqlash.
+M: Edigey Kazangapga nima deb va'da beradi? || aytadiganini ularga aytishini || Ona Bayitga keyin ko'chirishni || bekatdan ketishni || jim turishni || “Ko'zim tirik ekan, jim turmayman.”
+M: Qo'shmarbosh qarorida orbitalarni nima qo'riqlaydi? || raketa-robotlar || fazogirlar || samolyotlar || dirijabllar || Yadro-lazer nuri.
+M: Qo'shmarbosh qarori bilan nima to'xtatiladi? || To'qayto'shliklar bilan aloqa || poyezdlar || dafn || tuyachilik || “Chambarak” tizimi.
+M: Sobitjonga “manqurt” deyilishi nimani bildiradi? || u ajdodlar xotirasini unutgan || u kuchli || u boy || u kasal || Rivoyat bilan bog'liqlik.
+M: Roman finalida nima sodir bo'ladi? || raketa uchiriladi, Edigey dahshatdan qochadi || Edigey o'ladi || Kazangap tiriladi || fazogirlar qaytadi || Olov va dahshat.
+O: Abutolibning o'limi haqida xabar bergan bekat boshlig'i? || Chernov || Xat.
+O: Abutolibning o'g'illari kutgan transport? || poyezd || Har poyezd.
+O: Edigey sevib qolgan ayol? || Zarifa || Iztirob.
+O: Ukkubola ko'rmoqchi bo'lgan baliq? || oltin mekre; mekre || Kamyob.
+O: Edigey yoshligida yashagan dengiz bo'yi? || Orol || Orol dengizi.
+O: Do'mbira chalib kuylagan bekat boshlig'i? || Erlepes || Kuychi.
+O: Rivoyatdagi keksa oqin? || Raymali og'a; Raymali || Jirov.
+O: Raymali og'a sevgan qiz? || Begimoy || 19 yosh.
+O: Raymali og'aning ukasi? || Abdilxon || Bog'lab qo'yadi.
+O: Raymali og'aning oti? || Sarala || Axaltekin.
+O: Raymali og'a nimaga bog'lab qo'yiladi? || daraxtga; daraxt || Jazo.
+O: Raymali og'a qo'shig'idagi bozor nomi? || Sarbozor || “Kutma meni...”
+O: Abutolibning oqlanganini yozgan olim? || Afanasiy Ivanovich || Xat.
+O: Dafn karvonidagi ekskavator rusumi? || Belorus || Go'r qazish.
+O: Karvon iti? || Yo'lbars || Malla it.
+O: Ona Bayit qaysi obyekt hududida qoldi? || kosmodrom || Yopiq zona.
+O: Karvonni to'xtatgan ofitser unvoni? || leytenant || Soqchilar.
+O: Orbitani qo'riqlovchi qurollar? || raketa-robotlar; raketalar || Chambarak.
+O: Edigey Sobitjonni nima deb ataydi? || manqurt || “Haqiqiy manqurt!”
+O: Roman muallifi? || Chingiz Aytmatov; Aytmatov || Asil Rashidov tarjimasi.

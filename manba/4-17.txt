@@ -1,0 +1,68 @@
+@id 4-17
+@goal “Asrga tatigulik kun”ning 2-qismi (148–242 bet, VI–VIII boblar): manqurt rivoyati va Nayman ona, Abutolib bilan Edigeyning do'stligi, fazogirlarning To'qayto'shdan xabari va Abutolibning hibsga olinishini o'rganish.
+@fakt “**Manqurt**” so'zi aynan shu roman orqali keng tarqalib, o'z tarixini, ajdodlarini unutgan odamga nisbatan **ibora**ga aylangan.
+## 1. Manqurt rivoyati
+Qadim zamonda **jungjanglar** Sario'zakka bostirib kelib, asirlarni **manqurt**ga aylantiradi: boshlari qirilib, **shiri** — yangi so'yilgan **tuya terisi** — kiydiriladi; quyoshda teri qurib, boshni siqadi, sochlar teriga qarab o'sadi. **Besh kun**dan keyin tirik qolganlar **xotirasini** butunlay yo'qotadi. Manqurt **isyon** qilmaydi, egasiga so'zsiz bo'ysunadi — quldor uchun eng qulay qul.
+## 2. Nayman ona va Jo'lomon
+**Nayman ona** o'g'lini izlab Sario'zakka boradi va uni jungjanglarning tuyalarini boqayotgan **manqurt** holida topadi. U o'g'liga: “**Sening oting Jo'lomon. Otangning oti — Do'nanboy!**” deydi. Manqurt hech narsani eslamaydi. Jungjanglar buyrug'i bilan u onasini **kamon o'qi** bilan otib o'ldiradi. Onaning **oq ro'moli** **qush**ga aylanib, “**Kimning farzandisan? Otangning oti Do'nanboy!**” deb chirqiraydi — o'shandan beri Sario'zakda **Do'nanboy** degan qush uchadi. Ona dafn etilgan joy — **Ona Bayit**.
+## 3. Do'stlik va oila
+Urushdan keyingi yillarda Sario'zakka **suv tashuvchi mashinalar** keladi. Edigey **Abutolib**ni qo'llab-quvvatlaydi; Abutolib bolalariga atab **partizanlik daftari** — **Yugoslaviya**dagi kunlari haqida xotiralarini yozadi, Edigey aytgan **Sario'zak rivoyatlari**ni ham qog'ozga tushiradi. U: “**Kattalar bolalar o'ylaganchalik aqlli emas**” deydi. Yangi yilda bolalarga ulkan **Qorbobo** yasaladi; **Ermak** Edigeyni “**Atike**” deb chaqiradi.
+## 4. “Paritet” va Konventsiya
+Aviabardor “**Konventsiya**” **Tinch okeani**dagi **Aleut orollari** janubida — **San-Fransisko** bilan **Vladivostok** o'rtasida turadi. **1–2** va **2–1** paritet-fazogirlar **Ega** galaktikasidagi sayyora haqida xabar yuboradi; **Fazoviy komissiya** yopiq kengash o'tkazadi.
+## 5. Abutolibning hibsga olinishi
+Yil oxirida **reviziya** bilan birga bekatga **chag'irko'z** tergovchi (**Tansiqboyev**) keladi. U Edigeyni so'roq qiladi: Quttiboyev **inglizcha ismlar** aytmadimi? Abutolibning yozuvlari “**fosh etilgan**” deyiladi; Edigey bu gaplarni bekat boshlig'i **Abilov** yetkazgan deb gumon qiladi. Abutolib **hibsga** olinadi; Edigey: “**Shunaqa yozuvlar uchun ham odamni qamash mumkinmi?**” deb so'raydi.
+E: Manqurtlarni kimlar yaratgan? || Jungjanglar. || jungjanglar
+E: Asirning boshiga nima kiydirilgan? || Shiri — tuya terisi. || shiri
+E: Nayman onaning o'g'li kim? || Jo'lomon. || Jo'lomon
+E: Jo'lomonning otasining ismi? || Do'nanboy. || Do'nanboy
+E: Abutolibni so'roqqa tutgan tergovchining laqabi? || Chag'irko'z. || chag'irko'z
+M: Manqurtlarni yaratgan bosqinchilar? || jungjanglar || mo'g'ullar || arablar || forslar || Jungjanglar.
+M: Shiri nima? || yangi so'yilgan tuya terisi || temir qalpoq || po'stak || kigiz || Boshga kiydiriladi.
+M: Shiri qanday azob beradi? || quyoshda qurib, boshni siqadi || sovqotadi || yonadi || og'irlik qiladi || Sochlar teriga o'sadi.
+M: Necha kundan so'ng tirik qolgan asirlar tekshiriladi? || besh || bir || o'n || uch || Besh kun.
+M: Manqurtning asosiy belgisi? || xotirasini yo'qotgan, so'zsiz bo'ysunadi || juda kuchli || qochishga moyil || so'zga chechan || Isyon qilmaydi.
+M: Quldor uchun eng dahshatli narsa? || qullarning isyoni || ochlik || bo'ron || kasallik || Manqurt isyon qilmaydi.
+M: Nayman ona kimni izlaydi? || o'g'lini || erini || tuyasini || qizini || Manqurtga aylangan o'g'il.
+M: Manqurtning ismi? || Jo'lomon || Do'nanboy || Edigey || Ermak || “Sening oting Jo'lomon.”
+M: Jo'lomonning otasi? || Do'nanboy || Kazangap || Nayman || Abutolib || Do'nanboy.
+M: Manqurt nima qiladi? || onasini kamon o'qi bilan otadi || onasi bilan qochadi || onasini taniydi || egasini o'ldiradi || Fojia.
+M: Onaning oq ro'moli nimaga aylanadi? || qushga || bulutga || gulga || toshga || Do'nanboy qushi.
+M: Sario'zakda uchadigan qushning nomi? || Do'nanboy || Jo'lomon || Oqmoya || Bo'ron || “Otangning oti Do'nanboy!”
+M: Nayman ona dafn etilgan joy? || Ona Bayit || Qumbel || Bo'ronli || Orol || Qabriston nomi shundan.
+M: Urushdan keyin Sario'zakka nima keladi? || suv tashuvchi mashinalar || traktorlar || samolyotlar || telefon || Ovullarni suv bilan ta'minlaydi.
+M: Abutolib bolalariga atab nima yozadi? || partizanlik daftari || roman || she'rlar || kundalik hisob || Yugoslaviyadagi kunlar.
+M: Abutolib yana nimalarni yozib oladi? || Sario'zak rivoyatlarini || qo'shiqlarni || tuyalar ro'yxatini || poyezd jadvalini || Edigey aytgan afsonalarni.
+M: Abutolib kattalar haqida nima deydi? || bolalar o'ylaganchalik aqlli emas || doim haq || kuchli || boy || O'z-o'zini tanqid.
+M: Yangi yilda bolalarga nima yasaladi? || ulkan Qorbobo || archa || qo'rg'on || chana || Qordan yasalgan.
+M: Ermak Edigeyni qanday chaqiradi? || Atike || Amaki || Bobo || Ota || “Atike, Qorbobo qani?”
+M: “Konventsiya” aviabardori qayerda turadi? || Aleut orollari janubida || Qora dengizda || Orol dengizida || Hind okeanida || Tinch okeani.
+M: Aviabardor qaysi ikki shahar o'rtasida? || San-Fransisko va Vladivostok || Moskva va Nyu-York || London va Tokio || Toshkent va Olma-ota || Qoq o'rtada.
+M: Paritet-fazogirlar qanday nomlanadi? || 1–2 va 2–1 || A va B || Alfa va Beta || Edigey va Kazangap || Raqamli nomlar.
+M: Fazogirlar xabar bergan sayyora qaysi galaktikada? || Ega || Somon yo'li || Andromeda || Orion || Ega galaktikasi.
+M: Fazogirlar xabarini kim muhokama qiladi? || Fazoviy komissiya || bekat boshlig'i || Edigey || BMT || Yopiq kengash.
+M: Tergovchining Edigey eslab qololmagan familiyasi? || Tansiqboyev || Abilov || Quttiboyev || Jongeldin || “Tansiqboyev”mi yoki “Tisiqboyev”mi.
+M: Tergovchi Edigeydan nimani so'raydi? || Abutolib inglizcha ismlar aytganmi || pul qayerda || tuyalar sonini || poyezd jadvalini || Josuslik gumoni.
+M: Edigey kimni chaqimchi deb gumon qiladi? || Abilovni || Kazangapni || Ukkubolani || Zarifani || Bekat boshlig'i.
+M: Abutolib nima uchun qamaladi? || yozuvlari uchun || o'g'irlik uchun || urush uchun || ichkilik uchun || Xotira daftarlari.
+M: Edigey tergovchiga qanday savol beradi? || “Shunaqa yozuvlar uchun ham odamni qamash mumkinmi?” || “Pul berasizmi?” || “Men aybdormanmi?” || “Qachon ketasiz?” || Adolatsizlikka hayrat.
+M: Manqurt rivoyatining asosiy g'oyasi? || xotirasiz inson qulga aylanadi || urush yaxshi || tuyalar aqlli || ona xato qiladi || Tarixiy xotira.
+O: Manqurt yaratgan bosqinchilar? || jungjanglar || Qadim.
+O: Asir boshiga kiydiriladigan tuya terisi? || shiri || Qalpoq.
+O: Tekshiruv necha kundan keyin? || besh; 5 || Besh kun.
+O: Xotirasini yo'qotgan qul? || manqurt || Ibora.
+O: O'g'lini izlagan ona? || Nayman ona || Nayman.
+O: Manqurt o'g'ilning ismi? || Jo'lomon || Jo'lomon.
+O: Jo'lomonning otasi? || Do'nanboy || Qush nomi.
+O: Manqurt onasini nima bilan otadi? || kamon; o'q; kamon o'qi || Fojia.
+O: Onaning ro'moli aylangan narsa? || qush || Do'nanboy qushi.
+O: Ona dafn etilgan qabriston? || Ona Bayit || Ona Bayit.
+O: Abutolib bolalariga yozgan daftar? || partizanlik daftari; partizanlik || Xotiralar.
+O: Abutolib jang qilgan mamlakat? || Yugoslaviya || Partizanlar.
+O: Yangi yilda yasalgan qor odam? || Qorbobo || Qordan.
+O: Ermakning Edigeyga murojaati? || Atike || Atike.
+O: Aviabardor nomi? || Konventsiya || Okeanda.
+O: Aviabardor turgan orollar? || Aleut || Tinch okeani.
+O: Fazogirlar xabar bergan galaktika? || Ega || Ega.
+O: Tergovchining laqabi? || chag'irko'z || So'roq.
+O: Bekat boshlig'i (o'sha davrda)? || Abilov || Gumon.
+O: Abutolibning hibsga olinishiga nima sabab bo'ladi? || yozuvlari; daftarlari; yozuvlar || Xotiralar.

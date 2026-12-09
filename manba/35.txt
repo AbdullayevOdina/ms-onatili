@@ -1,0 +1,81 @@
+@id 35
+@goal Modal so'zlar, undovlar va taqlid so'zlarning ma'no turlarini, gapdagi vazifasini, tinish belgilari va imlosini bilish.
+## 1. Modal so'zlar
+**Modal so'z** — so'zlovchining fikrga munosabatini (ishonch, gumon, afsus, tasdiq) bildiradi. So'roqqa javob bermaydi, gap bo'lagi bo'lmaydi.
+**Tasdiq, ishonch**: **albatta, shubhasiz, darhaqiqat, haqiqatan, rostdan, chindan**. **Gumon, taxmin**: **ehtimol, balki, shekilli, chamasi, aftidan, chog'i**.
+**Afsus, quvonch**: **afsuski, baxtimizga, attang**. **Fikr tartibi**: **birinchidan, ikkinchidan, demak, xullas, aksincha, masalan**.
+Gapda ko'pincha **kirish so'z** bo'ladi va **vergul** bilan ajratiladi: **Albatta, men kelaman.** **Ertaga, ehtimol, yomg'ir yog'adi.**
+Javob vazifasida **so'z-gap** bo'ladi: **— Kelasanmi? — Albatta.** **Ha, yo'q, xo'p, mayli** — tasdiq-inkor so'z-gaplar.
+## 2. Undov so'zlar
+**Undov** — his-hayajon, buyruq-xitob, odob-axloq munosabatini bildiradi.
+**His-hayajon undovlari**: **oh, voy, uh, ura, ofarin, eh, attang, obbo, voajab, balli, barakalla**.
+**Buyruq-xitob undovlari**: **ey, hoy, chuh, beh-beh, pisht, tu-tu** (hayvonlarga ham).
+**Odob (etiket) so'zlari**: **rahmat, salom, xayr, marhamat, kechirasiz, assalomu alaykum** — ba'zi darsliklarda alohida guruh.
+## 3. Undovlarda tinish belgilari
+Undov gapdan **vergul** bilan ajratiladi: **Oh, qanday go'zal!** Kuchli his bo'lsa **undov belgisi**: **Ura! Biz yutdik!**
+Undov takrorlanganda chiziqcha: **voy-voy, beh-beh, ha-ha**.
+Undov otlashishi mumkin: **Uning "voy"i eshitildi** — bu holda gap bo'lagi bo'ladi.
+## 4. Taqlid so'zlar
+**Taqlid so'z** — tovush yoki holat-ko'rinishga taqlid: **Tovushga taqlid**: **taq-tuq, g'ing, miyov, qars-qurs, shaq-shuq, gup-gup, viz-viz**. **Obrazga (holatga) taqlid**: **yalt-yult, lip-lip, milt-milt, lapang-lapang, g'ij-g'ij**.
+Taqlid so'zlar ko'pincha takror yoki juft holda keladi va **chiziqcha** bilan yoziladi.
+## 5. Taqlid so'zlarning boshqa turkumga o'tishi
+Taqlid **-la, -lla, -ir** qo'shimchalari bilan fe'l yasaydi: **taqilla, yaltira, g'ingshi, miyovla, gumburla**.
+Taqlid otlashsa gap bo'lagi bo'ladi: **Taq-tuq eshitildi** (ega). Fe'l bilan **demoq, etmoq** orqali kesim bo'ladi: **gup etib tushdi**.
+## 6. Esse uchun eslatma
+Esseda **birinchidan, ikkinchidan, demak, xullas, aksincha** kabi modal so'zlar fikrni **mantiqiy bog'lash** uchun foydali. Ular kirish so'z sifatida **vergul** bilan ajratiladi. So'zlashuvga xos undovlarni (**obbo, voy**) esseda ishlatmang.
+E: "Albatta, men kelaman" gapida "albatta" qanday so'z? || Modal so'z (kirish so'z), vergul bilan ajratilgan. || modal
+E: "Ehtimol" qanday ma'noni bildiradi? || Gumon, taxmin. || gumon
+E: "Ura! Biz yutdik!" gapida "ura" qanday so'z? || His-hayajon undovi. || undov
+E: "Miyov" qanday taqlid? || Tovushga taqlid. || tovushga taqlid
+E: "Yalt-yult" qanday taqlid? || Obrazga (ko'rinishga) taqlid. || obrazga taqlid
+E: "Taq" taqlid so'zidan fe'l yasang. || -illa: taqilla. || taqilla
+M: So'zlovchining fikrga munosabatini bildiruvchi so'z? || modal so'z || undov || taqlid || yuklama || Albatta, ehtimol.
+M: Qaysi so'z tasdiq-ishonch ma'nosidagi modal so'z? || shubhasiz || ehtimol || shekilli || chamasi || Ishonch.
+M: Qaysi so'z gumon ma'nosidagi modal so'z? || aftidan || albatta || darhaqiqat || shubhasiz || Taxmin.
+M: Qaysi so'z fikr tartibini bildiruvchi modal so'z? || birinchidan || afsuski || ehtimol || albatta || Tartib.
+M: Modal so'z gapda ko'pincha qanday vazifada keladi? || kirish so'z || ega || kesim || hol || Vergul bilan.
+M: Kirish so'z qanday tinish belgisi bilan ajratiladi? || vergul || nuqta || ikki nuqta || so'roq belgisi || Albatta, ...
+M: Qaysi gap tinish belgisi jihatdan to'g'ri? || Afsuski, u kelmadi. || Afsuski u kelmadi. || Afsuski: u kelmadi. || Afsuski — u kelmadi. || Kirish so'z — vergul.
+M: His-hayajonni bildiruvchi so'z? || undov || modal || taqlid || ko'makchi || Oh, voy.
+M: Qaysi so'z buyruq-xitob undovi? || hoy || ofarin || voy || balli || Chaqirish.
+M: Qaysi so'z his-hayajon undovi? || barakalla || ey || chuh || pisht || Maqtov hayajoni.
+M: Qaysi gapda undov to'g'ri ajratilgan? || Oh, qanday go'zal! || Oh qanday go'zal! || Oh: qanday go'zal! || Oh — qanday go'zal || Vergul.
+M: Qaysi so'z tovushga taqlid? || qars-qurs || yalt-yult || lip-lip || milt-milt || Tovush.
+M: Qaysi so'z obrazga taqlid? || lip-lip || taq-tuq || miyov || viz-viz || Ko'rinish.
+M: Taqlid so'zlar qanday yoziladi (takrorlanganda)? || chiziqcha bilan || qo'shib || ajratib || vergul bilan || Taq-tuq.
+M: "Yaltira" fe'li qanday yasalgan? || taqlid so'zdan || otdan || sifatdan || sondan || Yalt + -ira.
+M: "Miyovla" fe'li qanday yasalgan? || taqlid + -la || ot + -la || sifat + -la || son + -la || Miyov + -la.
+M: Qaysi gapda taqlid otlashgan? || Taq-tuq eshitildi || Eshik taq-tuq qildi || Yalt etib qaradi || Gup etib tushdi || Ega vazifasida.
+M: Qaysi gapda undov otlashgan? || Uning "voy"i eshitildi || Voy, qo'rqib ketdim! || Voy-voy, bu nima? || Voy! || Gap bo'lagi.
+M: "— Kelasanmi? — Albatta." Bu yerda "albatta" nima? || so'z-gap || kirish so'z || ega || kesim || Javob vazifasida.
+M: Qaysi qatorda faqat modal so'zlar? || albatta, ehtimol, shekilli, afsuski || oh, voy, ura || taq-tuq, miyov || va, ammo, lekin || Munosabat.
+M: Qaysi qatorda faqat undovlar? || oh, voy, ofarin, hoy || albatta, balki, demak || taq-tuq, g'ing, yalt-yult || hatto, faqat, -mi || His va xitob.
+M: Qaysi qatorda faqat taqlid so'zlar? || g'ing, taq-tuq, lip-lip, yalt-yult || oh, eh, voy || albatta, chamasi || bilan, uchun, kabi || Taqlid.
+M: Esseda qaysi so'zni ishlatish o'rinli emas? || obbo || birinchidan || demak || aksincha || So'zlashuvga xos.
+M: "Darhaqiqat" qanday so'z? || modal (tasdiq) || undov || taqlid || bog'lovchi || Haqiqatan ham.
+M: "Shekilli" qanday so'z? || modal (gumon) || yuklama || undov || bog'lovchi || Taxmin.
+M: Undov takrorlanganda qanday yoziladi? || chiziqcha bilan || qo'shib || ajratib || qo'shtirnoqda || Voy-voy.
+M: Qaysi so'z taqlid emas? || ofarin || g'ing || viz-viz || shaq-shuq || Undov.
+M: Qaysi so'z modal emas? || ura || chamasi || balki || haqiqatan || Undov.
+M: "Ertaga, ehtimol, yomg'ir yog'adi" gapida nechta vergul bor? || 2 || 1 || 0 || 3 || Kirish so'z ikki tomondan.
+M: "Gup etib tushdi" birikmasida "gup" qanday so'z? || tovushga taqlid || undov || modal || obrazga taqlid || Tovush.
+O: Fikrga munosabatni bildiruvchi so'zlar qanday ataladi? || modal; modal so'zlar || Modal so'zlar.
+O: His-hayajonni bildiruvchi so'zlar qanday ataladi? || undov; undovlar; undov so'zlar || Undovlar.
+O: Tovush va ko'rinishga taqlid qiluvchi so'zlar qanday ataladi? || taqlid; taqlid so'zlar || Taqlid so'zlar.
+O: Modal so'z gapda ko'pincha qanday vazifada keladi? || kirish so'z; kirish || Kirish so'z.
+O: Kirish so'z qanday tinish belgisi bilan ajratiladi? || vergul || Vergul.
+O: "Ehtimol" qanday ma'noni bildiradi: ishonch yoki gumon? || gumon || Gumon.
+O: "Albatta" qanday ma'noni bildiradi: ishonch yoki gumon? || ishonch; tasdiq || Ishonch.
+O: "Miyov" qanday taqlid: tovushga yoki obrazga? || tovushga || Tovushga.
+O: "Lip-lip" qanday taqlid: tovushga yoki obrazga? || obrazga; ko'rinishga || Obrazga.
+O: "Taq" taqlid so'zidan fe'l yasang. || taqilla; taqillamoq || Taqilla.
+O: "Miyov" taqlid so'zidan fe'l yasang. || miyovla; miyovlamoq || Miyovla.
+O: "Yalt" taqlid so'zidan fe'l yasang. || yaltira; yaltiramoq || Yaltira.
+O: "Hoy" qanday undov: his-hayajon yoki buyruq-xitob? || buyruq-xitob; xitob; buyruq || Buyruq-xitob.
+O: "Ofarin" qanday undov: his-hayajon yoki buyruq-xitob? || his-hayajon; hayajon || His-hayajon.
+O: Undov takrorlanganda qanday belgi qo'yiladi? || chiziqcha; defis || Chiziqcha.
+O: Fikr tartibini bildiruvchi modal so'zlardan birini yozing. || birinchidan; ikkinchidan; demak; xullas; masalan; aksincha || Birinchidan.
+O: Gumon ma'nosidagi modal so'zlardan birini yozing. || ehtimol; balki; shekilli; chamasi; aftidan; chog'i || Ehtimol.
+O: Javob vazifasida kelgan modal so'z qanday ataladi? || so'z-gap; so'z gap || So'z-gap.
+O: "Ura" qaysi turkum? || undov || Undov.
+O: "Afsuski" qaysi turkum? || modal; modal so'z || Modal so'z.

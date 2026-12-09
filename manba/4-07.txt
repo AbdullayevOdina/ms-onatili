@@ -1,0 +1,72 @@
+@id 4-07
+@goal “Tushda kechgan umrlar”ning 2-qismi (66–142 bet): Qurbonoy xolaning ertaklari va qismati, Komissarning o'tmishi (Fotima), Rustamning ikkinchi va uchinchi kundaliklari, Sanjar Olloberganov, tergov yakuni, Rustamning so'nggi tuni va roman g'oyasini o'rganish.
+@fakt Roman **halqasimon** tuziladi: u “Qurbonoy xolaning har kungi tashvishlari” bobi bilan ochilib, aynan shu nomli bob bilan yakunlanadi — hayot o'z izmida davom etaveradi.
+## 1. Qurbonoy xola: ertaklar va qismat
+**“Qurbonoy xolaning ertaklaridan”** — xalqona hikmatlar: podshoh o'g'lining peshonasida “**Nikoh kuni bo'ri yeydi**” degan yozuv; **hajdan qaytgan chol**ni mast o'g'li uradi, chol esa: “**Otamning jazosi menga qaytdi**”, deydi — yomonlik qaytib keladi.
+**“Alloh har narsani ko'rguvchidir”**: Qurbonoy **14–15** yoshligida **qora plash** kiygan kishilar otasini olib ketadi; otasi “**Qizimni ehtiyot qil**” deydi. Bobosi qamalgan, tog'asi urushda bedarak ketgan; onasi **o'zini osib** qo'yadi.
+**“Xudo urgan odam”**: qizi **Umida** eridan ajrashadi. Komissar “**joynamoz ustida meni qarg'aysanmi?**” deganda, xola: “**Xudoning o'zi urib qo'yibdi-ku sani, man nimangni qarg'ay!**” deydi.
+## 2. Komissarning o'tmishi
+**“Hayotning bosh mazmuni — prinsipiallik”**: Komissar Qurbonoyni “**eshonvachcha uborshitsa**” deb mensimaydi. Yoshligida u **Fotima** degan ayolga shilqimlik qilgan; Fotima **o'zini osib** qo'ygach, biografiyasiga dog' tushmasin deb **uylanadi** (xotini — **Nazira**). Endi tunlari unga qatag'on qurboni **Husanxo'janing skeleti** ko'rinadi, **validol**, **fenobarbital** ichadi.
+**“Kerakli dalil kerakli paytda aytiladi”**: Komissar aybni boshqaga ag'darish uchun “dalil” qidiradi va **Sanjar Olloberganov**ni qotil deb ko'rsatadi; tergovchi: “**Aybi isbotlanmaguncha hech kimni qotil deyolmayman!**” Komissar generalga **raport** yozish bilan qo'rqitadi.
+## 3. Rustamning kundaliklari
+**Ikkinchi kundalik**: **16-may** — **Il-76** samolyotida Afg'onistondan qaytish. Borganda yonida do'stlari — **Xayriddin, Temur aka, Sasha** — bor edi, endi atrofdagilar notanish “**dembel**”lar; har askarning qo'lida “**diplomat**”. Uyda **qarsillagan to'y**: ikki ona “**Munojot**”ga o'ynaydi; onasi: “**Dadang to'yingni ko'rolmadi**” deb mung'ayadi.
+**Uchinchi kundalik**: “**Avgustning to'qqizinchi kuni**. Kecha menim eng baxtli kunim edi. Bugun — eng badbaxt kunim...” Urush asoratlari Rustamni ezadi, u **ichib** keladi; **Shahnoza** yig'lab: “**Menga o'zingiz keraksiz!**” deydi.
+## 4. Tergov yakuni va g'oya
+**Sanjar Olloberganov** — **26** yosh, **aspirant**, **professor** o'g'li, **“Volga”** egasi, **Baxt ko'chasi**da yashaydi. 7-noyabr kechqurun Shahnozaning og'ir yukini uyiga eltib qo'ygani uchun Rustam u bilan **yoqalashgan**. Shahnoza **stenokardiya** bilan bir yarim oy kasalxonada yotadi; u Sanjarni himoya qiladi: u **sirdosh dugonasi Diliya**ga uylanmoqchi.
+**“Rustamning oxirgi kundaligidan”**: 7–8-noyabr kechasi Rustam o'zini **tankda**, **koriz**da, “**dux**” pistirmasida deb o'ylaydi: “**Xayriddin o'lgan-ku...**” Hushiga kelsa — uyida, ostonada. Oxirgi so'zlari: “**Onajon, meni kechiring!**”
+**“Oppoq-oppoq qorlar yog'di”**: bir haftadan so'ng qabriston; **go'rkov** yonida Shahnoza: “**Rustam akam nega o'ldi? Yaxshi bo'lgani uchunmi?!**” G'oya: **mustabid tuzum**, “baynalmilal burch” niqobidagi urush va qatag'on mashinasi **yaxshi insonlarni** halok qiladi; **imon, mehr, sabr** — insonni saqlab qoluvchi kuch.
+E: Ertakda podshoh o'g'lining peshonasida nima yozilgan? || “Nikoh kuni bo'ri yeydi”. || Nikoh kuni bo'ri yeydi
+E: Qurbonoyning onasi bilan nima bo'lgan? || Eri qamalgach, o'zini osib qo'ygan. || O'zini osgan
+E: Komissarning qurboni bo'lgan ayol kim? || Fotima. || Fotima
+E: Komissar kimni qotil deb ko'rsatadi? || Sanjar Olloberganovni. || Sanjar
+E: Shahnoza qabr ustida nima deydi? || “Rustam akam nega o'ldi? Yaxshi bo'lgani uchunmi?!” || Yaxshi bo'lgani uchunmi
+M: Ertakda podshoh o'g'lining peshonasidagi yozuv qanday? || “Nikoh kuni bo'ri yeydi” || “Podshoh bo'ladi” || “Uzoq yashaydi” || “Urushda o'ladi” || Bashorat amalga oshadi.
+M: Hajdan qaytgan cholni kim urib yuboradi? || o'z o'g'li || qaroqchi || karvonboshi || podshoh || “Tegmanglar, bu — mening o'g'lim.”
+M: Chol bu voqeani nima bilan izohlaydi? || otasining jazosi unga qaytgani bilan || o'g'li kasalligi bilan || taqdir bilan emas || jinlar bilan || “Otamning jazosi menga qaytdi.”
+M: Qurbonoyning otasini kimlar olib ketadi? || qora plash kiygan kishilar || bosqinchilar || askarlar || qaroqchilar || “Qora plash kiygan so'xtasi sovuq kishilar...”
+M: Otasi ketayotib nima deydi? || “Qizimni ehtiyot qil” || “Meni kuting” || “Qasos oling” || “Kechiringlar” || Bu so'z Qurbonoyning qulog'idan ketmaydi.
+M: Qurbonoyning onasi qanday qismatga duch keladi? || o'zini osib qo'yadi || qamaladi || boshqa erga tegadi || shaharga ketadi || Qurbonoy uni arqonda osilgan holda ko'radi.
+M: Qurbonoy xolaning qizi kim? || Umida || Shahnoza || Diliya || Fotima || Qizi Umida eridan ajrashadi.
+M: “Xudoning o'zi urib qo'yibdi-ku sani” degan kim? || Qurbonoy xola || Shahnoza || Fotima || Nazira || Komissarga aytilgan so'z.
+M: Komissar Qurbonoyni qanday mensimay ataydi? || “eshonvachcha uborshitsa” || “o'rtoq farrosh” || “opajon” || “onaxon” || Uning nazarida Qurbonoy — eshonlar avlodi.
+M: Komissarning qilmishi tufayli o'zini osgan ayol kim? || Fotima || Qurbonoy || Nazira || Umida || Fotima ham qatag'on qurboni oilasidan edi.
+M: Komissarning xotini kim? || Nazira || Fotima || Umida || Diliya || Tushida Nazira Fotimaga aylanadi.
+M: Komissarga kimning skeleti ko'rinadi? || Husanxo'janing || Rustamning || Fotimaning || Xayriddinning || “Husanxo'janing skeleti! Tishlari irjayib turibdi.”
+M: Rustam Afg'onistondan qanday samolyotda qaytadi? || Il-76 || Tu-154 || An-2 || Boeing || “May oyining o'n oltinchi kuni 'Il-76'da ketyapmiz.”
+M: Rustamning Afg'ondagi do'stlari kimlar? || Xayriddin, Temur aka, Sasha || Sanjar, Grisha, Lyova || Viktor, Misha, Lyova || Hakimjon, Miryoqub, Xolmat || Borganda ular birga edi.
+M: Qaytayotgan har bir askar qo'lida nima bor? || “diplomat” || sumka || miltiq || kitob || “Bu yoqqa har bir soldat bittadan 'diplomat' ko'tarib kelyapti.”
+M: To'yda ikki ona qaysi kuyga o'ynaydi? || “Munojot” || “Tanovar” || “Lazgi” || “Ufori” || Oyim bilan Shahnozaning ayasi “Munojot”ga o'ynashdi.
+M: Rustamning onasi to'yda nimadan mung'ayadi? || otasi to'yni ko'rolmaganidan || pul yetmaganidan || kelin yoqmaganidan || mehmon kam kelganidan || “Dadang to'yingni ko'rolmadi.”
+M: Uchinchi kundalik qaysi sana bilan boshlanadi? || 9-avgust || 7-noyabr || 16-may || 1-yanvar || “Avgustning to'qqizinchi kuni.”
+M: “Kerakli dalil kerakli paytda aytiladi” bobida Komissar nima ichadi? || fenobarbital || choy || qimiz || aroq || Fenobarbital ichgach, alg'ov-dalg'ov tushlar ko'radi.
+M: Komissar kimni qotil deb ko'rsatadi? || Sanjar Olloberganovni || Vasilyevni || Shahnozani || Qurbonoyni || “Shomatovning qotili o'sha yigit bo'ladi!”
+M: Tergovchi Komissarga qanday javob beradi? || aybi isbotlanmaguncha hech kimni qotil deyolmayman || darhol qamayman || siz haqsiz || ishni yopaman || Tergovchi qonun tomonida turadi.
+M: Sanjar kim? || aspirant, professor o'g'li || tank komandiri || farrosh || militsioner || Oliygoh aspiranti, professor Olloberganovning o'g'li.
+M: Sanjarning mashinasi qanday? || “Volga” || “Jiguli” || “Moskvich” || “Niva” || “'Volga'ning egasi! Olloberganov Sanjar!”
+M: Rustam Sanjar bilan nega yoqalashadi? || u Shahnozaning yukini uyiga eltib qo'ygani uchun || pul so'ragani uchun || urushda uchrashgani uchun || to'yga kelmagani uchun || “Uyiga eltib qo'yganim uchun gunohkor bo'ldimmi?”
+M: Shahnoza qaysi kasallik bilan kasalxonada yotadi? || stenokardiya || gastrit || kontuziya || gripp || Bir yarim oy kasalxonada yotgan.
+M: Sanjar kimga uylanmoqchi? || Shahnozaning dugonasi Diliyaga || Umidaga || Fotimaga || Shahnozaga || “Sirdosh dugonamga uylanadi!”
+M: Oxirgi kundalikda Rustam o'zini qayerda deb o'ylaydi? || tankda, korizda — urushda || to'yda || institutda || samolyotda || Unga urush hamon tugamagan.
+M: Rustam kimni eslab: “...o'lgan-ku” deydi? || Xayriddinni || Temur akani || Sashani || Viktorni || “Xayriddin! Yo'q... Xayriddin o'lgan-ku...”
+M: Rustamning so'nggi so'zlari kimga qaratilgan? || onasiga || Shahnozaga || otasiga || Komissarga || “Onajon, meni kechiring!”
+M: Romanning so'nggi sahnasida Shahnoza qabristonda kim bilan gaplashadi? || go'rkov bilan || Komissar bilan || Sanjar bilan || Qurbonoy xola bilan || Qor qoplagan qabristonda go'rkov unga yaqinlashadi.
+O: Ertakdagi bashorat: “Nikoh kuni ... yeydi”. || bo'ri || Bo'ri.
+O: Qurbonoyning otasini olib ketganlar qanday kiyimda edi? (ikki so'z) || qora plash; plash || Qora plash.
+O: Qurbonoy xolaning qizi kim? || Umida || Umida.
+O: Qurbonoy Komissarga: “Xudoning o'zi ... qo'yibdi-ku sani”. || urib || Urib.
+O: Komissar tufayli o'zini osgan ayolning ismi. || Fotima || Fotima.
+O: Komissarning xotini kim? || Nazira || Nazira.
+O: Komissarga ko'rinadigan skelet kimniki? || Husanxo'ja; Husanxo'janing || Husanxo'ja.
+O: Rustam qaysi samolyotda qaytadi? || Il-76; Il 76; Il76 || Il-76.
+O: Rustam qaytgan kun: may oyining nechanchi kuni? (raqamda) || 16 || 16.
+O: Rustamning Afg'ondagi do'stlaridan birining ismi. || Xayriddin; Temur; Temur aka; Sasha || Xayriddin (Temur aka, Sasha).
+O: Har askar qo'lida qanday jomadon bor? || diplomat || “Diplomat”.
+O: To'yda onalar qaysi kuyga o'ynaydi? || Munojot || “Munojot”.
+O: Komissar qotil deb ko'rsatgan yigitning ismi. || Sanjar || Sanjar.
+O: Sanjarning familiyasi. || Olloberganov || Olloberganov.
+O: Sanjarning mashinasi. || Volga || “Volga”.
+O: Shahnoza qaysi kasallik bilan kasalxonada yotadi? || stenokardiya || Stenokardiya.
+O: Shahnozaning sirdosh dugonasi kim? || Diliya; Dilya || Diliya.
+O: Oxirgi kundalikda Rustam eslagan halok bo'lgan do'sti. || Xayriddin || Xayriddin.
+O: Qabriston qorovuli kim? || go'rkov || Go'rkov.
+O: Shahnoza qabr ustida: “Rustam akam nega o'ldi? ... bo'lgani uchunmi?!” || yaxshi || Yaxshi.

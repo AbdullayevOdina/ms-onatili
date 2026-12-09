@@ -1,0 +1,74 @@
+@id 3-03
+@goal Z va s undoshlarining imlosini (so'z oxirida z ning s kabi eshitilishi), tutuq belgisi (ʼ) ning vazifalari va u qo'yiladigan so'zlarni to'g'ri yozishni o'rganish.
+## 1. Z va s undoshlari
+**Z** — jarangli, **s** — jarangsiz til oldi undosh. Ular ma'noni farqlaydi: **tuz** (osh tuzi) — **tus** (rang, ko'rinish).
+So'z oxirida **z** ba'zan **s** kabi eshitiladi: **og'iz** [og'is], **yuz** [yus] — **z** yoziladi. Tekshirish: **og'zi, yuzi, tuzi**.
+**-siz** qo'shimchasi doim **s** bilan boshlanib, **z** bilan tugaydi: **tuzsiz, kuchsiz, ishsiz**.
+## 2. Tutuq belgisi (ʼ)
+**Tutuq belgisi** — so'zda **unlidan keyin** kelib, tovushni **cho'zib** yoki **ajratib** aytishni bildiradi: **ma'no, she'r, ta'lim, mas'ul, san'at, e'lon, a'lo, sur'at**.
+Tutuq belgisi asosan **arabcha** o'zlashma so'zlarda keladi.
+## 3. Tutuq belgisi ma'noni farqlaydi
+**She'r** (nazm) — **sher** (hayvon); **ta'na** (gina) — **tana** (gavda); **sur'at** (tezlik) — **surat** (rasm); **a'lo** (juda yaxshi) — **alo** emas.
+## 4. Tutuq belgisi qo'yiladigan o'rinlar
+**Unlidan keyin, undoshdan oldin** (cho'zish): **ma'no, ta'lim, she'r, e'lon**. Diqqat: **mo'jiza** so'zida tutuq alohida yozilmaydi (o' harfining o'zi).
+**Undoshdan keyin, unlidan oldin** (ajratish): **san'at, mas'ul, in'om, qal'a, jur'at**.
+## 5. Yangi alifboda tutuq belgisi
+Yangi tahrirdagi alifboda ham tutuq belgisi **saqlanadi**; u **ʼ** shaklida yoziladi: **maʼno, sheʼr**.
+## 6. Esda tuting
+Tutuq belgisini tushirib qoldirish — **imlo xatosi** va ma'no buzilishiga olib keladi: **she'r** o'rniga **sher** yozilsa, gap mazmuni o'zgaradi.
+E: "Tuz" va "tus" farqi? || Tuz — osh tuzi; tus — rang, ko'rinish. || z va s
+E: [og'is] qanday yoziladi? || og'zi — z: og'iz. || og'iz
+E: "She'r" va "sher" farqi? || She'r — nazm; sher — hayvon. || tutuq belgisi
+E: "San'at" so'zida tutuq qayerda? || Undoshdan keyin, unlidan oldin — ajratish. || san'at
+E: "Sur'at" va "surat" farqi? || Sur'at — tezlik; surat — rasm. || tutuq
+E: "Tuz" so'ziga -siz qo'shing. || tuzsiz. || tuzsiz
+M: Qaysi undosh jarangli? || z || s || t || p || Z.
+M: Qaysi juftlikda z va s ma'noni farqlaydi? || tuz — tus || qiz — qis || yuz — yus || og'iz — og'is || Tuz/tus.
+M: [og'is] qanday yoziladi? || og'iz || og'is || ogiz || og'izz || Og'zi.
+M: [yus] (yuz, chehra) qanday yoziladi? || yuz || yus || yuzz || yos || Yuzi.
+M: "Tus" so'zining ma'nosi? || rang, ko'rinish || osh tuzi || cholg'u || qiz || Tus.
+M: Qaysi so'z to'g'ri yozilgan? || tuzsiz || tussiz || tuzziz || tuz-siz || -siz.
+M: Qaysi so'z to'g'ri yozilgan? || kuchsiz || kuchziz || kuch-siz || kuchsis || -siz.
+M: Tutuq belgisi qanday so'zlarda ko'proq keladi? || arabcha o'zlashma so'zlarda || turkiy so'zlarda || ruscha so'zlarda || inglizcha so'zlarda || Arabcha.
+M: Qaysi so'zda tutuq belgisi bor? || ma'no || mano || manno || mana || Ma'no.
+M: Qaysi so'z to'g'ri yozilgan? || she'r (nazm) || sher (nazm) || shee'r || sh'er || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || ta'lim || talim || tallim || ta'liym || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || san'at || sanat || sannat || sana't || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || mas'ul || masul || mass'ul || mas'uul || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || e'lon || elon || ellon || e'loon || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || a'lo || alo || allo || a'loo || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || qal'a || qala || qalla || qa'la || Tutuq.
+M: Qaysi so'z to'g'ri yozilgan? || mo'jiza || mo''jiza || mojiza || mo'jizza || Bitta belgi (o').
+M: "Sher" so'zining ma'nosi? || yirtqich hayvon || nazm || shoir || qo'shiq || Sher.
+M: "Sur'at" so'zining ma'nosi? || tezlik || rasm || ko'rinish || ovoz || Sur'at.
+M: "Surat" so'zining ma'nosi? || rasm || tezlik || hayvon || yozuv || Surat.
+M: "Ta'na" so'zining ma'nosi? || gina, malomat || gavda || shoir || rang || Ta'na.
+M: "Tana" so'zining ma'nosi? || gavda || gina || tezlik || she'r || Tana.
+M: Yangi alifboda tutuq belgisi? || saqlanadi || olib tashlanadi || o'rniga q yoziladi || ikki marta yoziladi || ʼ.
+M: Tutuq belgisi nima uchun qo'yiladi? || tovushni cho'zish yoki ajratish uchun || so'zni qisqartirish uchun || bosh harf o'rniga || bezak uchun || Vazifa.
+M: Tutuq belgisi tushib qolsa nima bo'ladi? || imlo xatosi, ma'no buzilishi || hech narsa || so'z chiroyli bo'ladi || bo'g'in ko'payadi || Xato.
+M: Qaysi qatorda xato yo'q? || ma'no, she'r, san'at || mano, she'r, san'at || ma'no, sher (nazm), san'at || ma'no, she'r, sanat || Hammasi to'g'ri.
+M: Qaysi qatorda xato bor? || talim, e'lon, a'lo || ta'lim, e'lon, a'lo || ma'no, qal'a, jur'at || san'at, mas'ul, in'om || Ta'lim.
+M: "Tuz" so'zini tekshirish uchun qaysi shakl qulay? || tuzi || tuzsiz || tuzlar || tuzga || Unli.
+M: "In'om" so'zining ma'nosi? || sovg'a, mukofot || ism || tezlik || rasm || In'om.
+M: Qaysi so'zda tutuq undoshdan keyin keladi? || jur'at || ma'no || she'r || ta'lim || R + ' + a.
+O: "Tuz" so'zidagi z ni s ga almashtirsak qanday so'z hosil bo'ladi? || tus || Tus.
+O: [og'is] so'zini to'g'ri yozing. || og'iz || Og'iz.
+O: [yus] (chehra) so'zini to'g'ri yozing. || yuz || Yuz.
+O: "Tuz" so'ziga -siz qo'shib yozing. || tuzsiz || Tuzsiz.
+O: "Kuch" so'ziga -siz qo'shib yozing. || kuchsiz || Kuchsiz.
+O: [mano] so'zini tutuq bilan to'g'ri yozing. || ma'no || Ma'no.
+O: [talim] so'zini tutuq bilan to'g'ri yozing. || ta'lim || Ta'lim.
+O: [sanat] so'zini tutuq bilan to'g'ri yozing. || san'at || San'at.
+O: [elon] so'zini tutuq bilan to'g'ri yozing. || e'lon || E'lon.
+O: [masul] so'zini tutuq bilan to'g'ri yozing. || mas'ul || Mas'ul.
+O: [alo] (juda yaxshi) so'zini tutuq bilan to'g'ri yozing. || a'lo || A'lo.
+O: [qala] (qo'rg'on) so'zini tutuq bilan to'g'ri yozing. || qal'a || Qal'a.
+O: "Sher" so'ziga tutuq qo'shilsa qanday so'z hosil bo'ladi? || she'r || She'r.
+O: "Surat" so'ziga tutuq qo'shilsa qanday so'z hosil bo'ladi? || sur'at || Sur'at.
+O: Tutuq belgisi asosan qaysi tildan kirgan so'zlarda uchraydi? || arab; arabcha; arab tili || Arab.
+O: Yangi alifboda tutuq belgisi saqlanadimi (ha yoki yo'q)? || ha || Ha.
+O: [jurat] so'zini tutuq bilan to'g'ri yozing. || jur'at || Jur'at.
+O: "Og'iz" so'ziga III shaxs egalik qo'shib yozing. || og'zi || Og'zi.
+O: [inom] (sovg'a) so'zini tutuq bilan to'g'ri yozing. || in'om || In'om.
+O: "Mo'jiza" so'zida tutuq belgisi alohida qo'yiladimi (ha yoki yo'q)? || yo'q || Yo'q.

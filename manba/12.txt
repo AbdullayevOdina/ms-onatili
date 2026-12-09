@@ -1,0 +1,80 @@
+@id 12
+@goal Sinonim, antonim, omonim va paronimlarni farqlash, sinonimik qator va uning dominantasini aniqlash, omonimlarning turlarini bilish.
+## 1. Sinonimlar
+Talaffuzi va yozilishi har xil, ma'nosi bir xil yoki yaqin so'zlar **sinonim (ma'nodosh)** deyiladi: **chiroyli — go'zal — ko'hlik — suluv**, **yuz — bet — chehra — aft — bashara**.
+Bir umumiy ma'noni ifodalovchi so'zlar **sinonimik qator** hosil qiladi. Qatordagi eng neytral, hammaga tushunarli so'z **dominanta (bosh so'z)** deyiladi: **yuz** qatorida dominanta — **yuz**.
+Sinonimlar **ma'no nozikligi** (katta — ulkan — bahaybat), **uslubi** (yuz — neytral, chehra — kitobiy, bashara — salbiy) va **qo'llanish doirasi** bilan farqlanadi.
+## 2. Antonimlar
+Ma'nolari qarama-qarshi so'zlar **antonim (zid ma'noli)** deyiladi: **katta — kichik, issiq — sovuq, kirmoq — chiqmoq, kecha — kunduz, do'st — dushman**.
+Antonimlar bir **so'z turkumi**ga mansub bo'ladi va bir belgi asosida zidlanadi. **Yaxshi — yomon** (sifat), **erta — kech** (ravish).
+Bo'lishsiz shakl antonim emas: **bormoq — bormaslik** antonim hisoblanmaydi. Ko'p ma'noli so'zning har bir ma'nosi turli antonimga ega bo'lishi mumkin: **yengil** yuk — **og'ir** yuk; **yengil** kiyim — **qalin** kiyim.
+## 3. Omonimlar
+Shakli (talaffuzi va yozilishi) bir xil, ma'nolari o'zaro bog'lanmagan so'zlar **omonim (shakldosh)** deyiladi: **o't** (olov) — **o't** (maysa) — **o't** (o'tmoq); **yoz** (fasl) — **yoz** (yozmoq); **soz** (cholg'u) — **soz** (yaxshi).
+Omonimlar ko'p ma'noli so'zdan farqi: ularning ma'nolari bog'liq emas.
+## 4. Omonimlarning turlari
+**Leksik omonimlar** — bir turkumdagi so'zlar: **kun** (sutka) — **kun** (quyosh).
+**Omoformalar** — turli turkumdagi so'zlar: **yoz** (ot) — **yoz** (fe'l); **ot** (hayvon) — **ot** (fe'l: otmoq).
+**Omofonlar** — talaffuzi bir xil, yozilishi har xil: **yod** ([[yot]] deb aytiladi) — **yot** (begona). **Omograflar** — yozilishi bir xil, talaffuzi (urg'usi) har xil: **olma** (meva) — **olma** (fe'l).
+Omonimlar asosida **tajnis** va **tuyuq** kabi badiiy san'at va janrlar yaratiladi.
+## 5. Paronimlar
+Talaffuzi va yozilishi bir-biriga yaqin, lekin ma'nolari boshqa-boshqa so'zlar **paronim** deyiladi: **asr — asir, abzal — afzal, amr — amir, shox — shoh, xol — hol, zirak — ziyrak**.
+Paronimlarni chalkashtirish nutqiy xatoga olib keladi: [[afzal]] (ot anjomi) emas — **abzal**.
+## 6. Testlar uchun maslahat
+Avval so'zlar **shakliga** qarang: bir xil bo'lsa — omonim yoki ko'p ma'noli; o'xshash bo'lsa — paronim; har xil bo'lsa — sinonim yoki antonim.
+So'ng **ma'nosiga** qarang: bir xil — sinonim, zid — antonim, bog'liq emas — omonim, bog'liq — ko'p ma'noli.
+E: "Yuz, bet, chehra, aft" sinonimik qatorida dominanta qaysi? || Eng neytral va keng qo'llanadigan so'z. || yuz
+E: "Issiq — sovuq" qanday juftlik? || Ma'nolari zid — antonim. || antonim
+E: "Yoz" (fasl) va "yoz" (yozmoq) qanday so'zlar? || Shakli bir xil, turkumi va ma'nosi boshqa — omoforma. || omonim (omoforma)
+E: "Asr" va "asir" qanday so'zlar? || Shakli yaqin, ma'nosi boshqa — paronim. || paronim
+E: "Chiroyli" so'zining sinonimini toping. || go'zal, ko'hlik, suluv. || go'zal
+E: "Katta — ulkan — bahaybat" qatori nima bilan farqlanadi? || Belgining darajasi (ma'no nozikligi). || ma'no darajasi
+M: Ma'nosi bir xil yoki yaqin, shakli har xil so'zlar? || sinonimlar || antonimlar || omonimlar || paronimlar || Ma'nodosh so'zlar.
+M: Ma'nosi zid so'zlar? || antonimlar || sinonimlar || omonimlar || paronimlar || Zid ma'noli so'zlar.
+M: Shakli bir xil, ma'nosi bog'liq bo'lmagan so'zlar? || omonimlar || sinonimlar || antonimlar || paronimlar || Shakldosh so'zlar.
+M: Shakli yaqin, ma'nosi boshqa so'zlar? || paronimlar || omonimlar || sinonimlar || antonimlar || asr — asir.
+M: Qaysi juftlik sinonim? || chiroyli — go'zal || katta — kichik || o't — o't || asr — asir || Ma'nodosh.
+M: Qaysi juftlik antonim? || kirmoq — chiqmoq || bormoq — ketmoq || yuz — bet || shox — shoh || Zid harakatlar.
+M: Qaysi juftlik omonim? || soz (cholg'u) — soz (yaxshi) || soz — cholg'u || yaxshi — yomon || xol — hol || Shakli bir, ma'nosi boshqa.
+M: Qaysi juftlik paronim? || abzal — afzal || yaxshi — durust || issiq — sovuq || yoz — yoz || Shakli yaqin.
+M: Sinonimik qatordagi neytral bosh so'z nima deyiladi? || dominanta || antonim || omonim || paronim || Dominanta.
+M: "Yuz, bet, chehra, bashara" qatorida salbiy ottenkali so'z? || bashara || yuz || bet || chehra || Bashara — salbiy.
+M: "Yuz, bet, chehra" qatorida kitobiy so'z? || chehra || yuz || bet || aft || Chehra — kitobiy.
+M: Qaysi juftlik antonim emas? || bormoq — bormaslik || erta — kech || do'st — dushman || kecha — kunduz || Bo'lishsiz shakl antonim emas.
+M: "O't" (olov) va "o't" (maysa) qaysi tur? || leksik omonim || omoforma || paronim || sinonim || Ikkalasi ham ot — leksik omonim.
+M: "Yoz" (fasl) va "yoz" (fe'l) qaysi tur? || omoforma || leksik omonim || paronim || antonim || Turli turkum — omoforma.
+M: "Olma" (meva) va "olma" (fe'l) — yozilishi bir xil, urg'usi har xil. Bu? || omograf || paronim || sinonim || antonim || Omograf.
+M: Omonimlar asosida qaysi mumtoz janr yaratiladi? || tuyuq || g'azal || masnaviy || doston || Tuyuq qofiyasi tajnisli.
+M: Ko'p ma'noli so'z omonimdan nimasi bilan farq qiladi? || ma'nolari o'zaro bog'liq || shakli boshqa || turkumi boshqa || talaffuzi boshqa || Polisemiya — bog'liq ma'nolar.
+M: "Shox" va "shoh" qanday so'zlar? || paronim || omonim || sinonim || antonim || Shakli yaqin.
+M: "Katta" so'zining antonimi? || kichik || ulkan || bahaybat || yirik || Zid ma'no — kichik.
+M: "Do'st" so'zining antonimi? || dushman || o'rtoq || hamroh || jo'ra || Zid ma'no.
+M: "Go'zal" so'zining sinonimi? || ko'hlik || xunuk || katta || yomon || Ma'nodosh.
+M: "Yengil kiyim" birikmasidagi "yengil" ning antonimi? || qalin || og'ir || qattiq || katta || Kiyim uchun — qalin.
+M: "Yengil yuk" birikmasidagi "yengil" ning antonimi? || og'ir || qalin || katta || qiyin || Yuk uchun — og'ir.
+M: Qaysi qatorda faqat sinonimlar bor? || botir, qahramon, mard || katta, kichik, o'rta || issiq, sovuq, iliq || asr, asir, asar || Ma'nodosh qator.
+M: Qaysi qatorda paronimlar bor? || asr, asir || yoz, yoz || yaxshi, yomon || yuz, bet || Shakli yaqin.
+M: "Ot" (hayvon) va "ot" (otmoq) qaysi tur? || omoforma || leksik omonim || paronim || sinonim || Ot va fe'l — omoforma.
+M: Antonimlar qanday shartga javob beradi? || bir turkumga mansub, bir belgi asosida zid || turli turkumda || shakli bir xil || shakli yaqin || Masalan: katta — kichik (sifat).
+M: Qaysi gapda paronim xato qo'llangan? || [[Afzal]] (ot anjomi) eskirgan edi. || Bu yo'l afzal. || Asir qochib ketdi. || Yigirmanchi asr. || Ot anjomi — abzal.
+M: "Zirak" va "ziyrak" qanday so'zlar? || paronim || omonim || sinonim || antonim || Shakli yaqin, ma'nosi boshqa.
+M: "Botir" so'zining sinonimi? || mard || qo'rqoq || kuchsiz || yuvosh || Ma'nodosh.
+O: Ma'nodosh so'zlar ilmiy tilda qanday ataladi? || sinonimlar; sinonim || Sinonimlar.
+O: Zid ma'noli so'zlar qanday ataladi? || antonimlar; antonim || Antonimlar.
+O: Shakldosh so'zlar qanday ataladi? || omonimlar; omonim || Omonimlar.
+O: Shakli yaqin, ma'nosi boshqa so'zlar qanday ataladi? || paronimlar; paronim || Paronimlar.
+O: Sinonimik qatordagi bosh so'z nima deyiladi? || dominanta || Dominanta.
+O: "Katta" so'zining antonimini yozing. || kichik || Zid.
+O: "Issiq" so'zining antonimini yozing. || sovuq || Zid.
+O: "Kirmoq" so'zining antonimini yozing. || chiqmoq || Zid.
+O: "Kecha" (tun) so'zining antonimini yozing. || kunduz || Zid.
+O: "Do'st" so'zining antonimini yozing. || dushman || Zid.
+O: "Yuz, bet, chehra" qatorining dominantasini yozing. || yuz || Neytral so'z.
+O: "Chiroyli" so'zining sinonimini yozing (bir so'z). || go'zal; ko'hlik; suluv; xushro'y || Ma'nodosh.
+O: "Botir" so'zining sinonimini yozing (bir so'z). || mard; qahramon; jasur; dovyurak || Ma'nodosh.
+O: Turli turkumga mansub omonimlar qanday ataladi? || omoformalar; omoforma || Omoformalar.
+O: Yozilishi bir xil, urg'usi boshqa so'zlar qanday ataladi? || omograflar; omograf || Omograflar.
+O: "Asr" so'zining paronimini yozing. || asir; asar || asir — paronim.
+O: "Shox" so'zining paronimini yozing. || shoh || Paronim.
+O: "Xol" so'zining paronimini yozing. || hol || Paronim.
+O: "Yengil yuk" — "yengil" ning antonimini yozing. || og'ir || Zid.
+O: Omonimlarga asoslangan mumtoz she'riy janrni yozing. || tuyuq || Tuyuq.

@@ -1,0 +1,80 @@
+@id 14
+@goal Qo'llanish doirasiga ko'ra so'zlarni — umumiste'moldagi so'zlar, sheva so'zlari (dialektizm), atamalar (termin), kasb-hunar so'zlari, jargon va argo, vulgarizm va varvarizmlarni — farqlash.
+## 1. Umumiste'mol va chegaralangan so'zlar
+**Umumiste'moldagi so'zlar** — barcha o'zbek tilida so'zlashuvchilar uchun tushunarli, hamma joyda qo'llanadigan so'zlar: **non, suv, uy, kitob, yaxshi, bormoq**.
+**Qo'llanishi chegaralangan so'zlar** — ma'lum hudud, kasb yoki ijtimoiy guruh doirasida ishlatiladi: sheva so'zlari, atamalar, kasb-hunar so'zlari, jargon va argo.
+## 2. Sheva so'zlari (dialektizmlar)
+Faqat ma'lum hududda qo'llanadigan so'zlar: **bo'g'irsoq — bo'g'irsoq/qatlama**, **chumchuq — chittak**, **oshqovoq — qovoq/kadu**, **bodring — xiyor**, **piyoz — bassal**, **kartoshka — kartop**, **qo'g'irchoq — qo'nchoq**.
+Adabiy tilda **adabiy** shakl qo'llanadi: **bodring** (Toshkentda **bodring**, ba'zi shevalarda **xiyor**).
+Badiiy asarda dialektizmlar qahramon nutqini jonli, hududga xos qilish uchun ishlatiladi.
+## 3. Atamalar (terminlar)
+Fan, texnika, san'at sohasiga oid aniq tushunchani ifodalovchi so'zlar **atama (termin)** deyiladi: **fonema, kesim, gipotenuza, molekula, fotosintez, kredit, diagnoz**.
+Atamalar odatda **bir ma'noli** va hissiy bo'yoqsiz bo'ladi. Ular ilmiy uslubning asosiy belgisi.
+Umumiste'moldagi so'z ham atamaga aylanishi mumkin: **ega, kesim, ildiz, til, ko'paytma**.
+## 4. Kasb-hunar so'zlari
+Ma'lum kasb egalari nutqida qo'llanadigan so'zlar: **randa, iskana, tesha** (duradgor); **bigiz, qolip** (etikdo'z); **mola, chopiq, egat** (dehqon); **ip, kalava, tanda** (to'quvchi).
+Atamalardan farqi: kasb-hunar so'zlari ko'proq amaliy, xalq orasida shakllangan.
+## 5. Jargon va argo
+**Jargon** — ma'lum ijtimoiy guruh (yoshlar, talabalar) nutqidagi o'ziga xos so'zlar: **zo'r, prikol, kayf**. Adabiy nutqda ishlatilmaydi.
+**Argo** — boshqalardan sir saqlash maqsadida ishlatiladigan yashirin so'zlar (jinoyatchilar, ayrim kasb guruhlari tilida).
+## 6. Vulgarizm, varvarizm, parazit so'zlar
+**Vulgarizm** — qo'pol, haqoratli so'zlar: **tumshuq** (og'iz o'rnida), **aft, bashara** (salbiy). Nutq madaniyatiga zid.
+**Varvarizm** — o'zbek tilida muqobili bo'la turib, keraksiz qo'llangan chet so'z: [[ladno]], [[koroche]], [[prosto]], [[ok]].
+**Parazit so'zlar** — nutqda ma'nosiz takrorlanadigan so'zlar: [[haligi]], [[mana]], [[endi]], [[xullas]] (o'rinsiz takrorlansa).
+Milliy sertifikat esse mezonida ham **sheva, vulgarizm, varvarizm va parazit so'zlar** alohida band sifatida baholanadi — ularni yozma ishda ishlatmang.
+E: "Xiyor" so'zi qanday so'z? || Adabiy "bodring" ning ayrim shevalardagi shakli — dialektizm. || sheva so'zi
+E: "Gipotenuza" qanday so'z? || Geometriya atamasi — termin. || atama
+E: "Randa" qanday so'z? || Duradgorlik kasbiga oid — kasb-hunar so'zi. || kasb-hunar so'zi
+E: "Ladno" so'zi qanday so'z? || O'zbekcha muqobili bor ("mayli") — varvarizm. || varvarizm
+E: "Tumshug'ingni yum" gapida qanday so'z bor? || Qo'pol so'z — vulgarizm. || vulgarizm
+E: Atamalarning asosiy belgisi nima? || Bir ma'noli, hissiy bo'yoqsiz. || bir ma'noli
+M: Faqat ma'lum hududda qo'llanadigan so'zlar? || sheva so'zlari || atamalar || jargonlar || neologizmlar || Dialektizmlar.
+M: Fan-texnikaga oid aniq tushuncha nomlari? || atamalar || sheva so'zlari || jargonlar || vulgarizmlar || Terminlar.
+M: Qaysi so'z atama? || fotosintez || non || chittak || zo'r || Biologiya atamasi.
+M: Qaysi so'z sheva so'zi? || chittak || chumchuq || kesim || randa || chittak — chumchuq.
+M: Qaysi so'z kasb-hunar so'zi? || iskana || molekula || xiyor || prikol || Duradgor asbobi.
+M: Qaysi so'z varvarizm? || [[koroche]] || qisqasi || mayli || demak || O'zbekcha muqobili bor.
+M: Qaysi so'z vulgarizm? || tumshuq (og'iz ma'nosida) || og'iz || lab || yuz || Qo'pol so'z.
+M: Sir saqlash maqsadida ishlatiladigan yashirin so'zlar? || argo || jargon || atama || dialektizm || Argo.
+M: Yoshlar guruhi nutqiga xos so'zlar? || jargon || atama || arxaizm || neologizm || Jargon.
+M: Nutqda ma'nosiz takrorlanadigan so'zlar? || parazit so'zlar || atamalar || arxaizmlar || dialektizmlar || [[haligi]], [[xullas]].
+M: Atamalar odatda qanday bo'ladi? || bir ma'noli || ko'p ma'noli || hissiy bo'yoqli || qo'pol || Aniq, bir ma'noli.
+M: "Bodring" so'zining sheva variantini toping. || xiyor || qovoq || piyoz || sabzi || xiyor.
+M: Qaysi so'z umumiste'moldagi so'z? || suv || randa || gipotenuza || chittak || Hamma tushunadi.
+M: Qaysi qatordagi so'zlar atama? || kesim, fonema, ildiz || non, suv, uy || chittak, xiyor, bassal || randa, tesha, iskana || Tilshunoslik va matematika atamalari.
+M: Qaysi qatordagi so'zlar kasb-hunar so'zlari? || randa, tesha, iskana || kesim, ega, fonema || xiyor, chittak, bassal || zo'r, prikol, kayf || Duradgorlik.
+M: Qaysi qatordagi so'zlar sheva so'zlari? || xiyor, chittak, bassal || randa, tesha, iskana || kesim, ega, fonema || non, suv, uy || Hududiy so'zlar.
+M: Badiiy asarda sheva so'zlari nima uchun ishlatiladi? || qahramon nutqini jonli, hududga xos qilish uchun || ilmiy aniqlik uchun || rasmiy uslub uchun || xato sifatida || Nutqiy tavsif.
+M: Ilmiy uslubning asosiy belgisi qaysi? || atamalarning ko'pligi || sheva so'zlari || jargonlar || undovlar || Atamalar.
+M: Esse mezonida alohida baholanadigan salbiy so'zlar? || sheva, vulgarizm, varvarizm, parazit so'zlar || atamalar || sinonimlar || neologizmlar || 12-band.
+M: "Prikol" so'zi qaysi guruhga kiradi? || jargon || atama || arxaizm || kasb-hunar || Yoshlar nutqi.
+M: Umumiste'moldagi so'z ham atama bo'lishi mumkinmi? || ha, masalan: ega, kesim || yo'q, hech qachon || faqat arab so'zlari || faqat ruscha so'zlar || ega, kesim — tilshunoslik atamalari.
+M: Qaysi gapda varvarizm bor? || [[Prosto]] uyga ketdim. || Shunchaki uyga ketdim. || Uyga ketdim. || Tezda uyga ketdim. || Prosto — ruscha, muqobili bor.
+M: Qaysi gapda parazit so'z bor? || [[Haligi]], [[haligi]], kitobni olib kel. || Kitobni olib kel. || Iltimos, kitobni olib kel. || Kitobni tezroq olib kel. || Ma'nosiz takror.
+M: "Diagnoz" qaysi sohaga oid atama? || tibbiyot || matematika || tilshunoslik || musiqa || Tibbiyot atamasi.
+M: "Gipotenuza" qaysi sohaga oid? || matematika || biologiya || tilshunoslik || kimyo || Geometriya.
+M: "Fonema" qaysi sohaga oid? || tilshunoslik || kimyo || tibbiyot || iqtisod || Tilshunoslik atamasi.
+M: "Egat, chopiq, mola" kimlarning nutqiga xos? || dehqonlar || duradgorlar || to'quvchilar || shifokorlar || Dehqonchilik.
+M: Qaysi so'z ham sheva, ham adabiy tilda turlicha: "kartoshka"ning sheva shakli? || kartop || karam || sabzi || qovun || kartop.
+M: Adabiy tilda qaysi shakl to'g'ri? || bodring || xiyor || ogurets || bodrink || Adabiy shakl — bodring.
+M: Nutq madaniyatiga eng zid so'zlar? || vulgarizmlar || atamalar || sinonimlar || neologizmlar || Qo'pol so'zlar.
+O: Ma'lum hududda qo'llanadigan so'zlar qanday ataladi? (ikki so'z) || sheva so'zlari; dialektizmlar; dialektizm || Sheva so'zlari.
+O: Fan-texnika tushunchalarini ifodalovchi so'zlar? || atamalar; atama; terminlar; termin || Atamalar.
+O: Kasbga oid xalq so'zlari qanday ataladi? || kasb-hunar so'zlari; kasb-hunar || Kasb-hunar so'zlari.
+O: Ijtimoiy guruhga xos so'zlar? || jargon; jargonlar || Jargon.
+O: Yashirin, sir saqlovchi so'zlar? || argo || Argo.
+O: Qo'pol, haqoratli so'zlar? || vulgarizm; vulgarizmlar || Vulgarizm.
+O: Muqobili bo'la turib ishlatilgan chet so'z? || varvarizm; varvarizmlar || Varvarizm.
+O: Nutqda ma'nosiz takrorlanadigan so'zlar? (ikki so'z) || parazit so'zlar; parazit so'z || Parazit so'zlar.
+O: "Xiyor" so'zining adabiy shaklini yozing. || bodring || Adabiy shakl.
+O: "Chittak" so'zining adabiy shaklini yozing. || chumchuq || Adabiy shakl.
+O: "Kartop" so'zining adabiy shaklini yozing. || kartoshka || Adabiy shakl.
+O: "Ladno" varvarizmining o'zbekcha muqobilini yozing. || mayli; xo'p; yaxshi || mayli.
+O: "Koroche" varvarizmining o'zbekcha muqobilini yozing. || qisqasi; xullas || qisqasi.
+O: "Randa" qaysi kasb egasining asbobi? || duradgor; duradgorlik || Duradgor.
+O: "Gipotenuza" qaysi fanga oid? || matematika; geometriya || Matematika.
+O: "Fotosintez" qaysi fanga oid? || biologiya; botanika || Biologiya.
+O: Atamalar ma'no jihatidan qanday bo'ladi? (ikki so'z) || bir ma'noli || Bir ma'noli.
+O: Hamma tushunadigan, cheklanmagan so'zlar qanday ataladi? || umumiste'mol; umumiste'moldagi so'zlar; umumiste'moldagi || Umumiste'moldagi so'zlar.
+O: Ilmiy uslubning asosiy leksik belgisi nima? || atamalar; atama; terminlar || Atamalar.
+O: "Tumshuq" so'zi og'iz ma'nosida ishlatilsa qanday so'z hisoblanadi? || vulgarizm || Qo'pol so'z.

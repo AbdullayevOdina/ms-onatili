@@ -1,0 +1,68 @@
+@id 4-14
+@goal “Qiyomat”ning 2-qismi (67–126 bet): Avdiyning choparlar bilan to'qnashuvi, Iso va Pontiy Pilat lavhasi, Jalpoq-Soz va Inga Fyodorovna, oberkandalovchilar “sudi”, Avdiyning saksovulga osilishi va bo'rilarning Issiqko'lga ko'chishini o'rganish.
+@fakt Iso va Pontiy Pilat lavhasi Avdiy hushidan ketgan paytdagi **alahlash** sifatida berilgan — Aytmatov qadimiy rivoyatni XX asr qahramoni ongiga ko'chirgan.
+## 1. Grishan va poyezddagi jang
+Ikkinchi qism Avdiyning **Grishan** bilan suhbatidan boshlanadi: Grishan **“Xudoga men orqa eshikdan kiraman”** deydi va Avdiyga “**o'z joningni qutqar**” deb maslahat beradi. Choparlar yuk poyezdiga **qaroqchilarcha** chiqib oladi. Vagonda Avdiy **nashani tashqariga sochib** yuboradi. **Petruxa**, **Maxach**, **Kolya** uni do'pposlaydi; faqat **Lyonka** ajratmoqchi bo'ladi. Petruxa **Grishanning tayog'i** bilan oxirgi zarbani beradi va Avdiy **poyezddan uloqtiriladi**.
+## 2. Iso va Pontiy Pilat
+Hushsiz Avdiy o'zini **Quddusi Sharif**da ko'radi. Prokurator **Pontiy Pilat** **Iso**ni so'roq qiladi: otasi **Yusuf**, onasi **Maryam**, **Nazaret**da tug'ilgan, **33** yoshda. Pilat: “**Qaysar — Xudo emas, lekin Xudo — xuddi Qaysardek**”. Iso: “**Men odamzod o'tadigan yo'llardagi shamchiroqman**”. Pilat **Iuda Iskariot**ni tilga oladi. Lavha — **qiyomat** va **vijdon** haqida; Avdiy ham Iso kabi **haqiqat** uchun jabr ko'radi.
+## 3. Jalpoq-Soz
+Avdiyni **qozoqlar** mashinaga olib **Jalpoq-Soz**ga eltadi. Militsiya **leytenanti** va **Bekbo'lat** uni nashavandlar bilan **panjara** ortiga qamaydi. Kasalxonada **Oliya Ismoilovna** davolaydi; u yerda **Inga Fyodorovna** bilan tanishadi — u **nasha** bo'yicha **ilmiy ish** qilayotgan olima. Ingada **Igor** ismli o'g'il bor, otasi — **harbiy uchuvchi**; ular **Jambul**da sudlashadi. Avdiy Inga bilan **sevgi**dan baxtli bo'ladi.
+## 4. Oberkandalovchilar “sudi”
+Ish topish uchun Avdiy **Ober-Kandalov** to'dasiga qo'shilib, **Mo'yinqum**dagi **sayg'oq qirg'ini**ga boradi. Uni **besh aroqxo'r** — **Ober-Kandalov, Mishash, Kepa, Gamlet-Galkin** va **Aborigen-Uzuqboy** — “sud” qiladi; Ober **aroq**ni yuziga sepadi. **Sobiq artist Gamlet-Galkin** taklifi bilan Avdiyning qo'l-oyog'i **saksovul** shoxlariga tortib bog'lanadi — u **xochga tortilgan**dek osiladi.
+## 5. Bo'rilarning ko'chishi
+Mo'yinqumdan qochgan bo'rilar **Qurday** tog'liklaridan o'tib, **Aldash** bo'yidagi **qamishzor**da bir yil yashaydi va **beshta** bola ko'radi. Tog'da yangi **kon** ochilib, yo'l uchun **qamishzorga o't** qo'yiladi — bolalar yonib ketadi. Bo'rilar **Oq tuz** dovonidan oshib **Issiqko'l**ga chiqadi va **to'rtta** bola ko'radi.
+E: Avdiy vagonda nima qiladi? || Nashani tashqariga sochib yuboradi. || nashani sochadi
+E: Avdiyga oxirgi zarbani kim beradi? || Petruxa, Grishanning tayog'i bilan. || Petruxa
+E: Iso necha yoshda? || 33 yoshda. || 33
+E: Inga Fyodorovnaning o'g'li kim? || Igor. || Igor
+E: Avdiy nimaga osib qo'yiladi? || Saksovulga. || saksovul
+M: Grishan Xudoga qaysi eshikdan kirishini aytadi? || orqa eshikdan || asosiy eshikdan || hech qaysi || deraza orqali || Kinoyali e'tiqod.
+M: Grishan Avdiyga qanday maslahat beradi? || o'z joningni qutqar || bizga qo'shil || politsiyaga bor || nashani sot || “Yo'lingdan qolma.”
+M: Choparlar poyezdga qanday chiqadi? || qaroqchilarcha || chipta olib || konduktor ruxsati bilan || mashinada || Yuk poyezdi.
+M: Avdiy vagonda nasha bilan nima qiladi? || tashqariga sochib yuboradi || yashiradi || sotadi || militsiyaga beradi || Jasoratli harakat.
+M: Avdiyni kaltaklamoqchi bo'lganlarni kim ajratmoqchi bo'ladi? || Lyonka || Petruxa || Maxach || Kolya || O'smir Lyonka.
+M: Petruxa oxirgi zarbani nima bilan beradi? || Grishanning tayog'i bilan || pichoq bilan || tosh bilan || shisha bilan || Tayoq zarbasi.
+M: Avdiy bilan nima bo'ladi? || poyezddan uloqtiriladi || qamoqqa olinadi || choparlarga qo'shiladi || qochib ketadi || Hushsiz holda.
+M: Alahlashda Avdiy o'zini qaysi shaharda ko'radi? || Quddusi Sharif || Rim || Moskva || Nazaret || Qadimiy Quddus.
+M: Isoni so'roq qilgan prokurator? || Pontiy Pilat || Qaysar || Iuda || Ober || Rim noibi.
+M: Isoning onasi kim? || Maryam || Marta || Varvara || Inga || Otasi Yusuf.
+M: Iso qayerda tug'ilgan? || Nazaret || Quddus || Rim || Misr || Nazaretda.
+M: So'roqda Iso necha yoshda? || 33 || 30 || 40 || 25 || “Yoshing o'ttiz uchda.”
+M: Pilatning Qaysar haqidagi gapi? || Qaysar Xudo emas, lekin Xudo Qaysardek || Qaysar — Xudo || Qaysar — qul || Xudo yo'q || Hokimiyat falsafasi.
+M: Iso o'zini nima deb ataydi? || odamzod yo'llaridagi shamchiroq || podshoh || qozi || sarkarda || “Shamchiroq bo'lmoq uchun dunyoga kelganman.”
+M: Pilat tilga olgan sotqin shogird? || Iuda Iskariot || Pyotr || Yusuf || Mattoy || Iuda.
+M: Iso-Pilat lavhasining Avdiy taqdiri bilan bog'liqligi? || haqiqat aytgan inson jazolanadi || ikkisi ham boy || ikkisi ham qochadi || hech bog'liq emas || Parallel syujet.
+M: Avdiyni Jalpoq-Sozga kim olib boradi? || qozoqlar || Petruxa || Inga || militsiya || “Bechora” deb rahm qilishadi.
+M: Militsiya bo'limida Avdiyni qayerga qamashadi? || panjara ortiga, nashavandlar bilan || kasalxonaga || uyiga || poyezdga || Leytenant va Bekbo'lat.
+M: Kasalxonada Avdiyni davolagan vrach? || Oliya Ismoilovna || Inga Fyodorovna || Varvara || Gulimxon || Qozoq vrach.
+M: Inga Fyodorovna nima bilan shug'ullanadi? || nasha bo'yicha ilmiy ish || o'qituvchilik || jurnalistika || militsiya xizmati || Olima.
+M: Inganing sobiq eri kim? || harbiy uchuvchi || ruhoniy || ovchi || militsioner || Igorning otasi.
+M: Inga o'g'li uchun qaysi shaharda sudlashadi? || Jambul || Olma-ota || Moskva || Pskov || Jambulda.
+M: Avdiy nega Ober-Kandalov to'dasiga qo'shiladi? || pul ishlash uchun || ov qilish uchun || militsiya topshirig'i bilan || Ingani topish uchun || Muqim ish izlaydi.
+M: Avdiyni “sud” qilganlar nechta? || besh aroqxo'r || ikki kishi || o'n kishi || uch ovchi || Ober, Mishash, Kepa, Gamlet-Galkin, Aborigen-Uzuqboy.
+M: Avdiyni osish g'oyasi kimdan chiqqan? || Gamlet-Galkin || Mishash || Kepa || Uzuqboy || Sobiq artist.
+M: Avdiy qaysi daraxtga bog'lanadi? || saksovul || tol || terak || archa || Xochga tortilgandek.
+M: Mo'yinqumdan keyin bo'rilar qayerda bir yil yashaydi? || Aldash bo'yidagi qamishzorda || Issiqko'lda || Qurday shahrida || Jalpoq-Sozda || Qamishzor.
+M: Aldash qamishzorida bo'rilar nechta bola ko'radi? || beshta || to'rtta || uchta || oltita || Eng ko'p — besh.
+M: Qamishzorga nima uchun o't qo'yiladi? || yangi konga yo'l ochish uchun || ov uchun || dehqonchilik uchun || tasodifan || Kon yo'li.
+M: Issiqko'lga qaysi dovondan o'tib chiqadilar? || Oq tuz || Ola Mo'ngu || Uzun Chot || Qurday || Oq tuz dovoni.
+O: Avdiyni tayoq bilan urgan chopar? || Petruxa || Grishanning tayog'i.
+O: Choparlar boshlig'i, tayoqqa tayangan oqsoq? || Grishan || Chopar.
+O: Avdiyni himoya qilmoqchi bo'lgan o'smir? || Lyonka || O'smir.
+O: Isoni so'roq qilgan prokurator? || Pontiy Pilat; Pilat || Rim noibi.
+O: Isoning otasi? || Yusuf || Duradgor.
+O: Isoning onasi? || Maryam || Bibi Maryam.
+O: Iso tug'ilgan shahar? || Nazaret || Nazaretda.
+O: Pilat Isoni ...ga qarshi deb ayblaydi: “Xudo — xuddi ...dek” || Qaysar || Rim hukmdori.
+O: Iso o'zini nima deb ataydi? || shamchiroq || Yo'l yorituvchi.
+O: Sotqin shogird? || Iuda; Iuda Iskariot || Iuda.
+O: Avdiy yotgan kasalxona qaysi bekatda? || Jalpoq-Soz || Bekat kasalxonasi.
+O: Kasalxona vrachi? || Oliya Ismoilovna || Qozoq vrach.
+O: Avdiy sevib qolgan ayol? || Inga Fyodorovna; Inga || Olima.
+O: Inganing o'g'li? || Igor || Jambulda.
+O: Ingani sudga chaqirgan shahar? || Jambul || Igor masalasi.
+O: Avdiyni osish g'oyasini bergan sobiq artist? || Gamlet-Galkin || Aroqxo'r.
+O: Avdiy bog'langan daraxt? || saksovul || Cho'l daraxti.
+O: Bo'rilar Mo'yinqumdan keyin yashagan daryo bo'yi? || Aldash || Qamishzor.
+O: Qamishzor nima sababdan yondiriladi? || kon; kon yo'li; yangi kon || Yo'l ochish.
+O: Issiqko'lda bo'rilar nechta bola ko'radi? || to'rtta; 4 || Uchinchi avlod.

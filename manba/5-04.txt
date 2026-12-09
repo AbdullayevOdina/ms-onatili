@@ -1,0 +1,75 @@
+@id 5-04
+@goal Dramatik janrlar — tragediya, komediya va drama — ularning konflikt, yakun va qahramon xususiyatlari, dramatik asar tuzilishi (parda, ko'rinish, remarka, replika) bilan tanishish.
+@fakt “Tragediya” so'zi yunoncha bo'lib, so'zma-so'z **“echki qo'shig'i”** degan ma'noni beradi.
+## 1. Dramatik asar tuzilishi
+Dramatik asar **sahnada ko'rsatish** uchun yoziladi. Unda: **ishtirok etuvchilar ro'yxati**, **parda (akt)** va **ko'rinish (sahna)**lar, **dialog, monolog, replika** (qahramonning bir galgi gapi), **remarka** (muallifning qavs ichidagi izohi: harakat, holat, joy).
+Dramaning asosi — **konflikt** (to'qnashuv, ziddiyat).
+## 2. Tragediya
+**Tragediya (fojia)** — kuchli, murosasiz konflikt asosida qurilib, qahramonning **halokati** yoki **fojiali yakun** bilan tugaydigan asar. Qahramon odatda yuksak g'oya uchun kurashadi.
+Masalan: **“Mirzo Ulug'bek”** (Maqsud Shayxzoda), **“Hamlet”, “Romeo va Julyetta”** (Shekspir).
+## 3. Komediya
+**Komediya** — **kulgi** orqali jamiyat va kishilardagi **illatlarni fosh** etuvchi asar. Yakuni odatda **baxtli** yoki kulgili.
+Masalan: **“Temir xotin”** (Sharof Boshbekov), **“Shohi so'zana”, “Tobutdan tovush”** (Abdulla Qahhor), **“Revizor”** (N. Gogol).
+## 4. Drama (tor ma'noda)
+**Drama** — jiddiy hayotiy ziddiyatni ko'rsatuvchi, yakuni har doim ham fojiali bo'lmaydigan asar. U tragediya va komediya oralig'ida turadi.
+Masalan: **“Boy ila xizmatchi”** (Hamza).
+## 5. O'zbek dramaturgiyasi
+Birinchi o'zbek dramasi — **Mahmudxo'ja Behbudiyning “Padarkush”** asari (1911-yilda yozilgan, 1914-yilda sahnalashtirilgan). U ilmsizlik oqibatlarini ko'rsatadi.
+## 6. Esda tuting
+Fojiali yakun — **tragediya**; kulgi va fosh etish — **komediya**; jiddiy, aralash yakun — **drama**. Remarka — muallif izohi; replika — qahramonning bir galgi gapi.
+E: Qahramon halokati bilan tugaydigan asar? || Tragediya. || tragediya
+E: Kulgi orqali illatlarni fosh etuvchi asar? || Komediya. || komediya
+E: “Temir xotin” janri? || Komediya. || komediya
+E: Birinchi o'zbek dramasi? || “Padarkush” — Behbudiy. || Padarkush
+E: Qahramonning bir galgi gapi? || Replika. || replika
+E: Dramaning asosi? || Konflikt. || konflikt
+M: Dramaning asosi nima? || konflikt || peyzaj || lirik chekinish || epigraf || Ziddiyat.
+M: Muallifning harakat va holatni bildiruvchi izohi? || remarka || replika || monolog || prolog || Qavs ichida.
+M: Qahramonning bir galgi gapi? || replika || remarka || monolog || epilog || Replika.
+M: Dramaning yirik qismi? || parda (akt) || bob || bayt || band || Akt.
+M: Pardaning ichidagi kichik qism? || ko'rinish || bob || misra || turoq || Sahna.
+M: Fojiali yakun bilan tugaydigan janr? || tragediya || komediya || drama || latifa || Fojia.
+M: Kulgi orqali illatlarni fosh etuvchi janr? || komediya || tragediya || qasida || doston || Kulgi.
+M: Tragediya va komediya oralig'idagi janr? || drama || ocherk || ruboiy || masal || Tor ma'noda drama.
+M: “Mirzo Ulug'bek” tragediyasi muallifi? || Maqsud Shayxzoda || Abdulla Qahhor || Hamza || Sharof Boshbekov || Shayxzoda.
+M: “Temir xotin” muallifi? || Sharof Boshbekov || Abdulla Qahhor || Maqsud Shayxzoda || Behbudiy || Boshbekov.
+M: “Temir xotin” janri? || komediya || tragediya || roman || doston || Kulgi.
+M: “Shohi so'zana” janri? || komediya || tragediya || qissa || ruboiy || Qahhor.
+M: “Shohi so'zana” muallifi? || Abdulla Qahhor || Hamza || Shayxzoda || Cho'lpon || Qahhor.
+M: “Hamlet” janri? || tragediya || komediya || roman || hikoya || Shekspir.
+M: “Hamlet” muallifi? || Uilyam Shekspir || Nikolay Gogol || Molyer || Anton Chexov || Shekspir.
+M: “Revizor” komediyasi muallifi? || Nikolay Gogol || Shekspir || Lermontov || Tolstoy || Gogol.
+M: Birinchi o'zbek dramasi? || “Padarkush” || “Boy ila xizmatchi” || “Mirzo Ulug'bek” || “Temir xotin” || Behbudiy.
+M: “Padarkush” muallifi? || Mahmudxo'ja Behbudiy || Hamza || Abdulla Avloniy || Fitrat || Jadid.
+M: “Padarkush” qachon yozilgan? || 1911-yil || 1925-yil || 1960-yil || 1890-yil || XX asr boshi.
+M: “Boy ila xizmatchi” muallifi? || Hamza Hakimzoda Niyoziy || Abdulla Qahhor || Shayxzoda || Boshbekov || Hamza.
+M: Tragediya qahramoni odatda nima uchun kurashadi? || yuksak g'oya uchun || boylik uchun kulgili holda || hech nima uchun || faqat o'yin uchun || G'oya.
+M: Komediyaning yakuni odatda qanday? || baxtli yoki kulgili || fojiali || qahramon halok bo'ladi || yakunsiz || Kulgi.
+M: Dramatik asar boshida nima beriladi? || ishtirok etuvchilar ro'yxati || mundarija || annotatsiya || lug'at || Personajlar.
+M: Qahramonning yolg'iz o'zi gapirishi? || monolog || dialog || remarka || replika || Mono.
+M: Remarka qayerda yoziladi? || qavs ichida || qo'shtirnoqda || sarlavhada || izohlar oxirida || (...)
+M: Qaysi asar komediya? || “Tobutdan tovush” || “Hamlet” || “Mirzo Ulug'bek” || “Romeo va Julyetta” || Qahhor.
+M: Qaysi asar tragediya? || “Romeo va Julyetta” || “Revizor” || “Temir xotin” || “Shohi so'zana” || Shekspir.
+M: Dramatik asar nima uchun yoziladi? || sahnada ko'rsatish uchun || faqat o'qish uchun || qo'shiq aytish uchun || hujjat uchun || Sahna.
+M: “Padarkush” qanday g'oyani ilgari suradi? || ilm olish zarurligini || urushni madh etishni || boylikni ulug'lashni || sevgi fojiasini || Ilmsizlik oqibati.
+M: Dramada voqea nima orqali ochiladi? || qahramonlar nutqi va harakati || muallif hikoyasi || lirik chekinish || epigraf || Sahna.
+O: Dramaning asosi bo'lgan to'qnashuv qanday ataladi? || konflikt; ziddiyat || Konflikt.
+O: Fojiali yakunli dramatik janr qanday ataladi? || tragediya; fojia || Tragediya.
+O: Kulgili dramatik janr qanday ataladi? || komediya || Komediya.
+O: Muallifning qavs ichidagi izohi qanday ataladi? || remarka || Remarka.
+O: Qahramonning bir galgi gapi qanday ataladi? || replika || Replika.
+O: Dramaning yirik qismi qanday ataladi? || parda; akt || Parda.
+O: Pardaning ichidagi kichik qism qanday ataladi? || ko'rinish; sahna || Ko'rinish.
+O: Birinchi o'zbek dramasi nomini yozing (qo'shtirnoqsiz). || Padarkush; padarkush || “Padarkush”.
+O: “Padarkush” muallifining familiyasini yozing. || Behbudiy; behbudiy || Behbudiy.
+O: “Mirzo Ulug'bek” tragediyasi muallifining familiyasini yozing. || Shayxzoda; shayxzoda || Shayxzoda.
+O: “Temir xotin” muallifining familiyasini yozing. || Boshbekov; boshbekov || Boshbekov.
+O: “Shohi so'zana” muallifining familiyasini yozing. || Qahhor; qahhor || Qahhor.
+O: “Hamlet” muallifining familiyasini yozing. || Shekspir; shekspir || Shekspir.
+O: “Revizor” muallifining familiyasini yozing. || Gogol; gogol || Gogol.
+O: “Temir xotin” qanday janrda? || komediya || Komediya.
+O: “Romeo va Julyetta” qanday janrda? || tragediya; fojia || Tragediya.
+O: “Boy ila xizmatchi” muallifining taxallusini yozing. || Hamza; hamza || Hamza.
+O: Qahramonning yolg'iz o'zi gapirishi qanday ataladi? || monolog || Monolog.
+O: “Padarkush” nechanchi yilda yozilgan? (raqamda) || 1911 || 1911.
+O: Dramatik asar boshida beriladigan ro'yxat? (ikki so'z) || ishtirok etuvchilar; personajlar ro'yxati; ishtirokchilar ro'yxati || Ishtirok etuvchilar.

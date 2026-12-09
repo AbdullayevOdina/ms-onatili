@@ -1,0 +1,66 @@
+@id 4-24
+@goal “Sag'ri teri tilsimi”ning 2-qismi — “Yuraksiz ayol”: Rafaelning bolaligi va qashshoq yoshligi, Polina, “Iroda nazariyasi”, grafinya Fedoraga muhabbat, xonavayronlik va meros xabari bilan terining kichrayishini o'rganish.
+@fakt Rafaelning chordoqdagi hayoti ko'p jihatdan Balzakning o'z yoshligiga o'xshaydi: u ham Parijdagi chordoqda **qashshoqlikda** yozuvchilik qilgan.
+## 1. Bolalik va otasi
+Rafael Emilga so'zlaydi: otasi — qattiqqo'l, qarzlar ichida o'lgan **zodagon**. Otasi vafot etgach, Rafaelda juda oz pul qoladi. U **tejamkor** yashab, ilm bilan shug'ullanishga ahd qiladi.
+## 2. Chordoq va Polina
+Rafael **Sen-Kanten** mehmonxonasidagi **chordoq**da yashaydi. Uy bekasi — **Godan xonim**, uning qizi — pokiza, mehribon **Polina**. Rafael Polinaga **dars** beradi; Polina uni jimgina sevadi, ammo Rafael uni “**singil**” deb biladi. Rafael **“Iroda nazariyasi”** degan ilmiy asar ustida ishlaydi.
+## 3. Grafinya Fedora
+Do'sti **Rastinyak** Rafaelni yuqori jamiyatga olib chiqadi va boy, go'zal **grafinya Fedora** bilan tanishtiradi. Rafael Fedoraga oshiq bo'lib, unga yoqish uchun **so'nggi pullarini** sarflaydi. U Fedoraning sirini bilish uchun uning **yotoqxonasiga yashirinib** tun o'tkazadi. Fedora hech kimni sevmaydi — u “**yuraksiz ayol**”, **jamiyatning** o'zi. Rafael rad etiladi.
+## 4. Xonavayronlik va meros
+Rafael Rastinyak bilan qimor va **isrofgarchilik** yo'liga kiradi, qarzga botadi — shu holatda u qimorxonaga borgan edi. Emilga hikoyani tugatgach, u istaydi: “**Yiliga ikki yuz ming livr daromad!**”. Shu payt notarius **Kardo** xabar beradi: Rafael **Hindiston**da vafot etgan amakisidan **olti million** **meros** olgan. Rafael terini o'lchaydi — u **kichraygan**. Endi Rafael har bir istak umrini qisqartirishini tushunadi va **qo'rquv**ga tushadi.
+E: Rafael qayerda yashagan? || Sen-Kanten mehmonxonasidagi chordoqda. || chordoqda
+E: Uy bekasining qizi kim? || Polina. || Polina
+E: Rafael qaysi ilmiy asar ustida ishlagan? || “Iroda nazariyasi”. || Iroda nazariyasi
+E: “Yuraksiz ayol” kim? || Grafinya Fedora. || Fedora
+E: Rafael qancha meros oladi? || Olti million. || olti million
+M: 2-qismning nomi? || Yuraksiz ayol || Tilsim || Jon talvasasi || Epilog || Fedora haqida.
+M: Rafael o'z hayotini kimga so'zlab beradi? || Emilga || Polinaga || Fedoraga || cholga || Ziyofatda.
+M: Rafaelning otasi qanday odam edi? || qattiqqo'l, qarzlar ichidagi zodagon || boy savdogar || dehqon || shoir || Vafot etgan.
+M: Otasi vafotidan keyin Rafael qanday yashaydi? || tejamkor, ilm bilan || dabdabali || qimor bilan || sayohatda || Chordoqda.
+M: Rafael yashagan mehmonxona? || Sen-Kanten || Pale-Royal || Ritz || Volter || Chordoq.
+M: Uy bekasi kim? || Godan xonim || Fedora || Akilina || Polina || Polinaning onasi.
+M: Rafael Polinaga nima beradi? || dars || pul || uzuk || teri || O'qituvchilik.
+M: Polina Rafaelga qanday munosabatda? || jimgina sevadi || nafratlanadi || befarq || qo'rqadi || Pokiza muhabbat.
+M: Rafael Polinani qanday ko'radi? || singil kabi || sevgili kabi || dushman kabi || xizmatkor kabi || Do'stona.
+M: Rafaelning ilmiy asari? || Iroda nazariyasi || Inson komediyasi || Tilsim nazariyasi || Sevgi falsafasi || Ilmiy traktat.
+M: Rafaelni yuqori jamiyatga kim olib chiqadi? || Rastinyak || Emil || Tayfer || Kardo || Do'st.
+M: Fedora kim? || boy, go'zal grafinya || kambag'al qiz || aktrisa || uy bekasi || Jamiyat ramzi.
+M: Rafael Fedora uchun nima qiladi? || so'nggi pullarini sarflaydi || kitob yozadi || duelga chiqadi || teri beradi || Oshiqlik.
+M: Rafael Fedoraning sirini bilish uchun nima qiladi? || yotoqxonasiga yashirinadi || xat o'g'irlaydi || josus yollaydi || xizmatkorga pul beradi || Bir tun yashirinadi.
+M: Fedora nega “yuraksiz”? || hech kimni sevmaydi || kasal || qashshoq || ayyor emas || Sovuq qalb.
+M: Fedora nimaning ramzi? || yuqori jamiyat || pokiza sevgi || ilm || tabiat || Ijtimoiy ramz.
+M: Polina nimaning ramzi? || pokiza, fidoyi sevgi || boylik || hokimiyat || ilm || Fedoraga qarama-qarshi.
+M: Fedora Rafaelga qanday javob beradi? || rad etadi || uylanadi || qochadi || kechiradi || Sevgisiz.
+M: Rad etilgach Rafael qanday yo'lga kiradi? || isrofgarchilik va qimor || ilm || din || savdo || Rastinyak bilan.
+M: Hikoya oxirida Rafael qanday istak bildiradi? || yiliga ikki yuz ming livr daromad || o'lim || Fedoraning sevgisi || bilim || Boylik istagi.
+M: Meros xabarini kim keltiradi? || notarius Kardo || Emil || Rastinyak || Polina || Notarius.
+M: Merosni kim qoldirgan? || amakisi || otasi || Fedora || chol || Hindistonda vafot etgan.
+M: Amaki qayerda vafot etgan? || Hindistonda || Parijda || Londonda || Rimda || Uzoq yurt.
+M: Meros miqdori? || olti million || bir million || o'n ming || yuz million || Katta boylik.
+M: Merosdan keyin Rafael nimani tekshiradi? || terini o'lchaydi || pulni sanaydi || uyini ko'radi || Fedoraga boradi || Teri kichraygan.
+M: Rafael nimani tushunadi? || har istak umrini qisqartiradi || teri yolg'on || boylik baxt || Polina yomon || Dahshatli haqiqat.
+M: Meros xabaridan keyin Rafael qanday holatga tushadi? || qo'rquvga || quvonchga || befarqlikka || g'azabga || O'lim qo'rquvi.
+M: Rafael va Balzak hayotidagi o'xshashlik? || chordoqdagi qashshoq ijod yillari || ikkisi ham boy || ikkisi ham qimorboz || ikkisi ham Hindistonda || Avtobiografik unsur.
+M: Ikki ayol obrazi nimani qiyoslaydi? || haqiqiy sevgi va sovuq jamiyat || urush va tinchlik || ilm va din || shahar va qishloq || Polina — Fedora.
+M: Rafael Fedorani tanlab nimani yo'qotadi? || Polinaning pokiza sevgisini || boyligini || ilmini || terisini || Xato tanlov.
+O: Rafael yashagan joy? || chordoq || Sen-Kanten.
+O: Uy bekasi? || Godan xonim; Godan || Polinaning onasi.
+O: Uy bekasining qizi? || Polina || Pokiza qiz.
+O: Rafaelning ilmiy asari? || Iroda nazariyasi || Traktat.
+O: Rafaelni jamiyatga olib chiqqan do'st? || Rastinyak || Do'st.
+O: Yuraksiz ayol? || Fedora || Grafinya.
+O: Fedoraning unvoni? || grafinya || Zodagon.
+O: Rafael qayerga yashirinadi? || yotoqxonaga; yotoqxona || Fedoraning.
+O: Meros xabarini keltirgan notarius? || Kardo || Notarius.
+O: Meros qoldirgan qarindosh? || amaki; amakisi || Hindistonda.
+O: Amaki vafot etgan mamlakat? || Hindiston || Uzoq yurt.
+O: Meros miqdori? || olti million; 6 million || Boylik.
+O: Rafael istagan yillik daromad (livr)? || ikki yuz ming; 200000 || Istak.
+O: Merosdan keyin teri qanday bo'ladi? || kichraygan; kichrayadi || Isbot.
+O: Rafael Polinani kim deb biladi? || singil; singlisi || Do'stona.
+O: Fedora nimaning ramzi? || jamiyat; yuqori jamiyat || Sovuqlik.
+O: Polina sevgisi qanday? || pokiza; fidoyi || Sadoqat.
+O: 2-qism nomi? || Yuraksiz ayol || Fedora.
+O: Rafael hikoyasini tinglovchi? || Emil || Do'st.
+O: Rafael meros xabaridan keyin nimani his qiladi? || qo'rquv; qo'rqish || O'lim qo'rquvi.

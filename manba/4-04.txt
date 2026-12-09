@@ -1,0 +1,71 @@
+@id 4-04
+@goal “Kecha va kunduz”ning 1-qismi (I–IX boblar, 3–110 bet): bahor manzarasi, Zebi va dugonalari, Razzoq so'fi xonadoni, O'lmasjon bilan uchrashuvlar, Akbarali mingboshi va Miryoqub, Zebining mingboshiga uzatilishini o'rganish.
+@fakt Cho'lpon asarni ikki kitob — “Kecha” va “Kunduz” qilib yozmoqchi bo'lgan. 1936 yilda faqat “Kecha” qismi nashr etilgan; adib qatag'on qilingach, “Kunduz” qo'lyozmasi yo'qolgan.
+## 1. Asar va 1-qism haqida
+**“Kecha va kunduz”** — **Abdulhamid Cho'lpon**ning romani (**1936**). Bizgacha uning birinchi kitobi — **“Kecha”** yetib kelgan. Voqealar **Birinchi jahon urushi** yillari, **chor Rossiyasi** mustamlakasi davrida kechadi. Cho'lpon taxallusi “**Tong yulduzi**” degani.
+Romanda **XX bob** bor; bu mavzu **I–IX boblar**ni (kitobning **3–110-betlari**) qamraydi. Roman **bahor** tasviri bilan ochiladi: “**Har yil bir keladigan bahor sevinchi** yana ko'ngillarni qitiklay boshladi.” Birinchi bob epigrafi — “**Hamal keldi, amal keldi**”.
+## 2. Zebi va Razzoq so'fi xonadoni (I–II, VI boblar)
+**Zebi** — o'n besh yoshli, go'zal, **ovozi yoqimli** qiz. Otasi **Razzoq so'fi** — mutaassib, qattiqqo'l, **eshon**ga ko'r-ko'rona ishonadigan odam; xotinini “**Fitna**” deb chaqiradi, har yili **hajga** borishni gapiradi. Onasi **Qurvonbibi** — mushtipar, eriga bo'ysunuvchi ayol.
+Zebi dugonasi **Salti (Saltanat)** bilan **qishloq**qa — **Enaxon**larnikiga **arava**da boradi. Aravakash yigit **O'lmasjon** bilan Zebi o'rtasida **ilk muhabbat** uyg'onadi. Safarda dugonalar **Qumri** ham bor. Shahardan qaytgan Razzoq so'fi xotinidan “**Qizing qani?**” deb so'raydi — uydagilar qo'rquvga tushadi.
+## 3. Qishloq va mingboshi xonadoni (III–V boblar)
+**Enaxon** — **yo'qsul** oila qizi; otasi erta o'lgan, akasi **Xolmat** yoshligida qishloq **podasini** boqqan, endi bir parcha sholipoyada tinmay mehnat qiladi.
+**Akbarali mingboshi** — bo'lis hokimi: kumush kamar, zarbof chopon taqmasa, uni oddiy **qishloq boyi**dan farqlab bo'lmaydi; **xotinboz**, qo'pol, **uch xotini** bor — **Xadichaxon**, **Poshshaxon**, kichigi **Sultonxon**. **Miryoqub** — mingboshining epchil “o'ng qo'li”; **Hakimjon** — mirzasi; **Mirzabobo** — mingboshining jazolovchi odami.
+## 4. Mingboshining sovchiligi va to'y (VII–IX boblar)
+**Jadidlar gazeta**sida mingboshi haqida maqola chiqadi: u **usuli jadid maktabini** yopib, muallimni haq bermay haydagan, “**uch xotini ustiga to'rtinchisini**” olishga ham qarshi emas. Mingboshi gazetani g'ijimlab so'kadi.
+Zebining husni va ovozi ta'rifini eshitgan mingboshiga **Miryoqub** va'da beradi: “**Otasini unatamiz, qiz sizniki bo'ladi.**” Razzoq so'fi rozi qilinadi; **fotiha to'yi** dabdaba bilan o'tadi, **Zebining ko'z yoshi tinmaydi**.
+Zebini olib kelishga borgan “qudalar” boshida **ayyor Poshshaxon** turadi; u Zebining ko'nglini ovlab, “**o'jarligini yengdim**” deb o'ylaydi. Ammo muallif maqol keltiradi: “**Kichkina mitti, xon xo'jani yiqitdi**.” Mingboshi uyida Zebining **har kuni namozshom paytida tutqanog'i** tutadigan bo'ladi.
+E: Roman qanday manzara bilan boshlanadi? || Bahor kelishi tasviri bilan. || Bahor
+E: Zebining otasi qanday odam? || Mutaassib, qattiqqo'l, eshonga ishonuvchi Razzoq so'fi. || Razzoq so'fi
+E: Zebining qalbida kimga muhabbat uyg'onadi? || Aravakash yigit O'lmasjonga. || O'lmasjon
+E: Gazetada mingboshi nima uchun tanqid qilinadi? || Jadid maktabini yopgani va ko'p xotin olgani uchun. || Jadid maktabini yopgani
+E: Zebining mingboshi uyidagi holati qanday? || Har kuni namozshomda tutqanog'i tutadi. || Tutqanoq
+M: “Kecha va kunduz” romanining muallifi kim? || Abdulhamid Cho'lpon || Abdulla Qodiriy || Oybek || Fitrat || Muallif — Cho'lpon.
+M: “Cho'lpon” taxallusi qanday ma'noni bildiradi? || Tong yulduzi || Oy nuri || Bahor shamoli || Tog' cho'qqisi || Cho'lpon — tong yulduzi.
+M: Roman qaysi yilda nashr etilgan? || 1936 || 1926 || 1956 || 1917 || 1936-yil.
+M: Romanning qaysi kitobi bizgacha yetib kelgan? || “Kecha” || “Kunduz” || ikkalasi ham || hech biri || “Kunduz”ning taqdiri noma'lum.
+M: Voqealar qaysi davrda kechadi? || Birinchi jahon urushi yillari, chor Rossiyasi davri || Temuriylar davri || Ikkinchi jahon urushi || mustaqillik yillari || Chor Rossiyasi mustamlakasi davri.
+M: Birinchi bob epigrafi qaysi maqol? || “Hamal keldi, amal keldi” || “Sabr tagi — sariq oltin” || “Yaxshidan ot qoladi” || “Bir yoqadan bosh chiqar” || Xalq maqoli.
+M: Roman qanday tasvir bilan ochiladi? || bahor kelishi || qishki bo'ron || kuzgi hosil || yozgi jazirama || “Har yil bir keladigan bahor sevinchi...”
+M: Zebi asar boshida necha yoshda? || o'n besh || yigirma || o'n || o'n sakkiz || Endigina o'n beshga qadam qo'ygan qiz.
+M: Zebining otasi kim? || Razzoq so'fi || Akbarali mingboshi || Miryoqub || Xolmat || Razzoq so'fi.
+M: Razzoq so'fi xotinini qanday nom bilan chaqiradi? || Fitna || Bibi || Xonim || Onasi || “Badbaxt Fitna!”
+M: Razzoq so'fining doimiy niyati nima? || hajga borish || boy bo'lish || mingboshi bo'lish || shaharga ko'chish || Har yili javraydi, pasport ham oladi.
+M: Zebining onasi kim? || Qurvonbibi || Poshshaxon || Umrinisabibi || Xadichaxon || Qurvonbibi.
+M: Zebining shaharlik dugonasi kim? || Salti (Saltanat) || Enaxon || Sultonxon || Poshshaxon || Salti bilan qishloqqa boradi.
+M: Qizlar qishloqqa nima bilan boradi? || arava bilan || poyezd bilan || ot bilan || piyoda || Aravakash O'lmasjon ularni olib boradi.
+M: Zebi kimni sevib qoladi? || O'lmasjonni || Miryoqubni || Hakimjonni || Xolmatni || Aravakash O'lmasjonni.
+M: Enaxon qanday oiladan? || yo'qsul, kambag'al oiladan || boy oiladan || eshon oilasidan || mingboshi oilasidan || “Enaxon yo'qsul bir oilaning qizi edi.”
+M: Enaxonning akasi kim? || Xolmat || O'lmasjon || Miryoqub || Mirzabobo || Akasi Xolmat yoshligida poda boqqan.
+M: Xolmat yoshligida qanday ish qilgan? || qishloq podasini boqqan || aravakash bo'lgan || mirshab bo'lgan || savdogar bo'lgan || Qishloq odamlari uning podachiligini havas bilan eslaydi.
+M: Akbarali mingboshining nechta xotini bor edi? || uchta || bitta || ikkita || beshta || Xadichaxon, Poshshaxon, Sultonxon.
+M: Mingboshining kichik xotini kim? || Sultonxon || Xadichaxon || Poshshaxon || Zebi || Sultonxon — kichik xotin.
+M: Mingboshining epchil “o'ng qo'li” kim? || Miryoqub || Hakimjon || Mirzabobo || Xolmat || Miryoqub mingboshining barcha ishlarini bitiradi.
+M: Mingboshining mirzasi kim? || Hakimjon || Miryoqub || O'lmasjon || Razzoq so'fi || Hakimjon — mirza.
+M: Mingboshi tashqi ko'rinishidan kimga o'xshatiladi? || oddiy qishloq boyiga || zodagonga || olimga || eshonga || Kumush kamar, zarbof chopon bo'lmasa, uni amaldor demaydilar.
+M: Jadidlar gazetasida mingboshi nima uchun tanqid qilinadi? || jadid maktabini yopib, ko'p xotin olgani uchun || soliq olmagani uchun || urushga bormagani uchun || hajga bormagani uchun || “Usuli jadida maktabini bog'latib...”
+M: Gazetadagi maqolaga mingboshining munosabati qanday? || gazetani g'ijimlab, yozganlarni so'kadi || maqtaydi || maktabni qayta ochadi || mualimni chaqiradi || U gazetani g'ijimlab so'kadi.
+M: “Otasini unatamiz, qiz sizniki bo'ladi” degan kim? || Miryoqub || Hakimjon || Poshshaxon || eshon || Miryoqub mingboshiga va'da beradi.
+M: Fotiha to'yidan keyin Zebining holati qanday? || ko'z yoshi tinmaydi || quvonadi || qochib ketadi || kasal bo'ladi || Zebining ko'z yoshlari sira tinmadi.
+M: Zebini olib kelishga borgan “qudalar” boshida kim turadi? || Poshshaxon || Xadichaxon || Qurvonbibi || Enaxon || Ayyor juvon Poshshaxon.
+M: Muallif keltirgan maqol: “Kichkina mitti, ...” || xon xo'jani yiqitdi || tog'ni ag'dardi || dengizni quritdi || dushmanni yengdi || “Kichkina mitti, xon xo'jani yiqitdi.”
+M: Mingboshi uyida Zebiga har kuni qachon tutqanoq tutadi? || namozshom paytida || tong saharda || tushda || yarim tunda || “Har kun namozshom paytida muntazam tutadigan bo'ldi.”
+O: Roman muallifining ismi va taxallusini yozing. || Abdulhamid Cho'lpon; Cho'lpon || Abdulhamid Cho'lpon.
+O: Roman nashr etilgan yil (raqamda). || 1936 || 1936.
+O: Bizgacha yetib kelgan kitob nomi. || Kecha || “Kecha”.
+O: Birinchi bob epigrafi: “Hamal keldi, ... keldi”. || amal || Amal.
+O: Bosh qahramon qizning ismi. || Zebi; Zebinisa || Zebi.
+O: Zebining otasi kim? (ikki so'z) || Razzoq so'fi || Razzoq so'fi.
+O: Zebining onasi kim? || Qurvonbibi || Qurvonbibi.
+O: Razzoq so'fi xotinini qanday chaqiradi? || Fitna || “Fitna”.
+O: Razzoq so'fi qayerga borish niyatida yuradi? || haj; hajga; Makka; Makkatullo || Hajga.
+O: Zebining shaharlik dugonasi kim? || Salti; Saltanat || Salti (Saltanat).
+O: Zebi sevib qolgan aravakash yigit kim? || O'lmasjon; O'lmas || O'lmasjon.
+O: Qishloqlik kambag'al qiz kim? || Enaxon || Enaxon.
+O: Enaxonning akasi kim? || Xolmat || Xolmat.
+O: Mingboshining ismi. || Akbarali; Akbarali mingboshi || Akbarali.
+O: Mingboshining nechta xotini bor edi? (raqamda) || 3; uch; uchta || 3.
+O: Mingboshining kichik xotini kim? || Sultonxon || Sultonxon.
+O: Mingboshining o'ng qo'li kim? || Miryoqub || Miryoqub.
+O: Mingboshining mirzasi kim? || Hakimjon || Hakimjon.
+O: Mingboshi qanday maktabni yopgan? (ikki so'z) || jadid maktabi; usuli jadid; jadid || Usuli jadid maktabi.
+O: Zebini olib kelishga borganlar boshida turgan ayyor kundosh kim? || Poshshaxon || Poshshaxon.

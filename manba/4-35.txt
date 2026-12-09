@@ -1,0 +1,71 @@
+@id 4-35
+@goal Jorj Oruellning “Molxona” (“Hayvonlar xo'jaligi haqida g'aroyib qissa”) asari: voqealar, hayvon obrazlari va ularning ramziy ma'nosi, yetti qoida, totalitar tuzum satirasini o'rganish.
+@fakt Kitobning to'liq nomi — “Hayvonlar fermasi. **Ertak**”. Oruell uni 1943–1944 yillarda yozgan, lekin bir necha nashriyot bosishdan bosh tortgani uchun u faqat 1945 yilda chiqqan.
+## 1. Asar haqida
+**“Molxona”** (asl nomi “Animal Farm”, 1945) — ingliz yozuvchisi **Jorj Oruell**ning **allegorik-satirik qissasi**. Adibning asl ismi **Erik Bler**; “Birma kunlari” romani ham bor. O'zbekchaga **Sanobar Karimova** “**Hayvonlar xo'jaligi haqida g'aroyib qissa**” nomi bilan tarjima qilgan.
+Asar **masal-allegoriya**: hayvonlar obrazi orqali **sobiq Sovet Ittifoqi mustabid tuzumi**, inqilob va uning xiyonatga aylanishi, **qatag'onlar** tasvirlanadi. Asar **o'n bob**dan iborat.
+## 2. Inqilob
+**Mister Jouns** — fermaning ichkilikboz egasi. **Qari Major** — o'n ikki yoshli, hurmatli **to'ng'iz**; tushini aytib, hayvonlarni **inson zulmiga qarshi** chaqiradi, “**Angliya hayvonlari**” qo'shig'ini o'rgatadi; uch kundan keyin o'ladi.
+Hayvonlar Jounsni **haydab chiqarib**, fermani “**Hayvon fermasi**” deb ataydi. Cho'chqalar **yetti qoida** yozadi: “**To'rt oyoqlilar — do'st, ikki oyoqlilar — dushman**”, hayvon kiyim kiymaydi, karavotda yotmaydi, ichmaydi, hayvon hayvonni o'ldirmaydi, “**Hamma hayvonlar teng**”. Jouns qaytib hujum qiladi, lekin “**Molxona jangi**”da yengiladi; **Snoubol** yarador bo'lib qahramonlik ko'rsatadi.
+## 3. Hokimiyatning buzilishi
+Ikki cho'chqa — **Snoubol** (g'oyachi, **shamol tegirmoni** loyihasi muallifi) va **Napoleon** (yashirin hokimiyatparast) o'rtasida kurash boshlanadi. Napoleon o'zi tarbiyalagan **to'qqiz kuchuk**dan o'stirgan **itlar** yordamida Snoubolni **quvib chiqaradi**; keyin barcha baloni “**sotqin Snoubol**”ga to'nkaydi.
+**Skuiylir** — Napoleonning **targ'ibotchisi**, yolg'onni haqiqatdek ko'rsatadi. **Bokser** — mehnatkash, sodda ot; shiori: “**O'rtoq Napoleon hamisha haq**”. **Klovir** — mehribon biya; **Benyamin** — ko'p narsani tushunsa ham indamaydigan **eshak**; **Moliy** — lenta va qandni yaxshi ko'radigan yengiltak ot (qochib ketadi); **Myuriel** — echki.
+Napoleon “aybini bo'yniga olgan” hayvonlarni **qatl** qildiradi, qoidalar **yashirincha o'zgartiriladi**. Qo'shni fermerlar — **Pilkingtin (Foksvud)** va **Frederik (Pinchfiyld)**; Frederik yog'ochni **soxta pul** bilan sotib oladi. Advokat **Vimper** — odamlar bilan vositachi.
+## 4. Yakun va g'oya
+Ishdan holdan toygan **Bokser** “kasalxonaga” deb **qassobga** (ot so'yuvchiga) sotiladi; puliga cho'chqalar **viski** oladi. Yillar o'tib cho'chqalar **ikki oyoqda yuradi**, kiyim kiyadi; qoidalardan faqat bittasi qoladi: “**Hamma hayvonlar teng, lekin ba'zilari boshqalardan tengroq**”.
+Oxirida cho'chqalar odamlar bilan ziyofatda **karta o'ynab** janjallashadi; tashqaridagi hayvonlar **cho'chqa va odamni bir-biridan ajrata olmaydi**. G'oyasi: **inqilob g'oyalari hokimiyat uchun xiyonatga** aylanishi; **targ'ibot, qo'rquv va jaholat** zulmni mustahkamlaydi.
+E: Asar muallifi? || Jorj Oruell. || Jorj Oruell
+E: Oruellning asl ismi? || Erik Bler. || Erik Bler
+E: Hayvonlarni qo'zg'olonga kim chaqiradi? || Qari Major to'ng'iz. || Major
+E: Snoubolni kim quvib chiqaradi? || Napoleon itlar yordamida. || Napoleon
+E: Yagona qolgan qoida qaysi? || “Hamma hayvonlar teng, lekin ba'zilari boshqalardan tengroq.” || Tengroq
+M: “Molxona” asarining muallifi kim? || Jorj Oruell || Jek London || Jonatan Svift || Onore de Balzak || Ingliz yozuvchisi Jorj Oruell.
+M: Jorj Oruellning asl ismi nima? || Erik Bler || Charlz Dikkens || Mark Tven || Lyuis Kerroll || Asl ismi Erik Bler, Oruell — taxallus.
+M: Asar qaysi yilda nashr etilgan? || 1945 || 1917 || 1984 || 1865 || “Animal Farm” 1945-yilda chiqqan.
+M: Asarni o'zbekchaga kim tarjima qilgan? || Sanobar Karimova || Miad Hakimov || Xayriddin Sultonov || Ozod Sharafiddinov || Ingliz tilidan Sanobar Karimova tarjimasi.
+M: Asar qanday janrda yozilgan? || allegorik-satirik qissa || tarixiy roman || lirik doston || tragediya || Hayvonlar orqali tuzum fosh etiladi.
+M: Asardagi voqealar qaysi tuzumga ishora qiladi? || sobiq Sovet Ittifoqi mustabid tuzumi || qadimgi Rim || feodal Yaponiya || zamonaviy Amerika || Sovet tuzumi va qatag'onlar allegoriyasi.
+M: Fermaning ichkilikboz egasi kim? || Mister Jouns || Pilkingtin || Frederik || Vimper || Mister Jouns.
+M: Hayvonlarni qo'zg'olonga chaqirgan qari to'ng'iz kim? || Major || Napoleon || Snoubol || Skuiylir || Qari Major tushini aytib beradi.
+M: Major hayvonlarga qaysi qo'shiqni o'rgatadi? || “Angliya hayvonlari” || “Hayvon fermasi” || “Ozodlik” || “Molxona” || Ko'hna qo'shiq — “Angliya hayvonlari”.
+M: Qo'zg'olondan keyin ferma qanday nomlanadi? || Hayvon fermasi || Manor fermasi || Foksvud || Pinchfiyld || Hayvonlar uni “Hayvon fermasi” deb ataydi.
+M: Qo'ylar takrorlaydigan shior qaysi? || “To'rt oyoqlilar do'st, ikki oyoqlilar dushman” || “Napoleon hamisha haq” || “Men ko'proq ishlayman” || “Yashasin Jouns” || Qo'ylar buni soatlab marashadi.
+M: Cho'chqalar nechta qoida yozadi? || yetti || o'n || uch || besh || Yetti qoida.
+M: Jounsning qaytib hujumi qaysi jangda qaytariladi? || Molxona jangi || Shamol tegirmoni jangi || Foksvud jangi || Qishki jang || “Molxona jangi”da Snoubol yaralanadi.
+M: Shamol tegirmoni loyihasi kimga tegishli? || Snoubol || Napoleon || Bokser || Benyamin || Snoubol tegirmon qurishni taklif qiladi.
+M: Napoleon Snoubolni qanday quvib chiqaradi? || o'zi tarbiyalagan itlar yordamida || ovoz berish orqali || zahar bilan || Jounsga topshirib || To'qqiz kuchukni yashirin tarbiyalab, itlarga aylantiradi.
+M: Skuiylir qanday obraz? || Napoleonning targ'ibotchisi || mehnatkash ot || dono eshak || qo'shni fermer || Yolg'onni haqiqatdek ko'rsatadigan notiq cho'chqa.
+M: Bokser qanday hayvon? || mehnatkash, sodda ot || ayyor cho'chqa || ko'p gapiradigan echki || qo'rqoq it || Kuchi ikki ot kuchiga teng, mehnatkash ot.
+M: Bokserning shiori qaysi? || “O'rtoq Napoleon hamisha haq” || “Hamma teng” || “Ikki oyoqlilar do'st” || “Qochish kerak” || Bokser Napoleonga ko'r-ko'rona ishonadi.
+M: Benyamin qanday obraz? || ko'p narsani tushunib indamaydigan eshak || targ'ibotchi cho'chqa || yengiltak ot || sotqin it || U kamgap, bezovta, hammasini tushunadigan eshak.
+M: Moliy nimani yaxshi ko'radi? || lenta va qandni || mehnatni || kitobni || jangni || Yengiltak ot Moliy lenta va qandni sevadi, keyin qochib ketadi.
+M: Klovir qanday hayvon? || mehribon biya || to'ng'iz || it || qo'y || Klovir — onadek mehribon biya.
+M: Frederik yog'ochni qanday pul bilan sotib oladi? || soxta pul || oltin || chet el puli || hech narsa bermaydi || Pullar soxta chiqadi.
+M: Qo'shni Foksvud fermasining egasi kim? || Pilkingtin || Frederik || Jouns || Vimper || Foksvud — Pilkingtin, Pinchfiyld — Frederik.
+M: Vimper kim? || odamlar bilan vositachi advokat || ferma egasi || to'ng'iz || veterinar || Villingdonlik advokat Vimper.
+M: Bokserning taqdiri qanday tugaydi? || qassobga sotib yuboriladi || orden oladi || qochib ketadi || rais bo'ladi || “Kasalxonaga” deb ot so'yuvchiga sotiladi.
+M: Bokser puliga cho'chqalar nima oladi? || viski || don || kitob || dori || Cho'chqalar viski ichib bazm qiladi.
+M: Yetti qoidadan oxirida qaysi biri qoladi? || “Hamma hayvonlar teng, lekin ba'zilari boshqalardan tengroq” || “Hamma hayvonlar teng” || “Hayvon hayvonni o'ldirmaydi” || “Hayvon ichmaydi” || Qolgan qoidalar o'chiriladi.
+M: Asar oxirida hayvonlar nimani ajrata olmaydi? || cho'chqa va odamni || it va mushukni || kun va tunni || do'st va dushmanni || Cho'chqalar odamlarga butunlay o'xshab qoladi.
+M: Asardagi hayvonlar obrazi qanday badiiy usul? || allegoriya || giperbola || epitet || tazod || Hayvonlar ramziy ma'noda odamlar va ijtimoiy guruhlar.
+M: Asarning asosiy g'oyasi qaysi? || inqilob g'oyalari hokimiyat uchun xiyonatga aylanishi || hayvonlarni sevish || dehqonchilik usullari || urushning foydasi || Mustabid tuzum fosh etiladi.
+O: Asar muallifining ismi va familiyasini yozing. || Jorj Oruell; Oruell || Jorj Oruell.
+O: Oruellning asl ismini yozing. || Erik Bler || Erik Bler.
+O: Asar nashr etilgan yilni yozing. || 1945 || 1945.
+O: Fermaning dastlabki egasi kim? || Jouns; Mister Jouns || Mister Jouns.
+O: Qo'zg'olonga chaqirgan qari to'ng'iz kim? || Major; qari Major || Major.
+O: Major o'rgatgan qo'shiq nomini yozing. || Angliya hayvonlari || “Angliya hayvonlari”.
+O: Hokimiyatni egallagan cho'chqa kim? || Napoleon || Napoleon.
+O: Quvib chiqarilgan cho'chqa kim? || Snoubol || Snoubol.
+O: Napoleonning targ'ibotchisi kim? || Skuiylir || Skuiylir.
+O: Mehnatkash ot kim? || Bokser || Bokser.
+O: Kamgap, dono eshak kim? || Benyamin || Benyamin.
+O: Cho'chqalar nechta qoida yozadi? (raqamda) || 7; yetti || 7.
+O: Snoubol loyihasi — qanday inshoot? (ikki so'z) || shamol tegirmoni || Shamol tegirmoni.
+O: Jounsning hujumi qaytarilgan jang nomini yozing. || Molxona jangi || Molxona jangi.
+O: Napoleon kimlar yordamida hokimiyatni ushlab turadi? || itlar; itlar yordamida || Itlar.
+O: Frederik qanday pul to'laydi? || soxta; soxta pul || Soxta pul.
+O: Bokser kimga sotiladi? || qassob; qassobga; ot so'yuvchi || Qassobga.
+O: Cho'chqalar oxirida necha oyoqda yuradi? (raqamda) || 2; ikki || 2.
+O: Yagona qolgan qoidadagi kalit so'z: “ba'zilari boshqalardan ...” || tengroq || Tengroq.
+O: Asardagi asosiy badiiy usul nomini yozing. || allegoriya; ramz; majoz || Allegoriya.

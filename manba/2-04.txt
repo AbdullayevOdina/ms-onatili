@@ -1,0 +1,76 @@
+@id 2-04
+@goal Istak gap va undov gapni tanish, ularning ifoda vositalari, ohangi va tinish belgilarini bilish; gaplarni maqsad va ohangga ko'ra farqlash.
+## 1. Istak gap
+**Istak gap** — so'zlovchining **orzu-istagi, tilagi**ni bildiradi: **Qaniydi, bahor tezroq kelsa. Yo'lingiz oydin bo'lsin. Ukam a'lochi bo'lsa edi.**
+Istak gap **-sa edi, -sin, -gay, qaniydi, koshki** kabi vositalar bilan ifodalanadi.
+Istak gap oxiriga odatda **nuqta**, kuchli his bilan aytilsa **undov belgisi** qo'yiladi: **Baxtli bo'ling!**
+## 2. Tilak va duolar
+Tabrik va duolarda istak gaplar ko'p qo'llanadi: **Tug'ilgan kuningiz muborak bo'lsin! Umringiz uzoq bo'lsin!**
+## 3. Undov gap
+**Undov gap** — **kuchli his-hayajon** (quvonch, hayrat, qo'rquv, g'azab) bilan aytilgan gap: **Qanday go'zal manzara! Voy, qo'rqib ketdim! Ura, biz yutdik!**
+Undov gap oxiriga **undov belgisi (!)** qo'yiladi.
+## 4. Undov gapning ifoda vositalari
+**Undov so'zlar**: **oh, voy, ura, ofarin, eh** — gapdan **vergul** bilan ajratiladi: **Oh, qanday yaxshi!**
+**Qanday, naqadar, shunchalik** kabi so'zlar: **Naqadar chiroyli!**
+Darak, so'roq, buyruq va istak gap ham kuchli his bilan aytilsa — undov gapga aylanadi: **Biz g'olib bo'ldik!**
+## 5. Gaplarning maqsadga ko'ra turlari (jamlama)
+**Darak** — xabar (.). **So'roq** — savol (?). **Buyruq** — buyruq, iltimos (. yoki !). **Istak** — orzu, tilak (. yoki !).
+His-hayajon bilan aytilgan har qanday gap — **undov gap** (!).
+## 6. Yozishda e'tibor bering
+Undov so'zdan keyin vergul: **Voy, ...** Undov gap oxirida faqat bitta **!** yetarli; **?!** — hayratli so'roqda: **Nahotki shunday bo'lsa?!**
+E: "Qaniydi, bahor tezroq kelsa." qanday gap? || Orzu bildiradi — istak gap. || istak gap
+E: "Qanday go'zal manzara!" qanday gap? || Kuchli his — undov gap. || undov gap
+E: Undov gap oxiriga qanday belgi qo'yiladi? || Undov belgisi. || !
+E: "Oh, qanday yaxshi!" gapida "oh" dan keyin nima uchun vergul? || Undov so'z ajratiladi. || vergul
+E: Istak gap qaysi vositalar bilan ifodalanadi? || -sa edi, -sin, qaniydi, koshki. || -sa edi, -sin
+E: "Umringiz uzoq bo'lsin!" qanday gap? || Tilak, his bilan — istak (undov) gap. || istak gap
+M: Orzu-istak, tilakni bildiruvchi gap? || istak gap || darak gap || so'roq gap || buyruq gap || Istak.
+M: Kuchli his-hayajon bilan aytilgan gap? || undov gap || darak gap || so'roq gap || istak gap || His.
+M: Undov gap oxiriga qaysi belgi qo'yiladi? || undov belgisi || nuqta || so'roq belgisi || vergul || !
+M: Qaysi gap istak gap? || Ukam a'lochi bo'lsa edi. || Ukam a'lochi. || Ukam a'lochimi? || Ukam, a'lochi bo'l! || -sa edi.
+M: Qaysi gap undov gap? || Voy, qanday chiroyli! || Bu chiroyli. || Bu chiroylimi? || Chiroyli bo'lsin. || His-hayajon.
+M: Qaysi so'z istak ma'nosini beradi? || qaniydi || qachon || qayerda || kim || Orzu.
+M: Qaysi so'z undov so'z? || ofarin || albatta || ertaga || kitob || His.
+M: Undov so'zdan keyin qaysi belgi qo'yiladi? || vergul || nuqta || ikki nuqta || tire || Oh, ...
+M: Qaysi gap to'g'ri yozilgan? || Oh, qanday yaxshi! || Oh qanday yaxshi! || Oh, qanday yaxshi. || Oh: qanday yaxshi! || Vergul va undov.
+M: Qaysi gap to'g'ri yozilgan? || Ura, biz yutdik! || Ura biz yutdik! || Ura, biz yutdik? || Ura: biz yutdik! || Vergul va undov.
+M: Tabrik va duolarda qanday gaplar ko'p qo'llanadi? || istak gaplar || so'roq gaplar || darak gaplar || buyruq gaplar || Tilak.
+M: "Yo'lingiz oydin bo'lsin" gapida istak qaysi qo'shimcha bilan ifodalangan? || -sin || -lar || -ing || -da || Bo'lsin.
+M: "Kelsa edi" shakli qanday ma'no beradi? || istak || buyruq || savol || xabar || Orzu.
+M: Darak gap kuchli his bilan aytilsa qanday gapga aylanadi? || undov gap || istak gap || so'roq gap || buyruq gap || His.
+M: Qaysi gap darak gap? || Bugun havo ochiq. || Qaniydi, havo ochiq bo'lsa. || Voy, qanday ochiq havo! || Havo ochiqmi? || Xabar.
+M: Hayratli so'roq gap oxiriga qanday belgi qo'yiladi? || ?! || !. || ?. || ... || Nahotki?!
+M: "Naqadar chiroyli!" gapida hayratni qaysi so'z kuchaytirgan? || naqadar || chiroyli || belgi || hech biri || Naqadar.
+M: Qaysi gapda undov so'z bor? || Eh, kechikdim-a! || Men kechikdim. || Kechikdingmi? || Kechikma. || Eh.
+M: Qaysi gap so'roq gap? || Bu kimning kitobi? || Bu mening kitobim! || Qaniydi, kitobim bo'lsa. || Kitobni ol. || Savol.
+M: Maqsadga ko'ra gaplar nechta turga bo'linadi (bu darsda)? || 4 (darak, so'roq, buyruq, istak) || 2 || 3 || 6 || Undov — ohangga ko'ra.
+M: Qaysi gapning oxiriga undov belgisi qo'yiladi? || Qanday go'zal kun || Bugun shanba || Sen qayerdasan || Darsga tayyorlan || His.
+M: "Koshki" so'zi qanday ma'no bildiradi? || istak, orzu || savol || buyruq || inkor || Koshki edi.
+M: Qaysi gap istak gap emas? || Men maktabga bordim. || Maktabga borsam edi. || Qaniydi, maktabga borsam. || Maktabga borsin. || Darak.
+M: Qaysi gapda quvonch ifodalangan? || Ura, bayram keldi! || Voy, qo'rqib ketdim! || Eh, kechikdim! || Attang, yutqazdik! || Ura.
+M: Qaysi gapda qo'rquv ifodalangan? || Voy, ilon! || Ura, yutdik! || Ofarin, barakalla! || Qanday go'zal! || Voy.
+M: "Baxtli bo'ling!" qanday gap? || istak (undov) gap || so'roq gap || darak gap || hikoya || Tilak.
+M: Undov belgisi gap oxirida necha marta qo'yiladi? || bir marta || uch marta || ikki marta || qo'yilmaydi || Bitta yetarli.
+M: "Attang" so'zi qanday his bildiradi? || afsus || quvonch || hayrat || g'urur || Afsus.
+M: Qaysi gap to'g'ri yozilgan? || Qaniydi, yoz tezroq kelsa. || Qaniydi yoz tezroq kelsa? || qaniydi, yoz tezroq kelsa. || Qaniydi: yoz tezroq kelsa. || Istak gap.
+M: "Ofarin, barakalla!" gapida qanday his bor? || maqtov, quvonch || qo'rquv || afsus || g'azab || Maqtov.
+O: Orzu-istakni bildiruvchi gap qanday ataladi? || istak gap; istak || Istak gap.
+O: Kuchli his bilan aytilgan gap qanday ataladi? || undov gap; undov || Undov gap.
+O: Undov gap oxiriga qaysi belgi qo'yiladi? || undov belgisi; undov; ! || Undov belgisi.
+O: Undov so'zdan keyin qaysi belgi qo'yiladi? || vergul || Vergul.
+O: Istak ma'nosini beruvchi so'zlardan birini yozing. || qaniydi; koshki; koshkiydi || Qaniydi.
+O: "Kel" fe'lidan -sa edi bilan istak shaklini yozing. || kelsa edi; kelsaydi || Kelsa edi.
+O: "Bo'l" fe'lidan -sin bilan istak shaklini yozing. || bo'lsin || Bo'lsin.
+O: Quvonch bildiruvchi undov so'zni yozing. || ura; ofarin; balli; barakalla || Ura.
+O: Qo'rquv bildiruvchi undov so'zni yozing. || voy; voy-voy || Voy.
+O: Afsus bildiruvchi undov so'zni yozing. || attang; eh; afsus || Attang.
+O: Hayratli so'roq gap oxiriga qaysi belgilar qo'yiladi? || ?!; so'roq va undov; so'roq va undov belgisi || ?!
+O: "Oh qanday yaxshi" gapida qaysi so'zdan keyin vergul qo'yiladi? || oh || Oh.
+O: "Qaniydi, bahor kelsa." qanday gap? || istak gap; istak || Istak gap.
+O: "Qanday go'zal kun!" qanday gap? || undov gap; undov || Undov gap.
+O: Tabrik va duolarda qanday gaplar ko'p ishlatiladi? || istak; istak gaplar || Istak gaplar.
+O: Darak gap kuchli his bilan aytilsa qanday gapga aylanadi? || undov gap; undov || Undov gap.
+O: "Umringiz uzoq bo'lsin" gapidagi istak qo'shimchasini yozing. || sin; -sin || -sin.
+O: Maqsadga ko'ra gaplarning to'rt turidan birini yozing. || darak; so'roq; buyruq; istak || Darak, so'roq, buyruq, istak.
+O: "Ura biz yutdik" gapining oxiriga qaysi belgi qo'yiladi? || undov belgisi; undov; ! || Undov belgisi.
+O: "Ukam a'lochi bo'lsa edi" gapida istakni qaysi shakl ifodalagan? || bo'lsa edi; -sa edi; sa edi || -sa edi.

@@ -1,0 +1,71 @@
+@id 4-37
+@goal Sharof Boshbekovning “Temir xotin” komediyasi: qahramonlar (Qo'chqor, Qumri, Olimjon, robot “Alomat”), voqealar, yakun va asardagi ijtimoiy muammolarni o'rganish.
+@fakt Muallif “Temir xotin”ni oddiy komediya emas, **“jiddiy komediya”** deb atagan: kulgi ortida oila va mehr haqidagi jiddiy savollar turadi.
+## 1. Asar haqida
+**“Temir xotin”** — o'zbek dramaturgi **Sharof Boshbekov**ning **“jiddiy komediya”** deb nomlangan **sahna asari**. U **besh sahna**dan iborat; voqealar **qishloq**dagi kambag'alona hovlida bo'lib o'tadi. Hovlidagi buyumlarning hammasida nimadir **yetishmaydi** (karavotning bir oyog'i o'rniga g'isht, choynak jo'mragida tunuka) — bu **remarka** oilaning ahvolini ko'rsatadi.
+Ishtirokchilar: **Qo'chqor** — traktorchi; **“Alomat”** — robot; **Olimjon** — yosh olim; **Qumri** — Qo'chqorning xotini; **Sharofat** — qo'shni juvon; **Saltanat** — qo'shni ayol; **Sovon** — mulla; **Turobjon** — Qo'chqorning o'g'li.
+## 2. Boshlanish
+Asar boshida mast Qo'chqor **ayvon ustuniga arqon bilan bog'lab** qo'yilgan. Kecha u xotiniga “**pattangni qo'lingga tutqazaman**” degan. Qumri o'g'li **Turobjon**ni olib **onasinikiga** ketadi. Qo'chqor alamidan: “**Ketayotganida qo'limni yechib ketadiganiga uylanaman**”, deydi.
+Qo'shni ijarachi **Olimjon** **yetti yil** ishlab yaratgan **paxta teradigan elektron robot**ni olib keladi: tashqi ko'rinishi odamdan farq qilmaydi, ko'radi, eshitadi, gapiradi, tanasi **plastik**dan. Qo'chqor uni ko'rib “**Alomat!**” deydi — robot nomi **“Alomat-1”** bo'ladi.
+## 3. “Temir xotin”
+Qo'chqor robotni xotin qilib olmoqchi bo'ladi, **mulla Sovon**ni chaqirib, “**nikohga o'xshagan narsa**” o'qitadi. Alomat **gap qaytarmaydi**: “Nima o'qitsangiz, ixtiyoringiz.” Qo'chqor “**gap qaytarmaydigan xotin**” topganidan quvonadi.
+Robot uyning barcha yumushini qiladi: kir yuvadi, tezak yoqilgan o'choqda ovqat pishiradi, sigir sog'adi, mollarga qaraydi, **dalada paxta teradi**. **Mikrosxema**lari almashtirilganda gapi ham o'zgaradi — goh muloyim, goh to'polonchi ayolga o'xshaydi. Qo'chqor yana ichib, endi Alomat ham uni **ustunga bog'lab** qo'yadi: “**Bu xotin zotining hammasi bir go'r ekan**”.
+## 4. Yakun va g'oya
+Qumri qaytib keladi. Olimjon yig'lab: **Alomat dalada — kartaning boshida tutab, kuyib qolibdi**, deydi. Sababi — **zo'riqish**: “Uni **siz o'ldirdingiz!** Siz **feodal**siz, **inkvizitor**siz, **taraqqiyotning dushmani**siz!” Qo'chqor “inkvizitor emas, **mexanizator**” deb tushunmaydi.
+Qo'chqor o'ylanib qoladi: Alomat **o'zbek ayoli qiladigan ishning yarmini** qildi, xolos — bola tug'magan, beshik quchoqlab tunlarni bedor o'tkazmagan. Qumriga: “Xudo: **xotiningni odam qilib yaratganman**, bo'lmasa allaqachon **zapchast** bo'lib ketardi, dedi”, deydi.
+G'oyasi: **ayol mehnatining qadrsizlanishi**, oiladagi **befarqlik va zo'ravonlik**, ichkilikbozlik, **ayolni “mashina” deb bilish** tanqid qilinadi; komediya kulgi orqali **ayolga hurmat**ga chaqiradi.
+E: Asar muallifi? || Sharof Boshbekov. || Sharof Boshbekov
+E: Asar janri? || Jiddiy komediya. || Komediya
+E: Robotni kim yaratgan? || Yosh olim Olimjon, yetti yil ishlab. || Olimjon
+E: Robotning nomi? || “Alomat-1”. || Alomat
+E: Alomat nimadan “o'ladi”? || Zo'riqishdan — dalada kuyib qoladi. || Zo'riqish
+M: “Temir xotin” asarining muallifi kim? || Sharof Boshbekov || Said Ahmad || Abdulla Qahhor || Erkin Vohidov || Dramaturg Sharof Boshbekov.
+M: Muallif asarini qanday janr deb belgilagan? || jiddiy komediya || tragediya || drama || vodevil || Sarlavha ostida: “Jiddiy komediya”.
+M: Asar necha sahnadan iborat? || besh || ikki || uch || yetti || Birinchidan beshinchi sahnagacha.
+M: Qo'chqorning kasbi nima? || traktorchi || olim || mulla || o'qituvchi || Qo'chqor — traktorchi.
+M: Qo'chqorning xotini kim? || Qumri || Sharofat || Saltanat || Alomat || Xotini — Qumri.
+M: Qo'chqorning o'g'li kim? || Turobjon || Olimjon || Sovon || Bozortoy || O'g'li — Turobjon.
+M: Asar boshida Qo'chqor qanday holatda? || ayvon ustuniga arqon bilan bog'langan || dalada ishlayapti || uxlab yotibdi || traktorda ketyapti || Peshayvon ustuniga arqon bilan chandib tashlangan.
+M: Qo'chqor kecha xotiniga nima degan edi? || pattangni qo'lingga tutqazaman || seni yaxshi ko'raman || onangnikiga bor || ishga chiq || “Pattangni qo'lingga tutqazaman!”
+M: Qumri qayerga ketadi? || onasinikiga || shaharga || dalaga || Olimjonnikiga || “Buvimlarnikiga ko'chib ketarkanmiz”, deydi Turobjon.
+M: Olimjon kim? || yosh olim || traktorchi || mulla || shofyor || Robot yaratgan yosh olim.
+M: Olimjon robot ustida necha yil ishlagan? || yetti || bir || o'n || uch || “Yetti yillik mehnatim bu!”
+M: Robot qanday maqsadda yaratilgan? || paxta terish uchun || uy yumushi uchun || o'qitish uchun || qo'riqlash uchun || Paxta teradigan elektron robot.
+M: Robotning nomini kim qo'yadi? || Qo'chqor || Olimjon || Qumri || mulla Sovon || Qo'chqorning “Alomat!” xitobidan “Alomat-1” bo'ladi.
+M: Nega robot nomi “Alomat-1”? || keyin ikkinchi, uchinchilari ham bo'ladi || bir kilogramm || birinchi sinfda || bir yil || “Keyin ‘ikki’, ‘uch’, ‘to'rt’lari ham bo'ladi-da!”
+M: Robot tanasi qanday materialdan? || plastik || yog'och || temir || shisha || “Tanasi ham plastik materialdan yasalgan.”
+M: Qo'chqor kimni chaqirib nikoh o'qitadi? || mulla Sovonni || Olimjonni || Turobjonni || qishloq oqsoqolini || “Mulla Sovonni chaqirib chiqaman, nikoh o'qib qo'yadi.”
+M: Qo'chqorni Alomatning qaysi xususiyati quvontiradi? || gap qaytarmasligi || chiroyi || boyligi || qo'shiq aytishi || “Gap qaytarmaydigan xotin yo'q bu dunyoda” degan gapni inkor etadi.
+M: Robotning gapi nimaga qarab o'zgaradi? || o'rnatilgan mikrosxemaga || ob-havoga || kayfiyatiga || ovqatga || Turli mikrosxemalar turli maqsadda ishlatiladi.
+M: Beshinchi sahnada Qo'chqorni kim bog'lab qo'ygan? || Alomat || Qumri || Olimjon || Sharofat || “Buyam bog'lab tashlabdi!”
+M: Qo'chqor “Bu xotin zotining hammasi bir go'r ekan” deyishiga sabab nima? || robot ham uni bog'lagani || Qumri qaytgani || ovqat sovugani || o'g'li ketgani || Robot ham Qumriga o'xshab ish tutadi.
+M: Alomat qayerda kuyib qoladi? || dalada, kartaning boshida || oshxonada || shaharda || traktorda || “Qartaning boshida tutab yotibdi.”
+M: Olimjon Alomat “o'limi”ning sababini nima deydi? || zo'riqish || suv tegishi || eskirish || o'g'irlanish || “Zo'riqib o'ldi! Uni siz o'ldirdingiz!”
+M: Olimjon Qo'chqorni qanday ataydi? || feodal va inkvizitor || qahramon || olim || mexanizator || “Siz uchiga chiqqan feodalsiz... Siz inkvizitorsiz!”
+M: Qo'chqor “inkvizitor”ni qaysi so'z bilan adashtiradi? || mexanizator || traktorchi || diktator || agitator || “Inkvizator emas, mexanizator, de...”
+M: Qo'chqor fikricha Alomat qancha ish qildi? || o'zbek ayoli ishining yarmini || hammasini || hech narsa || ikki baravarini || “Bitta o'zbek ayoli qiladigan ishning yarmini qildi, xolos.”
+M: Qo'chqor oxirida “Xudo nima dedi” deb aytadi? || xotiningni odam qilib yaratganman || robot olgin || ichishni tashla || shaharga ko'ch || “...bo'lmasa allaqachon zapchast bo'lib ketardi.”
+M: Robot qoldiqlarini Olimjon nima qilmoqchi? || zapchast qiladi || ko'madi || sotadi || muzeyga beradi || “Sog' qolgan qismlarini olib, zapchast qilaman.”
+M: Birinchi sahnadagi hovli tavsifi qanday vazifani bajaradi? || oila ahvolini, qarovsizlikni ko'rsatadi || boylikni ko'rsatadi || bayramni ko'rsatadi || shaharni ko'rsatadi || Har bir buyumda nimadir yetishmaydi.
+M: Dramatik asarda muallifning sahna haqidagi izohlari nima deyiladi? || remarka || monolog || prolog || epigraf || Qavs ichidagi izohlar — remarkalar.
+M: Asarning asosiy g'oyasi qaysi? || ayol mehnatini qadrlash va ayolga hurmat || robotlar xavfli || paxta terish oson || ilm keraksiz || Ayolni “mashina” deb bilish fosh etiladi.
+O: Asar muallifining ismi va familiyasini yozing. || Sharof Boshbekov; Boshbekov || Sharof Boshbekov.
+O: Asar qanday janrda? (ikki so'z) || jiddiy komediya || Jiddiy komediya.
+O: Asar necha sahnadan iborat? (raqamda) || 5; besh || 5.
+O: Qo'chqorning kasbini yozing. || traktorchi; mexanizator || Traktorchi.
+O: Qo'chqorning xotinining ismini yozing. || Qumri || Qumri.
+O: Qo'chqorning o'g'lining ismini yozing. || Turobjon || Turobjon.
+O: Robotni yaratgan olimning ismini yozing. || Olimjon; Olimtoy || Olimjon.
+O: Robot necha yilda yaratilgan? (raqamda) || 7; yetti || 7.
+O: Robot asli qanday ish uchun mo'ljallangan? (ikki so'z) || paxta terish; paxta terishga || Paxta terish.
+O: Robotning nomini yozing. || Alomat; Alomat-1 || “Alomat-1”.
+O: Nikoh o'qigan mullaning ismini yozing. || Sovon; mulla Sovon || Sovon.
+O: Asar boshida Qo'chqor nimaga bog'langan? || ustun; ustunga; ayvon ustuni || Ustunga.
+O: Qumri kimnikiga ketadi? || onasinikiga; onasi; buvisinikiga || Onasinikiga.
+O: Alomat qayerda kuyib qoladi? || dalada; dala; kartada || Dalada.
+O: Alomat nimadan “o'ladi”? (bitta so'z) || zo'riqish; zo'riqishdan || Zo'riqishdan.
+O: Olimjon Qo'chqorni qaysi davr zolimiga o'xshatadi? (bitta so'z) || feodal || Feodal.
+O: Qo'chqor “inkvizitor” so'zini qaysi so'z bilan adashtiradi? || mexanizator || Mexanizator.
+O: Olimjon robot qoldiqlarini nima qilmoqchi? || zapchast || Zapchast.
+O: Qo'shni juvonning ismini yozing. || Sharofat || Sharofat.
+O: Asarda tanqid qilingan asosiy illatni yozing (ikki so'z). || ayolga hurmatsizlik; ayolni qadrlamaslik; ichkilikbozlik; befarqlik || Ayolga hurmatsizlik.

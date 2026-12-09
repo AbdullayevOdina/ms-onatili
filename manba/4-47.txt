@@ -1,0 +1,72 @@
+@id 4-47
+@goal Jek Londonning “Oq sukunat” hikoyasi: Shimol tabiati va inson, Meylmyut Kid, Meyson va Ruf obrazlari, do'stlik, burch va og'ir tanlov g'oyasini o'rganish.
+@fakt “Oq sukunat” Jek Londonning birinchi kitobi — **“Bo'ri o'g'li”** (1900) to'plamini ochib beradi.
+## 1. Asar haqida
+**“Oq sukunat”** — amerikalik yozuvchi **Jek London**ning (1876–1916) **“Shimol hikoyalari”** turkumiga kiruvchi hikoyasi (**1899**). O'zbekchaga **rus tilidan Gulnoz Mo'minova** tarjima qilgan.
+Voqealar **Alyaska** (Shimol)ning cheksiz **qorli sahrosi**da kechadi. **Oq sukunat** — Shimol tabiatining **ulkan, sovuq, shafqatsiz jimjitligi**; hikoyada u **tirik kuch** sifatida, insonni **mittilik** hissi bilan ezuvchi qudrat sifatida tasvirlanadi.
+## 2. Qahramonlar
+**Meylmyut Kid** — tajribali, **sovuqqon, mard** shimollik; hikoyaning asosiy qahramoni. **Meyson** — uning **do'sti**, **Tennessi**da o'sgan amerikalik. **Ruf** — Meysonning **hindu** (mahalliy qabila) xotini, **homilador**; erkak oldida **itoatkor**, sabrli ayol.
+Uch kishi **chana**da, **itlar**ga qo'shilib uzoq yo'lga chiqqan; **oziq-ovqat** kam, itlar ham **och** va holsiz.
+## 3. Syujet
+Yo'lda Meyson charchagan it **Karmen**ni qattiq **uradi**; Kid “bir haftaga qolmay u Karmenni holdan toydiradi” deb ogohlantiradi. Och qolgan itlar ojizlana boradi; holdan toygan Karmenga **och to'da tashlanib**, undan na teri, na suyak qoladi.
+Kutilmaganda qor ostidagi **qari qarag'ay** qulab, Meysonni **bosib qoladi**; uning **umurtqasi** shikastlanadi, u **o'layotganini** tushunadi. Meyson Kiddan **xotini va tug'ilajak o'g'li**ni saqlashni, Rufni **o'z qabilasiga qaytarmay**, tezroq **Shtatlarga** jo'natishni so'raydi va do'stidan **o'zini otib qo'yishni** iltimos qiladi: “**Oziq-ovqat ozligini bilasan... ikkovlaring ham o'lasizlar.**”
+Kid **uch kun muhlat** so'raydi, Meyson esa ko'nmaydi; ular savdolashib, oxiri **bir kun**ga kelishadi — **oziq** tugab bormoqda. U ovqat **zahirasini** itlar va yirtqichlardan saqlash uchun **yukxona** yasaydi; Meysonning tanasini **qarag'ay shoxiga arqon** bilan bog'laydi — pichoqni bir sermasa, qarag'aylar uni **balandga** ko'taradi (“**samoviy qabriston**”). **Ruf** eri bilan **so'nggi bor** xayrlashib, chanada **oldinga** jo'naydi.
+Kid behush Meyson yonida **ajalning tezroq kelishini** kutadi; **ikki soat** o'tsa ham Meyson tirik. **Oq sukunat** uni **tahqirlayotgandek** tuyuladi; yuragini **qo'rquv** chulg'aydi... **Qisqa o'q ovozi** yangraydi. Meyson yuksakka ko'tariladi, Kid esa itlarni qamchilab **qorli sahro uzra** yelib ketadi.
+## 4. G'oya va badiiyat
+G'oya: **og'ir sharoitda** inson **mardlik, sadoqat va mas'uliyat** sinovidan o'tadi; Kidning qarori — **shafqat** va **tiriklarni** (Ruf va tug'ilajak bola) qutqarish **burchi**dan kelib chiqqan **og'ir tanlov**. Tabiat oldida inson **ojiz**, lekin **ruhan** buyuk bo'lishi mumkin.
+Badiiyat: **tabiat tasviri** (oq sukunat — **jonlantirish**), **kontrast** (zulumot sokinligi muruvvatli, oq sukunat esa sovuq va shafqatsiz), **lakonik**, vazmin bayon.
+E: Hikoya muallifi? || Jek London. || Jek London
+E: Bosh qahramon? || Meylmyut Kid. || Meylmyut Kid
+E: Meysonning xotini? || Ruf. || Ruf
+E: Meysonni nima bosib qoladi? || Qulagan qarag'ay. || qarag'ay
+E: Tarjimon? || Gulnoz Mo'minova. || Gulnoz Mo'minova
+M: “Oq sukunat” hikoyasining muallifi kim? || Jek London || Ernest Xeminguey || Mark Tven || Edgar Po || Amerikalik yozuvchi.
+M: Hikoya qaysi turkumga kiradi? || “Shimol hikoyalari” || “Janub hikoyalari” || “Dengiz hikoyalari” || “Peterburg qissalari” || Alyaska haqidagi hikoyalar.
+M: Hikoya qachon yozilgan? || 1899-yilda || 1799-yilda || 1949-yilda || 1919-yilda || 1899.
+M: Hikoyani o'zbekchaga kim tarjima qilgan? || Gulnoz Mo'minova || Abdulla Qahhor || Asil Rashidov || T. Rustamov || Rus tilidan.
+M: Voqealar qayerda kechadi? || Alyaskaning qorli sahrosida || Sahroi Kabirda || Dengizda || Shaharda || Shimol.
+M: “Oq sukunat” nimani anglatadi? || Shimol tabiatining sovuq, shafqatsiz jimjitligini || Qishki bayramni || Qo'shiqni || Uyqu holatini || Tirik kuch sifatidagi tabiat.
+M: Hikoyaning asosiy qahramoni kim? || Meylmyut Kid || Meyson || Ruf || Karmen || Tajribali shimollik.
+M: Meyson qaysi yurtini sog'inib eslaydi? || Tennessini || Londonni || Kanadani || Kaliforniyani || Sharqiy Tennessi, Buyuk Tumanli tog'lar.
+M: Ruf kim? || Meysonning hindu xotini || Kidning singlisi || Oltin izlovchi || Shifokor || Mahalliy qabila ayoli.
+M: Ruf qanday holatda edi? || Homilador || Kasal || Yarador || Keksa || Bolasini kutayotgan ayol.
+M: Ular nimada yo'l bosadi? || Itlar qo'shilgan chanada || Otda || Piyoda faqat || Qayiqda || Chana va itlar.
+M: Meyson qaysi itni qattiq uradi? || Karmenni || Bekni || Volfni || Balto || Charchagan it.
+M: Meysonni qanday baxtsiz hodisa bosadi? || Qor ostidagi qari qarag'ay qulab tushadi || Ayiq hujum qiladi || Muz yorilib suvga tushadi || Chanadan yiqiladi || Umurtqasi shikastlanadi.
+M: Meyson Kiddan nimani so'raydi? || Rufni Shtatlarga jo'natish va olg'a ketishni || Uni olib ketishni || Shifokor chaqirishni || Oltinini yashirishni || “Ular mening rafiqam va o'g'lim.”
+M: Meyson nega o'limni so'raydi? || Oziq-ovqat kam, uni deb hammasi halok bo'ladi || Og'riqdan qo'rqadi || Kiddan ranjigan || Rufni sevmaydi || Tiriklar uchun qurbonlik.
+M: Kid uch kun muhlat so'raganda oxiri qancha muhlatga kelishadi? || Bir kun || Bir soat || Bir oy || Bir hafta || Oziq tugab boradi.
+M: Kid oziq-ovqatni nimadan saqlash uchun yukxona yasaydi? || Itlar va yirtqichlardan || Yomg'irdan || O'g'rilardan || Quyoshdan || Rosomaxa va itlardan.
+M: Meysonning tanasi qanday dafn qilinadi? || Qarag'ay shoxiga bog'lanib balandga ko'tariladi || Yerga ko'miladi || Daryoga tashlanadi || Yondiriladi || “Samoviy qabriston”.
+M: Ruf eri bilan xayrlashgach nima qiladi? || Chanada oldinga jo'naydi || Qoladi || Yig'lab o'ladi || Kidni qarg'aydi || Ko'r odamdek ixtiyorsiz.
+M: Kid Rufni nega yupatmaydi? || Bu odat uning xalqiga begona edi || Unga achinmaydi || Vaqt yo'q edi || Ruf qochib ketdi || Ruf xalqi odati.
+M: Kid Meyson yonida nimani kutadi? || Ajalning tezroq kelishini || Yordamni || Rufning qaytishini || Bahor kelishini || Ikki soat o'tadi.
+M: Kid Oq sukunatni qanday his qiladi? || Uni tahqirlayotgandek, ustidan kulayotgandek || Do'stona || Iliq || Befarq || Yuragini qo'rquv chulg'aydi.
+M: Hikoya qanday yakunlanadi? || Qisqa o'q ovozi, Kid yo'lga ravona bo'ladi || Meyson tuzaladi || Ruf qaytib keladi || Kid ham halok bo'ladi || Itlarni qamchilab yelib ketadi.
+M: Kidning qarori qanday baholanadi? || Shafqat va tiriklarni qutqarish burchidan kelgan og'ir tanlov || Xiyonat || Qo'rqoqlik || Qasos || Mas'uliyat.
+M: Hikoyaning asosiy g'oyasi? || Og'ir sharoitda inson mardlik, sadoqat va mas'uliyat sinovidan o'tadi || Tabiat insonning do'sti || Oltin baxt keltiradi || Itlar eng aqlli hayvon || Tabiat oldida ojiz, ruhan buyuk inson.
+M: “Zulumot sokinligi muruvvatli, Oq sukunat esa sovuq va shafqatsiz” — qaysi badiiy vosita? || Kontrast (zidlash) || Mubolag'a || O'xshatish || Takror || Ikki sukunat zidlanadi.
+M: Oq sukunatning tirik kuch sifatida tasvirlanishi qaysi vosita? || Jonlantirish || Kinoya || Sifatlash || Ritorik so'roq || Tabiat “kuladi”, “tahqirlaydi”.
+M: Meylmyut Kid qanday inson? || Sovuqqon, mard, tajribali || Qo'rqoq || Ochko'z || Ishonchsiz || Shimol qonunlarini biladi.
+M: Jek Londonning yana bir hikoyasi? || “Hayotga muhabbat” || “Xameleon” || “Evrilish” || “Garov” || “Hayotga muhabbat”.
+M: Jek London yashagan yillar? || 1876–1916 || 1835–1910 || 1899–1961 || 1812–1870 || 40 yil umr ko'rgan.
+O: Hikoya muallifining ismi va familiyasini yozing. || Jek London; London || Jek London.
+O: Asosiy qahramon ismi? || Meylmyut Kid; Kid || Meylmyut Kid.
+O: Kidning do'sti? || Meyson || Meyson.
+O: Meysonning xotini ismi? || Ruf || Ruf.
+O: Meyson xayolan qaysi shtatdagi bolaligini eslaydi? || Tennessi || Tennessi.
+O: Meyson urgan itning nomi? || Karmen || Karmen.
+O: Meysonni bosgan daraxt? || qarag'ay || Qarag'ay.
+O: Voqealar kechadigan o'lka? || Alyaska; Shimol || Alyaska.
+O: Tarjimon? || Gulnoz Mo'minova; Mo'minova || Gulnoz Mo'minova.
+O: Hikoya yozilgan yil? || 1899 || 1899.
+O: Kid dastlab necha kun muhlat so'raydi? (raqamda) || 3; uch || 3.
+O: Meysonning tanasi qaysi daraxt shoxiga bog'lanadi? || qarag'ay || Qarag'ay.
+O: Meyson Rufni qayerga jo'natishni so'raydi? || Shtatlarga; Shtatlar; AQSh || Shtatlarga.
+O: Ruf qanday holatda edi? (bir so'z) || homilador || Homilador.
+O: Hikoya qaysi turkumga kiradi? (ikki so'z) || Shimol hikoyalari || “Shimol hikoyalari”.
+O: Yakunda qanday ovoz yangraydi? (ikki so'z) || o'q ovozi; o'q || O'q ovozi.
+O: Ular nima bilan yo'l bosadi? || chana; it chanasi || Chana.
+O: Meysonning qabri qanday ataladi? (ikki so'z) || samoviy qabriston || Samoviy qabriston.
+O: Ruf qaysi xalq vakili? || hindu; hindu qabilasi; mahalliy || Hindu.
+O: Hikoya nomi? (ikki so'z) || Oq sukunat || “Oq sukunat”.

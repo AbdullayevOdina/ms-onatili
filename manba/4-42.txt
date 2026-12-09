@@ -1,0 +1,72 @@
+@id 4-42
+@goal Zulfiya Qurolboy qizining “Tafakkur” hikoyasi: Tangriberdi taqdiri, iste'dod va muhit ziddiyati, ota va o'g'il to'qnashuvi, shaxmat ramzi va “tafakkur” g'oyasini o'rganish.
+@fakt Hikoya 2004 yilda **“Yoshlik”** jurnalida bosilgan.
+## 1. Asar haqida
+**“Tafakkur”** — zamonaviy o'zbek yozuvchisi **Zulfiya Qurolboy qizi**ning **hikoyasi**; **“Yoshlik”** jurnalining **2004-yil 3-soni**da e'lon qilingan.
+Voqealar **tog'lar** bilan o'ralgan, kichik, **zerikarli dasht qishlog'i**da kechadi: lojsuvoq tomli uylar, ko'zi bekilgan **buloqlar**, yagona **tegirmon**. Hikoya **qishloq turmushi**, **iste'dod** va **jaholat** to'qnashuvi haqida.
+## 2. Tangriberdi va shaxmat
+**Tangriberdi** — qishloq **tegirmonchisi Dovulboy**ning (**Dovul tegirmonchi**) **to'ng'ich o'g'li**. Bolaligida rais **Eshboyev**ning uyidagi televizorda (qishloqda uni “**dilbuzar**” deyishadi) “**Shaxmat maktabi**” ko'rsatuvini ko'rib, **shaxmat**ga oshiq bo'ladi. Otasi: “**Sendan boshqa dardim yo'qmi!**” deb rad etadi.
+**Arifmetika muallimi Shovqi** bolaga **karton quti** bo'lagiga **shaxmat kataklari**ni chizib, bo'yab beradi va o'yinni o'rgatadi; bola **sekin, lekin o'jarlik bilan** o'ynab, muallimni **yutadi** — donalarga sehrlagandek tikilib soatlab o'tiradi.
+**Armiya**da Tangriberdi shaxmat bilan jiddiy shug'ullanadi, **musobaqalar**da qatnashadi; murabbiyi — **Almaz aka**. Uyga qaytib, ishini davom ettirish uchun yana **ketishi kerakligini** aytadi.
+## 3. Ota bilan to'qnashuv va fojia
+Dovul tegirmonchi o'g'lining **yorliqlari** (diplomlari) va yangi **shaxmat taxtasi**ni **tandirga tiqib, kerosin quyib yoqadi**: “**Tegirmonchining bolasi tegirmonchi bo'ladi! Ota-bobamizning kasbini qilasan!**” Tangriberdi “**Boraman, baribir, boraman**” deganda otasi uni **kaltaklaydi** va **yerto'la**ga qamab qo'yadi; ochlik va og'riqdan yigit **kasal** bo'ladi. Ota raisga: “**O'g'limga pul bermang, yo'ldan qaytaring!**” deb iltijo qiladi.
+Hayoti izdan chiqqan Tangriberdi “**Hasan vino**” uyida ichib, qaytayotganda **ikki bezori** tomonidan **kaltaklanadi**; bir necha **operatsiya**dan keyin **nogiron** bo'lib, **xotirasi** ham zaiflashadi. Rais Eshboyev unga **pensiya**, **nogironlik aravachasi** va **televizor** beradi; **suratga olib gazetada** e'lon qiladi — o'zi esa **yuqori lavozimga** ko'tariladi (**soxta g'amxo'rlik**).
+## 4. Yakun va g'oya
+Ota-ona vafot etadi; ukasi **Erkaboy** va kelin bemorga e'tiborsiz; Tangriberdining **xotini** boshqa turmush qilib ketgan, o'g'li **Yo'ldoshboy** bobosi qo'liga berilgan. Faqat **Shovqi muallim** uni yo'qlab turadi. Bemorning tanasini **yaralar** bosadi.
+Bir kuni televizorda **jahon chempionati** — chempion va da'vogar **shaxmat** o'ynamoqda. Tangriberdining “**muzlab qolgan tafakkurida**” **uchqun** paydo bo'ladi; u pichirlaydi: “**Yo'q! Otni qo'ya tur! Ruxni s8 dan s4 ga yur!**” — so'ng taxtaga **oq piyoda**ni bir katak suradi.
+G'oya: **iste'dod** — Xudo bergan ne'mat; uni **jaholat, mutaassiblik va befarqlik** o'ldiradi. **Tafakkur** — insonni inson qiladigan **o'chmas uchqun**: hatto vayron bo'lgan vujudda ham u yashaydi. Hikoya **ota-bola** munosabatida **majburlash**ning fojiali oqibatini ko'rsatadi.
+E: Hikoya muallifi? || Zulfiya Qurolboy qizi. || Zulfiya Qurolboy qizi
+E: Bosh qahramon? || Tangriberdi. || Tangriberdi
+E: Tangriberdining ishqi? || Shaxmat. || shaxmat
+E: Otasining kasbi? || Tegirmonchi. || tegirmonchi
+E: Shaxmatni o'rgatgan muallim? || Shovqi muallim. || Shovqi
+M: “Tafakkur” hikoyasining muallifi kim? || Zulfiya Qurolboy qizi || Zulfiya Isroilova || Nazar Eshonqul || Erkin A'zam || Zulfiya Qurolboy qizi.
+M: Hikoya qaysi jurnalda e'lon qilingan? || “Yoshlik” || “Sharq yulduzi” || “Guliston” || “Saodat” || “Yoshlik”, 2004-yil 3-son.
+M: Hikoya qaysi yili chop etilgan? || 2004 || 1984 || 1994 || 2014 || 2004.
+M: Bosh qahramon kim? || Tangriberdi || Erkaboy || Eshboyev || Yo'ldoshboy || Tegirmonchining to'ng'ichi.
+M: Tangriberdining otasi kim? || Tegirmonchi Dovulboy || Rais || O'qituvchi || Cho'pon || Dovul tegirmonchi.
+M: Qishloqda televizorni nima deb atashadi? || “Dilbuzar” || “Oynai jahon” || “Sehrli quti” || “Kino” || Tegirmonchi tilida.
+M: Qishloqda birinchi televizor kimning uyida edi? || Rais Eshboyevning || Tegirmonchining || Muallimning || Mullaning || Bola shu yerda tomosha qiladi.
+M: Tangriberdi qaysi ko'rsatuvdan shaxmatga qiziqadi? || “Shaxmat maktabi” || “Sport” || “Multfilm” || “Yangiliklar” || Qisqagina ko'rsatuv.
+M: Otasi shaxmat so'ragan o'g'liga nima deydi? || “Sendan boshqa dardim yo'qmi!” || “Ertaga olib beraman” || “Muallimdan so'ra” || “O'zing yasa” || Rad etadi.
+M: Tangriberdiga shaxmatni kim o'rgatadi? || Arifmetika muallimi Shovqi || Otasi || Rais || Almaz aka || Shovqi muallim.
+M: Shovqi muallim shaxmat taxtasini nimaga chizib beradi? || Karton quti bo'lagiga || Taxtaga || Qog'ozga || Devorga || Oq-qora rangga bo'yaydi.
+M: Muallim avval bolaga nimani o'rgatmoqchi bo'ladi? || Shashkani || Nardni || Domino || Karta || Bola “faqat shaxmat” deb turib oladi.
+M: Tangriberdining o'yin uslubi qanday edi? || Sekin, lekin o'jar va qat'iyatli || Juda tez || Tavakkal || Hazilomuz || Donalarni sehrlagandek tikiladi.
+M: Tangriberdi shaxmat bilan qayerda jiddiy shug'ullanadi? || Armiyada || Shaharda maktabda || Tegirmonda || Institutda || Musobaqalarda qatnashadi.
+M: Armiyadagi murabbiyi kim? || Almaz aka || Shovqi muallim || Eshboyev || Erkaboy || Almaz aka.
+M: Otasi o'g'lining yorliqlari va shaxmat taxtasini nima qiladi? || Tandirga tiqib, kerosin quyib yoqadi || Sotadi || Yashiradi || Muzeyga beradi || “Shohlar” yerga sochiladi.
+M: Otaning talabi nima edi? || Tegirmonchilik kasbini davom ettirish || O'qishga kirish || Shaharga ketish || Rais bo'lish || “Ota-bobamizning kasbi.”
+M: Tangriberdi “Boraman, baribir” deganda otasi nima qiladi? || Kaltaklab, yerto'laga qamaydi || Duo qiladi || Pul beradi || Rozi bo'ladi || Ochlik va og'riq.
+M: Ota raisdan nimani so'raydi? || O'g'liga pul bermaslikni, uni yo'ldan qaytarishni || O'g'lini armiyaga yuborishni || Televizor berishni || Ish berishni || Iltijo qiladi.
+M: Tangriberdi qanday qilib nogiron bo'lib qoladi? || Mast holda ikki bezori kaltaklab || Avtohalokatda || Urushda || Tegirmonda || Operatsiyalardan keyin.
+M: Rais Eshboyev nogiron Tangriberdiga nima beradi? || Pensiya, aravacha va televizor || Uy || Mashina || Hech narsa || Suratga olib gazetada chiqaradi.
+M: Eshboyevning “g'amxo'rligi” qanday baholanadi? || Soxta, o'z obro'si uchun || Samimiy || Majburiy || Tasodifiy || Keyin o'zi lavozimga ko'tariladi.
+M: Tangriberdining onasi ismi? || Buvzilol || Bekey || Gulshan || Roqiyabibi || Buvzilol baycha.
+M: Tangriberdining ukasi? || Erkaboy || Eshboyev || Yo'ldoshboy || Almaz || Tegirmonni yopish xayolida.
+M: Ota-onasi vafotidan keyin Tangriberdini kim yo'qlab turadi? || Shovqi muallim || Rais || Xotini || Almaz aka || Erkaboy uni haydaydi.
+M: Hikoya yakunida televizorda nima ko'rsatiladi? || Shaxmat bo'yicha jahon chempionati || Futbol || Kino || Konsert || Chempion va da'vogar o'yini.
+M: Tangriberdi qaysi yurishni pichirlaydi? || Ruxni s8 dan s4 ga || Farzinni d1 dan h5 ga || Otni g1 dan f3 ga || Shohni e1 dan g1 ga || “Otni qo'ya tur!”
+M: Hikoya nomi “Tafakkur” nimani ifodalaydi? || Insonni inson qiladigan o'chmas uchqunni || Faqat shaxmatni || Kitobni || Ota so'zini || Muzlagan tafakkurda uchqun paydo bo'ladi.
+M: Hikoyaning asosiy g'oyasi? || Iste'dodni jaholat va befarqlik o'ldiradi, lekin tafakkur uchquni o'chmaydi || Ota-bobo kasbi muqaddas || Shaxmat zararli || Qishloq hayoti zerikarli emas || Majburlashning fojiasi.
+M: Hikoyadagi tegirmon nimaning ramzi? || Ota-bobo an'anasi, o'zgarmas hayot || Boylik || Ilm || Erkinlik || Otaning qat'iy talabi.
+O: Hikoya muallifini yozing. || Zulfiya Qurolboy qizi; Qurolboy qizi || Zulfiya Qurolboy qizi.
+O: Hikoya chop etilgan jurnal? || Yoshlik || “Yoshlik”.
+O: Chop etilgan yil? || 2004 || 2004.
+O: Bosh qahramon ismi? || Tangriberdi || Tangriberdi.
+O: Otasining kasbi? || tegirmonchi || Tegirmonchi.
+O: Otasining ismi? || Dovulboy; Dovul || Dovulboy.
+O: Televizorning qishloqcha nomi? || dilbuzar || “Dilbuzar”.
+O: Rais familiyasi? || Eshboyev || Eshboyev.
+O: Shaxmatni o'rgatgan muallim ismi? || Shovqi; Shovqi muallim || Shovqi.
+O: Shovqi muallim qaysi fan o'qituvchisi? || arifmetika; matematika || Arifmetika.
+O: Taxta nimaga chizilgan edi? || karton; karton quti || Karton.
+O: Armiyadagi murabbiy ismi? || Almaz; Almaz aka || Almaz aka.
+O: Otasi yorliqlarni qayerga tashlab yoqadi? || tandir; tandirga || Tandir.
+O: Otasi Tangriberdini qayerga qamaydi? || yerto'la; yerto'laga || Yerto'la.
+O: Onasining ismi? || Buvzilol || Buvzilol.
+O: Ukasining ismi? || Erkaboy || Erkaboy.
+O: Tangriberdining o'g'li ismi? || Yo'ldoshboy || Yo'ldoshboy.
+O: Yakunda Tangriberdi qaysi donani s8 dan s4 ga yurishni aytadi? || rux || Rux.
+O: Yakunda u taxtada qaysi donani suradi? (ikki so'z) || oq piyoda; piyoda || Oq piyoda.
+O: Hikoya nomi? || Tafakkur || “Tafakkur”.
