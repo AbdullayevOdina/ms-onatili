@@ -1,0 +1,20 @@
+// SECTIONS (src/core.js) va SECS/TOPICS (worker.js) ni scripts/sections.mjs dan yaratadi
+import fs from "node:fs"; import path from "node:path"; import { fileURLToPath } from "node:url";
+import { BOOKS } from "./sections.mjs";
+const R = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
+const q = s => JSON.stringify(s);
+let js = "const SECTIONS = [\n";
+js += BOOKS.map(b => `  { id: ${q(b.id)}, title: ${q(b.title)}, short: ${q(b.short)}, ico: ${q(b.ico)}${b.group ? `, group: ${q(b.group)}` : ""}, blocks: [\n` + (() => { let n = 0; return b.blocks.map(([name, ts]) => `    { name: ${q(name)}, topics: [${ts.map(t => { n++; return `T${b.pre ? b.pre[0] : "_"}(${n},${q(t)})`; }).join(", ")}] }`).join(",\n"); })() + "\n  ] }").join(",\n");
+js += "\n];";
+const TOPN = new Set(); BOOKS.forEach(b => { let n = 0; b.blocks.forEach(([, ts]) => ts.forEach(() => { n++; TOPN.add(b.pre + String(n).padStart(2, "0")); })); });
+const core = path.join(R, "src/core.js"); let c = fs.readFileSync(core, "utf8");
+const ready = fs.readdirSync(path.join(R, "mavzular")).filter(f => /^[\w-]+\.json$/.test(f) && f !== "index.json").map(f => f.slice(0, -5)).filter(id => TOPN.has(id)).sort();
+c = c.replace(/^const READY = new Set\(\[.*?\]\);$/m, "const READY = new Set(" + JSON.stringify(ready) + ");");
+console.log("Tayyor mavzular:", ready.length);
+c = c.replace(/const SECTIONS = \[[\s\S]*?\n\];/, js); fs.writeFileSync(core, c);
+const SECS = BOOKS.map(b => [b.id, b.short, b.title]), TOP = {};
+BOOKS.forEach(b => { let n = 0; b.blocks.forEach(([, ts]) => ts.forEach(t => { n++; TOP[b.pre + String(n).padStart(2, "0")] = [b.id, n, t]; })); });
+const wk = path.join(R, "worker.js"); let w = fs.readFileSync(wk, "utf8");
+w = w.replace(/^const SECS = .*$/m, "const SECS = " + JSON.stringify(SECS) + ";").replace(/^const TOPICS = .*$/m, "const TOPICS = " + JSON.stringify(TOP) + ";");
+fs.writeFileSync(wk, w);
+console.log("SECTIONS:", BOOKS.map(b => b.id + "=" + b.blocks.reduce((s, x) => s + x[1].length, 0)).join(" "), "· jami", Object.keys(TOP).length);
