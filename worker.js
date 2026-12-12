@@ -3245,7 +3245,7 @@ async function audioCallback(env, V, b, c, mid){
     return send(env, V.chat, `🎧 <b>${esc(bk.title)}</b> ga yangi qismlarni yuboring (hozir ${(bk.parts || []).length} ta). Tugagach ✅ <b>Tayyor</b> bosing.`, ik([[B("✅ Tayyor", "au:ok:" + c), B("❌ Bekor", "au:no:" + c)]]));
   }
   if(b === "del") return edit(env, V.chat, mid, "🗑 Audiokitob saytdan o'chirilsinmi? Bu qaytarib bo'lmaydi.", ik([[B("🗑 Ha, o'chirish", "au:dok:" + c), B("Bekor", "au:v:" + c)]]));
-  if(b === "dok"){ await DB.del(env, "audiobooks/" + c); return audioMenu(env, V, mid); }
+  if(b === "dok"){ await DB.del(env, "audiobooks/" + c); delete CACHE.audiobooks; return audioMenu(env, V, mid); }
   if(b === "no"){
     await setState(env, V.chat, null);
     for(const p of await DB.query(env, "audioparts", "book", c)) await DB.del(env, "audioparts/" + p.id).catch(() => {});
@@ -3265,7 +3265,7 @@ async function audioState(env, V, msg, st){
     if(!text) return send(env, chat, "Muallif ismini matn qilib yozing (yoki «-»):");
     const id = rnd(12).toLowerCase();
     await setState(env, chat, "au3", { id, title: d.title, author: text === "-" ? "" : text.slice(0, 80) });
-    return send(env, chat, `3/3. Endi <b>audio fayllarni</b> yuboring — bitta yoki bir nechta qism (tartib bilan; kanaldan forward qilsa ham bo'ladi).\n\n🖼 Muqova kerak bo'lsa — rasm yuboring.\n🔗 Fayl o'rniga to'g'ridan mp3 havola (https://…mp3) yuborsangiz ham bo'ladi.\n⚠️ Har bir fayl <b>20 MB</b> gacha (Telegram cheklovi). Katta kitobni qismlarga bo'lib yuboring.\n\nTugagach ✅ <b>Tayyor</b> bosing.`, ik([[B("✅ Tayyor", "au:ok:" + id), B("❌ Bekor", "au:no:" + id)]]));
+    return send(env, chat, `3/3. Endi <b>audio fayllarni</b> yuboring — bitta yoki bir nechta qism (tartib bilan; kanaldan forward qilsa ham bo'ladi).\n\n🖼 Muqova kerak bo'lsa — rasm yuboring.\n🔗 Fayl o'rniga to'g'ridan mp3 havola (https://…mp3) yuborsangiz ham bo'ladi.\n⚠️ Botga har bir fayl <b>20 MB</b> gacha. Kattasini platformadan yuklang: Admin → 🎧 Audiokitoblar → ➕ Kitob qo'shish.\n\nTugagach ✅ <b>Tayyor</b> bosing.`, ik([[B("✅ Tayyor", "au:ok:" + id), B("❌ Bekor", "au:no:" + id)]]));
   }
   if(st.s !== "au3") return;
   const id = d.id;
@@ -3277,7 +3277,7 @@ async function audioState(env, V, msg, st){
   const f = msg.audio || msg.voice || (msg.document && /^audio\/|ogg|mpeg|mp4|m4a|aac|opus|wav/i.test((msg.document.mime_type || "") + " " + (msg.document.file_name || "")) ? msg.document : null);
   let part = null;
   if(f){
-    if(f.file_size && f.file_size > AU_MAX) return send(env, chat, `⚠️ Bu fayl ${(f.file_size / 1048576).toFixed(1)} MB — Telegram bot 20 MB dan kattasini saytga uzata olmaydi.\nFaylni qismlarga bo'lib yuboring yoki mp3 havolasini yozing.`);
+    if(f.file_size && f.file_size > AU_MAX) return send(env, chat, `⚠️ Bu fayl katta (${(f.file_size / 1048576).toFixed(1)} MB), platformadan yuklang:\n${siteUrl(env)}`);
     part = { fid: f.file_id, dur: f.duration || 0, size: f.file_size || 0, name: (f.title || f.file_name || "").slice(0, 100), mime: f.mime_type || "audio/mpeg" };
   } else if(/^https?:\/\/\S+$/i.test(text)) part = { url: text.slice(0, 500), dur: 0, name: "" };
   else if(msg.document) return send(env, chat, "⚠️ Bu audio fayl emas. MP3/M4A/OGG yuboring.");
@@ -3313,18 +3313,22 @@ async function audioApi(req, env, url){
       const uid = await apiAuth(req, env); if(!uid) return json({ error: "Tizimga qayta kiring." }, 401);
       const u = await DB.get(env, "users/" + uid); if(!u || !["admin", "subadmin"].includes(u.role)) return json({ error: "Ruxsat yo'q" }, 403);
       let body = {}; try{ body = await req.json(); }catch(e){}
-      if(body.del){ await DB.del(env, "audiobooks/" + String(body.del).replace(/[^a-z0-9]/gi, "")); return json({ ok: true }); }
+      if(body.del){ const id = String(body.del).replace(/[^a-z0-9]/gi, ""); const old = await DB.get(env, "audiobooks/" + id);
+        await DB.del(env, "audiobooks/" + id); delete CACHE.audiobooks;
+        // Storage'dagi fayllar yo'li — sayt ularni o'zi o'chiradi
+        return json({ ok: true, sp: old ? (old.parts || []).map(p => p.sp).concat(old.coverSp || []).filter(Boolean) : [] }); }
+      if(body.add) return audioAdd(env, uid, body.add);
       return json({ error: "Noma'lum amal" }, 400);
     }
     const L = await auList(env);
-    return json({ books: L.map(b => ({ id: b.id, title: b.title, author: b.author || "", duration: b.duration || 0, cover: b.cover ? `/audio/${b.id}/cover` : "", fileUrl: `/audio/${b.id}/0`, createdAt: b.createdAt || 0,
+    return json({ books: L.map(b => ({ id: b.id, title: b.title, author: b.author || "", duration: b.duration || 0, cover: b.cover || b.coverUrl ? `/audio/${b.id}/cover` : "", fileUrl: `/audio/${b.id}/0`, createdAt: b.createdAt || 0,
       parts: (b.parts || []).map((p, i) => ({ n: i, name: p.name || "", dur: p.dur || 0, src: `/audio/${b.id}/${i}` })) })) }, 200);
   }
   const m = url.pathname.match(/^\/audio\/([a-z0-9]{4,40})\/(\d{1,4}|cover)$/i);
   if(!m) return new Response("Not found", { status: 404 });
   const b = (await auList(env)).find(x => x.id === m[1]) || await DB.get(env, "audiobooks/" + m[1]);
   if(!b) return new Response("Topilmadi", { status: 404 });
-  const p = m[2] === "cover" ? (b.cover ? { fid: b.cover, mime: "image/jpeg" } : null) : (b.parts || [])[+m[2]];
+  const p = m[2] === "cover" ? (b.coverUrl ? { url: b.coverUrl } : b.cover ? { fid: b.cover, mime: "image/jpeg" } : null) : (b.parts || [])[+m[2]];
   if(!p) return new Response("Topilmadi", { status: 404 });
   if(p.url) return Response.redirect(p.url, 302);
   const fp = await cached("tgf:" + p.fid, 50 * 60000, async () => { const r = await tg(env, "getFile", { file_id: p.fid }); return r.ok ? r.result.file_path : null; });
@@ -3335,6 +3339,31 @@ async function audioApi(req, env, url){
   const out = new Headers({ "content-type": p.mime || (/\.(ogg|oga)$/i.test(fp) ? "audio/ogg" : /\.m4a$/i.test(fp) ? "audio/mp4" : "audio/mpeg"), "accept-ranges": "bytes", "cache-control": "public, max-age=86400" });
   for(const k of ["content-length", "content-range"]) if(r.headers.get(k)) out.set(k, r.headers.get(k));
   return new Response(r.body, { status: r.status, headers: out });
+}
+
+// Saytdan (Firebase Storage orqali) yuklangan kitob yoki qismlar: { id, title, author, pos, parts:[{url, sp, dur, size, mime, name}], cover:{url, sp} }
+const AU_URL = /^https:\/\/(firebasestorage\.googleapis\.com|storage\.googleapis\.com|[a-z0-9-]+\.firebasestorage\.app)\//i;
+async function audioAdd(env, uid, a){
+  const id = String(a.id || "");
+  if(!/^[a-z0-9]{4,40}$/.test(id)) return json({ error: "Noto'g'ri kitob ID" }, 400);
+  const parts = (Array.isArray(a.parts) ? a.parts : []).slice(0, 300).filter(p => p && AU_URL.test(String(p.url || ""))).map(p => ({
+    url: String(p.url).slice(0, 1000), sp: String(p.sp || "").startsWith("audiobooks/" + id + "/") ? String(p.sp).slice(0, 300) : "",
+    dur: Math.max(0, Math.round(+p.dur || 0)), size: Math.max(0, +p.size || 0), mime: /^audio\/[\w.+-]+$/.test(p.mime || "") ? p.mime : "audio/mpeg", name: String(p.name || "").slice(0, 100) }));
+  if(!parts.length) return json({ error: "Audio fayl topilmadi" }, 400);
+  const old = await DB.get(env, "audiobooks/" + id);
+  const title = (old && old.title) || String(a.title || "").trim().slice(0, 120);
+  if(!title) return json({ error: "Kitob nomini yozing" }, 400);
+  const all = ((old && old.parts) || []).slice(), at = Math.min(all.length, Math.max(0, (+a.pos || 0) - 1));
+  if(+a.pos >= 1) all.splice(at, 0, ...parts); else all.push(...parts);
+  const cv = a.cover && AU_URL.test(String(a.cover.url || "")) ? a.cover : null;
+  const book = Object.assign({}, old || {}, {
+    id, title, author: (old && old.author) || String(a.author || "").trim().slice(0, 80), parts: all,
+    duration: all.reduce((s, p) => s + (p.dur || 0), 0), fileUrl: "/audio/" + id + "/0",
+    createdAt: (old && old.createdAt) || Date.now(), updatedAt: Date.now(), by: (old && old.by) || uid });
+  if(!book.cover) book.cover = "";
+  if(cv){ book.coverUrl = String(cv.url).slice(0, 1000); book.coverSp = String(cv.sp || "").startsWith("audiobooks/" + id + "/") ? String(cv.sp).slice(0, 300) : ""; }
+  await DB.set(env, "audiobooks/" + id, book, false); delete CACHE.audiobooks;
+  return json({ ok: true, id, parts: all.length });
 }
 
 /* ——— Webhook va sozlash ——— */

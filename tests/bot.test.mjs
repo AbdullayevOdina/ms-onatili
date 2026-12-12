@@ -685,7 +685,7 @@ await step("Audiokitob: /audio → nom → muallif → 2 audio + muqova + havola
   const kb = btns(lastWithKb(4001)); const id = (kb.match(/au:ok:([a-z0-9]+)/) || [])[1]; assert.ok(id, kb);
   await tap(4001, "au:ok:" + id); assert.match(lastText(4001), /birorta audio/);
   await say(4001, undefined, { audio: { file_id: "A1", duration: 600, file_size: 5e6, mime_type: "audio/mpeg", title: "1-bob" } });
-  await say(4001, undefined, { document: { file_id: "BIG", file_name: "x.mp3", mime_type: "audio/mpeg", file_size: 30e6 } }); assert.match(lastText(4001), /20 MB/);
+  await say(4001, undefined, { document: { file_id: "BIG", file_name: "x.mp3", mime_type: "audio/mpeg", file_size: 30e6 } }); assert.match(lastText(4001), /Bu fayl katta \(28\.6 MB\), platformadan yuklang/);
   await say(4001, undefined, { audio: { file_id: "A2", duration: 900, file_size: 6e6, mime_type: "audio/mpeg" } });
   await say(4001, undefined, { photo: [{ file_id: "P0" }, { file_id: "P1" }] });
   await say(4001, "https://example.org/3.mp3");
@@ -707,5 +707,25 @@ await step("Audiokitob: /audio → nom → muallif → 2 audio + muqova + havola
   const del = tok => worker.fetch(new Request("https://w.test/api/audio", { method: "POST", headers: { authorization: "Bearer " + tok, "content-type": "application/json" }, body: JSON.stringify({ del: id }) }), env, ctx);
   assert.equal((await del("id-s1")).status, 403);
   assert.equal((await del("id-a1")).status, 200); assert.equal(read("audiobooks/" + id), null);
+});
+await step("Audiokitob: saytdan Firebase Storage orqali yuklash (/api/audio add) → qism qo'shish → o'chirish (Storage yo'llari qaytadi)", async () => {
+  const post = (tok, body) => worker.fetch(new Request("https://w.test/api/audio", { method: "POST", headers: { authorization: "Bearer " + tok, "content-type": "application/json" }, body: JSON.stringify(body) }), env, ctx);
+  const U = n => `https://firebasestorage.googleapis.com/v0/b/x.appspot.com/o/audiobooks%2Fbk1test%2F${n}.mp3?alt=media&token=t`;
+  const part = n => ({ url: U(n), sp: "audiobooks/bk1test/" + n + ".mp3", dur: 3600, size: 80e6, mime: "audio/mpeg", name: n });
+  assert.equal((await post("id-s1", { add: { id: "bk1test", title: "Kecha va kunduz", parts: [part("a")] } })).status, 403, "o'quvchi yuklay olmaydi");
+  assert.equal((await post("id-a1", { add: { id: "bk1test", title: "X", parts: [{ url: "https://evil.test/a.mp3" }] } })).status, 400, "begona havola qabul qilinmaydi");
+  let r = await post("id-a1", { add: { id: "bk1test", title: "Kecha va kunduz", author: "Cho'lpon", parts: [part("a"), part("c")], cover: { url: U("cov"), sp: "audiobooks/bk1test/cov.jpg" } } });
+  assert.equal(r.status, 200, await r.clone().text());
+  r = await post("id-a1", { add: { id: "bk1test", pos: 2, parts: [part("b")] } }); assert.equal(r.status, 200);
+  const bk = read("audiobooks/bk1test");
+  assert.deepEqual(bk.parts.map(p => p.name), ["a", "b", "c"], "2-qism o'rniga qo'yildi"); assert.equal(bk.duration, 10800); assert.equal(bk.title, "Kecha va kunduz");
+  const g = p => worker.fetch(new Request("https://w.test" + p), env, ctx);
+  const j = await (await g("/api/audio")).json(); const b = j.books.find(x => x.id === "bk1test");
+  assert.ok(b, "ro'yxatda darhol ko'rinadi"); assert.equal(b.cover, "/audio/bk1test/cover");
+  r = await g("/audio/bk1test/1"); assert.equal(r.status, 302); assert.equal(r.headers.get("location"), U("b"));
+  r = await g("/audio/bk1test/cover"); assert.equal(r.status, 302);
+  r = await post("id-a1", { del: "bk1test" }); const d = await r.json();
+  assert.deepEqual(d.sp.sort(), ["audiobooks/bk1test/a.mp3", "audiobooks/bk1test/b.mp3", "audiobooks/bk1test/c.mp3", "audiobooks/bk1test/cov.jpg"]);
+  assert.equal(read("audiobooks/bk1test"), null);
 });
 console.log(`Esse va audio sinovlari bilan jami: ${passed} ta`);

@@ -97,7 +97,7 @@ Har yangi zipda: fayllarni repozitoriy papkasiga ko'chiring → **Overwrite all*
 
 ## Audiokitoblar
 
-Bot orqali yuklanadi, yangi kalit kerak emas. Batafsil: **AUDIO.md**.
+Ikki yo'l: **platformadan** (Admin → 🎧 Audiokitoblar → ➕ Kitob qo'shish, hajm cheklovi yo'q — bir marta Firebase Storage'ni yoqish kerak) yoki **Telegram botda** /audio (20 MB gacha). Batafsil: **AUDIO.md**.
 
 ## Muammolar
 

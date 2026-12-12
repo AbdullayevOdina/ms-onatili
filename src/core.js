@@ -3,8 +3,9 @@
    Firebase (login/parol) + Cloudflare Pages + AI (Gemini / Workers AI)
    ===================================================================== */
 /* ===== Versiya: har yuklashda +1, "Nima yangi" oynasi ===== */
-const APP_VERSION = 2;
+const APP_VERSION = 3;
 const CHANGELOG = [
+  [3, "10.12.2026", ["🎧 Audiokitoblarni endi platformaning o'zidan yuklash mumkin: Admin → Audiokitoblar → ➕ Kitob qo'shish — hajm cheklovi yo'q, yuklanish foizi ko'rinib turadi", "Kitobga istalgan joyga yangi qism qo'shish (➕ Qism qo'shish)", "Bot 20 MB dan katta faylni olsa, platformadan yuklash havolasini beradi", "Qorong'u dizayn biroz yorug'roq va o'qilishi osonroq qilindi"]],
   [2, "09.12.2026", ["🎧 Audiokitoblar bo'limi: asarlarni saytda tinglash — 10 soniya oldinga/orqaga, tezlik (0,75×–2×), qismlar, to'xtagan joy eslab qolinadi, boshqa bo'limga o'tsangiz ham ijro davom etadi", "Admin Telegram botda /audio orqali istalgan kitobni yuklaydi (bir yoki bir nechta qism, muqova rasmi)"]],
   [1, "05.12.2026", ["Ona tili va adabiyot platformasi ishga tushdi — butun platforma yangi o'zbek alifbosida (Ö, Ğ, Ş, Ç)", "5 ta kitob: Universal qo'llanma, 5-sinf 1- va 2-qism, Adabiyot — 36 asar, Adabiyot nazariyasi", "Yozma javoblarda Ö Ğ Ş Ç tugmalari; eski yozuvda yozilgan javob ham to'g'ri qabul qilinadi", "Mock: 45-topshiriq — esse rasm yoki PDF qilib yuklanadi, AI rasmiy mezon (12 band, 24 ball) bo'yicha baholaydi, o'qituvchi tasdiqlaydi", "Yakuniy ball = (test qismi Rash bo'yicha 75 + esse 75) / 2, daraja va sertifikat shundan"]]
 ];

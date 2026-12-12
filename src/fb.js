@@ -202,6 +202,7 @@ render();
   S.fb = {
     logout: () => A.signOut(auth),
     token: () => auth.currentUser.getIdToken(),
+    storage: async () => { if(!M.st) M.st = await import(CDN + "firebase-storage.js"); return { S: M.st, st: M.st.getStorage(app) }; },
     savePay: async cfg => { try{ await db.doc("config/pay").set(cfg); }catch(e){ throw { msg: "Saqlanmadi. Firestore qoidalari yangilanganini tekshiring (config/pay)." }; } },
     setPaid: async (uid, until) => { try{ await db.doc("users/" + uid).update({ paidUntil: until, payReq: "" }); }catch(e){ throw { msg: "To'lov muddati saqlanmadi." }; } },
     setFree: async (uid, v) => { if(!isAdmin()) throw { msg: "Faqat admin" }; try{ await db.doc("users/" + uid).update({ free: !!v }); }catch(e){ throw { msg: "Saqlanmadi (firestore.rules?)" }; } },
