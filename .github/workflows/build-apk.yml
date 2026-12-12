@@ -1,6 +1,6 @@
-# Android APK (TWA) вЂ” https://onatili.onatilimsplatforma.workers.dev saytidan.
-# Har push (main/master) yoki qo'lda (Actions в†’ "Android APK" в†’ Run workflow) ishga tushadi.
-# Natija: Actions в†’ oxirgi run в†’ Artifacts в†’ "onatili-apk" (ichida debug APK).
+# Android APK (TWA) — https://onatili.onatilimsplatforma.workers.dev saytidan.
+# Har push (main/master) yoki qo'lda (Actions → "Android APK" → Run workflow) ishga tushadi.
+# Natija: Actions → oxirgi run → Artifacts → "onatili-apk" (ichida debug APK).
 name: Android APK
 
 on:
@@ -115,7 +115,7 @@ jobs:
           {
             echo "### APK tayyor"
             echo ""
-            echo "Paket: \`uz.msplatforma.onatili\` В· versiya 1.0.${{ github.run_number }}"
+            echo "Paket: \`uz.msplatforma.onatili\` · versiya 1.0.${{ github.run_number }}"
             echo ""
             echo "SHA-256 barmoq izi: \`$FP\`"
           } >> "$GITHUB_STEP_SUMMARY"
